@@ -25,3 +25,7 @@ blockquote p { margin: 2pt 0; }
 hr { border: 0; border-top: 1px solid var(--line); margin: 14pt 0; }
 img, svg { max-width: 100%; }
 input[type=checkbox] { margin-right: 4pt; }
+/* The one-page summary always starts its own page (printable revision sheet); sources stay small. */
+h2#one-page-summary { break-before: page; }
+h2#sources, h2#sources ~ ul { font-size: 8.5pt; }
+h2#sources { font-size: 11pt; margin-top: 10pt; }
