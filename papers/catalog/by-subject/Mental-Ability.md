@@ -683,7 +683,7 @@ SPRING is written in a code as UNUFRC. How will the word MOBILE be mentioned in 
 
 **71-P-010** · 71st · Prelims Q10 · [📄 71st-prelims-GS.pdf, page 4](../../prelims/71st-prelims-GS.pdf#page=4)
 
-RAIN is written in a code as 85%6 and MORE is mentioned as 7#8@. How will REMAIN be mentioned in code language?
+RAIN is written in a code as 8$%6 and MORE is mentioned as 7#8@. How will REMAIN be mentioned in code language?
 
 - **(A)** @$86%7
 - **(B)** %7@%6#

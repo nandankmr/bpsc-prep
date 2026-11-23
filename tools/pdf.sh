@@ -1,5 +1,6 @@
 #!/bin/sh
 # Markdown study doc -> PDF (pandoc + headless Chrome, both already installed).
+# Dollar-math is off: codes like RAIN = 8$%6 must print literally.
 # Usage: tools/pdf.sh notes/H6-national-movement/01-moderates.md   -> writes the .pdf next to it
 set -e
 in="$1"; [ -f "$in" ] || { echo "usage: tools/pdf.sh file.md" >&2; exit 1; }
@@ -7,7 +8,7 @@ here=$(cd "$(dirname "$0")" && pwd)
 out="${in%.md}.pdf"
 html=$(mktemp -t bpscdoc).html
 title=$(grep -m1 '^# ' "$in" | sed 's/^# //')
-pandoc "$in" -f gfm -t html5 -s --embed-resources --css "$here/doc.css" \
+pandoc "$in" -f gfm-tex_math_dollars -t html5 -s --embed-resources --css "$here/doc.css" \
   --metadata title="${title:-Study notes}" --resource-path="$(dirname "$in")" \
   -V header-includes='<style>header#title-block-header{display:none}</style>' -o "$html"
 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu \
