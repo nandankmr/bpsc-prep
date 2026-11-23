@@ -161,6 +161,7 @@ You'll have seen some of these questions in topic-wise PYQ practice, so the scor
 **After every mock:** tell me your score by subject. I'll re-tune the bucket hours and the order. The current numbers are estimates until then.
 
 ## Rules that keep the plan alive
+0. **Log every Sunday** in [practice/log.md](practice/log.md): hours, status, answers. Two weak weeks in a row trigger a re-plan.
 1. **Missed a week?** Don't try to catch up by doubling. Push the block back and take the time out of Block 8 (see above).
 2. **Work crunch week?** Keep only the 30-minute current affairs habit and the Sunday revision.
 3. **Festivals** (Holi in March, Chhath/Diwali in Oct–Nov 2027) aren't scheduled as breaks. Treat them like crunch weeks.

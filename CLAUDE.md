@@ -40,6 +40,22 @@ Keep docs short enough to finish in one sitting (aim for 4–8 pages). Split big
 - Where a catalog answer looks wrong, keep BPSC's official answer and note the dispute.
 - Tables of numbers (cutoffs, vacancies, dates) cite where each figure came from.
 
+## Checks learned from past mistakes (run them every time)
+Each of these caught a real error in this repo. They are not optional.
+- **No "always" or "every" without counting.** I claimed the mental-ability block "always" sits together; the 70th scattered it. Before any pattern claim, count it in `questions.jsonl` across all papers.
+- **Check how marks actually count before ranking or weighing anything.** Mains either/or questions and data-interpretation choices made "marks offered" double the "marks counted". Verify that each paper totals 300.
+- **OCR is a draft.** When a symbol, number or code drives an answer, check the page image. OCR turned `$` into `5` (71-P-010).
+- **Re-solve before teaching.** Solve every PYQ yourself and compare with the official key. If a pattern search fails, widen it (the 68th's alternating code) rather than assuming the key is wrong.
+- **Look at every PDF page after building.** pandoc silently dropped `$`-wrapped text, and an orphan line made a near-empty page.
+- **Test links and paths.** Relative links from `by-subject/` were one level short, so 1,155 links were dead. After generating Markdown, check that every relative link resolves.
+- **Delegated work gets reviewed like my own.** Agents' docs go through the same checks before they're committed.
+
+## Weekly log: consistency is the user's main job, so support it
+- `practice/log.md` has one row per week (W0–W49) plus a mocks table. **At the start of every session, read it.** If last week's row is empty, ask for it in one line.
+- When the user reports a week (e.g. "log W1: 17h, physics done"), fill in the row yourself, then commit and push.
+- Apply the drift rules written in the log: **two 🟡/🔴 weeks in a row → propose the re-plan that Sunday** (push dates, take time from Block 8). Never suggest doubling up.
+- Mock scores go in the mocks table. Use the subject breakdown to re-tune `tools/priority.py` hours.
+
 ## Learning help
 - Quiz from the catalog (filter by `subtopic`, `bihar` or `exam`). Prefer questions from papers the user hasn't sat as a mock yet.
 - Evaluate written answers against a fixed rubric: structure, coverage of the demand, facts and figures, Bihar angle, presentation (headings, diagram), conclusion. Give marks out of the question's marks, and say exactly what would raise them.
