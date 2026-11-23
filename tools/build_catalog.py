@@ -25,18 +25,37 @@ exams = sorted({(q["stage"], q["exam"]) for q in qs}, key=lambda s: (s[0] != "pr
 count = collections.Counter((q["subject"], q["stage"], q["exam"]) for q in qs)
 
 
-def link(q):
-    return f"[{q['id']}](../{q['pdf']}#page={q['page']})" if q.get("page") else f"[{q['id']}](../{q['pdf']})"
+def link(q, up="../"):
+    """Link to the source PDF. `up` = path from the markdown file to papers/ (INDEX.md: ../, by-subject/: ../../).
+    GitHub's PDF viewer ignores #page, so the page number is also in the link text."""
+    page = f", page {q['page']}" if q.get("page") else ""
+    anchor = f"#page={q['page']}" if q.get("page") else ""
+    return f"[📄 {q['pdf'].split('/')[-1]}{page}]({up}{q['pdf']}{anchor})"
 
 
-def line(q):
-    text = q["question"].replace("\n", " ")
-    opts = "  " + " · ".join(f"({k}) {v}" for k, v in q.get("options", {}).items()) if q.get("options") else ""
-    marks = f" [{q['marks']}]" if q.get("marks") else ""
-    flag = " 🏛️Bihar" if q.get("bihar") else ""
-    ans = f"  → **Ans: {q['answer']}**" if q.get("answer") else ""
-    note = f"\n  - *BPSC:* {q['answer_note']}" if q.get("answer_note") else ""
-    return f"- **{link(q)}**{flag}{marks}: {text}{opts}{ans}{note}"
+def label(q):
+    exam = f"{q['exam']}th".replace("71th", "71st") + (" re-exam" if q.get("sitting") == "2025-01-04" else "")
+    where = f"Prelims Q{q['qno']}" if q["stage"] == "prelims" else f"Mains {q['paper']} Q{q['qno']}"
+    return f"{exam} · {where}"
+
+
+def block(q):
+    """One question as a readable card: header, question, options, answer hidden in a click-to-open box."""
+    flag = " · 🏛️ Bihar" if q.get("bihar") else ""
+    marks = f" · {q['marks']} marks" if q.get("marks") else ""
+    out = [f"**{q['id']}** · {label(q)}{marks}{flag} · {link(q, '../../')}", "", q["question"].replace("\n", " "), ""]
+    if q.get("options"):
+        out += [f"- **({k})** {v}" for k, v in q["options"].items()] + [""]
+    if q.get("answer"):
+        a = q["answer"]
+        text = "Deleted by BPSC (no answer)" if a == "Deleted" else f"**({a})** {q['options'].get(a, '')}"
+        out += ["<details><summary>Show answer</summary>", "", text]
+        if q.get("answer_note"):
+            out += ["", f"> *BPSC's explanation:* {q['answer_note']}"]
+        out += ["", "</details>", ""]
+    if q.get("ocr_note"):
+        out += [f"*⚠️ {q['ocr_note']}*", ""]
+    return "\n".join(out + ["---", ""])
 
 
 os.makedirs(f"{CAT}/by-subject", exist_ok=True)
@@ -44,10 +63,12 @@ for s in SUBJECTS:
     group = [q for q in qs if q["subject"] == s]
     if not group:
         continue
-    out = [f"# {s}: previous-year questions\n", f"{len(group)} questions. Grouped by topic; newest first.\n"]
+    out = [f"# {s}: previous-year questions\n",
+           f"{len(group)} questions from the 68th–71st papers, grouped by topic (most-asked first). "
+           "Answers are hidden: try the question, then click **Show answer**.\n"]
     for topic, items in sorted(collections.Counter(q["topic"] for q in group).items(), key=lambda t: -t[1]):
         out.append(f"\n## {topic} ({items})\n")
-        out += [line(q) for q in group if q["topic"] == topic]
+        out += [block(q) for q in group if q["topic"] == topic]
     open(f"{CAT}/by-subject/{s.replace(' & ', '-and-').replace(' ', '-')}.md", "w", encoding="utf-8").write("\n".join(out) + "\n")
 
 hdr = " | ".join(f"{e}th {'P' if st == 'prelims' else 'M'}".replace("71th", "71st") for st, e in exams)
