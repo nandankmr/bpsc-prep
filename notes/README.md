@@ -28,6 +28,7 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 | 22 | 12 | Polity 5: The Union Executive: President, Vice-President, PM and Council of Ministers | [PDF](P3-union-executive-parliament/01-union-executive.pdf) | — |
 | 23 | 12 | Polity 6: Parliament: the Two Houses, their Officers and Members | [PDF](P3-union-executive-parliament/02-parliament-houses.pdf) | — |
 | 24 | 13 | Polity 7: How Parliament Works: Bills, the Budget, Motions and Committees | [PDF](P3-union-executive-parliament/03-parliament-procedure.pdf) | — |
+| 25 | 14 | Polity 8: The States: Governor, Chief Minister and State Legislature | [PDF](P4-states-judiciary/01-state-executive-legislature.pdf) | — |
 
 **Folder names** use the syllabus bucket codes from `tools/TAGGING.md` (e.g. `H6` = National movement). These codes never appear inside the PDFs.
 
