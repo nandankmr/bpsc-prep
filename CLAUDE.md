@@ -52,7 +52,7 @@ The goal is easy to understand, intuitive, and exam-focused. Write in Markdown, 
 
 **Reference images** (both languages), only where a picture truly adds understanding (a historic photo, a portrait, a map):
 - Only **public-domain or openly licensed** images, mostly from Wikimedia Commons. **Check the licence on the file's Commons page before downloading**, and download at 800 px wide or less. Never take images from coaching material or other copyrighted sources.
-- Store them in `notes/<topic>/img/`. Embed them as `<figure class="wide|side"><img src="img/…"><figcaption>caption · licence · <a href="commons page">Wikimedia Commons</a></figcaption></figure>`, with a **blank line after `</figure>`**; without it, the Markdown that follows (e.g. bold) breaks. Use `side` for portraits, which float beside a list or paragraph, and `wide` for photos and maps.
+- Store them in `notes/<topic>/img/` and **log each one in `img/SOURCES.md`** (file, doc, Commons page, licence). Embed them as `<figure class="wide|side"><img src="img/…"><figcaption>caption only</figcaption></figure>`, with a **blank line after `</figure>`**; without it, the Markdown that follows (e.g. bold) breaks. The user wants **no licence or link in the PDF caption**; provenance stays in SOURCES.md. Use `side` for portraits, which float beside a list or paragraph, and `wide` for photos and maps.
 - Downloading counts as a file download, so ask the user first (name the files, the source and the sizes).
 - With images, a doc can run to 8 pages.
 
