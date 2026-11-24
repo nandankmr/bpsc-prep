@@ -47,6 +47,7 @@ The goal is easy to understand, intuitive, and exam-focused. Write in Markdown, 
 - **Every Hindi doc ends its exam corner with a term table** (English ↔ हिंदी ↔ आधार: BPSC / स्रोत ✓ / ⚠️ अपुष्ट), and cites the sources used.
 - **PYQs** are quoted in BPSC's own Hindi wording (`question_hi`), with Hindi answers.
 - **English in brackets:** the **first** time each key term appears, add its English, e.g. धन-निष्कासन (Drain of Wealth). Don't repeat it after that, so the Hindi reads smoothly.
+- **Transliterated English** (titles, papers, organisations, acts, British names written in Devanagari) always gets the **original English** in brackets at first use, e.g. न्यू लैम्पस फॉर द ओल्ड (New Lamps for Old), द इंडियन मिरर (The Indian Mirror), इल्बर्ट बिल (Ilbert Bill), लिटन (Lytton). Indian names and terms don't need it.
 - **Font:** `tools/pdf.sh` automatically applies `tools/doc-hi.css` to `*.hi.md`. It uses **Noto Serif Devanagari**, an open-licence (OFL) traditional book face with real bold, from `tools/fonts/` (the OFL text is alongside). SVG text in Hindi docs uses `font-family="'Noto Serif Devanagari', serif"`.
 - **Template:** Doc 06's Hindi pilot, `notes/H6-national-movement/01a-the-awakening-1858-1905.hi.md`.
 
