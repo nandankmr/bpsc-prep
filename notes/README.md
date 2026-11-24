@@ -7,7 +7,7 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 | 01 | 1 | Physics for Prelims | [PDF](S1-physics/01-physics.pdf) | — |
 | 02 | 1 | Reasoning | [PDF](M2-reasoning/01-reasoning.pdf) | — |
 | 03 | 2 | Arithmetic | [PDF](M1-arithmetic/01-arithmetic.pdf) | [PDF](M1-arithmetic/01-arithmetic.hi.pdf) |
-| 04 | 2 | Data Interpretation (Mains) | [PDF](M3-data-interpretation/01-data-interpretation.pdf) | — |
+| 04 | 2 | Data Interpretation (Mains) | [PDF](M3-data-interpretation/01-data-interpretation.pdf) | [PDF](M3-data-interpretation/01-data-interpretation.hi.pdf) |
 | 05 | 2 | IT, AI & Cyber | [PDF](T2-it-ai-cyber/01-it-ai-cyber.pdf) | — |
 | 06 | 3 | National Movement 1A: The Awakening (1858–1905) | [PDF](H6-national-movement/01a-the-awakening-1858-1905.pdf) | [PDF](H6-national-movement/01a-the-awakening-1858-1905.hi.pdf) |
 | 07 | 3 | National Movement 1B: Swadeshi to Home Rule (1905–1918) | [PDF](H6-national-movement/01b-swadeshi-to-home-rule-1905-1918.pdf) | [PDF](H6-national-movement/01b-swadeshi-to-home-rule-1905-1918.hi.pdf) |
