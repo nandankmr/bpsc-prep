@@ -167,7 +167,7 @@ Nehru's verdict: **"a machine with strong brakes but no engine"**.
 | Year | ◆ Remember |
 |---|---|
 | ★ 1929 | **Bihar Provincial Kisan Sabha**, **Sonepur fair** (November); president **Swami Sahajanand Saraswati** (71st) |
-| 1930 | Salt at **Nakhas pond**, Patna; **no-chaukidari-tax** campaign (68th). *Gharib Hindustan* banned: **Mohd. Wali Hassan** (BPSC, 70th) |
+| 1930 | Salt at **Nakhas Pind** (some books: Nakhas Pond), Patna; **no-chaukidari-tax** campaign (68th). *Gharib Hindustan* banned: **Mohd. Wali Hassan** (BPSC, 70th) |
 | 1934 | **Earthquake, 15 January** · **CSP** founded at **Patna, 17 May** · **Rajendra Prasad** Congress president |
 | 1936 | Sahajanand **first president, All India Kisan Sabha** (Lucknow, 11 April). His paper: ***Lok Sangraha*** (BPSC, 70th) |
 | 1937 | **Mohammad Yunus** first premier (**1 April – 19 July**); then **Shri Krishna Sinha** from **20 July**. First elected Council chairman: **Rajiv Ranjan Sinha** (70th re-exam) |
