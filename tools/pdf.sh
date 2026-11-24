@@ -8,7 +8,8 @@ here=$(cd "$(dirname "$0")" && pwd)
 out="${in%.md}.pdf"
 html=$(mktemp -t bpscdoc).html
 title=$(grep -m1 '^# ' "$in" | sed 's/^# //')
-pandoc "$in" -f gfm-tex_math_dollars -t html5 -s --embed-resources --css "$here/doc.css" \
+hicss=""; case "$in" in *.hi.md) hicss="$here/doc-hi.css";; esac   # Hindi docs: Noto Serif Devanagari
+pandoc "$in" -f gfm-tex_math_dollars -t html5 -s --embed-resources --css "$here/doc.css" ${hicss:+--css "$hicss"} \
   --metadata title="${title:-Study notes}" --resource-path="$(dirname "$in")" \
   -V header-includes='<style>header#title-block-header{display:none}</style>' -o "$html"
 "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --disable-gpu \

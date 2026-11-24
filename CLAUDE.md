@@ -46,7 +46,15 @@ The goal is easy to understand, intuitive, and exam-focused. Write in Markdown, 
   3. Anything still unconfirmed is marked **⚠️ अपुष्ट** with the English term kept beside it. **Never present my own coinage as standard.**
 - **Every Hindi doc ends its exam corner with a term table** (English ↔ हिंदी ↔ आधार: BPSC / स्रोत ✓ / ⚠️ अपुष्ट), and cites the sources used.
 - **PYQs** are quoted in BPSC's own Hindi wording (`question_hi`), with Hindi answers.
+- **English in brackets:** the **first** time each key term appears, add its English, e.g. धन-निष्कासन (Drain of Wealth). Don't repeat it after that, so the Hindi reads smoothly.
+- **Font:** `tools/pdf.sh` automatically applies `tools/doc-hi.css` to `*.hi.md`. It uses **Noto Serif Devanagari**, an open-licence (OFL) traditional book face with real bold, from `tools/fonts/` (the OFL text is alongside). SVG text in Hindi docs uses `font-family="'Noto Serif Devanagari', serif"`.
 - **Template:** Doc 06's Hindi pilot, `notes/H6-national-movement/01a-the-awakening-1858-1905.hi.md`.
+
+**Reference images** (both languages), only where a picture truly adds understanding (a historic photo, a portrait, a map):
+- Only **public-domain or openly licensed** images, mostly from Wikimedia Commons. **Check the licence on the file's Commons page before downloading**, and download at 800 px wide or less. Never take images from coaching material or other copyrighted sources.
+- Store them in `notes/<topic>/img/`. Embed them as `<figure class="wide|side"><img src="img/…"><figcaption>caption · licence · <a href="commons page">Wikimedia Commons</a></figcaption></figure>`, with a **blank line after `</figure>`**; without it, the Markdown that follows (e.g. bold) breaks. Use `side` for portraits, which float beside a list or paragraph, and `wide` for photos and maps.
+- Downloading counts as a file download, so ask the user first (name the files, the source and the sizes).
+- With images, a doc can run to 8 pages.
 
 ## Accuracy rules
 - Facts come from official or standard sources first: BPSC, government sites, NCERTs, standard books. Cross-check anything from coaching sites.

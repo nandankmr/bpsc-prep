@@ -22,6 +22,9 @@ Alongside this, **Indian reformers** (the Brahmo Samaj, the Arya Samaj and other
 
 So Indians began to organise. Regional associations sprang up in Calcutta, Bombay, Poona and Madras. Then, in **December 1885, 72 delegates met in Bombay** and founded the **Indian National Congress**. A retired British officer, **A. O. Hume**, helped organise it. Was it a British "safety valve" to let off Indian anger harmlessly? Or did Indians cleverly use a Briton as a harmless-looking front, a "lightning conductor", so that the government wouldn't crush it? Historians still argue about that, and BPSC has asked it twice.
 
+<figure class="wide"><img src="img/inc-1885-first-session.jpg" alt=""><figcaption>The first session of the Indian National Congress, Bombay, December 1885 · public domain · <a href="https://commons.wikimedia.org/wiki/File:First_meeting_session_of_the_Indian_National_Congress_in_Bombay,_1885.jpg">Wikimedia Commons</a></figcaption></figure>
+
+
 The first Congress leaders, the **moderates**, believed in British justice. They wrote petitions, passed polite resolutions and sent delegations to London: **petition, prayer, protest**. Their greatest weapon was **evidence**: Naoroji's drain theory and R. C. Dutt's economic history proved that India's poverty was *caused* by British rule. They won some reforms. The **Indian Councils Act 1892** let Indians discuss the budget in the councils, building on the **1861** Act, which had first seated a few nominated Indians.
 
 By 1905, a younger, angrier generation felt that politeness had achieved too little. Then Viceroy Curzon partitioned Bengal, and the movement changed character. **That's the next doc (Doc 07, National Movement 1B).**
@@ -80,6 +83,9 @@ Good to know. The 70th re-exam asked a match on these.
 | 1885 | Bombay Presidency Association | Pherozeshah Mehta, Telang, Tyabji |
 
 ### 3. The Congress is born ★
+
+<figure class="side"><img src="img/ao-hume-1889.jpg" alt=""><figcaption>A. O. Hume (1889) · public domain · <a href="https://commons.wikimedia.org/wiki/File:A_O_Hume.jpg">Wikimedia Commons</a></figcaption></figure>
+
 - ★ **28 December 1885, Bombay**: 72 delegates, organised by **A. O. Hume**; first president **W. C. Bonnerjee**.
 - ★ **Safety-valve theory:** the Congress as a British-made outlet for discontent. **Lala Lajpat Rai** used it to attack the moderates. BPSC asked this **twice** (69th and 71st).
 - **Lightning-conductor view** (historian Bipan Chandra): Indians used Hume as a harmless-looking front.
@@ -93,6 +99,9 @@ Good to know. The 70th re-exam asked a match on these.
 | 1888 Allahabad | George Yule | First British president |
 
 ### 4. The moderates (1885–1905) ★
+
+<figure class="side"><img src="img/dadabhai-naoroji-1892.jpg" alt=""><figcaption>Dadabhai Naoroji (1892) · public domain · <a href="https://commons.wikimedia.org/wiki/File:Dadabhai_Naoroji,_1892.jpg">Wikimedia Commons</a></figcaption></figure>
+
 **Who:** Dadabhai Naoroji, G. K. Gokhale, Pherozeshah Mehta, Surendranath Banerjea, M. G. Ranade, R. C. Dutt.
 **How:** ★ the **3 Ps**: petition, prayer, protest. Constitutional, trusting British justice.
 **Asked for:** bigger and elected councils, Indians in the civil service, lower military spending and land revenue, civil rights.

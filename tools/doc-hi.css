@@ -1,0 +1,5 @@
+/* Hindi docs (*.hi.md): Noto Serif Devanagari (OFL, tools/fonts/), a traditional book face with real bold weights. */
+@font-face { font-family: "Noto Serif Devanagari"; src: url("fonts/NotoSerifDevanagari-Variable.ttf") format("truetype");
+             font-weight: 100 900; font-stretch: 62.5% 100%; }
+body { font-family: "Noto Serif Devanagari", "Noto Serif", Georgia, serif; line-height: 1.6; }
+h1, h2, h3, th, strong, b { font-weight: 700; }
