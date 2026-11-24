@@ -69,3 +69,10 @@ Every BPSC paper prints each question in English and Hindi. The Hindi side was O
 - Transcription from images was spot-checked: 4 of 5 entries were exact and 1 had a single-word slip, which is fixed.
 - Report any error you find. The source of truth is the page image.
 
+---
+
+## Official syllabus
+- [syllabus/cce-syllabus-2025.pdf](syllabus/cce-syllabus-2025.pdf): the official BPSC CCE syllabus (bpsc.bihar.gov.in, dated 10 Apr 2025), including every optional subject
+- [syllabus/gs-syllabus-official.md](syllabus/gs-syllabus-official.md): the General Studies part, verbatim English
+- [syllabus/SYLLABUS-MAP.md](syllabus/SYLLABUS-MAP.md): **every syllabus item mapped to our docs and plan weeks, with gaps and fixes**
+

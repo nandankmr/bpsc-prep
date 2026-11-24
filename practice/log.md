@@ -22,10 +22,10 @@ One line per week, filled in on **Sunday night**. It takes 30 seconds. You can a
 | W3 | 14 Dec–20 Dec | H6 National movement | | | | |
 | W4 | 21 Dec–27 Dec | H6 National movement · 📝 mock (70th Dec) | | | | |
 | W5 | 28 Dec–03 Jan | H6 National movement | | | | |
-| W6 | 04 Jan–10 Jan | H6 wrap · H7 Bihar freedom | | | | |
-| W7 | 11 Jan–17 Jan | H7 Bihar freedom (72nd prelims Sun 17 Jan) | | | | |
+| W6 | 04 Jan–10 Jan | H7 Bihar freedom 1: Santhal, 1857 Bihar, Birsa, Champaran | | | | |
+| W7 | 11 Jan–17 Jan | H7 Bihar freedom 2: Quit India 1942 (72nd prelims Sun 17 Jan) | | | | |
 | W8 | 18 Jan–24 Jan | H4 Colonial rule · 📝 72nd paper (Sun 24 Jan) | | | | |
-| W9 | 25 Jan–31 Jan | H4 Colonial education · block review | | | | |
+| W9 | 25 Jan–31 Jan | H4 Resurgence, Western education · Gandhi, Tagore, Nehru · review | | | | |
 | W10 | 01 Feb–07 Feb | P1 Constitution basics | | | | |
 | W11 | 08 Feb–14 Feb | P2 FR, DPSP, duties | | | | |
 | W12 | 15 Feb–21 Feb | P3 Union exec & Parliament | | | | |
@@ -65,7 +65,7 @@ One line per week, filled in on **Sunday night**. It takes 30 seconds. You can a
 | W46 | 11 Oct–17 Oct | H1 Ancient India | | | | |
 | W47 | 18 Oct–24 Oct | H3 Medieval India | | | | |
 | W48 | 25 Oct–31 Oct | H3 Medieval India · 📝 mock | | | | |
-| W49 | 01 Nov–07 Nov | H5 1857 & tribal | | | | |
+| W49 | 01 Nov–07 Nov | H5 Tribal/peasant movements (non-Bihar) | | | | |
 
 ## Mocks
 | Date | Paper | Score (−⅓ applied) | Target | Weakest subjects | Notes |

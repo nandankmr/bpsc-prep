@@ -2,6 +2,8 @@
 
 *Made 24 Nov 2026 for: working engineer (MCA), 20 h/week, English medium, General category. Target: 73rd CCE. Prelims is expected around late 2027 or early 2028 (not announced yet).*
 
+**Syllabus check:** every official syllabus item is mapped in [papers/syllabus/SYLLABUS-MAP.md](papers/syllabus/SYLLABUS-MAP.md). Topics the syllabus names explicitly override a low past-question count.
+
 **How the order was set:** blocks follow [STUDY-PRIORITY.md](papers/catalog/STUDY-PRIORITY.md), which ranks topics by expected marks per hour from the 68th–71st papers. **Within** a block the order is foundation-first (e.g. polity basics before governance issues), because you need the basics to answer the high-value questions.
 
 **The arithmetic:**
@@ -59,10 +61,10 @@
 | Week | Starts | Topics |
 |---|---|---|
 | W3–W5 | 14 Dec | **H6** National movement 1885–1947 (Spectrum) |
-| W6 | 4 Jan | H6 wrap-up, then **H7** Freedom movement in Bihar (Champaran, Kisan Sabha, Sahajanand) |
-| W7 | 11 Jan | **H7** Quit India in Bihar, JP, Bihar leaders, formation of Bihar. 📌 *The 72nd prelims is on Sun 17 Jan; watch for the paper's release.* |
+| W6 | 4 Jan | **H7** Freedom movement in Bihar, part 1: **Santhal Uprising, 1857 in Bihar (Kunwar Singh), Birsa movement** (all named in the Mains syllabus), Champaran, Kisan Sabha and Sahajanand |
+| W7 | 11 Jan | **H7** Bihar freedom movement, part 2: **Quit India 1942 in Bihar**, JP, Bihar leaders, formation of Bihar. 📌 *The 72nd prelims is on Sun 17 Jan; watch for the paper's release.* |
 | W8 | 18 Jan | **H4** Colonial rule: administration, economy. 📝 **Sun 24 Jan: sit the 72nd prelims paper as a mock** |
-| W9 | 25 Jan | **H4** Colonial education & press, *Western education in Bihar* (asked every year) · block review + PYQ test |
+| W9 | 25 Jan | **H4** **19th-century resurgence** (social and religious reform), colonial education and press, *Western and technical education in Bihar* (asked every year) · **new doc: Gandhi, Tagore and Nehru** (named in the Mains syllabus) · block review + PYQ test |
 
 ### Block 3: Polity (W10–W17, 1 Feb – 28 Mar)
 *Laxmikanth, read once. P8 + P7 are worth about 94 mains marks a year.*
@@ -73,7 +75,7 @@
 | W11 | 8 Feb | **P2** Fundamental rights, DPSP, duties |
 | W12–W13 | 15 Feb | **P3** President, PM, Council of Ministers, Parliament, bills |
 | W14 | 1 Mar | **P4** Governor, CM, state legislature · **P5** Judiciary |
-| W15 | 8 Mar | **P6** Panchayati Raj (73rd/74th) · start **P7** bodies |
+| W15 | 8 Mar | **P6** Panchayati Raj (73rd/74th) and **community development** (Community Development Programme 1952; named in the syllabus) · start **P7** bodies |
 | W16 | 15 Mar | **P7** EC, Finance Commission, CAG, federalism, emergency |
 | W17 | 22 Mar | **P8** Governance issues (caste census, coalition politics, criminalisation, Bihar politics) · block review |
 
@@ -83,9 +85,9 @@
 | Week | Starts | Topics | Source |
 |---|---|---|---|
 | W18–W19 | 29 Mar | **G5** Bihar geography: rivers, climate, soils, minerals, makhana, population, migration | A Bihar GK book plus PYQs |
-| W20–W21 | 12 Apr | **E6** Bihar economy: GSDP, budget, agriculture, power, schemes | **Economic Survey of Bihar** (state finance department) |
-| W22 | 26 Apr | **H2** Ancient Bihar: Magadh, Buddhism, Jainism, Nalanda, Pala | |
-| W23 | 3 May | **H8** Art & culture: Madhubani, Patna Kalam, Chhath, architecture | NCERT *An Introduction to Indian Art* (Class 11) |
+| W20–W21 | 12 Apr | **E6** Bihar economy: **post-independence changes** (land reforms, zamindari abolition, bifurcation in 2000, growth phases; named in the syllabus), then GSDP, budget, agriculture, power, schemes | **Economic Survey of Bihar** (state finance department) |
+| W22 | 26 Apr | **H2** Ancient Bihar: Magadh, Buddhism, Jainism, Nalanda, Pala (with **Mauryan and Pala art**, named in the Mains syllabus) | |
+| W23 | 3 May | **H8** Art and culture: **Patna Qalam** (named in the Mains syllabus), Madhubani, Chhath, architecture | NCERT *An Introduction to Indian Art* (Class 11) |
 
 📌 **73rd notification expected around May 2027. Apply as soon as it's out.** It also gives the real prelims date. **Re-check this plan against that date the same week.**
 
@@ -133,7 +135,7 @@
 |---|---|---|
 | W44–W46 | 27 Sep | **H1** Ancient India |
 | W47–W48 | 18 Oct | **H3** Medieval India |
-| W49 | 1 Nov | **H5** 1857, tribal & peasant movements |
+| W49 | 1 Nov | **H5** 1857 and tribal/peasant movements outside Bihar (the Bihar ones moved to W6) |
 
 **If the prelims date comes earlier:** cut Block 8 to PYQs only (about 30 h instead of 77 h), which saves about 3 weeks. Also cut G1 and E1/E2 to PYQs only. Never cut Blocks 1–4.
 
