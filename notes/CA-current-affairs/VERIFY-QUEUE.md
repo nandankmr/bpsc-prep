@@ -34,5 +34,5 @@ The July–October 2026 digests were written on 24 Nov 2026, when the session's 
 ## After verification
 1. Look-back quizzes (Aug: from Jul; Sep: from Aug; Oct: from Sep + Jul) and the "What changed" boxes.
 2. The **Q3 2026 compendium** (July–September by type, ★ and above, re-verified).
-3. Trim October to 16 pages (19 now).
+3. ~~Trim October to 16 pages~~ Done 24 Nov 2026: 16 pages, all 64 items kept (five cards became table rows, tighter spacing).
 4. Hindi editions.

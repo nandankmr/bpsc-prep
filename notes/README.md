@@ -26,7 +26,7 @@ Format: question-shaped facts, Bihar first with a district map, ≠/⚓ markers,
 | Jul 2026 | [PDF](CA-current-affairs/2026-07.pdf) | — | Verified 24 Nov 2026; one single-source figure kept with ⚠️ (B02) |
 | Aug 2026 | [PDF](CA-current-affairs/2026-08.pdf) | — | Verified 24 Nov 2026 |
 | Sep 2026 | [PDF](CA-current-affairs/2026-09.pdf) | — | Verified 24 Nov 2026; one single-source figure kept with ⚠️ (B04); some areas not yet searched |
-| Oct 2026 | [PDF](CA-current-affairs/2026-10.pdf) | — | Verified 24 Nov 2026; three single-source items kept with ⚠️ (B03, B05, B11); 19 pages, to be trimmed |
+| Oct 2026 | [PDF](CA-current-affairs/2026-10.pdf) | — | Verified 24 Nov 2026; three single-source items kept with ⚠️ (B03, B05, B11); trimmed to 16 pages |
 
 Open checks are listed in [CA-current-affairs/VERIFY-QUEUE.md](CA-current-affairs/VERIFY-QUEUE.md). A digest loses "Draft" only when every item in its queue section has been checked. A figure that only one outlet reports stays in the text marked ⚠️.
 
