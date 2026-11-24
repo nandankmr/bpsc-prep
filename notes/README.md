@@ -23,10 +23,10 @@ Format: question-shaped facts, Bihar first with a district map, ≠/⚓ markers,
 
 | Month | English | Hindi | Status |
 |---|---|---|---|
-| Jul 2026 | [PDF](CA-current-affairs/2026-07.pdf) | — | Verified 24 Nov 2026; one single-source figure kept with ⚠️ (B02) |
-| Aug 2026 | [PDF](CA-current-affairs/2026-08.pdf) | — | Verified 24 Nov 2026 |
-| Sep 2026 | [PDF](CA-current-affairs/2026-09.pdf) | — | Verified 24 Nov 2026; one single-source figure kept with ⚠️ (B04); some areas not yet searched |
-| Oct 2026 | [PDF](CA-current-affairs/2026-10.pdf) | — | Verified 24 Nov 2026; three single-source items kept with ⚠️ (B03, B05, B11); trimmed to 16 pages |
+| Jul 2026 | [PDF](CA-current-affairs/2026-07.pdf) | — | Verified 24 Nov 2026; v1.1 adds "What changed"; one single-source figure kept with ⚠️ (B02) |
+| Aug 2026 | [PDF](CA-current-affairs/2026-08.pdf) | — | Verified 24 Nov 2026; v1.1 adds the look-back quiz (from July) |
+| Sep 2026 | [PDF](CA-current-affairs/2026-09.pdf) | — | Verified 24 Nov 2026; one single-source figure kept with ⚠️ (B04); some areas not yet searched; v1.1 adds the look-back quiz (from August), 17 pages |
+| Oct 2026 | [PDF](CA-current-affairs/2026-10.pdf) | — | Verified 24 Nov 2026; three single-source items kept with ⚠️ (B03, B05, B11); v1.1 adds the look-back quiz (from September and July), 17 pages |
 
 Open checks are listed in [CA-current-affairs/VERIFY-QUEUE.md](CA-current-affairs/VERIFY-QUEUE.md). A digest loses "Draft" only when every item in its queue section has been checked. A figure that only one outlet reports stays in the text marked ⚠️.
 

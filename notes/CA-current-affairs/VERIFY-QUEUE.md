@@ -32,7 +32,7 @@ The July–October 2026 digests were written on 24 Nov 2026, when the session's 
 - [ ] **Areas never searched (fill if exam-worthy):** GI tags, the Henley index, census progress, DRDO tests, Engineers' Day theme, appointments (CBSE chair and others)
 
 ## After verification
-1. Look-back quizzes (Aug: from Jul; Sep: from Aug; Oct: from Sep + Jul) and the "What changed" boxes.
+1. ~~Look-back quizzes and "What changed" boxes~~ Done 24 Nov 2026 (v1.1): Aug 10 from Jul; Sep 10 from Aug; Oct 10 from Sep + 5 from Jul; July gets a "What changed" box only (first issue). Every answer comes from the source digest.
 2. The **Q3 2026 compendium** (July–September by type, ★ and above, re-verified).
-3. ~~Trim October to 16 pages~~ Done 24 Nov 2026: 16 pages, all 64 items kept (five cards became table rows, tighter spacing).
+3. ~~Trim October to 16 pages~~ Done 24 Nov 2026: 16 pages, all 64 items kept (seven cards became table rows, tighter spacing). The look-back quiz then added a page: Sep and Oct are 17.
 4. Hindi editions.
