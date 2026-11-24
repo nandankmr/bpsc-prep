@@ -1,6 +1,6 @@
 # IT, AI & Cyber for BPSC
 
-*Bucket **T2** · Block 1 (Quick wins) · Week 2 (7–13 Dec 2026) · about 5 hours · facts checked as of Nov 2026*
+*Doc 05 · Week 2 · IT, AI & Cyber · about 5 hours · facts checked as of Nov 2026*
 
 ---
 
@@ -132,7 +132,7 @@ India's first law on e-commerce, digital signatures and cyber crime, **in force 
 
 **No official answer looks wrong.** Optimus was unveiled on 30 Sep 2022 US time, which was already 1 Oct in India, so "Oct 2022" holds.
 
-*All 10 Mains questions appear under the skeletons below. Full text: [Science-and-Tech.md](../../papers/catalog/by-subject/Science-and-Tech.md) · [Current-Affairs.md](../../papers/catalog/by-subject/Current-Affairs.md) · [Economy.md](../../papers/catalog/by-subject/Economy.md) (UPI).*
+*All 10 Mains questions appear under the skeletons below.*
 
 ---
 

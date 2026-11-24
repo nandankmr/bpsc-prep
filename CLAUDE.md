@@ -18,21 +18,28 @@ The user: a working engineer (MCA) studying about 20 h/week, in English medium. 
 Create a folder only when its first file exists.
 
 ## Study docs: the standard
-The goal is easy to understand, intuitive, and exam-focused. Write in Markdown, then build the PDF with `tools/pdf.sh notes/.../NN-topic.md`, which uses pandoc and headless Chrome with `tools/doc.css`. Commit both the `.md` and the `.pdf`.
+The goal is easy to understand, intuitive, and exam-focused. Write in Markdown, then build the PDF with `tools/pdf.sh notes/.../NN-topic.md` (pandoc + headless Chrome + `tools/doc.css`). Commit both the `.md` and the `.pdf`. The user approved this format on 2026-11-24.
 
-Each doc follows this shape. Skip a part only if it truly doesn't apply.
-1. **Title + one line:** what this is and which bucket/block/week it belongs to.
-2. **Why it matters:** how often BPSC asks it, from the catalog (e.g. "asked in all 4 years, about 6 prelims Q/paper, Mains Q2 in 69th & 70th").
-3. **The big picture first:** a story, timeline or cause → effect chain before the details. Use a table or a simple diagram wherever it beats prose.
-4. **The details:** short sections, bold the facts that get asked, and give the **Bihar angle** wherever one exists.
-5. **Memory hooks:** mnemonics, comparisons and "don't confuse X with Y".
-6. **Previous-year questions:** the real ones from `papers/catalog/questions.jsonl` for this topic, with official answers and a one-line why.
-7. **Mains angle:** likely question shapes, plus a skeleton answer for recurring themes (see `papers/catalog/REPEATS.md`).
-8. **Self-test:** 5–10 questions with answers at the end.
-9. **One-page summary:** the cheat sheet for revision.
-10. **Sources.**
+**Every PDF is self-contained, shareable study material.** The user shares these with other aspirants, so:
+- **No repo references:** no folder or file paths, no links to repo files, no "catalog", "subtopic", tool names or bucket codes (H6, S1…), no "doc being written in parallel".
+- **No study-plan calendar:** no dates like "14–20 Dec 2026", and no block names. The **week number and a serial number stay**, to show the order. The calendar lives outside the docs, in `STUDY-PLAN.md`, `practice/log.md` and `notes/README.md`.
+- **Nothing personal:** no "as an engineer", no "send it to me", no profile details. Write for any aspirant.
+- Factual dates (events, "as of Nov 2026" for current facts) are fine.
+- Sources name books, official documents and URLs, never repo paths. PYQs are cited as "BPSC 70th Prelims", "BPSC 71st Mains GS1" and so on.
 
-Keep docs short enough to finish in one sitting (aim for 4–8 pages). Split big topics into numbered parts.
+**Header line:** `*Doc NN · Week N · <series & part> · <sittings/hours>*`. The serial number NN and the reading order are tracked in `notes/README.md`; add each new doc there.
+
+**Shape (story-first):**
+1. **Title** and the header line, then a one-line "how to read this" box.
+2. **The story (read this first):** 1–2 pages of plain narrative prose, read like an article. No tables, light bold.
+3. **The picture:** one inline SVG diagram (a cause → effect flow or a timeline). Keep labels short so they fit their boxes, and check the rendered page.
+4. **The core:** short sections with tables. **★ = must-know** (asked before, or very likely), and everything else is plainly secondary. Include a Bihar angle wherever one exists.
+5. **Exam corner, at the end:** why it matters (counts from the PYQs), PYQs with official answers, Mains skeletons, memory hooks and don't-confuse, and a self-test with answers.
+6. **One-page summary** (it starts its own page) and **sources**.
+
+**Length:** 5–7 pages; split anything bigger into parts (1A, 1B…). Maths and science docs can keep a lighter story section, since the concepts carry them.
+
+**Hindi versions:** a doc's Hindi version is `NN-topic.hi.md` (and its `.pdf`). It is **not a word-for-word translation**. Use the terms BPSC itself uses in its Hindi papers, then standard Hindi sources (NCERT Hindi, the Hindi editions of standard books), recorded in the shared glossary.
 
 ## Accuracy rules
 - Facts come from official or standard sources first: BPSC, government sites, NCERTs, standard books. Cross-check anything from coaching sites.

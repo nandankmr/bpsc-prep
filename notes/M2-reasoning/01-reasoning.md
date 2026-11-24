@@ -1,16 +1,16 @@
 # Reasoning for BPSC Prelims
 
-*Bucket **M2** · Block 1 (Quick wins) · Week 1 (30 Nov – 6 Dec 2026) · about 8 hours (mostly practice)*
+*Doc 02 · Week 1 · Reasoning for Prelims · about 8 hours (mostly practice)*
 
 ---
 
 ## Why it matters
 
-> **Mental ability is about 10 questions in every paper, and 8–9 of them are reasoning.** It usually sits as one block: **Q141–150** in the 68th and 69th, **Q1–10** in the 71st. The 70th scattered them. These are the most predictable marks in Prelims. No current affairs, no memorising, and for an engineer most take under a minute.
+> **Mental ability is about 10 questions in every paper, and 8–9 of them are reasoning.** It usually sits as one block: **Q141–150** in the 68th and 69th, **Q1–10** in the 71st. The 70th scattered them. These are the most predictable marks in Prelims. No current affairs, no memorising, and with practice most take under a minute.
 
 The 42 reasoning questions from the 68th–71st papers, by type:
 
-| Type | Count | Papers | Difficulty for you |
+| Type | Count | Papers | Difficulty |
 |---|---|---|---|
 | **Coding-decoding** | **7** | every paper | Easy once you know the 4 patterns |
 | **Series & missing number** | **9** | every paper | Easy; patterns are limited |
@@ -204,10 +204,8 @@ None. Reasoning is pure skill, and the same everywhere. Its value to you is that
 | 68th | FASTER = 2229212319; GUIDE = ? | **212219523** |
 | 68th | 15, 20, 32, 62, 118, 248, ? | **428** |
 
-*All 42 are in [papers/catalog/by-subject/Mental-Ability.md](../../papers/catalog/by-subject/Mental-Ability.md), with answers hidden for practice.*
-
 ## Mains angle
-None directly. Reasoning isn't in Mains. Its cousin, **data interpretation** (72 marks in GS Paper 1), uses the same habits: careful reading, quick arithmetic and checking units. That's Week 2.
+None directly. Reasoning isn't in Mains. Its cousin, **data interpretation** (72 marks in GS Paper 1), uses the same habits: careful reading, quick arithmetic and checking units. See Doc 04: Data Interpretation.
 
 ---
 
@@ -235,7 +233,7 @@ None directly. Reasoning isn't in Mains. Its cousin, **data interpretation** (72
 > 9. **Mother** ("the only daughter of my mother" is Priya herself)
 > 10. **190** (the others are squares)
 
-**Practice target this week:** all 42 PYQs from the catalog, then 100 mixed questions from any reasoning book (e.g. R. S. Aggarwal, *A Modern Approach to Verbal & Non-Verbal Reasoning*), timed at **60 seconds each**.
+**Practice target this week:** all 42 PYQs from the 68th–71st papers, then 100 mixed questions from any reasoning book (e.g. R. S. Aggarwal, *A Modern Approach to Verbal & Non-Verbal Reasoning*), timed at **60 seconds each**.
 
 ---
 
@@ -260,6 +258,5 @@ None directly. Reasoning isn't in Mains. Its cousin, **data interpretation** (72
 | Exam tactic | Reasoning block in **12–15 min** · skip after 90 s · **option E**, never blank |
 
 ## Sources
-- BPSC Prelims question booklets and final answer keys, 68th–71st, in `papers/` (all 42 PYQs re-solved; the 71st Q10 code was checked against the page image)
-- Question data: `papers/catalog/questions.jsonl` (subtopic M2)
+- BPSC 68th–71st Prelims question booklets and final answer keys (bpsc.bihar.gov.in); all 42 PYQs re-solved, and the 71st Q10 code was checked against the page image
 - For practice: any standard reasoning book, e.g. R. S. Aggarwal, *A Modern Approach to Verbal & Non-Verbal Reasoning*

@@ -1,20 +1,20 @@
 # Arithmetic for BPSC Prelims
 
-*Bucket **M1** · Block 1 (Quick wins) · Week 2 (7–13 Dec 2026) · about 6 hours (mostly practice)*
+*Doc 03 · Week 2 · Arithmetic for Prelims and Mains · about 6 hours (mostly practice)*
 
 ---
 
 ## Why it matters
 
-> **Prelims asks little arithmetic, but Mains runs on it.** Prelims has had only **7 pure arithmetic questions in 5 papers** (about 1.8 a paper), and **none in either 70th sitting**. But GS Paper 1 Q7–8 in Mains, **data interpretation (72 marks that count, every year)**, is nothing but percentages, ratios and averages read off a table. Learn this week's tricks once and they pay twice.
+> **Prelims asks little arithmetic, but Mains runs on it.** Prelims has had only **7 pure arithmetic questions in 5 papers** (about 1.8 a paper), and **none in either 70th sitting**. But GS Paper 1 Q7–8 in Mains, **data interpretation (72 marks that count, every year)**, is nothing but percentages, ratios and averages read off a table. Learn these tricks once and they pay twice.
 
-| Paper | M1 Qs | What was asked |
+| Paper | Arithmetic Qs | What was asked |
 |---|---|---|
 | **68th** | **5** | Rectangle from area + perimeter · discount then GST · fractions of a property · quadrilateral facts · arrangements of DIARY |
 | 69th | 1 | Land bought and sold back (percentages) |
 | 70th (13 Dec 2024) and re-exam (4 Jan 2025) | 0 | |
 | 71st | 1 | Ages |
-| **Total** | **7** | Plus arithmetic inside reasoning (M2): an AP term (70th), two BODMAS symbol swaps (70th, 71st), 160 of 200 = 80% (69th) |
+| **Total** | **7** | Plus arithmetic inside reasoning questions: an AP term (70th), two BODMAS symbol swaps (70th, 71st), 160 of 200 = 80% (69th) |
 
 **The 68th is the outlier** (5 of the 7, in a maths block at Q142–148), so the block can return. **The level is Class 8–10**: one formula per question, with the traps in the **options**. And **"None of the above" is a real answer**: two of the 68th's five were **E**, so solve first, then look.
 
@@ -111,7 +111,7 @@
 - **Repeated letters: n! ÷ (p! q! …).** PATNA (A twice) → 120 ÷ 2 = **60**.
 - **Choose r from n (order doesn't matter): ⁿCᵣ = n! / (r!(n − r)!).** Handshakes among 10 people = ¹⁰C₂ = **45**.
 
-**Arithmetic progressions (70th Q109).** 14, 10, 6, 2, …: 14th term = a + (n − 1)d = 14 + 13 × (−4) = **−38**. Sum of n terms = n/2 × (first + last). **BODMAS** symbol-swap questions (70th, 71st) are in the [reasoning doc](../M2-reasoning/01-reasoning.md).
+**Arithmetic progressions (70th Q109).** 14, 10, 6, 2, …: 14th term = a + (n − 1)d = 14 + 13 × (−4) = **−38**. Sum of n terms = n/2 × (first + last). **BODMAS** symbol-swap questions (70th, 71st) are in Doc 02: Reasoning.
 
 ## 8. Mental-maths speed tricks
 
@@ -149,9 +149,9 @@ None; arithmetic is the same everywhere. Bonus: reading Bihar Economic Survey fi
 | 68th Q145 | ¼ to charity, rest split among 3 children | **One-fourth** | ¾ ÷ 3 |
 | 68th Q146 | Which quadrilateral statement is false? | **None of the above** | All three are true |
 | 68th Q148 | Words from the letters of DIARY | **None of the above** | 5! = 120 |
-| 70th Q109 *(M2)* | 14th term of 14, 10, 6, 2, … | **−38** | 14 + 13(−4) |
+| 70th Q109 *(reasoning)* | 14th term of 14, 10, 6, 2, … | **−38** | 14 + 13(−4) |
 
-I re-solved all seven M1 questions: **the official key is right every time; nothing is disputed.** All 7 are in [papers/catalog/by-subject/Mental-Ability.md](../../papers/catalog/by-subject/Mental-Ability.md), with answers hidden for practice.
+I re-solved all seven arithmetic questions: **the official key is right every time; nothing is disputed.**
 
 ## Mains angle: how this feeds data interpretation
 
@@ -177,7 +177,7 @@ GS1 Q7 and Q8 are data sets (table, graph or pie chart), 5–6 parts each; you a
 
 ⚠️ (e) assumes it sells at the marked price; the question doesn't say. BPSC publishes no Mains key, so these are my workings.
 
-> **Mains habit:** formula → numbers → answer **with units**, in 3–4 lines. Full DI technique: [notes/M3-data-interpretation/](../M3-data-interpretation/01-data-interpretation.md).
+> **Mains habit:** formula → numbers → answer **with units**, in 3–4 lines. Full DI technique: see Doc 04: Data Interpretation.
 
 ## Self-test (answers below; cover them first)
 1. A price rises 20%, then falls 20%. Net change?
@@ -222,8 +222,7 @@ GS1 Q7 and Q8 are data sets (table, graph or pie chart), 5–6 parts each; you a
 | Exam tactic | Under 1 min each · plug in options · solve first: **E** ("none") was right 2 of 5 times in the 68th |
 
 ## Sources
-- BPSC Prelims question booklets and final answer keys, 68th–71st, in `papers/` (all 7 M1 questions re-solved; all match the official key)
+- BPSC 68th–71st Prelims question booklets and final answer keys (bpsc.bihar.gov.in); all 7 arithmetic questions re-solved, and all match the official key
 - BPSC Mains GS Paper 1, 68th–71st, Q7–8 (the 69th calculator pie chart was checked against the page image)
-- Question data: `papers/catalog/questions.jsonl` (subtopics M1, M2, M3); weightage from `papers/catalog/STUDY-PRIORITY.md`
 - NCERT Mathematics, Class 8 (*Comparing Quantities*, *Mensuration*) and Class 11 (*Permutations and Combinations*)
 - For practice: any standard aptitude book, e.g. R. S. Aggarwal, *Quantitative Aptitude for Competitive Examinations*

@@ -1,8 +1,8 @@
 # The Awakening: How Indian Nationalism Was Born (1858–1905)
 
-*National Movement 1A · Week 3, first half · two sittings of about 1 hour each*
+*Doc 06 · Week 3 · National Movement 1A: The Awakening (1858–1905) · two sittings of about 1 hour each*
 
-> **How to read this:** read **the story** like an article first, with no notes. Then study **the core**, where ★ marks the must-know facts (asked before, or very likely). Leave the **exam corner** for your PYQ session on Saturday.
+> **How to read this:** read **the story** like an article first, with no notes. Then study **the core**, where ★ marks the must-know facts (asked before, or very likely). Leave the **exam corner** for a separate PYQ session.
 
 ---
 
@@ -24,7 +24,7 @@ So Indians began to organise. Regional associations sprang up in Calcutta, Bomba
 
 The first Congress leaders, the **moderates**, believed in British justice. They wrote petitions, passed polite resolutions and sent delegations to London: **petition, prayer, protest**. Their greatest weapon was **evidence**: Naoroji's drain theory and R. C. Dutt's economic history proved that India's poverty was *caused* by British rule. They won some reforms. The **Indian Councils Act 1892** let Indians discuss the budget in the councils, building on the **1861** Act, which had first seated a few nominated Indians.
 
-By 1905, a younger, angrier generation felt that politeness had achieved too little. Then Viceroy Curzon partitioned Bengal, and the movement changed character. **That's the next doc (1B).**
+By 1905, a younger, angrier generation felt that politeness had achieved too little. Then Viceroy Curzon partitioned Bengal, and the movement changed character. **That's the next doc (Doc 07, National Movement 1B).**
 
 ---
 
@@ -107,7 +107,7 @@ Good to know. The 70th re-exam asked a match on these.
 **Also asked:** **Theodore Beck**, Principal of the MAO College, Aligarh, encouraged Muslim separatism in the late 19th century (71st).
 
 ### 5. The Councils Acts: a Mains short note every year ★★
-BPSC asked **1892** (69th), **1861** (70th), **1909** (71st). The 1909 Act is in doc 1B.
+BPSC asked **1892** (69th), **1861** (70th), **1909** (71st). The 1909 Act is in Doc 07 (1B).
 
 | | ★ 1861 | ★ 1892 |
 |---|---|---|
@@ -141,8 +141,6 @@ BPSC asked **1892** (69th), **1861** (70th), **1909** (71st). The 1909 Act is in
 | Mains 69th | Contribution of the moderate phase (38) | skeleton B |
 | Mains 69th / 70th | Indian Councils Act 1892 / 1861 (8 each) | template C |
 
-*All are in [papers/catalog/by-subject/History.md](../../papers/catalog/by-subject/History.md), with answers hidden.*
-
 ### Mains skeletons
 **A. Why nationalism emerged / was British policy responsible? (38 marks, about 400 words, 18 min)**
 1. *Intro:* nationalism grew out of colonial rule's contradictions.
@@ -155,7 +153,7 @@ BPSC asked **1892** (69th), **1861** (70th), **1909** (71st). The 1909 Act is in
 
 **C. Councils Act short note (7–8 marks, about 120 words):** context → 3–4 provisions → significance → one-line verdict.
 
-> **This Sunday:** write skeleton A in full in 18 minutes, photograph it and send it to me. I'll mark it against the rubric.
+> **Practice:** write skeleton A in full in 18 minutes, then get it evaluated by a mentor or peer against the rubric: structure, coverage of the demand, facts and figures, Bihar angle, presentation (headings, diagram) and conclusion.
 
 ### Self-test (answers below)
 1. Name the four things British rule did that created nationalism.
@@ -189,7 +187,7 @@ BPSC asked **1892** (69th), **1861** (70th), **1909** (71st). The 1909 Act is in
 | 1893 | "New Lamps for Old" | Aurobindo's critique of the moderates |
 | ★ 1901 | *Poverty and Un-British Rule* | Naoroji's **drain theory** |
 | | ★ Moderates | **3 Ps** · economic critique = their big legacy |
-| 1905 → | Partition of Bengal | **→ doc 1B** |
+| 1905 → | Partition of Bengal | **→ Doc 07 (1B)** |
 
 ## Sources
-Spectrum, *A Brief History of Modern India* · Bipan Chandra et al., *India's Struggle for Independence* (lightning conductor, the moderates' economic critique) · NCERT *Modern India* · BPSC 68th–71st papers and final keys (`papers/`).
+Spectrum, *A Brief History of Modern India* · Bipan Chandra et al., *India's Struggle for Independence* (lightning conductor, the moderates' economic critique) · NCERT *Modern India* · BPSC 68th–71st Prelims and Mains papers and final answer keys (bpsc.bihar.gov.in).

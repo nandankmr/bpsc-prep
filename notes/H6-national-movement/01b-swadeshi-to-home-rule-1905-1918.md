@@ -1,6 +1,6 @@
 # From Swadeshi to Home Rule (1905–1918)
 
-*National Movement 1B · Week 3, second half · two sittings of about 1 hour each · follows 1A (1858–1905)*
+*Doc 07 · Week 3 · National Movement 1B: Swadeshi to Home Rule (1905–1918) · two sittings of about 1 hour each · follows Doc 06 (1A, 1858–1905)*
 
 > **How to read this:** read **the story** like an article first, with no notes. Then study **the core**, where ★ marks the must-know facts. Leave the **exam corner** for your PYQ session.
 
@@ -20,7 +20,7 @@ Britain tried to win the moderates back with the **Morley-Minto reforms (1909)**
 
 Abroad, Indian revolutionaries organised the **Ghadar Party** in America (1913). Then came **World War I (1914)**. Indians fought for Britain expecting a reward. When Tilak came out of jail, he and **Annie Besant** launched **Home Rule Leagues (1916)** to demand self-government. In **1916 at Lucknow** the movement reunited: the moderates and extremists came together again, and the **Congress and the Muslim League** signed a joint pact.
 
-In **1917** Britain promised "responsible government", but only gradually. The resulting **Montford proposals (1918)** disappointed almost everyone, and the last moderates left the Congress. By then a lawyer back from South Africa, **Gandhi**, had already begun small experiments in protest, the first of them at **Champaran in Bihar (1917)**. That's where **Part 2** begins.
+In **1917** Britain promised "responsible government", but only gradually. The resulting **Montford proposals (1918)** disappointed almost everyone, and the last moderates left the Congress. By then a lawyer back from South Africa, **Gandhi**, had already begun small experiments in protest, the first of them at **Champaran in Bihar (1917)**. That's where **Doc 08** begins.
 
 ---
 
@@ -77,7 +77,7 @@ In **1917** Britain promised "responsible government", but only gradually. The r
 | Social base | Educated elite | Students, lower middle class, the masses |
 
 ### 4. Indian Councils Act 1909 (Morley-Minto) ★★
-This was the **71st Mains short note**, and the third Councils Act in three years. Compare it with 1861 and 1892 in doc 1A.
+This was the **71st Mains short note**, and the third Councils Act in three years. Compare it with 1861 and 1892 in Doc 06 (1A).
 
 | | 1909 |
 |---|---|
@@ -116,7 +116,7 @@ This was the **71st Mains short note**, and the third Councils Act in three year
 ---
 
 ## Bihar in this period ★
-*(The full Bihar story is in the H7 docs, Weeks 6–7.)*
+*(The full Bihar story is in the Bihar freedom-movement docs.)*
 - **The movement to separate Bihar:** led by **Mahesh Narayan** and **Sachchidananda Sinha**, the "architects of modern Bihar". Their 1906 booklet was *The Partition of Bengal or the Separation of Bihar*.
 - **1908:** Khudiram Bose's Muzaffarpur bomb. The **Bihar Provincial Conference** met at Patna.
 - **1912:** the **Bankipur (Patna) Congress**, president **R. N. Mudholkar**, the first Congress session in Bihar. The **province was born on 22 March 1912.**
@@ -144,8 +144,6 @@ This was the **71st Mains short note**, and the third Councils Act in three year
 | Mains 71st | Indian Councils Act 1909 (7) | core §4 |
 | Mains 71st | Constitutional agitation → mass mobilisation, with Bihar (38) | skeleton below |
 
-*All are in [papers/catalog/by-subject/History.md](../../papers/catalog/by-subject/History.md), with answers hidden.*
-
 ### Mains skeletons
 **Councils Act 1909 (7 marks, about 120 words):**
 1. *Context:* the moderates' pressure, the Simla deputation (1906), the British aim to rally the moderates.
@@ -153,11 +151,11 @@ This was the **71st Mains short note**, and the third Councils Act in three year
 3. *Significance:* a first step towards representation, **but separate electorates divided Indians**.
 4. *Verdict:* "reform with a poison pill".
 
-**"Constitutional agitation → mass mobilisation", this period's half (the 38-mark question continues in Part 2):**
+**"Constitutional agitation → mass mobilisation", this period's half (the 38-mark question continues in Doc 08):**
 1. *Moderate phase:* petitions, councils, the economic critique (1A).
 2. *The 1905 turn:* swadeshi and boycott bring in students, women and traders, and **national education**. This is the first mass participation.
 3. *Bihar's role:* the separation movement (Mahesh Narayan, Sinha), Khudiram at Muzaffarpur (1908), the Bankipur Congress (1912).
-4. *Bridge:* Home Rule's nationwide branches (1916), then Gandhi's **Champaran (1917, Bihar)** turns it into a true mass movement (Part 2).
+4. *Bridge:* Home Rule's nationwide branches (1916), then Gandhi's **Champaran (1917, Bihar)** turns it into a true mass movement (Doc 08).
 
 ### Self-test (answers below)
 1. When did the partition of Bengal take effect, and when was it annulled?
@@ -191,10 +189,10 @@ This was the **71st Mains short note**, and the third Councils Act in three year
 | 1912 | Al-Hilal | Abul Kalam Azad |
 | ★ 1913 | Ghadar Party | Har Dayal, San Francisco |
 | 1914 | War · Komagata Maru · Tilak released | |
-| 1915 | Gandhi returns | → Part 2 |
+| 1915 | Gandhi returns | → Doc 08 |
 | ★ 1916 | Home Rule Leagues · **Lucknow Pact** | Tilak (Apr), Besant (Sep) · factions and Congress-League reunite |
 | 1917 | Montagu Declaration · Besant, Congress president | "Gradual self-government" |
 | ★ 1918 | Montford Report | Moderates leave → **Liberal Federation** |
 
 ## Sources
-Spectrum, *A Brief History of Modern India* · Bipan Chandra et al., *India's Struggle for Independence* · NCERT *Modern India* · BPSC 68th–71st papers and final keys (`papers/`) · Bihar facts checked: Bankipur 1912 under Mudholkar ([National Herald](https://www.nationalheraldindia.com/national/bihars-congress-legacy-historic-session-sets-stage-for-cwc-meet-in-patna)), Bihar & Orissa 22 Mar / 1 Apr 1912 ([Wikipedia](https://en.wikipedia.org/wiki/Bihar_and_Orissa_Province)). The 1908 conference's president is disputed, so it's left out.
+Spectrum, *A Brief History of Modern India* · Bipan Chandra et al., *India's Struggle for Independence* · NCERT *Modern India* · BPSC 68th–71st Prelims and Mains papers and final answer keys (bpsc.bihar.gov.in) · Bihar facts checked: Bankipur 1912 under Mudholkar ([National Herald](https://www.nationalheraldindia.com/national/bihars-congress-legacy-historic-session-sets-stage-for-cwc-meet-in-patna)), Bihar & Orissa 22 Mar / 1 Apr 1912 ([Wikipedia](https://en.wikipedia.org/wiki/Bihar_and_Orissa_Province)). The 1908 conference's president is disputed, so it's left out.

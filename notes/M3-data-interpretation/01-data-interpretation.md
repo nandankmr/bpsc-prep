@@ -1,6 +1,6 @@
 # Data Interpretation for BPSC Mains
 
-*Bucket **M3** · Block 1 (Quick wins) · Week 2 (7 – 13 Dec 2026) · about 5 hours: technique this week, then one timed data set every fortnight (from W24)*
+*Doc 04 · Week 2 · Data Interpretation for Mains · about 5 hours of technique, then one timed data set every fortnight*
 
 ---
 
@@ -8,7 +8,7 @@
 
 > **Data interpretation is 72 of GS Paper 1's 300 marks, every year.** It is Section III, **Q7 and Q8**. Each question offers **two data sets** (joined by "OR"), and you answer **one set per question**. Each set is about **36 marks**, split into 5–6 short sub-questions of 5–10 marks. It was asked in this form in **all four papers, 68th to 71st**. It is the only part of GS 1 where a full-marks answer is possible: no opinions, no word limits, and a number is either right or wrong.
 
-For you, an MCA who does arithmetic daily, these are the **most reliable 72 marks in Mains**. Candidates who are uneasy with numbers lose marks here to slow arithmetic and messy working. Your job is not to learn maths. It is to **read the data exactly, answer the question that was actually asked, and lay the working out so the examiner can tick it in seconds.**
+If you're comfortable with maths, these are the **most reliable 72 marks in Mains**. Candidates who are uneasy with numbers lose marks here to slow arithmetic and messy working. Your job is not to learn maths. It is to **read the data exactly, answer the question that was actually asked, and lay the working out so the examiner can tick it in seconds.**
 
 ### What the 16 data sets looked like (4 papers × 2 questions × 2 sets)
 
@@ -27,7 +27,7 @@ For you, an MCA who does arithmetic daily, these are the **most reliable 72 mark
 
 ### What the 82 sub-questions asked
 
-*My classification of all 82 sub-questions in the catalog, one main type each.*
+*My classification of all 82 sub-questions (68th–71st Mains), one main type each.*
 
 | Type | Count | Typical wording (real examples) |
 |---|---|---|
@@ -254,7 +254,7 @@ You need the **exact** value only for the one that's asked; for comparing, rough
 
 ## Previous-year questions: the 16 data sets
 
-*All 82 sub-questions are in [papers/catalog/by-subject/Mental-Ability.md](../../papers/catalog/by-subject/Mental-Ability.md) under "Data Interpretation". The data are only in the PDFs (`papers/mains/<paper>-mains-GS1.pdf`); page numbers below are PDF pages. BPSC publishes no Mains answers.*
+*The data are printed only in the question papers (BPSC Mains GS Paper 1); page numbers below are pages of the official question-paper PDFs. BPSC publishes no Mains answers.*
 
 | Paper | Q | Chart | Topic | PDF pages |
 |---|---|---|---|---|
@@ -275,12 +275,12 @@ You need the **exact** value only for the one that's asked; for comparing, rough
 | 71st | 8 (1st) | Two pies (%) | NEET and JEE qualifiers, 7 states (worked above) | 9–10 |
 | 71st | 8 (2nd) | Pie (%) + table | Married population and divorced %, 7 towns | 11–12 |
 
-**This week:** do the two worked sets above yourself first, without looking, then **one more set per paper** (68th Q7 table, 69th Q8 bar graph, 70th Q8 pies in degrees), timed at 18 minutes each. Save the rest for the fortnightly drill from W24.
+**This week:** do the two worked sets above yourself first, without looking, then **one more set per paper** (68th Q7 table, 69th Q8 bar graph, 70th Q8 pies in degrees), timed at 18 minutes each. Save the rest for a fortnightly timed drill.
 
 ## Mains angle and Bihar angle
 
 The skeleton answer is the layout above: **label → demand → formula → working table → underlined answer with units → check**. For *"which X is highest"*, tabulate every candidate; for *"if A rises x% and B y%"*, tabulate the new values first, then apply the formula.
-**Bihar angle:** none in the data (BPSC uses made-up companies and states), but the same skill strengthens GS 2 **Bihar economy** answers: a growth rate or share worked out correctly from the *Economic Survey of Bihar* (W20–21).
+**Bihar angle:** none in the data (BPSC uses made-up companies and states), but the same skill strengthens GS 2 **Bihar economy** answers: a growth rate or share worked out correctly from the *Economic Survey of Bihar*.
 
 ---
 
@@ -327,11 +327,11 @@ The skeleton answer is the layout above: **label → demand → formula → work
 | **Points vs percent** | 40% → 44.4% = 4.4 **points** = 11.1% rise |
 | **Traps** | "More than ¼" excludes exactly ¼ · ambiguous wording → state your reading · shares that don't add to 100% → note it, use as printed |
 | **Fractions** | 1/6 = 16.67 · 1/7 = 14.29 · 1/8 = 12.5 · 1/9 = 11.11 · 1/11 = 9.09 · 1/12 = 8.33 |
-| **Practice** | This week: 2 worked sets + 3 more PYQ sets, 18 min each · from W24: one set every fortnight |
+| **Practice** | First: 2 worked sets + 3 more PYQ sets, 18 min each · then one set every fortnight |
 
 ## Sources
-- BPSC 68th–71st Mains GS Paper 1 question papers, in `papers/mains/` (all 16 data sets checked on the page images; the 71st Table 1 and Fig. 2 transcribed from both the English and Hindi copies)
+- BPSC 68th–71st Mains GS Paper 1 question papers (bpsc.bihar.gov.in); all 16 data sets checked on the page images; the 71st Table 1 and Fig. 2 transcribed from both the English and Hindi copies
 - 71st paper header for the paper's length and marks: "Full Marks: 300, Time: 3 Hours"
-- Question data: `papers/catalog/questions.jsonl` (subtopic M3, 82 sub-questions); type counts are my own classification
+- Type counts for the 82 sub-questions are my own classification
 - Worked solutions are mine and were recomputed by script; **BPSC publishes no official Mains answers**
 - For extra practice: any standard DI book, e.g. R. S. Aggarwal, *Quantitative Aptitude* (data interpretation chapters)

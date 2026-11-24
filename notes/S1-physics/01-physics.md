@@ -1,12 +1,12 @@
 # Physics for BPSC Prelims
 
-*Bucket **S1** · Block 1 (Quick wins) · Week 1 (30 Nov – 6 Dec 2026) · about 6 hours*
+*Doc 01 · Week 1 · Physics for Prelims · about 6 hours*
 
 ---
 
 ## Why it matters
 
-> **About 9 physics questions per paper, in every paper from the 68th to the 71st (44 questions in 5 papers).** That's worth as much as all of Polity in Prelims, and the level is **Class 9–10 NCERT**. With your engineering background, this is the cheapest 9 marks in the exam.
+> **About 9 physics questions per paper, in every paper from the 68th to the 71st (44 questions in 5 papers).** That's worth as much as all of Polity in Prelims, and the level is **Class 9–10 NCERT**. If you're comfortable with basic science, this is the cheapest 9 marks in the exam.
 
 Where the 44 questions came from:
 
@@ -237,8 +237,6 @@ Physics questions in BPSC are not Bihar-specific, but two links are worth knowin
 | 71st | Current in a short circuit | **very high** | R → 0 |
 | 71st | 250 units in joules | **9 × 10⁸ J** | 1 kWh = 3.6 MJ |
 
-*All 44 questions are in [papers/catalog/by-subject/General-Science.md](../../papers/catalog/by-subject/General-Science.md), under the physics topics.*
-
 ---
 
 ## Mains angle
@@ -297,5 +295,5 @@ Physics isn't asked directly in Mains (0 marks in 4 years). The concepts feed **
 - NCERT Science, Class 9: *Motion; Force and Laws of Motion; Gravitation; Work and Energy; Sound*
 - NCERT Science, Class 10: *Light: Reflection and Refraction; The Human Eye and the Colourful World; Electricity; Magnetic Effects of Electric Current*
 - NCERT Physics, Class 11–12, for latent heat, the photoelectric effect and AC circuits (reactance)
-- BPSC final answer keys, 68th–71st Prelims (with BPSC's own remarks), in `papers/answer-keys/`
-- Question data: `papers/catalog/questions.jsonl` (subtopic S1, 44 questions)
+- BPSC final answer keys, 68th–71st Prelims, with BPSC's own remarks (bpsc.bihar.gov.in)
+- PYQs: BPSC 68th–71st Prelims question papers (44 physics questions)
