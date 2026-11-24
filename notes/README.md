@@ -25,6 +25,7 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 | 19 | 10 | Polity 2: Amending the Constitution, the Basic Structure, Secularism and Constitutional Morality | [PDF](P1-constitution-basics/02-amendments-basic-structure.pdf) | — |
 | 20 | 11 | Polity 3: Fundamental Rights and the Writs | [PDF](P2-rights-dpsp-duties/01-fundamental-rights.pdf) | — |
 | 21 | 11 | Polity 4: Directive Principles, Fundamental Duties, Rights versus Principles | [PDF](P2-rights-dpsp-duties/02-dpsp-and-duties.pdf) | — |
+| 22 | 12 | Polity 5: The Union Executive: President, Vice-President, PM and Council of Ministers | [PDF](P3-union-executive-parliament/01-union-executive.pdf) | — |
 
 **Folder names** use the syllabus bucket codes from `tools/TAGGING.md` (e.g. `H6` = National movement). These codes never appear inside the PDFs.
 
