@@ -69,7 +69,7 @@ The goal is easy to understand, intuitive, and exam-focused. Write in Markdown, 
 - Only **public-domain or openly licensed** images, mostly from Wikimedia Commons. **Check the licence on the file's Commons page before downloading**, and download at 800 px wide or less. Never take images from coaching material or other copyrighted sources.
 - Store them in `notes/<topic>/img/` and **log each one in `img/SOURCES.md`** (file, doc, Commons page, licence). Embed them as `<figure class="wide|side"><img src="img/…"><figcaption>caption only</figcaption></figure>`, with a **blank line after `</figure>`**; without it, the Markdown that follows (e.g. bold) breaks. The user wants **no licence or link in the PDF caption**; provenance stays in SOURCES.md. Use `side` for portraits, which float beside a list or paragraph, and `wide` for photos and maps.
 - Downloading counts as a file download, so ask the user first (name the files, the source and the sizes).
-- With images, a doc can run to 9 pages.
+- With images, a doc can run to 9 pages. So can a skills doc (worked example → your turn, e.g. reasoning, arithmetic, data interpretation): the user chose to keep Docs 02–04 at 9 rather than cut practice (2026-11-24).
 
 ## Current-affairs digests (monthly; design based on Fable's proposal)
 BPSC asks about **19 current-affairs MCQs per prelims paper**: awards, sports and people 32%, national 31%, international 26%, Bihar 12%. Almost all come from the **12–18 months before the exam**. One digest per month: `notes/CA-current-affairs/YYYY-MM.md` (Hindi: `.hi.md`), indexed in `notes/README.md`. The full design notes and mock-ups are in `notes/CA-current-affairs/DESIGN.md`.
