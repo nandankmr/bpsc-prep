@@ -12,7 +12,7 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 | 06 | 3 | National Movement 1A: The Awakening (1858–1905) | [PDF](H6-national-movement/01a-the-awakening-1858-1905.pdf) | [PDF](H6-national-movement/01a-the-awakening-1858-1905.hi.pdf) |
 | 07 | 3 | National Movement 1B: Swadeshi to Home Rule (1905–1918) | [PDF](H6-national-movement/01b-swadeshi-to-home-rule-1905-1918.pdf) | [PDF](H6-national-movement/01b-swadeshi-to-home-rule-1905-1918.hi.pdf) |
 | 08 | 4 | National Movement 2A: Gandhi Arrives, from Champaran to Non-Cooperation (1917–1922) | [PDF](H6-national-movement/02a-gandhi-to-non-cooperation-1917-1922.pdf) | [PDF](H6-national-movement/02a-gandhi-to-non-cooperation-1917-1922.hi.pdf) |
-| 09 | 4 | National Movement 2B: Between the Storms, Swarajists to Simon (1922–1929) | [PDF](H6-national-movement/02b-swarajists-to-simon-1922-1929.pdf) | — |
+| 09 | 4 | National Movement 2B: Between the Storms, Swarajists to Simon (1922–1929) | [PDF](H6-national-movement/02b-swarajists-to-simon-1922-1929.pdf) | [PDF](H6-national-movement/02b-swarajists-to-simon-1922-1929.hi.pdf) |
 | 10 | 5 | National Movement 3A: Purna Swaraj to Provincial Power (1929–1939) | [PDF](H6-national-movement/03a-purna-swaraj-to-provincial-power-1929-1939.pdf) | — |
 | 11 | 5 | National Movement 3B: War, Freedom and Partition (1939–1947) | [PDF](H6-national-movement/03b-war-freedom-and-partition-1939-1947.pdf) | [PDF](H6-national-movement/03b-war-freedom-and-partition-1939-1947.hi.pdf) |
 | 12 | 6 | Bihar Freedom Movement 1: Santhal Hul, 1857 and Birsa (1855–1900) | [PDF](H7-bihar-freedom-movement/01-santhal-1857-birsa.pdf) | — |
