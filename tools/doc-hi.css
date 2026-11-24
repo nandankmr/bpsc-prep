@@ -3,3 +3,5 @@
 @font-face { font-family: "Noto Serif Devanagari"; src: url("fonts/NotoSerifDevanagari-Bold.ttf") format("truetype"); font-weight: 700; }
 body { font-family: "Noto Serif Devanagari", "Noto Serif", Georgia, serif; line-height: 1.6; }
 h1, h2, h3, th, strong, b { font-weight: 700; }
+
+h1 { line-height: 1.6; }
