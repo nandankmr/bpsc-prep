@@ -1,199 +1,281 @@
-# Arithmetic for BPSC Prelims
+# Arithmetic for Prelims and Mains
 
-*Doc 03 · Week 2 · Arithmetic for Prelims and Mains · about 6 hours (mostly practice)*
+*Doc 03 · Week 2 · Arithmetic for Prelims and Mains · two reading sittings of about 1 hour, then about 4 hours of timed practice*
+
+> **How to read this:** read **the story** first. Then work through **the core** with a pen: study each *worked example*, cover it, and do **your turn** before checking the last page. Keep the **exam corner** for a separate, timed session.
+>
+> **Legend:** ★ = must-know rule (asked before, or very likely). Everything else is good to know.
+
+**Before you read**, try these three. The answers are on the last page.
+
+1. A price rises 10%, then falls 10%. Is it back where it started?
+2. You drive to a town at 40 km/h and back at 60 km/h. Is your average speed 50 km/h?
+3. In how many ways can three different books stand in a row on a shelf?
 
 ---
 
-## Why it matters
+## The story
 
-> **Prelims asks little arithmetic, but Mains runs on it.** Prelims has had only **7 pure arithmetic questions in 5 papers** (about 1.8 a paper), and **none in either 70th sitting**. But GS Paper 1 Q7–8 in Mains, **data interpretation (72 marks that count, every year)**, is nothing but percentages, ratios and averages read off a table. Learn these tricks once and they pay twice.
+BPSC tests arithmetic in two places, and they pay very differently.
 
-| Paper | Arithmetic Qs | What was asked |
+In Prelims it is small. The five sittings from the 68th to the 71st set only **7 arithmetic questions**: five in the 68th (a block at Q142–148), one each in the 69th and 71st, none in either 70th sitting. Three reasoning questions hide more: a sequence term and two sign-swap sums. The level is Class 8–10, one formula per question; the difficulty sits in the options. In the 68th, "None of the above" (option E) was right twice in five.
+
+In Mains it is large. GS Paper 1 ends with Q7 and Q8, data interpretation. Each offers two data sets worth 36 marks and you answer one, so **72 of the paper's 300 marks** run on percentages, ratios and averages read off a table or a pie chart.
+
+Five ideas cover all of it. *Multipliers:* every percentage is a factor, so +20% is ×1.2 and −10% is ×0.9. A chain of changes is one multiplication (a% then b% nets a + b + ab/100), and going back to the start is a division, never a percentage of the new figure. Profit sits on the cost price; a discount comes off the marked price. *Parts:* call one part x, and for averages remember that **the sum is the average times the count**. *Rates:* work and speed add as rates, never as times, and a trip at two speeds over equal distances averages 2xy/(x + y). *Counting:* n different things line up in n! ways; divide by the repeats. *Shapes:* a dozen formulas, the rule that a rectangle's sides add to half the perimeter and multiply to the area, and one family tree in which a square is a special rectangle and a special rhombus.
+
+Two more facts finish the kit: a sequence with a fixed step has its nth term at a + (n − 1)d, and in a pie chart each per cent is 3.6°, because 100% fills 360°.
+
+The attack never changes. Name the idea, write its one line, solve, and only then look at the options. If the setup is unclear after 20 seconds, plug the options in. If a question stalls you at a minute, mark it and move on.
+
+> **Close the page and write five lines:** where BPSC uses arithmetic, the five ideas, and the attack.
+
+---
+
+## The picture: every percentage is a multiplier
+
+<div>
+<svg viewBox="0 0 680 250" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="12">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6f8b"/></marker></defs>
+<text x="20" y="22" font-weight="bold">Going forward: multiply (solid arrows)</text>
+<rect x="20" y="45" width="120" height="62" rx="6" fill="#eef5f8" stroke="#1f6f8b"/>
+<text x="32" y="70" font-weight="bold">Cost price</text><text x="32" y="92" font-size="15" font-weight="bold">₹500</text>
+<rect x="270" y="45" width="120" height="62" rx="6" fill="#eef5f8" stroke="#1f6f8b"/>
+<text x="282" y="70" font-weight="bold">Marked price</text><text x="282" y="92" font-size="15" font-weight="bold">₹600</text>
+<rect x="520" y="45" width="140" height="62" rx="6" fill="#1f6f8b"/>
+<text x="532" y="70" font-weight="bold" fill="#fff">Selling price</text><text x="532" y="92" font-size="15" font-weight="bold" fill="#fff">₹540</text>
+<g stroke="#1f6f8b" stroke-width="1.8" fill="none"><path d="M142,76 L266,76" marker-end="url(#ar)"/><path d="M392,76 L516,76" marker-end="url(#ar)"/></g>
+<text x="150" y="66">mark up 20%</text><text x="166" y="95" font-weight="bold">× 1.2</text>
+<text x="404" y="66">discount 10%</text><text x="420" y="95" font-weight="bold">× 0.9</text>
+<path d="M590,110 L590,150 L80,150 L80,113" stroke="#1f6f8b" stroke-width="1.8" stroke-dasharray="7,5" fill="none" marker-end="url(#ar)"/>
+<text x="20" y="175" font-weight="bold">Going back: divide (dashed arrow)</text>
+<text x="20" y="194">540 ÷ (1.2 × 0.9) = 540 ÷ 1.08 = ₹500. Never take 8% of 540.</text>
+<line x1="20" y1="208" x2="660" y2="208" stroke="#8a96a3"/>
+<text x="20" y="228">One step: +r% → × (1 + r/100) · −r% → × (1 − r/100)</text>
+<text x="20" y="245">The chain: 1.2 × 0.9 = 1.08 → 8% profit = 20 − 10 − (20 × 10)/100</text>
+</svg>
+</div>
+
+---
+
+## The core
+
+Answers to every *your turn* are on the last page.
+
+### 1. Percentages, profit and discount · Prelims ×2 · most Mains DI parts
+
+- ★ **One change: +r% is ×(1 + r/100); −r% is ×(1 − r/100).** Multiply along a chain.
+- ★ **Two changes a% and b% net a + b + ab/100** (a fall is negative); order doesn't matter. Up and down by the same x% ends lower, by x²/100 %.
+- ★ **Going back, divide by the multiplier.** If A is r% more than B, B is r/(100 + r) × 100 % less than A: 25 ↔ 20, 50 ↔ 33.3, 100 ↔ 50.
+- ★ **Profit % sits on the cost price (CP); a discount comes off the marked price (MP).** Selling price SP = CP × (1 + p) = MP × (1 − d).
+
+<div style="break-inside: avoid">
+
+| Worked example | Working | Answer |
 |---|---|---|
-| **68th** | **5** | Rectangle from area + perimeter · discount then GST · fractions of a property · quadrilateral facts · arrangements of DIARY |
-| 69th | 1 | Land bought and sold back (percentages) |
-| 70th (13 Dec 2024) and re-exam (4 Jan 2025) | 0 | |
-| 71st | 1 | Ages |
-| **Total** | **7** | Plus arithmetic inside reasoning questions: an AP term (70th), two BODMAS symbol swaps (70th, 71st), 160 of 200 = 80% (69th) |
+| A TV marked ₹20,000 gets 15% off, then 18% GST on the discounted price. Final price? | 20,000 × 0.85 = 17,000; × 1.18. As one change: −15 + 18 − 2.7 = +0.3% | **₹20,060** |
+| After a 25% rise a bus fare is ₹50. The old fare? | 50 ÷ 1.25, not 50 minus 25% of 50 | **₹40** |
+| Two phones each sell for ₹990, one at 10% profit, one at 10% loss. Overall? | CPs 990 ÷ 1.1 = 900 and 990 ÷ 0.9 = 1,100; cost 2,000, sold 1,980 | **Loss of 1%** (= x²/100) |
 
-**The 68th is the outlier** (5 of the 7, in a maths block at Q142–148), so the block can return. **The level is Class 8–10**: one formula per question, with the traps in the **options**. And **"None of the above" is a real answer**: two of the 68th's five were **E**, so solve first, then look.
+</div>
 
-## The big picture: five ideas cover everything
+<div style="break-inside: avoid">
 
-| Idea | Covers | The one move |
+| Your turn Y1 | Y2 | Y3 |
 |---|---|---|
-| **Multipliers** | %, profit/loss, discount, GST, compound interest, growth, DI % change | Turn every % into a factor: +10% = **×1.1**, −10% = **×0.9**, and multiply the chain |
-| **Parts** | Ratio, fractions, averages, ages | Call one part **x** (or one "unit") and write everything in it |
-| **Rates** | Speed, time & work, simple interest | Amount = rate × time. **Add rates, never times** |
-| **Counting** | Arrangements, selections | n different things → **n!** ways; divide by repeats |
-| **Shapes** | Mensuration, quadrilaterals | A dozen formulas plus one family tree |
+| A price rises 20%, then falls 20%. What is the net change? | An article sells for ₹660 at a 10% profit. What did it cost? | Sugar costs 25% more. By what % must a family cut its use to keep spending the same? |
 
-## 1. Percentages: the multiplier toolkit (2 PYQs)
+</div>
 
-**Successive change: a% then b% gives a + b + ab/100 net** (minus signs for falls). Order never matters.
+### 2. Ratio, fractions, averages and ages · Prelims ×2 · Mains DI ratio and average parts
 
-| Change | Net | Where you meet it |
+For fractions, **work with what is left**. For ratios, one part = total ÷ sum of the parts, and two ratios join through the common term. ★ **Sum = average × count** solves most averages; for groups of different sizes, divide total by total.
+
+<div style="break-inside: avoid">
+
+| Worked example | Working | Answer |
 |---|---|---|
-| −10 then +10 | 10 − 10 − 1 = **−1%** | **68th: ₹400, 10% discount, then 10% GST → 400 × 0.99 = ₹396** |
-| +20 then −20 | **−4%** | Up and down by the same % always ends lower (−x²/100) |
-| +10 then +10 | **+21%** | 2 years of 10% compound interest or growth |
-| +50 then −20 | **+20%** | Mark up 50%, give 20% discount |
+| Amit spends ⅓ of his salary on rent and ¼ of the rest on food. What fraction is left? | ⅔ remains after rent; ¾ of that remains after food | **½** |
+| A : B = 2 : 3 and B : C = 4 : 5. Find A : B : C. | Make B the same: B = 12 → A 8, C 15 | **8 : 12 : 15** |
+| 30 students average 60 and 20 average 70. Class average? | (1,800 + 1,400) ÷ 50 | **64**, not 65 |
+| A father is 3 times his son's age; in 10 years he will be twice. Son now? Options 5, 10, 15, 20 | Test the options. Try 10: father 30; in 10 years 40 and 20 ✓ | **10** |
 
-> **68th Q143 traps:** ₹400 (thinking the two 10%s cancel) and ₹380. The discount comes off the marked price; GST goes on the discounted price: 400 → 360 → 360 + 36 = **₹396**.
+</div>
 
-**69th Q143, the land problem.** Ramesh and Suresh own 100 sq yd each. Ramesh takes 10% more from Suresh (110 vs 90), then sells back 10% of his total (11). Ramesh **99**, Suresh **101**, so **Suresh has more (B)**. It's +10 then −10 again. (Read "10% of the total" as 10% of all 200 and Suresh still wins.)
+<div style="break-inside: avoid">
 
-**Reverse percentages.** If A is r% more than B, B is **r/(100 + r) × 100 %** less than A: **25 ↔ 20, 50 ↔ 33.3, 20 ↔ 16.7, 10 ↔ 9.1, 100 ↔ 50.** The same rule answers "price rises r%; how much must consumption fall to keep spending fixed?"
+| Your turn Y4 | Y5 | Y6 |
+|---|---|---|
+| A : B = 3 : 4 and B : C = 6 : 7. Find A : B : C. | Five numbers average 40. One is removed and the average becomes 38. What was removed? | Ravi is 4 years older than Mohan. Six years ago Ravi was twice Mohan's age. How old is Ravi now? |
 
-**Fractions as percentages** (learn by heart; they make DI fast):
+</div>
+
+### 3. Interest, work and speed · not yet asked in Prelims; standard aptitude
+
+- **SI = P × R × T / 100** (doubles in 100/R years). **CI: A = P(1 + R/100)ⁿ**; over two years CI − SI = P(R/100)². Growth and depreciation are CI in disguise.
+- ★ **Add rates, never times.** Make the whole job the LCM of the days; a leak is a negative rate.
+- ★ **Equal distances at x and y: average speed = 2xy/(x + y)**, not (x + y)/2.
+- km/h → m/s: × 5/18. A train passes a pole in its own length, a platform in both lengths. Opposite directions add speeds.
+
+<div style="break-inside: avoid">
+
+| Worked example | Working | Answer |
+|---|---|---|
+| ₹5,000 at 10% for 2 years: CI − SI? | SI 1,000; CI 5,000 × 1.21 − 5,000 = 1,050 | **₹50** = 5,000 × 0.1² |
+| A does a job in 10 days, B in 15. Together? | Job = 30 units; A 3 a day + B 2 a day = 5 | **6 days** |
+| A pipe fills a tank in 10 h; a leak empties it in 15 h. Both open? | 30 units: +3 − 2 = 1 an hour | **30 h** |
+| A 150 m train at 54 km/h passes a 300 m platform. How long? | 54 × 5/18 = 15 m/s; 450 ÷ 15 | **30 s** |
+
+</div>
+
+<div style="break-inside: avoid">
+
+| Your turn Y7 | Y8 | Y9 |
+|---|---|---|
+| ₹10,000 at 10% a year for 2 years: what is CI − SI? | A finishes a job in 12 days, B in 18. How long together? | A 180 m train at 72 km/h passes a pole. How long does it take? |
+
+</div>
+
+### 4. Mensuration and geometry · Prelims ×2
+
+- ★ **Rectangle: length + width = perimeter ÷ 2, and length × width = area.** When every option meets one condition, check the other.
+- ★ **The family tree: square → rectangle and rhombus → parallelogram → quadrilateral.** Going down the tree ("every square is a rhombus") is true; going up ("every rhombus is a square") is false.
+
+- **Areas:** rectangle lw · square a² (diagonal a√2) · triangle ½ × base × height · circle πr², circumference 2πr (π ≈ 22/7).
+- **Volumes:** cuboid lwh · cube a³ · cylinder πr²h · cone ⅓πr²h · sphere (4/3)πr³, surface 4πr².
+- **Scaling:** multiply every length by k and area grows k², volume k³.
+
+<div style="break-inside: avoid">
+
+| Worked example | Working | Answer |
+|---|---|---|
+| A rectangle has area 24 and perimeter 20. Sides? Options: 3, 8 · 2, 12 · 6, 4 | Sum 10, product 24. All three options have area 24; perimeters are 22, 28 and 20 | **6, 4** |
+| Which is false: "every rectangle is a parallelogram" or "every rhombus is a square"? | The first goes down the tree; the second goes up | **The second** |
+| A cube's side doubles. Its volume? | 2³ | **× 8** |
+
+</div>
+
+<div style="break-inside: avoid">
+
+| Your turn Y10 | Y11 | Y12 |
+|---|---|---|
+| A square's diagonal is 10 cm. What is its area? | True or false: (a) every square is a parallelogram; (b) every parallelogram is a rectangle. | A cylinder's radius doubles and its height stays the same. What happens to its volume? |
+
+</div>
+
+### 5. Counting and sequences · Prelims ×2
+
+- ★ **n different things line up in n! ways; divide by p! for each letter repeated p times.** 1! to 6!: 1, 2, 6, 24, 120, 720.
+- Choosing r from n, order not mattering: ⁿCᵣ = n! ÷ (r!(n − r)!).
+- ★ **A sequence with a fixed step d: nth term = a + (n − 1)d**; sum of n terms = n/2 × (first + last).
+
+<div style="break-inside: avoid">
+
+| Worked example | Working | Answer |
+|---|---|---|
+| Arrangements of the letters of BIHAR | Five different letters: 5! | **120** |
+| Arrangements of the letters of PATNA | A twice: 120 ÷ 2! | **60** |
+| Handshakes among 10 people | Choose 2, order doesn't matter: 10 × 9 ÷ 2 | **45** |
+| 20th term of 7, 11, 15, …, and the sum of 20 terms | 7 + 19 × 4 = 83; 20/2 × (7 + 83) | **83; 900** |
+
+</div>
+
+<div style="break-inside: avoid">
+
+| Your turn Y13 | Y14 | Y15 |
+|---|---|---|
+| In how many ways can the letters of GAYA be arranged? | In how many ways can 2 people be chosen from 6? | What is the 30th term of 5, 8, 11, …? |
+
+</div>
+
+### 6. Speed tricks for data interpretation · Mains DI ×82
+
+Of the 82 data-interpretation parts in the 68th–71st Mains, 59 ask outright for a percentage, a ratio or an average. Most of the rest are a share of a total, a profit worked backwards or a pie angle.
+
+★ **Pie chart: angle = % × 3.6°; amount = % × total.** Percentage change = (new − old) ÷ old × 100. A rate moving from 10% to 12% has risen by 2 percentage points, which is a 20% rise.
+
+<div style="break-inside: avoid">
 
 | ½ | ⅓ | ¼ | ⅕ | ⅙ | ⅐ | ⅛ | ⅑ | 1/11 | 1/12 | 1/16 | 1/20 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| 50 | 33.3 | 25 | 20 | 16.7 | 14.3 | 12.5 | 11.1 | 9.09 | 8.33 | 6.25 | 5 |
+| 50% | 33.3% | 25% | 20% | 16.7% | 14.3% | 12.5% | 11.1% | 9.09% | 8.33% | 6.25% | 5% |
 
-## 2. Profit, loss and discount
+</div>
 
-- **CP** cost price · **MP** marked price · **SP** selling price. **SP = MP × (1 − d) = CP × (1 + p).**
-- **Profit % is always on CP** unless told otherwise. The 68th Mains DI defined profit % = (Income − Expenditure)/Expenditure × 100: same thing, expenditure is the cost.
-- **Mark-up m%, discount d%:** net = m − d − md/100 (the successive formula again).
-- **Reverse:** SP ₹660 at 10% profit → CP = 660 ÷ 1.1 = **₹600**. Never take 10% of 660.
-- **Two items at the same SP, one +x%, one −x%:** always a net **loss of x²/100 %**.
+- **x% of y = y% of x:** 16% of 25 = 25% of 16 = 4. **Squares ending in 5:** n × (n + 1), then write 25: 35² → 3 × 4 → 1,225.
+- **Digit-sum check:** reduce each number to one digit; the results must match. 47 × 23 = 1,081: 2 × 5 = 10 → 1, and 1 + 0 + 8 + 1 = 10 → 1 ✓.
 
-## 3. Ratio, fractions, averages and ages (2 PYQs)
+*Worked example (a DI-style set).* A family spends ₹60,000 a month: food 30%, rent 25%, the rest on other items. Food = 0.3 × 60,000 = **₹18,000**, and its slice is 30 × 3.6 = **108°**. If food costs rise 20% and rent 10%, the total rises by the weighted sum 30% × 0.2 + 25% × 0.1 = 6 + 2.5 = **8.5%**. In Mains, write formula → numbers → answer with units, in three or four lines.
 
-**Fractions: work with what's left (68th Q145).** Reshma gives ¼ to charity, so ¾ is left. Split among 3 children: ¾ ÷ 3 = **¼ each (A)**.
+<div style="break-inside: avoid">
 
-**Ratios.** Divide ₹1,200 in 1 : 2 : 3 → 6 parts of 200 → **200, 400, 600**. Chain ratios through the common term: A : B = 2 : 3, B : C = 4 : 5 → make B = 12 → **8 : 12 : 15**.
-
-**Averages.** **Sum = average × count** solves almost all of them. 5 numbers average 20; a 6th makes it 21 → 6th = 6 × 21 − 5 × 20 = **26**. **Weighted average:** 30 students at 60 and 20 at 70 → 3,200 ÷ 50 = **64**, not 65. Never average two averages unless the groups are equal.
-
-**Ages (71st Q8).** Rahul = 3 × Seema; four years ago Laxmi was twice Rahul; in 4 years Rahul will be 31.
-- Rahul now = **27**, so Seema = **9**. Four years ago Rahul was 23 and Laxmi 46, so Laxmi now = **50** → **(D) 9, 50**.
-
-**Faster: test the options.** Seema = 9 kills option A; then 23 × 2 + 4 = 50 picks D. **For ages, plugging in the options usually beats algebra.**
-
-## 4. Simple and compound interest
-
-- **SI = P × R × T / 100.** Money doubles in **100/R years**.
-- **CI: A = P(1 + R/100)ⁿ.** Two years = **2R + R²/100** (10% → 21%). Doubling time ≈ **72/R years** (rule of 72: 8% → about 9).
-- **CI − SI over 2 years = P(R/100)²**: ₹5,000 at 10% → **₹50**.
-- **Population growth and depreciation are CI in disguise:** 50,000 growing 10% a year for 2 years = 50,000 × 1.21 = 60,500.
-
-## 5. Time & work, speed & distance
-
-**Time & work: the LCM trick.** Make the total work the LCM of the days and count units per day.
-- A takes 10 days, B 15. LCM 30 units: A does 3 a day, B 2, together 5 → **6 days**.
-- A pipe fills a tank in 10 h, a leak empties it in 15 h: +3 − 2 = 1 unit an hour → **30 h**. A leak is a negative rate.
-
-**Speed & distance**
-- **km/h → m/s: × 5/18** (72 → 20, 54 → 15, 36 → 10). m/s → km/h: × 18/5.
-- **Average speed over equal distances = 2xy/(x + y)**, not (x + y)/2. At 40 and 60 km/h → **48**.
-- **Trains:** crossing a pole covers its own length; a platform or another train, **both lengths**. 150 m train at 54 km/h (15 m/s) past a 300 m platform: 450 ÷ 15 = **30 s**.
-- **Relative speed:** opposite directions add, same direction subtract. **Boats:** still water = (down + up)/2.
-
-## 6. Mensuration & geometry (2 PYQs)
-
-**68th Q142: rectangle with area 30 and perimeter 26.** l + w = 13 and lw = 30: two numbers adding to 13 and multiplying to 30 → **10 and 3 (C)**.
-
-> **The trap:** all three options have area 30 (5 × 6, 2 × 15, 10 × 3). Only 10, 3 gives perimeter 26 (5, 6 gives 22; 2, 15 gives 34). **When every option meets one condition, check the other.**
-
-- **Areas:** rectangle lw (diagonal √(l² + w²)) · square a² (diagonal a√2) · triangle ½ × base × height (equilateral (√3/4)a²) · circle πr², circumference 2πr (π ≈ 22/7).
-- **Volumes:** cuboid lwh · cube a³ (surface 6a²) · cylinder πr²h (curved surface 2πrh) · cone ⅓πr²h · sphere (4/3)πr³ (surface 4πr²).
-- **Scaling:** double every length → area ×4, volume ×8.
-
-**68th Q146: which is false?** "Every square is a rectangle", "every rhombus is a parallelogram", "every square is a rhombus". **All three are true**, so the answer is **E (none is false)**; BPSC rejected objections. The family tree: **square → rectangle and rhombus → parallelogram**. Going down the tree ("every square is a rhombus") is always true; going up ("every rectangle is a square") is false.
-
-## 7. Counting and sequences (1 PYQ + 1 from reasoning)
-
-**68th Q148: how many "words" from DIARY?** Five **different** letters, so 5! = **120**. The options were 5, 10 and 24, so the answer is **E (none of the above)**, and BPSC's key is right. The traps: 24 = 4! and 10 = ⁵C₂ (a selection, not an arrangement).
-
-- **Arrange n different things: n!** BIHAR → **120**. Know 1, 2, 6, 24, 120, 720, 5,040 for 1! to 7!, and 0! = 1.
-- **Repeated letters: n! ÷ (p! q! …).** PATNA (A twice) → 120 ÷ 2 = **60**.
-- **Choose r from n (order doesn't matter): ⁿCᵣ = n! / (r!(n − r)!).** Handshakes among 10 people = ¹⁰C₂ = **45**.
-
-**Arithmetic progressions (70th Q109).** 14, 10, 6, 2, …: 14th term = a + (n − 1)d = 14 + 13 × (−4) = **−38**. Sum of n terms = n/2 × (first + last). **BODMAS** symbol-swap questions (70th, 71st) are in Doc 02: Reasoning.
-
-## 8. Mental-maths speed tricks
-
-| Trick | How | Example |
+| Your turn Y16 | Y17 | Y18 |
 |---|---|---|
-| **x% of y = y% of x** | Swap if it's easier | 16% of 25 = 25% of 16 = **4** |
-| × 5, × 25, × 125 | × 10 ÷ 2, × 100 ÷ 4, × 1000 ÷ 8 | 36 × 25 = 3,600 ÷ 4 = **900**; 48 × 125 = **6,000** |
-| Square ending in 5 | n × (n + 1), then write 25 | 35² → 3 × 4 → **1,225**; 85² = **7,225** |
-| Near a round number | (a − b)² and (a + b)(a − b) | 48² = 2,500 − 200 + 4 = **2,304**; 103 × 97 = **9,991** |
-| × 11 (two digits) | Put the digit sum in the middle, carry if needed | 11 × 43 = **473**; 11 × 78 = 7(15)8 = **858** |
-| **Digit-sum check** | Reduce each number to one digit; the result must match | 47 × 23 = 1,081: 2 × 5 = 10 → 1; 1+0+8+1 → 1 ✓ |
+| Find 18% of 50 the quick way. | Find 65² in your head. | Rent is 15% of a budget of ₹40,000. How many rupees, and what pie angle? |
 
-> **Time budget: under a minute each.** If the setup isn't clear in 20 seconds, **plug in the options** (or check last digits, or round when they're far apart); if that stalls, mark it and move on.
+</div>
 
-## Bihar angle
-None; arithmetic is the same everywhere. Bonus: reading Bihar Economic Survey figures (growth rates, GSDP shares) is the same percentage arithmetic.
+---
 
-## Memory hooks
-- **"a + b + ab/100"**: one formula for discount + GST, mark-up + discount, CI and growth.
-- **"Same up, same down = always down"** (by x²/100 %).
-- **"Profit sits on cost."** · **"Add rates, not times."** · **"Equal distances → 2xy/(x + y)."**
-- **"Down the tree is true"**: square → rectangle/rhombus → parallelogram.
-- **"Different letters → n!"**, then divide by repeats.
+## Traps and don't-confuse
 
-**Don't confuse:** discount on **MP** vs profit on **CP** · "30% less than A" = 0.7A vs "A is 30% more than B" → B = A ÷ 1.3 · average of averages vs weighted average · arrangement (order matters) vs selection ⁿCᵣ · percentage change vs percentage-point change.
+- **A discount and a tax of the same % don't cancel:** the tax goes on the discounted price.
+- **Going back from a new figure, divide;** never subtract a percentage of the new figure.
+- **The average of two averages** is right only for equal groups; average speed over equal distances is 2xy/(x + y).
+- **When every option meets one condition, check the other** (area and perimeter, for example).
+- **"None of the above" is a real answer:** solve first, then look. **Arrangement** (n!) is not **selection** (ⁿCᵣ).
 
-## Previous-year questions (with official answers)
+---
 
-| Paper | Question (short) | Answer | Why |
-|---|---|---|---|
-| 71st Q8 | Ages of Seema and Laxmi (Rahul = 3 × Seema …) | **9, 50** | Rahul 27; Laxmi 2 × 23 + 4 |
-| 69th Q143 | Land: take 10%, sell back 10% of the total | **Suresh has more** | 99 vs 101 |
-| 68th Q142 | Rectangle, area 30, perimeter 26: sides | **10, 3** | Sum 13, product 30 |
-| 68th Q143 | ₹400, 10% discount, then 10% GST | **₹396** | 400 × 0.9 × 1.1 |
-| 68th Q145 | ¼ to charity, rest split among 3 children | **One-fourth** | ¾ ÷ 3 |
-| 68th Q146 | Which quadrilateral statement is false? | **None of the above** | All three are true |
-| 68th Q148 | Words from the letters of DIARY | **None of the above** | 5! = 120 |
-| 70th Q109 *(reasoning)* | 14th term of 14, 10, 6, 2, … | **−38** | 14 + 13(−4) |
+## Exam corner
 
-I re-solved all seven arithmetic questions: **the official key is right every time; nothing is disputed.**
+### Why this matters
+Prelims: seven arithmetic questions in five sittings, five of them in the 68th's block, which can return; each is a one-minute mark.
+Mains: GS Paper 1's Q7 and Q8 are data interpretation, 72 of 300 marks, built from the same percentages, ratios and averages.
 
-## Mains angle: how this feeds data interpretation
+### PYQs as real MCQs
+Answers on the last page. Time yourself: 8 minutes for the eight Prelims questions.
 
-GS1 Q7 and Q8 are data sets (table, graph or pie chart), 5–6 parts each; you answer one of two sets per question, so **72 marks count**. **All 82 parts asked in the 68th–71st** use only the percentages, ratios and averages above. The shapes:
+**1.** A shopkeeper offers 10% discount on an item with marked price ₹400. If he charges 10% GST, then the final price of the item is *(BPSC 68th Prelims)*\
+(A) ₹400 (B) ₹396 (C) ₹380 (D) More than one of the above (E) None of the above
 
-| DI shape | Arithmetic | BPSC example |
-|---|---|---|
-| % change · "X is what % of Y" | (new − old)/old × 100 · X/Y × 100 | 69th Q8-2a, b (tax change); 70th Q7-2b (maize share) |
-| **Weighted average** | Total ÷ total, **never the average of averages** | 69th Q7a: average soap price = total sales ÷ total units |
-| Pie: amount and angle | Share × total; **angle = % × 3.6°** | 69th Q7-2a, Q8d; 71st Q8a (NEET total 27,300) |
-| Several parts change | Weighted change = Σ(share × change) | 70th Q8c: food +20%, rent +30%, effect on the total |
-| "30% less than" | **× 0.7** (not ÷ 1.3) | 70th Q8-2e |
+**2.** A man 'Ramesh', who owns a plot of land of 100 square yards, increases his plot of land by acquiring 10% more from his neighbour 'Suresh', who also owns 100 square yards land. After 2 years, he sells back 10% of the total plot to the neighbour. Which of the following is correct? *(BPSC 69th Prelims)*\
+(A) Ramesh's land is more than Suresh (B) Suresh's land is more than Ramesh (C) Both are equal (D) None of the above
 
-**Worked set: the 69th Mains calculator pie chart (Q7, second set).** Software 12.5%, R&D 22%, machinery 22.5%, hardware 25.5%, misc. 17.5% (read from the paper image).
+**3.** Reshma donates one-fourth of her property to a charity organization and divides the remaining property equally among her three children. The part of property each child gets is *(BPSC 68th Prelims)*\
+(A) one-fourth (B) two-thirds (C) half (D) More than one of the above (E) None of the above
 
-| Part | Working | Answer |
-|---|---|---|
-| (a) Angle for software | 12.5 × 3.6 | **45°** |
-| (b) CP if R&D + machinery = ₹127.50 | 44.5% of CP = 127.5 → 127.5 ÷ 0.445 | **≈ ₹286.52** |
-| (c) MP 24% above CP, MP ₹186; R&D cost? | CP = 186 ÷ 1.24 = 150 → 22% of 150 | **₹33** |
-| (d) Machinery ₹58.50, MP 30% above CP; MP? | CP = 58.5 ÷ 0.225 = 260 → × 1.3 | **₹338** |
-| (e) Profit 20%, MP ₹192; miscellaneous cost? | CP = 192 ÷ 1.2 = 160 → 17.5% of 160 | **₹28** ⚠️ |
+**4.** Rahul is 3 times as old as Seema. Laxmi was twice as old as Rahul four years ago. In four year's time, Rahul will be 31. What are the present ages of Seema and Laxmi? *(BPSC 71st Prelims)*\
+(A) 10, 50 (B) 9, 52 (C) 9, 45 (D) 9, 50
 
-⚠️ (e) assumes it sells at the marked price; the question doesn't say. BPSC publishes no Mains key, so these are my workings.
+**5.** A rectangle has an area 30 cm² and perimeter 26 cm. Its sides (in cm) are *(BPSC 68th Prelims)*\
+(A) 5, 6 (B) 2, 15 (C) 10, 3 (D) More than one of the above (E) None of the above
 
-> **Mains habit:** formula → numbers → answer **with units**, in 3–4 lines. Full DI technique: see Doc 04: Data Interpretation.
+**6.** Which of the following statements is false? *(BPSC 68th Prelims)*\
+(A) Every square is a rectangle. (B) Every rhombus is a parallelogram. (C) Every square is a rhombus. (D) More than one of the above (E) None of the above
 
-## Self-test (answers below; cover them first)
-1. A price rises 20%, then falls 20%. Net change?
-2. Marked price ₹800, 15% discount, then 18% GST. Final price?
-3. A : B = 2 : 3 and B : C = 4 : 5. Find A : B : C.
-4. The average of 5 numbers is 40. One is removed and the average becomes 38. What was removed?
-5. ₹10,000 at 10% a year for 2 years: CI − SI?
-6. A finishes a job in 12 days, B in 18. Together?
-7. A 180 m train at 72 km/h passes a pole. How long?
-8. How many arrangements of the letters of PATNA?
-9. Mark up 25%, then a 20% discount. Profit or loss?
-10. A father is 3 times his son's age. In 10 years he will be twice his son's age. The son's age now?
+**7.** How many words, no matter if they are meaningless, can be formed by the letters of the word 'DIARY'? *(BPSC 68th Prelims)*\
+(A) 5 (B) 10 (C) 24 (D) More than one of the above (E) None of the above
 
-> **Answers:** 1. **−4%** (20 − 20 − 4) · 2. **₹802.40** (800 × 0.85 = 680; × 1.18) · 3. **8 : 12 : 15** · 4. **48** (200 − 152) · 5. **₹100** (10,000 × 0.1²) · 6. **7.2 days** (36 units, 5 a day) · 7. **9 s** (20 m/s) · 8. **60** (5! ÷ 2!) · 9. **Neither, 0%** (1.25 × 0.8 = 1) · 10. **10 years** (3s + 10 = 2(s + 10))
+**8.** What is the 14th term of the sequence 14, 10, 6, 2, …? *(BPSC 70th Prelims, asked among the reasoning questions)*\
+(A) −34 (B) −42 (C) −38 (D) −46
 
-**Practice:** the 7 PYQs, 50 timed book questions (60 s each), one Mains DI set per paper.
+**Mains (no options).** BPSC 69th Mains GS Paper 1, Q7 (alternative set). A pie chart shows the expenditure on making a calculator: software 12.5%, R & D 22%, machinery 22.5%, hardware 25.5%, miscellaneous 17.5%.
+
+**9.** The marked price of a calculator is 24% more than its cost price. If the marked price of a calculator be ₹186, then what is the cost price of R & D used in a single unit of calculator? *(8 marks)*
+
+**10.** If the machinery charges of a single unit be ₹58.50 and the marked price is 30% more than the cost price, then what is the marked price of the calculator? *(8 marks)*
+
+### Self-test
+
+1. A price rises 10% and then another 10%. What is the net rise?
+2. What is ⅛ as a percentage?
+3. At 8% simple interest, in how many years does money double?
+4. A is 50% more than B. By what % is B less than A?
+5. 40 students average 50 marks and 60 students average 60. What is the overall average?
+6. An interest rate goes from 10% to 12%. What is the rise in percentage points, and in per cent?
+7. **Ordering:** put these in increasing order: 3/8, 0.4, 35%, 1/3.
+8. **Matching:** (a) two successive changes (b) average speed over equal distances (c) pie-chart angle (d) CI − SI over 2 years, with (i) 2xy/(x + y) (ii) % × 3.6° (iii) a + b + ab/100 (iv) P(R/100)²
 
 ---
 
@@ -201,28 +283,67 @@ GS1 Q7 and Q8 are data sets (table, graph or pie chart), 5–6 parts each; you a
 
 | Topic | Remember |
 |---|---|
-| Successive % | **a + b + ab/100** · +x then −x = **−x²/100** · order doesn't matter |
-| Discount + GST | MP × (1 − d) × (1 + g) · 68th: 400 × 0.9 × 1.1 = **396** |
-| Reverse % | r% more → r/(100 + r) less · 25 ↔ 20 · 50 ↔ 33.3 |
-| Fractions | ⅛ = 12.5 · ⅙ = 16.7 · ⅐ = 14.3 · ⅑ = 11.1 · 1/11 = 9.09 · 1/12 = 8.33 |
-| Profit | On **CP** · SP = CP(1 + p) = MP(1 − d) · same SP ±x% → loss x²/100 |
-| Ratio | Make the common term equal · 1 part = total ÷ sum of parts |
-| Average | **Sum = avg × count** · weighted: total ÷ total |
-| Ages | Fix "now" first · try the options |
-| SI / CI | PRT/100 · P(1 + R/100)ⁿ · 2-yr CI − SI = P(R/100)² · rule of 72 |
-| Work | LCM units · add rates · a leak is a negative rate |
-| Speed | × 5/18 · equal distances: 2xy/(x + y) · trains: add lengths · relative speed |
-| Rectangle | l + w = P/2, lw = A · **check both conditions** |
-| Shapes | Circle πr², 2πr · cylinder πr²h · cone ⅓πr²h · sphere (4/3)πr³ · scale k → area k², volume k³ |
-| Quadrilaterals | Square ⊂ rectangle, rhombus ⊂ parallelogram · down the tree is true |
-| Counting | Different: **n!** · repeats: ÷ p! · choose: ⁿCᵣ · DIARY = 120 |
-| AP | aₙ = a + (n − 1)d · Sₙ = n/2 (first + last) |
-| Speed tricks | x% of y = y% of x · ×25 = ×100 ÷ 4 · n5² = n(n + 1)25 · digit-sum check |
-| DI | % change = new/old − 1 · pie angle = % × 3.6° · "30% less" = × 0.7 · formula → numbers → units |
-| Exam tactic | Under 1 min each · plug in options · solve first: **E** ("none") was right 2 of 5 times in the 68th |
+| Multipliers | +r% → ×(1 + r/100) · −r% → ×(1 − r/100) · **going back: divide** |
+| Two changes | **a + b + ab/100** · +x then −x = **−x²/100 %** · order doesn't matter |
+| Reverse % | r% more → r/(100 + r) less · 25 ↔ 20 · 50 ↔ 33.3 · 20 ↔ 16.7 |
+| Profit, discount | Profit on **CP** · discount on **MP** · SP = CP(1 + p) = MP(1 − d) · tax on the discounted price |
+| Ratio, fractions | 1 part = total ÷ sum of parts · join ratios through the common term · work with what is left |
+| Averages, ages | **Sum = average × count** · unequal groups: total ÷ total · ages: test the options |
+| Interest | SI = PRT/100, doubles in 100/R years · CI = P(1 + R/100)ⁿ · 2-year CI − SI = P(R/100)² · rule of 72 |
+| Work | LCM units · **add rates, never times** · a leak is a negative rate |
+| Speed | × 5/18 · equal distances **2xy/(x + y)** · trains add lengths · relative speed |
+| Shapes | Rectangle l + w = P/2, lw = A: **check both** · circle πr², 2πr · cylinder πr²h · cone ⅓πr²h · sphere (4/3)πr³ · scale k → area k², volume k³ |
+| Quadrilaterals | Square → rectangle, rhombus → parallelogram · **down the tree is true** |
+| Counting | Different: **n!** · repeats: ÷ p! · choose: ⁿCᵣ |
+| Sequences | nth term a + (n − 1)d · sum n/2 × (first + last) |
+| Data interpretation | % change = (new − old)/old · **pie angle = % × 3.6°** · points ≠ per cent · formula → numbers → units |
+| Exam tactic | Under a minute each · plug in the options · solve first: **E** ("none") can be right |
+
+**Mnemonics**
+- **"a + b + ab/100"**: one formula for discount and tax, mark-up and discount, two years of growth.
+- **"Profit sits on cost."**
+- **"Add rates, not times."**
+
+**Review:** ☐ next day · ☐ 1 week · ☐ 1 month
 
 ## Sources
-- BPSC 68th–71st Prelims question booklets and final answer keys (bpsc.bihar.gov.in); all 7 arithmetic questions re-solved, and all match the official key
-- BPSC Mains GS Paper 1, 68th–71st, Q7–8 (the 69th calculator pie chart was checked against the page image)
-- NCERT Mathematics, Class 8 (*Comparing Quantities*, *Mensuration*) and Class 11 (*Permutations and Combinations*)
-- For practice: any standard aptitude book, e.g. R. S. Aggarwal, *Quantitative Aptitude for Competitive Examinations*
+BPSC 68th, 69th, 70th (13 Dec 2024), 70th re-exam (4 Jan 2025) and 71st Prelims question booklets and final answer keys (bpsc.bihar.gov.in); every PYQ here was re-solved and checked against the printed page. BPSC 68th–71st Mains GS Paper 1, Q7–8 (BPSC publishes no Mains answer key; the Mains workings are our own). NCERT Mathematics Class 8 (*Comparing Quantities*, *Mensuration*) and Class 11 (*Permutations and Combinations*, *Sequences and Series*). For practice: R. S. Aggarwal, *Quantitative Aptitude for Competitive Examinations* (S. Chand), or any standard aptitude book.
+
+<div style="break-before: page; font-size: 8.5pt">
+
+## Answers
+
+**Before you read:** (1) No: 1.1 × 0.9 = 0.99, so 1% lower. (2) No: 2 × 40 × 60 ÷ 100 = 48 km/h, because you spend longer at the slower speed. (3) 3! = 6.
+
+**Your turn**
+
+| # | Answer and working | # | Answer and working |
+|---|---|---|---|
+| Y1 | **−4%**: 20 − 20 − 400/100 | Y10 | **50 cm²**: side² = diagonal² ÷ 2 = 100 ÷ 2 |
+| Y2 | **₹600**: 660 ÷ 1.1 | Y11 | **(a) true** (down the tree), **(b) false** (up the tree) |
+| Y3 | **20%**: 25 ÷ 125 × 100 | Y12 | **× 4**: volume grows with r² |
+| Y4 | **9 : 12 : 14**: make B = 12 (A 3 × 3, C 7 × 2) | Y13 | **12**: 4! ÷ 2! (A twice) |
+| Y5 | **48**: 5 × 40 − 4 × 38 = 200 − 152 | Y14 | **15**: 6 × 5 ÷ 2 |
+| Y6 | **14**: Mohan 10, Ravi 14; six years ago 4 and 8 | Y15 | **92**: 5 + 29 × 3 |
+| Y7 | **₹100**: 10,000 × 0.1² | Y16 | **9**: 50% of 18 |
+| Y8 | **7.2 days**: 36 units; 3 + 2 = 5 a day | Y17 | **4,225**: 6 × 7 = 42, then 25 |
+| Y9 | **9 s**: 72 km/h = 20 m/s; 180 ÷ 20 | Y18 | **₹6,000; 54°**: 0.15 × 40,000; 15 × 3.6 |
+
+**PYQs** (Prelims: BPSC's official answers; all re-solved and in agreement)
+
+| Q | Answer and working |
+|---|---|
+| 1 | **B** ₹396: 400 × 0.9 = 360, plus 10% GST = 396. ₹400 assumes the two 10%s cancel. |
+| 2 | **B**: Ramesh 110, sells back 10% of it (11): Ramesh 99, Suresh 101. |
+| 3 | **A** one-fourth: ¾ is left, ¾ ÷ 3 = ¼. |
+| 4 | **D** 9, 50: Rahul 27, so Seema 9; four years ago Rahul 23, Laxmi 46, now 50. Option A fails at Seema = 10. |
+| 5 | **C** 10, 3: sum 13, product 30. All three have area 30; perimeters 22, 34, 26. |
+| 6 | **E**: all three statements are true (each goes down the tree), so none is false. BPSC rejected objections. |
+| 7 | **E**: five different letters, 5! = 120, which is not offered. 24 = 4! and 10 = ⁵C₂ are traps. |
+| 8 | **C** −38: 14 + 13 × (−4). |
+| 9 | **₹33**: CP = 186 ÷ 1.24 = 150; R & D = 22% of 150. |
+| 10 | **₹338**: CP = 58.50 ÷ 0.225 = 260; MP = 260 × 1.3. |
+
+**Self-test:** (1) 21%. (2) 12.5%. (3) 12.5 years (100 ÷ 8). (4) 33⅓% (50 ÷ 150). (5) 56 (5,600 ÷ 100). (6) 2 points; 20%. (7) 1/3 (33.3%), 35%, 3/8 (37.5%), 0.4 (40%). (8) a-iii, b-i, c-ii, d-iv.
+
+</div>
