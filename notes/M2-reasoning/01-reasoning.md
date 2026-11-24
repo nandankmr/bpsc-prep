@@ -1,35 +1,288 @@
 # Reasoning for BPSC Prelims
 
-*Doc 02 · Week 1 · Reasoning for Prelims · about 8 hours (mostly practice)*
+*Doc 02 · Week 1 · Reasoning for Prelims · two reading sittings of about 1 hour, then about 6 hours of timed practice*
+
+> **How to read this:** read **the story** first. Then work through **the core** with a pen: study each *worked example*, cover it, and do **your turn** before checking the last page. ★ marks the must-know rules. Keep the **exam corner** for a separate, timed session.
+
+**Before you read**, try these three. The answers are on the last page.
+
+1. What is the position of T in the alphabet, and which letter sits in the same position counting back from Z?
+2. At exactly 3 o'clock, what is the angle between the hands of a clock?
+3. You face North and turn right twice. Which way do you face now?
 
 ---
 
-## Why it matters
+## The story
 
-> **Mental ability is about 10 questions in every paper, and 8–9 of them are reasoning.** It usually sits as one block: **Q141–150** in the 68th and 69th, **Q1–10** in the 71st. The 70th scattered them. These are the most predictable marks in Prelims. No current affairs, no memorising, and with practice most take under a minute.
+Each of the 68th to 71st Prelims papers had 9 or 10 **mental-ability** questions, and **42 of them were reasoning** (five sittings, counting the 70th re-exam): between 5 and 10 a paper. Three papers kept the mental-ability questions in one block (Q141–150 in the 68th and 69th, Q1–10 in the 71st); the 70th and its re-exam scattered them, so learn to spot them anywhere. Coding-decoding (7) and series with missing numbers (8) alone are more than a third.
 
-The 42 reasoning questions from the 68th–71st papers, by type:
+They are the most dependable marks in the paper: nothing to memorise, no current affairs, and the same handful of patterns keeps returning. The secret is that **every reasoning question is a small calculation in disguise**. A code is letters turned into numbers and shifted. A walk is arrows on a grid. A family puzzle is a little tree. A clock is two hands moving at fixed speeds. So the attack never changes: **translate the words into numbers or a drawing**, test the known patterns in a fixed order, then check against the options. Often only one option starts with the right letter or ends with the right digit.
 
-| Type | Count | Papers | Difficulty |
+A few facts unlock many questions. A letter's position counted back from Z is 27 minus its position from A. A 1 km diagonal step moves you 0.71 km along each axis. Clock hands meet 22 times a day, not 24. In logic, accept only what the statement forces.
+
+The paper gives about 48 seconds a question (150 in two hours). Practised reasoning takes 30–60 seconds and buys time for the slow factual questions. If a puzzle stalls you for 90 seconds, mark it and come back.
+
+Close the page and write five lines: how many reasoning questions BPSC sets, the two biggest types, and the three-step attack.
+
+---
+
+## The picture: which pattern is this question?
+
+<div>
+<svg viewBox="0 0 680 290" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="12">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6f8b"/></marker></defs>
+<rect x="8" y="112" width="112" height="62" rx="6" fill="#1f6f8b"/>
+<text x="18" y="134" fill="#fff" font-weight="bold">What is the</text><text x="18" y="150" fill="#fff" font-weight="bold">question</text><text x="18" y="166" fill="#fff" font-weight="bold">made of?</text>
+<g stroke="#1f6f8b" stroke-width="1.4" fill="none">
+<path d="M120,143 L150,30" marker-end="url(#ar)"/><path d="M120,143 L150,77" marker-end="url(#ar)"/><path d="M120,143 L150,124" marker-end="url(#ar)"/>
+<path d="M120,143 L150,171" marker-end="url(#ar)"/><path d="M120,143 L150,218" marker-end="url(#ar)"/><path d="M120,143 L150,265" marker-end="url(#ar)"/>
+</g>
+<g>
+<rect x="152" y="12" width="150" height="38" rx="5" fill="#eef5f8" stroke="#1f6f8b"/><text x="160" y="28" font-weight="bold">A word and its code</text><text x="160" y="43" fill="#444">letters, digits, symbols</text>
+<rect x="152" y="59" width="150" height="38" rx="5" fill="#eef5f8" stroke="#1f6f8b"/><text x="160" y="75" font-weight="bold">Numbers in a row</text><text x="160" y="90" fill="#444">a series or a grid</text>
+<rect x="152" y="106" width="150" height="38" rx="5" fill="#eef5f8" stroke="#1f6f8b"/><text x="160" y="122" font-weight="bold">Walks and turns</text><text x="160" y="137" fill="#444">metres, left, right</text>
+<rect x="152" y="153" width="150" height="38" rx="5" fill="#eef5f8" stroke="#1f6f8b"/><text x="160" y="169" font-weight="bold">People and places</text><text x="160" y="184" fill="#444">"son of", rank, position</text>
+<rect x="152" y="200" width="150" height="38" rx="5" fill="#eef5f8" stroke="#1f6f8b"/><text x="160" y="216" font-weight="bold">Clock, date, signs</text><text x="160" y="231" fill="#444">"+ means ×"</text>
+<rect x="152" y="247" width="150" height="38" rx="5" fill="#eef5f8" stroke="#1f6f8b"/><text x="160" y="263" font-weight="bold">Words or groups</text><text x="160" y="278" fill="#444">odd one, analogy, logic</text>
+</g>
+<g stroke="#1f6f8b" stroke-width="1.4" fill="none">
+<path d="M302,31 L322,31" marker-end="url(#ar)"/><path d="M302,78 L322,78" marker-end="url(#ar)"/><path d="M302,125 L322,125" marker-end="url(#ar)"/>
+<path d="M302,172 L322,172" marker-end="url(#ar)"/><path d="M302,219 L322,219" marker-end="url(#ar)"/><path d="M302,266 L322,266" marker-end="url(#ar)"/>
+</g>
+<g font-size="11.5">
+<text x="326" y="28">Substitute → shift → shuffle → number;</text><text x="326" y="42">still stuck? try two rules that alternate</text>
+<text x="326" y="75">Differences → n², n(n+1) → ×k + c → primes;</text><text x="326" y="89">grid: find the rule between columns</text>
+<text x="326" y="122">Draw it: North up, East right;</text><text x="326" y="136">right turn = clockwise</text>
+<text x="326" y="169">Draw a family tree; rows:</text><text x="326" y="183">total = left + right − 1</text>
+<text x="326" y="216">Clock |30H − 5.5M| · days mod 7 ·</text><text x="326" y="230">swapped signs: rewrite, then BODMAS</text>
+<text x="326" y="263">Shared rule → the one that breaks it;</text><text x="326" y="277">logic: accept only what is forced</text>
+</g>
+<g transform="translate(615,150)">
+<circle r="40" fill="none" stroke="#8a96a3"/>
+<path d="M0,-36 L0,36 M-36,0 L36,0" stroke="#8a96a3"/>
+<text x="-4" y="-44" font-weight="bold">N</text><text x="-4" y="56" font-weight="bold">S</text><text x="45" y="4" font-weight="bold">E</text><text x="-58" y="4" font-weight="bold">W</text>
+<path d="M14,-26 A30,30 0 0 1 28,-10" stroke="#1f6f8b" stroke-width="1.6" fill="none" marker-end="url(#ar)"/>
+<text x="-34" y="78" font-size="10.5" fill="#444">right = clockwise</text>
+</g>
+</svg>
+</div>
+
+---
+
+## The core
+
+**Legend:** ★ = must-know rule (asked before, or very likely). Answers to every *your turn* are on the last page.
+
+*Toolkit.* Learn **EJOTY** = 5, 10, 15, 20, 25 and count from the nearest anchor. ★ A letter's **mirror position (counted from Z) is 27 − n**: A↔Z, B↔Y … M↔N. The full table is on the summary page.
+
+### 1. Coding-decoding · Prelims ×7
+
+All seven BPSC codes from the 68th to the 71st fit four families, sometimes two combined. Test them in this order.
+
+<div style="break-inside: avoid">
+
+| Family | Spot it by | Worked BPSC example | Answer |
 |---|---|---|---|
-| **Coding-decoding** | **7** | every paper | Easy once you know the 4 patterns |
-| **Series & missing number** | **9** | every paper | Easy; patterns are limited |
-| **Directions** | **5** | 69, 70, 70R, 71 | Easy: draw it |
-| Odd one out / analogy | 5 | 69, 70, 71 | Easy |
-| Blood relations | 3 | 68, 70R, 71 | Medium: draw the family tree |
-| Clocks & calendars | 4 | 70, 70R | Formula-based |
-| Ranking & order | 4 | 68, 70R, 71 | Formula-based |
-| Symbol operations | 2 | 70, 71 | Careful substitution |
-| Counting figures, Venn | 3 | 70, 70R | Needs the figure: practise from books |
-| Statement & conclusion | 1 | 69 | Logic |
+| Substitute | Symbols or digits; shared letters share a code | GAME = $ ÷ * %, BEAD = # % ÷ ×; MADE? A and E are in both: A = ÷, E = %; then M = *, D = × (69th) | **\* ÷ × %** |
+| Shift | Compare each letter with its code | SPRING → UNUFRC is +2, −2, +3, −3, +4, −4; MOBILE? (71st) | **OMEFPA** |
+| Shuffle | Same letters, new order (sometimes shifted too) | COMPUTER → RFUVQNPC: reverse it (RETUPMOC), then +1 to all but the end letters; MEDICINE → ENICIDEM → (70th) | **EOJDJEFM** |
+| Number | Long digit strings | See the worked example below (68th) | |
 
-> **Time strategy:** 150 questions in 120 minutes is 48 seconds each. Do the **reasoning block in 12–15 minutes**, since that's where you're fastest and most accurate, and bank about 9 marks early. If a puzzle stalls you for over 90 seconds, mark it for later; under the new rule, use **option E** if you finally skip it.
+</div>
+
+*Worked example (alternating rule, 68th, the hardest so far).* FASTER = 2229212319 and MONK = 15161412; GUIDE = ? MONK splits as 15·16·14·12, but M is 13 and O is 15, so two rules are at work. ★ **Odd positions take 28 − n** (the mirror position plus 1); **even positions take n + 1**. FASTER checks out: 22·2·9·21·23·19. GUIDE: G 28 − 7 = 21, U 22, I 28 − 9 = 19, D 5, E 28 − 5 = 23 → **212219523**. When a number code won't split cleanly, try two rules that alternate.
+
+<div style="break-inside: avoid">
+
+| Your turn Y1 | Y2 | Y3 |
+|---|---|---|
+| TABLE is coded as UZCKF. How is CHAIR coded? | BAD is coded as 252623. How is FEW coded? | PEN is written @ # % and NET is written % # &. How is TEN written? |
+
+</div>
+
+### 2. Series and missing numbers · Prelims ×8
+
+★ **Checklist, in order:** differences, then differences of differences; squares and cubes nearby (n², n² ± 1, n(n + 1), n³); multiply-then-add (×2 + 1); primes hiding in the differences.
+
+<div style="break-inside: avoid">
+
+| Worked BPSC series | What the checklist finds | Answer |
+|---|---|---|
+| 132, 156, ?, 210, 240, 272 (69th) | Differences 24, 26, 28, 30, 32 (also 11×12, 12×13…) | **182** |
+| 14, 10, 6, 2, … 14th term? (70th) | Steady difference −4: 14 + 13 × (−4) | **−38** |
+| 15, 20, 32, 62, 118, 248, ? (68th) | Differences 5, 12, 30, 56, 130 = 2²+1, 3²+3, 5²+5, 7²+7, 11²+9; next 13²+11 = 180 | **428** |
+| Grid rows 44 49 37 / 52 ? 41 / 58 35 53 (68th, repeated in the 69th) | Row 1: 44 − 37 = 7, and 49 = 7 × 7. Row 3: 58 − 53 = 5, and 35 = 7 × 5. Middle = 7 × (left − right) = 7 × 11 | **77** |
+
+</div>
+
+Grid rules are usually one operation between the outer columns, times a constant.
+
+<div style="break-inside: avoid">
+
+| Your turn Y4 | Y5 | Y6 |
+|---|---|---|
+| 3, 8, 15, 24, 35, ? | 2, 5, 11, 23, 47, ? | Grid rows: 25 40 17 / 31 ? 22 / 40 20 36. Find the missing number. |
+
+</div>
+
+### 3. Directions · Prelims ×5
+
+★ **Always draw it.** North is up, East is right. A right turn is clockwise. "Left" and "right" depend on where the person faces, so re-orient after every turn.
+
+<div style="break-inside: avoid">
+
+| Worked BPSC question | Working | Answer |
+|---|---|---|
+| Ram goes North, turns right, right again, then left. Facing? (71st) | N → E → S → E | **East** |
+| Raj: X to Y 80 m, right 50 m, right 70 m, right 50 m. Distance from X? (70th re-exam) | Take X→Y as North. After 70 m South he is 10 m North of X's level; 50 m West puts him directly North of X | **10 m** |
+| Q goes East; T goes to the right of Q; S opposite to T; M goes North. Definitely true? (69th) | Facing East, right is South: T South, so S North | **M and S same direction** |
+
+</div>
+
+*Worked example (diagonals, 69th).* M is 4 km North of N; P is 2 km South of O; N is 1 km Southeast of O. Distance M–P? ★ A **1 km diagonal step is 0.71 km along each axis** (1 ÷ √2). From O, N is 0.71 E and 0.71 S; M is 4 km above N; P is 2 km below O. Across: 0.71. Up-down: 4 + 2 − 0.71 = 5.29. Distance = √(0.71² + 5.29²) = √28.5 = **5.34 km**. Option C was 28.5, the square: a deliberate trap.
+
+<div style="break-inside: avoid">
+
+| Your turn Y7 | Y8 | Y9 |
+|---|---|---|
+| Walk 10 m East, turn left and walk 10 m, turn left again and walk 20 m. How far are you from the start? | Sita faces South. She turns right, then right again, then left. Which way does she face? | Just after sunrise, Amit's shadow falls to his right. Which way is he facing? |
+
+</div>
+
+### 4. Blood relations, ranking and order · Prelims ×7
+
+★ **Draw the family tree:** □ male, ○ female, one generation per row, = for a couple. Add one sentence at a time. ★ **Rows: total = rank from left + rank from right − 1**; from the other end, total − rank + 1.
+
+<div style="break-inside: avoid">
+
+| Worked BPSC question | Working | Answer |
+|---|---|---|
+| C is B's brother, B is A's son, D is C's father, A is female. A is? (70th re-exam) | A and D are both parents of B and C | **Wife of D** |
+| Nitin is 7 ranks ahead of Joginder (17th from last), class of 39. Nitin from the start? (71st) | 17 + 7 = 24th from last; 39 − 24 + 1 | **16th** |
+| 15 chairs; P in the middle, Q 12th from the right. Chairs between? (70th re-exam) | P 8th; Q 15 − 12 + 1 = 4th from left; between: 5, 6, 7 | **3** |
+| Last in dictionary order: Mahinder, Mohinder, Mohender, Mahendra (71st) | Compare letter by letter: Mah… < Moh…; Mohe… < Mohi… | **Mohinder** |
+| Logical order: Vice President, President, Speaker, PM, MPs (68th) | Order of precedence (borrowed from polity) | **2, 1, 4, 3, 5** |
+
+</div>
+
+*Worked example (68th, long form).* B says R is the daughter of his sister A, the only daughter of T. X is the child of T and Z, and Z is H's grandmother. K is the mother of M, H's only sister. X is unmarried. S is A's spouse. How is K related to S? T and Z's children are A, B and X. H is their grandchild, so H's parent is one of them: not X (unmarried), not A (H's mother is K). So B is H's father and K is B's wife. B is S's brother-in-law, so K is the **wife of S's brother-in-law** (BPSC's answer; more exact than the other option, "sister-in-law").
+
+<div style="break-inside: avoid">
+
+| Your turn Y10 | Y11 | Y12 |
+|---|---|---|
+| Pointing to a man, Priya says, "His mother is the only daughter of my mother." How is Priya related to him? | In a row, A is 9th from the left and 14th from the right. How many people are in the row? | In a class of 40, Ravi is 11th from the top. What is his rank from the bottom? |
+
+</div>
+
+### 5. Clocks, calendars and symbol operations · Prelims ×6
+
+★ **Clock angle = |30H − 5.5M|** (H hours, M minutes). The minute hand gains 5.5° a minute, so closing a gap takes gap ÷ 5.5 minutes. ★ **Calendars: count the days between, divide by 7, move forward by the remainder.** 365 days move the weekday 1 day forward; 366 days (a span containing 29 February) move it 2. Leap years divide by 4; century years must divide by 400 (2000 yes, 1900 no). ★ **Swapped signs: rewrite the expression with the true signs first, then BODMAS.**
+
+<div style="break-inside: avoid">
+
+| Worked BPSC question | Working | Answer |
+|---|---|---|
+| How many times a day do the hands coincide? (70th) | 11 times in 12 hours: between 11 and 1 they meet only once, at 12 | **22** |
+| 1 Feb 1996 is a Wednesday. 3 Mar 1996? (70th) | Leap year, so Feb has 29 days; 28 + 3 = 31 days = 4 weeks + 3 | **Saturday** |
+| 1 Jan 2008 is a Tuesday. 1 Jan 2009? (70th re-exam) | 2008 is a leap year: +2 | **Thursday** |
+| + means ×, × means −, ÷ means +, − means ÷: 175 − 25 ÷ 5 + 20 × 3 + 10 (71st) | 175 ÷ 25 + 5 × 20 − 3 × 10 = 7 + 100 − 30 | **77** |
+
+</div>
+
+<div style="break-inside: avoid">
+
+| Your turn Y13 | Y14 | Y15 |
+|---|---|---|
+| What is the angle between the hands at 3:40? | 1 January 2025 was a Wednesday. What day was 1 January 2026? | If × means +, + means −, − means ÷ and ÷ means ×, find 12 × 6 − 3 + 4 ÷ 2. |
+
+</div>
+
+### 6. Odd one out, analogy and logic · Prelims ×6
+
+Name the rule the group shares, then find what breaks it: for words, **function or category**; for letter groups, the **gaps between positions**; for numbers, squares, cubes or primes.
+
+<div style="break-inside: avoid">
+
+| Worked BPSC question | Shared rule | Answer |
+|---|---|---|
+| Microscope, telescope, stethoscope, periscope (71st) | Instruments for seeing | **Stethoscope** (hearing) |
+| PSVX, ORUX, JMPS, CFIL (70th) | Gaps +3, +3, +3 | **PSVX** (+3, +3, +2) |
+| Millinery : hats, brewery : alcohol, stationery : paper, snobbery : shoes (69th) | Trade : what it makes or sells | **Snobbery : shoes** |
+| Motorcycle : battery :: life : ? (70th) | Thing : its energy source | **Sun** |
+| 200 runs, 160 by spinners. (1) 80% of the team were spinners; (2) the openers were spinners (69th) | Runs say nothing about team size or batting order | **Neither follows** |
+
+</div>
+
+★ **Logic rule: accept only what the statement forces**, never what is merely possible.
+
+<div style="break-inside: avoid">
+
+| Your turn Y16 | Y17 | Y18 |
+|---|---|---|
+| Odd one out: 121, 144, 169, 190. | Doctor : hospital :: teacher : ? | Statement: all the students who passed had attended coaching. Conclusions: (I) everyone who attended coaching passed; (II) no student who passed had skipped coaching. Which follows? |
+
+</div>
+
+The other 3 of the 42 (counting triangles twice, a Venn diagram once) need the printed figure: practise them from a reasoning book, counting single regions first, then pairs, then larger shapes.
 
 ---
 
-## Your toolkit (learn these first)
+## Traps and don't-confuse
 
-### Letter positions: the one table that solves half of everything
+- **Hands coincide 22 times a day**, not 24; they are at right angles **44** times.
+- **Mirror position (27 − n)** is not the same as reversing the word's order.
+- **"Turned right"** is relative to the walker; **"East"** is fixed.
+- **Work from the question's premise.** The 70th said 1 Feb 1996 was a Wednesday; it was really a Thursday. The answer must follow the premise.
+- **Options can be traps:** the 69th offered 28.5, the square of the right distance.
+
+---
+
+## Exam corner
+
+### Why this matters
+- Reasoning is 5–10 near-certain marks in every Prelims paper, and the cheapest section to master: a week of practice pays in every mock.
+- It is Prelims only: the Mains syllabus has no reasoning. Its Mains cousin is data interpretation (Doc 04).
+
+### PYQs as real MCQs
+Answers on the last page. Time yourself: 8 minutes for all ten.
+
+1. RAIN is written in a code as 8$%6 and MORE is mentioned as 7#8@. How will REMAIN be mentioned in code language? *(BPSC 71st Prelims)*\
+   (A) @$86%7 (B) %7@%6# (C) 86@$#7 (D) 8@7$%6
+2. CIRCLE is related to RICELC in the same way SQUARE is related to *(BPSC 70th Prelims re-exam)*\
+   (A) ERAUQS (B) AREUQS (C) UQSARE (D) UQSERA
+3. In a code language, if GREAT is written as 718222620 and MONK is written as 13121411, then how will VIGOROUS be written in the same language? *(BPSC 69th Prelims)*\
+   (A) 22187121812619 (B) 21177121811619 (C) 22187131813620 (D) 21187111711620
+4. What should come in place of ? in the following series? 117, 98, 80, 64, ?, 42 *(BPSC 70th Prelims re-exam)*\
+   (A) 51 (B) 55 (C) 46 (D) 48
+5. Find the missing number. Grid rows: 28 20 7 / 84 ? 12 / 45 25 9 *(BPSC 71st Prelims)*\
+   (A) 30 (B) 35 (C) 20 (D) 25
+6. Gaurav walks 20 metres towards North. He then turns left and walks 40 metres. He again turns left and walks 20 metres. Further, he moves 20 metres after turning to the right. How far is he from his original position? *(BPSC 70th Prelims)*\
+   (A) 20 metres (B) 40 metres (C) 30 metres (D) 60 metres
+7. Mukesh said to his friend, "Rita is the mother of my son's wife's daughter". How is Mukesh related to Rita? *(BPSC 71st Prelims)*\
+   (A) Father (B) Son-in-law (C) Son (D) Father-in-law
+8. At what time between 2 and 3 o'clock will the hands of a clock be together? *(BPSC 70th Prelims re-exam)*\
+   (A) 10 10⁄43 minutes past 2 (B) 10 10⁄11 minutes past 2 (C) 38 10⁄11 minutes past 2 (D) 38 2⁄11 minutes past 2
+9. If ÷ means +, − means ÷, × means − and + means ×, then the value of the fraction with numerator (36 × 4) − 8 × 4 and denominator 4 + 8 × 2 + 16 ÷ 1 is *(BPSC 70th Prelims)*\
+   (A) 0 (B) 10 (C) 8 (D) 12
+10. Find the odd one in the following groups: Q,W,Z,B · B,H,K,M · W,C,G,J · M,S,V,X *(BPSC 69th Prelims)*\
+   (A) Q,W,Z,B (B) M,S,V,X (C) W,C,G,J (D) B,H,K,M
+
+### Self-test
+1. Write the formula for the number of people in a row.
+2. Which letter is 8th to the right of the 15th letter of the alphabet?
+3. How many times a day are the hands of a clock at right angles?
+4. Which of these is a leap year: 1900, 2000, 2100?
+5. In a code, MAN is written NBO. How is SUN written?
+6. 1, 8, 27, 64, ?
+7. If 1 March of a year is a Monday, what day is 1 April of that year?
+8. "Arun is the son of Bina's only brother." How is Bina related to Arun?
+9. **Ordering:** put these in dictionary order: (1) Pradeep (2) Prabhat (3) Pramod (4) Prakash.
+10. **Matching:** match each topic with its tool. (a) Ranking (b) Clock angle (c) Calendar (d) Mirror letter, with (i) 27 − n (ii) |30H − 5.5M| (iii) left + right − 1 (iv) days between, divided by 7
+
+---
+
+## One-page summary
 
 | A | B | C | D | E | F | G | H | I | J | K | L | M |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
@@ -37,226 +290,62 @@ The 42 reasoning questions from the 68th–71st papers, by type:
 | **N** | **O** | **P** | **Q** | **R** | **S** | **T** | **U** | **V** | **W** | **X** | **Y** | **Z** |
 | 14 | **15** | 16 | 17 | 18 | 19 | **20** | 21 | 22 | 23 | 24 | **25** | 26 |
 
-- **EJOTY** = 5, 10, 15, 20, 25. Anchor on these and count from the nearest one.
-- **Reverse position = 27 − n** (A↔Z, B↔Y, M↔N). Pairs that add up to 27: **A–Z, B–Y, C–X, … M–N.**
-
-### Formulas
-
-| Topic | Formula |
-|---|---|
-| Ranking | **Total = rank from left + rank from right − 1** |
-| Clock angle | **θ = \|30H − 5.5M\|** (H = hour, M = minutes) |
-| Clock hands meet | Minute hand gains 5.5° per minute → time = gap ÷ 5.5. **They coincide 22 times a day** |
-| Calendar (odd days) | Normal year = **1** odd day, leap year = **2**. Month odd days: 31 → 3, 30 → 2, Feb 28 → 0, Feb 29 → 1 |
-| Leap year | Divisible by 4, but century years must be divisible by 400 (2000 yes, 1900 no) |
-
----
-
-## 1. Coding-decoding (7 questions: the biggest type)
-
-Every BPSC code so far is one of **four patterns**. Test them in this order:
-
-| # | Pattern | How to spot it | BPSC example |
-|---|---|---|---|
-| 1 | **Letter = symbol** (direct substitution) | Symbols or digits; the same letter appears in both given words | RAIN = 8\$%6, MORE = 7#8@ → shared **R = 8**. So REMAIN = **8@7\$%6** (71st) |
-| 2 | **Shift pattern** (+2, −2, +3, −3…) | Compare each letter with its code letter | SPRING → UNUFRC: +2, −2, +3, −3, +4, −4. So MOBILE → **OMEFPA** (71st) |
-| 3 | **Rearranged / reversed** | Same letters, different order | CIRCLE → RICELC: each half reversed (CIR→RIC, CLE→ELC). So SQUARE → **UQSERA** (70th re-exam) |
-| 4 | **Letters → numbers** | Long digit strings | GREAT → 7·18·22·26·20: **consonants forward, vowels reversed** (E→22, A→26). VIGOROUS → **22·18·7·12·18·12·6·19** (69th) |
-
-> **Watch for alternating rules (68th, the hardest one so far).** FASTER = 2229212319 splits as **22·2·9·21·23·19**. Odd positions use reverse + 1 (F: 21+1 = 22, S: 8+1 = 9, E: 22+1 = 23); even positions use forward + 1 (A: 1+1 = 2, T: 20+1 = 21, R: 18+1 = 19). So GUIDE → 21·22·19·5·23 = **212219523**.
-> **Tip:** when a number code won't split cleanly, try two rules that alternate.
-
-**Combined example (70th):** COMPUTER → RFUVQNPC. Reverse it (RETUPMOC), then **+1 to every letter except the first and last** (R·F·U·V·Q·N·P·C). So MEDICINE → reversed ENICIDEM → **EOJDJEFM**.
-
-**Symbol substitution (69th):** GAME = \$ ÷ * %, BEAD = # % ÷ ×. Match the shared letters: A = ÷, E = %, G = \$, M = *, B = #, D = ×. So MADE = **\* ÷ × %**.
-
----
-
-## 2. Series & missing numbers (9 questions)
-
-**Checklist, in order:**
-1. **Differences.** Then differences of the differences.
-2. **Squares/cubes nearby?** n², n² ± 1, n(n + 1), n³.
-3. **Multiply-then-add** (×2 + something), or an **alternating** pattern.
-4. **Primes** hiding in the differences.
-
-| BPSC series | Trick | Answer |
-|---|---|---|
-| 132, 156, ?, 210, 240, 272 | **n(n+1)**: 11×12, 12×13, **13×14**, 14×15… | **182** (69th) |
-| 117, 98, 80, 64, ?, 42 | Differences 19, 18, 16, **13**, 9: the gaps shrink by 1, 2, 3, 4 | **51** (70th re-exam) |
-| 14, 10, 6, 2, … 14th term? | AP: a = 14, d = −4; a₁₄ = 14 + 13(−4) | **−38** (70th) |
-| 15, 20, 32, 62, 118, 248, ? | Differences 5, 12, 30, 56, 130 = **p² + odd**: 2²+1, 3²+3, 5²+5, 7²+7, 11²+9, so next is **13²+11 = 180** | **428** (68th) |
-
-**Missing number in a grid: look for a rule between columns.**
-- 44 49 37 / 52 **?** 41 / 58 35 53 → middle = **7 × (left − right)**: 7×7 = 49, 7×5 = 35, so **7×11 = 77**. Asked in the **68th and again in the 69th**.
-- 28 20 7 / 84 **?** 12 / 45 25 9 → middle = **5 × (left ÷ right)**: 5×4 = 20, 5×5 = 25, so **5×7 = 35** (71st).
-
-**Letter series:** turn the letters into numbers and look at the gaps. In the 69th's odd-one-out (QWZB, BHKM, WCGJ, MSVX), three groups go **+6, +3, +2**, but **WCGJ** goes +6, +4, +3, so it's the odd one.
-
----
-
-## 3. Directions (5 questions)
-
-**Always draw it.** North is up, East is right. Turning right = clockwise, turning left = anticlockwise.
-
-| BPSC question | Working | Answer |
-|---|---|---|
-| Ram goes North, turns right, right again, then left. Facing? | N → E → S → **E** | **East** (71st) |
-| Gaurav: 20 m N, left 40 m, left 20 m, right 20 m. Distance from start? | Back level with the start after the first three legs, 40 m West, then 20 m more West | **60 m** (70th) |
-| Raj: 80 m to Y, right 50, right 70, right 50 | Ends 80 − 70 = 10 m from the start | **10 m** (70th re-exam) |
-| M is 4 km N of N; P is 2 km S of O; N is 1 km SE of O. Distance M–P? | SE 1 km = (0.71 E, 0.71 S). Horizontal gap 0.71, vertical gap 4 + 2 − 0.71 = 5.29 → √(0.5 + 28) | **5.34 km** (69th). Option C "28.5" is the square, a trap. |
-
-> **Diagonal moves:** 1 km NE/SE/NW/SW = **0.71 km** along each axis (1/√2). For a right angle, use **Pythagoras: 3-4-5, 6-8-10, 5-12-13**.
-
----
-
-## 4. Blood relations, ranking & order (7 questions)
-
-**Blood relations: draw a family tree.** Mark males □ and females ○, generations in rows, = for marriage.
-- *"Rita is the mother of my son's wife's daughter"* (71st): son's wife's daughter is your granddaughter, and her mother is your son's wife, so Rita is your **daughter-in-law** and Mukesh is her **father-in-law**.
-- *C is the brother of B, B is the son of A, D is the father of C, A is female* (70th re-exam): A is the mother and D the father, so A is the **wife of D**.
-- The 68th's long version (A, B, T, X, Z, K…) gave **K = wife of S's brother-in-law**. Build the tree one sentence at a time and don't hold it in your head.
-
-**Ranking: total = left + right − 1.**
-- Nitin is 7 ranks ahead of Joginder (17th from last) in a class of 39 (71st): Nitin is 24th from the last, so from the start it's 39 − 24 + 1 = **16th**.
-- 15 chairs: P is in the middle (8th), Q is 12th from the right (= 4th from the left). Chairs between: 5, 6, 7 = **3** (70th re-exam).
-
-**Order:**
-- **Alphabetical (71st):** compare letter by letter. Mahendra, Mahinder, Mohender, Mohinder, so the last is **Mohinder**.
-- **Logical order (68th):** order of precedence is **President → Vice President → PM → Speaker → MPs** (2, 1, 4, 3, 5). This one mixes in polity.
-
----
-
-## 5. Clocks & calendars (4 questions)
-
-- **Hands together between 2 and 3:** at 2:00 the gap is 60°. The minute hand gains 5.5° a minute, so 60 ÷ 5.5 = **10 10⁄11 minutes past 2** (70th re-exam).
-- **Coincide in a day: 22 times** (not 24, because between 11 and 1 they meet only once, at 12) (70th).
-- **1 Jan 2008 is a Tuesday; 1 Jan 2009?** 2008 is a leap year (2 odd days), so Tuesday + 2 = **Thursday** (70th re-exam).
-- **1 Feb 1996 is a Wednesday; 3 Mar 1996?** Leap February has 29 days, so 29 + 2 = 31 days later. 31 mod 7 = 3, so Wednesday + 3 = **Saturday** (70th).
-
-> Day-counting rule: **count the days in between, take the remainder after dividing by 7, then move forward that many days.**
-
----
-
-## 6. Symbol operations (2 questions)
-
-Rewrite the whole expression **with the real operators first**, then apply BODMAS.
-- *+ means ×, × means −, ÷ means +, − means ÷* (71st): 175 − 25 ÷ 5 + 20 × 3 + 10 becomes **175 ÷ 25 + 5 × 20 − 3 × 10** = 7 + 100 − 30 = **77**.
-- The 70th version gave a numerator of (36 − 4) ÷ 8 − 4 = 0, so the answer is **0** whatever the denominator is (as long as it isn't zero).
-
----
-
-## 7. Odd one out, analogies & logic (6 questions)
-
-- **Odd one out by function:** microscope, telescope and periscope are for **seeing**; the **stethoscope** is for hearing (71st).
-- **Letter groups:** PSVX goes +3, +3, +2; the others go +3, +3, +3, so **PSVX** is odd (70th).
-- **Odd pair:** millinery : hats, brewery : alcohol, stationery : paper are each a place or trade : its goods. **Snobbery : shoes** isn't (69th).
-- **Analogy:** motorcycle : battery :: life : **Sun** (the energy source) (70th).
-- **Statement & conclusion:** spinners made 160 of 200 runs. Does it follow that 80% of the team were spinners, or that the openers were spinners? **Neither.** Runs tell you nothing about team size or batting order (69th). Rule: **accept only what the statement forces you to accept.**
-- **Venn diagrams / counting triangles:** these need the figure. Practise on 20–30 book questions. For triangles, count systematically: single regions first, then pairs, then larger combinations.
-
----
-
-## Bihar angle
-None. Reasoning is pure skill, and the same everywhere. Its value to you is that it's **guaranteed marks that don't depend on Bihar knowledge**, which you're still building.
-
-## Memory hooks
-- **EJOTY** (5-10-15-20-25) to find any letter in a second; **27 − n** to reverse.
-- **"Left + Right − 1"** for ranking.
-- **"30H − 5.5M"** for clock angles; **22 meetings** a day.
-- **"Normal 1, leap 2"** odd days per year.
-- **Codes: substitute → shift → shuffle → number, and check for alternation.**
-
-## Don't confuse
-
-| X | vs | Y |
-|---|---|---|
-| Hands coincide 22 times a day | | Hands at right angles 44 times a day |
-| Reverse position (27 − n) | | Reversed word order |
-| "Turned right" (relative to the walker) | | "East" (absolute) |
-| What a statement **forces** | | What is merely possible |
-
----
-
-## Previous-year questions (with official answers)
-
-| Paper | Question (short) | Answer |
-|---|---|---|
-| 71st | SPRING → UNUFRC; MOBILE → ? | **OMEFPA** |
-| 71st | RAIN = 8\$%6, MORE = 7#8@; REMAIN = ? | **8@7\$%6** |
-| 71st | Grid 28 20 7 / 84 ? 12 / 45 25 9 | **35** |
-| 71st | Nitin 7 ranks ahead of Joginder (17th from last), 39 students | **16th** |
-| 71st | Mother of my son's wife's daughter → Mukesh is Rita's | **Father-in-law** |
-| 71st | Symbol swap: 175 − 25 ÷ 5 + 20 × 3 + 10 | **77** |
-| 71st | North, right, right, left: facing? | **East** |
-| 70th | COMPUTER → RFUVQNPC; MEDICINE → ? | **EOJDJEFM** |
-| 70th | 14th term of 14, 10, 6, 2… | **−38** |
-| 70th | Clock hands coincide in a day | **22** |
-| 70th | 1 Feb 1996 = Wednesday; 3 Mar 1996? | **Saturday** |
-| 70th | Gaurav's walk: distance from start | **60 m** |
-| 70th re-exam | CIRCLE → RICELC; SQUARE → ? | **UQSERA** |
-| 70th re-exam | 117, 98, 80, 64, ?, 42 | **51** |
-| 70th re-exam | Hands together between 2 and 3 | **10 10⁄11 min past 2** |
-| 70th re-exam | 1 Jan 2008 Tuesday → 1 Jan 2009 | **Thursday** |
-| 69th | GREAT = 718222620; VIGOROUS = ? | **22187121812619** |
-| 69th | 132, 156, ?, 210… | **182** |
-| 69th | Distance M–P (branches problem) | **5.34 km** |
-| 68th | FASTER = 2229212319; GUIDE = ? | **212219523** |
-| 68th | 15, 20, 32, 62, 118, 248, ? | **428** |
-
-## Mains angle
-None directly. Reasoning isn't in Mains. Its cousin, **data interpretation** (72 marks in GS Paper 1), uses the same habits: careful reading, quick arithmetic and checking units. See Doc 04: Data Interpretation.
-
----
-
-## Self-test (answers below; cover them first)
-1. If CAT = 3120, what is DOG?
-2. If each letter shifts +2, BOOK becomes?
-3. 3, 8, 15, 24, 35, ?
-4. 2, 6, 12, 20, 30, ?
-5. Walk 10 m East, turn left and walk 10 m, turn left and walk 20 m. How far are you from the start?
-6. The angle between the clock hands at 3:40?
-7. 1 Jan 2025 was a Wednesday. What day was 1 Jan 2026?
-8. A is 9th from the left and 14th from the right in a row. How many people are in the row?
-9. Pointing to a man, Priya says, "His mother is the only daughter of my mother." How is Priya related to him?
-10. Odd one out: 121, 144, 169, 190.
-
-> **Answers:**
-> 1. **4157** (D4 O15 G7)
-> 2. **DQQM**
-> 3. **48** (n² − 1)
-> 4. **42** (n(n+1))
-> 5. **√200 ≈ 14.1 m**
-> 6. **130°** (\|90 − 220\|)
-> 7. **Thursday** (2025 isn't a leap year, so +1)
-> 8. **22**
-> 9. **Mother** ("the only daughter of my mother" is Priya herself)
-> 10. **190** (the others are squares)
-
-**Practice target this week:** all 42 PYQs from the 68th–71st papers, then 100 mixed questions from any reasoning book (e.g. R. S. Aggarwal, *A Modern Approach to Verbal & Non-Verbal Reasoning*), timed at **60 seconds each**.
-
----
-
-## One-page summary
+Mirror pairs add up to 27: A–Z, B–Y, C–X … M–N.
 
 | Type | Method |
 |---|---|
-| Letters | **EJOTY** = 5, 10, 15, 20, 25 · reverse = **27 − n** · A–Z, B–Y… M–N pairs |
-| Coding | Try **substitute → shift → shuffle → number**; if it won't split, try **alternating rules** |
-| Shared letters | In symbol codes, **match letters common to both words** first |
+| Coding | Substitute → shift → shuffle → number; if it won't split, **two rules alternating** (68th: odd 28 − n, even n + 1) |
+| Symbol codes | Match the letters common to both words first |
 | Series | Differences → second differences → n², n(n+1), n³ → ×k + c → primes |
-| Grids | Find a column rule: middle = k × (left − right) or k × (left ÷ right) |
-| Directions | Draw it · right = clockwise · diagonal 1 km = 0.71 each way · Pythagoras |
-| Blood relations | Draw the tree: □ male, ○ female, = marriage, one sentence at a time |
-| Ranking | **Total = L + R − 1** · from start = total − from-end + 1 |
-| Clock angle | **\|30H − 5.5M\|** · meet: gap ÷ 5.5 · **22** meetings a day, **44** right angles |
-| Calendar | Odd days: year 1 (leap 2) · 31 → 3, 30 → 2 · days mod 7 → move forward |
-| Leap year | ÷4, and centuries ÷400 |
-| Symbol ops | Rewrite with the true operators first, then BODMAS |
+| Grids | Middle = k × (left − right) or k × (left ÷ right) |
+| Directions | Draw it · right = clockwise · 1 km diagonal = 0.71 km each way · Pythagoras (3-4-5, 6-8-10) |
+| Blood relations | Tree: □ male, ○ female, = couple, one sentence at a time |
+| Ranking | **Total = L + R − 1** · from the other end = total − rank + 1 |
+| Clocks | **\|30H − 5.5M\|** · to meet: gap ÷ 5.5 · **22** meetings, **44** right angles a day |
+| Calendars | 365 days +1, 366 days +2 · months: 31 → 3, 30 → 2, Feb 28 → 0, Feb 29 → 1 · days mod 7 |
+| Leap year | ÷ 4; century years ÷ 400 |
+| Symbol operations | Rewrite with the true signs, then BODMAS |
 | Logic | Accept only what the statement **forces** |
-| Odd one out | Function/category for words · gap pattern for letters · squares/primes for numbers |
-| Exam tactic | Reasoning block in **12–15 min** · skip after 90 s · **option E**, never blank |
+| Exam tactic | 30–60 s each · stuck at 90 s: mark it and move on |
+
+**Mnemonics**
+- **EJOTY**: 5, 10, 15, 20, 25, the anchors for finding any letter fast.
+- **"Sub, Shift, Shuffle, Number, then Alternate"**: the order for testing a code.
+- **"Left plus right minus one"**: the row total.
+
+**Review:** ☐ next day · ☐ 1 week · ☐ 1 month
 
 ## Sources
-- BPSC 68th–71st Prelims question booklets and final answer keys (bpsc.bihar.gov.in); all 42 PYQs re-solved, and the 71st Q10 code was checked against the page image
-- For practice: any standard reasoning book, e.g. R. S. Aggarwal, *A Modern Approach to Verbal & Non-Verbal Reasoning*
+BPSC 68th, 69th, 70th (13 Dec 2024), 70th re-exam (4 Jan 2025) and 71st Prelims question booklets and final answer keys (bpsc.bihar.gov.in); every PYQ here was re-solved and checked against the printed page. For practice: R. S. Aggarwal, *A Modern Approach to Verbal & Non-Verbal Reasoning* (S. Chand), or any standard reasoning book.
+
+<div style="break-before: page"></div>
+
+## Answers
+
+**Before you read:** (1) T = 20; 27 − 20 = 7, so G. (2) 90°. (3) South.
+
+**Your turn**
+
+| # | Answer and working | # | Answer and working |
+|---|---|---|---|
+| Y1 | **DGBHS**: +1, −1 alternating | Y10 | **Mother**: her mother's only daughter is Priya |
+| Y2 | **21224**: mirror positions F 21, E 22, W 4 | Y11 | **22**: 9 + 14 − 1 |
+| Y3 | **& # %**: T &, E #, N % | Y12 | **30th**: 40 − 11 + 1 |
+| Y4 | **48**: n² − 1 (gaps 5, 7, 9, 11, 13) | Y13 | **130°**: \|90 − 220\| |
+| Y5 | **95**: ×2 + 1 | Y14 | **Thursday**: 2025 is not a leap year, +1 |
+| Y6 | **45**: 5 × (left − right) = 5 × 9 | Y15 | **6**: 12 + 6 ÷ 3 − 4 × 2 = 12 + 2 − 8 |
+| Y7 | **√200 ≈ 14.1 m**: 10 m West and 10 m North of start | Y16 | **190**: the others are 11², 12², 13² |
+| Y8 | **West**: S → W → N → W | Y17 | **School**: person : workplace |
+| Y9 | **South**: shadow points West, which is his right | Y18 | **Only II**: "passed ⇒ attended" doesn't give "attended ⇒ passed" |
+
+**PYQs** (BPSC's official answers; all re-solved and in agreement)
+
+| Q | Answer and working | Q | Answer and working |
+|---|---|---|---|
+| 1 | **D** 8@7$%6: shared R = 8, then E @, M 7, A $, I %, N 6 | 6 | **D** 60 m: level with start after 3 legs, 40 m West, then 20 m more West |
+| 2 | **D** UQSERA: each half reversed, SQU → UQS, ARE → ERA | 7 | **D** Father-in-law: son's wife's daughter's mother is the son's wife |
+| 3 | **A**: consonants forward, vowels mirrored: V22 I18 G7 O12 R18 O12 U6 S19 | 8 | **B**: gap at 2:00 is 60°; 60 ÷ 5.5 = 10 10⁄11 min |
+| 4 | **A** 51: gaps 19, 18, 16, 13, 9 shrink by 1, 2, 3, 4 | 9 | **A** 0: top (36 − 4) ÷ 8 − 4 = 0; bottom 4 × 8 − 2 × 16 + 1 = 1 |
+| 5 | **B** 35: middle = 5 × (left ÷ right) = 5 × 7 | 10 | **C**: others go +6, +3, +2; W C G J goes +6, +4, +3 |
+
+**Self-test:** (1) Total = left + right − 1. (2) W (15 + 8 = 23). (3) 44. (4) 2000. (5) TVO (+1 each). (6) 125 (cubes). (7) Thursday (31 days = 3 odd days). (8) Aunt (father's sister). (9) 2, 1, 4, 3: Prabhat, Pradeep, Prakash, Pramod. (10) a-iii, b-ii, c-iv, d-i.

@@ -1,299 +1,284 @@
-# Physics for BPSC Prelims
+# Physics for Prelims
 
-*Doc 01 · Week 1 · Physics for Prelims · about 6 hours*
+*Doc 01 · Week 1 · Physics for Prelims · three sittings of about 2 hours each*
 
----
+> **How to read this:** read **the story** like an article first, with no notes. Then study **the core** and try each *your turn* sum; answers are on the last page. Keep the **exam corner** for a separate PYQ session.
+>
+> **Legend:** ★ = must-know (asked before, or very likely). ◆ = Bihar link. Everything else is good to know.
 
-## Why it matters
+**Before you read**, guess these three:
 
-> **About 9 physics questions per paper, in every paper from the 68th to the 71st (44 questions in 5 papers).** That's worth as much as all of Polity in Prelims, and the level is **Class 9–10 NCERT**. If you're comfortable with basic science, this is the cheapest 9 marks in the exam.
-
-Where the 44 questions came from:
-
-| Area | 68th | 69th | 70th | 70th re-exam | 71st | Total |
-|---|---|---|---|---|---|---|
-| **Mechanics** (motion, force, friction, energy) | 5 | 1 | 1 | 0 | 4 | **11** |
-| **Electricity & magnetism** | 0 | 2 | 2 | 3 | 4 | **11** |
-| Light & colour | 1 | 2 | 0 | 2 | 1 | 6 |
-| Modern physics (radioactivity, X-rays, photoelectric) | 2 | 2 | 0 | 1 | 0 | 5 |
-| Space (pulsars, comets, solar constant) | 0 | 1 | 2 | 1 | 0 | 4 |
-| Heat | 0 | 0 | 2 | 1 | 0 | 3 |
-| Sound | 2 | 0 | 0 | 0 | 1 | 3 |
-| Instruments | 0 | 0 | 1 | 0 | 0 | 1 |
-
-**Three patterns to notice:**
-1. **Mechanics + electricity = half of all physics.** Master these two first.
-2. **Numericals are back.** The 71st had **4 one-line calculations** (force, work, energy units, friction). Each takes 30 seconds if you know the formula.
-3. **Everyday-life framing.** BPSC rarely asks a bare formula. It asks *why passengers lean left*, *why steam burns worse*, *why a goalkeeper pulls his hands back*. Learn every concept together with its everyday example.
+1. A bus turns sharply to the right. Which way do the passengers lean, and why?
+2. Why does steam at 100 °C burn the skin worse than air at 100 °C?
+3. In a short circuit, does the current fall or rise, and what stops a fire?
 
 ---
 
-## The big picture: one idea per area
+## The story (read this first)
 
-| Area | The one idea | Everyday hook BPSC loves |
-|---|---|---|
-| Mechanics | Things keep doing what they're doing unless a force acts (inertia); force = rate of change of momentum | Bus turns, passengers lean the other way |
-| Energy | Energy changes form but is never lost | A falling ball: PE → KE, total constant |
-| Electricity | V = IR, and power = VI | A short circuit has R ≈ 0, so I becomes huge and the fuse melts |
-| Magnetism | Moving charges ↔ magnetic fields | A dynamo turns motion into AC |
-| Light | Light goes straight; mirrors and lenses bend its path predictably | Shadows exist because light travels in straight lines |
-| Heat | Heat moves by conduction, convection or radiation | Sunlight reaches us through a vacuum (radiation) |
-| Sound | A sound wave needs a medium; denser and stiffer media are faster | Sound is fastest in steel, and there's none in space |
-| Modern | Energy comes in packets; nuclei can break apart | Solar cells, X-rays, alpha particles |
+BPSC asks about **nine physics questions in every Prelims paper** (44 in the five papers from the 68th to the 71st, never fewer than 8 in one), at the level of Class 9–10 science. It rarely asks a bare formula. It asks about things you saw today. So follow one ordinary day.
 
----
+You board a bus. It turns sharply right and your body swings left. Nothing pushed you left: your body simply kept going straight while the bus turned under you. That is **inertia**, Newton's first law: a body keeps doing what it is doing until a force acts. When the bus brakes, you lurch forward for the same reason.
 
-## 1. Mechanics (11 questions)
+On the evening news a goalkeeper catches a hard shot and pulls his hands back. Force is the rate of change of momentum. The ball must stop either way, but pulling back stretches the stop over a longer time, so the force on the hands is smaller. Airbags use the same trick.
 
-### Newton's three laws, the way BPSC asks them
+At home you push a heavy trunk across the floor at a steady speed. Steady speed means the forces balance, so **friction equals your push**. Brakes heating up show where friction sends energy: kinetic energy turns into heat. Energy changes form but never disappears.
 
-| Law | Plain meaning | BPSC examples |
-|---|---|---|
-| **1st (inertia)** | A body keeps its state of rest or motion unless a force acts | **Bus turns right → passengers lean left** (inertia of direction) · bus brakes → you fall forward (inertia of motion) · dust leaves a carpet when you beat it |
-| **2nd (F = ma)** | Force = rate of change of momentum (p = mv) | **Goalkeeper pulls hands back** → stops the ball over a longer time → smaller force · airbags, sand pits for long jump |
-| **3rd** | Every action has an equal and opposite reaction | Rockets, recoil of a gun, swimming |
+The electricity bill counts "units". One unit is one kilowatt-hour, and **1 kWh = 3.6 × 10⁶ J**, because a kilowatt is 1,000 joules every second and an hour is 3,600 seconds.
 
-### Friction
-- **Static friction > sliding friction > rolling friction.** That's why wheels and **ball bearings** exist: they turn sliding into rolling. (BPSC's 68th answer said "static into rolling"; go with that wording if it appears.)
-- **Moving at constant velocity means the net force is zero.** So **friction = applied force**. Push 200 N at constant speed and friction is 200 N (71st).
-- Friction converts **kinetic energy into heat**, e.g. brakes heating up or rubbing your hands together.
+Now look at the picture below. In a short circuit the live and neutral wires touch, so the resistance almost vanishes. By Ohm's law, I = V/R, the current shoots up and the wires heat. The fuse, a thin wire in series with the live wire, melts first and breaks the circuit. The ceiling fan works because a wire carrying current in a magnetic field feels a force (F = BIL). That is why the tesla, the unit of magnetic field, equals **a newton per ampere-metre**.
 
-### Circular motion and gravity
-- **Centripetal force** (pointing towards the centre) keeps a body on a circular path. "Centrifugal" force is only felt in the rotating frame.
-- In free fall, **every object has the same acceleration regardless of mass** (no air). On the Moon, g ≈ 1.6 m/s² (about ⅙ of Earth's), so two different masses dropped together have **the same velocity at every instant** (69th).
-- **Escape velocity:** Earth 11.2 km/s, Moon about 2.4 km/s. **The Moon has no atmosphere** because gas molecules move faster (their rms speed) than its low escape velocity, so they leak away (70th re-exam).
+In the bathroom a flat mirror shows you life-size with left and right swapped; its focal length is infinite. A concave shaving mirror magnifies your face up close, but hold something exactly at its centre of curvature and the image is the **same size, real and inverted**.
 
-### Work, energy, power
-- **W = F × d** (joule). **P = W / t** (watt). 1 HP ≈ 746 W.
-- **KE = ½mv²**, **PE = mgh**. As a body falls, PE turns into KE and **the total stays the same, so conservation of energy is not violated** (71st).
+The kettle boils. Steam at 100 °C scalds far worse than air at 100 °C, because steam releases its large **latent heat** as it condenses on your skin. Meanwhile the sun warms your back across empty space: radiation is the one kind of heat transfer that needs **no medium**.
 
-> **The 4 numericals from the 71st (try each before reading the answer):**
-> 1. Oxen pull with 140 N over 15 m. **Work?** → 140 × 15 = **2,100 J**
-> 2. A truck starts from rest and covers 400 m in 20 s; its mass is 7 tonnes. **Force?** → s = ½at² gives a = 2×400/20² = 2 m/s², so F = 7,000 × 2 = **14,000 N**
-> 3. A home uses 250 units. **Energy in joules?** → 1 unit = 1 kWh = 3.6 × 10⁶ J, so 250 × 3.6 × 10⁶ = **9 × 10⁸ J**
-> 4. 200 N pushes a box at constant velocity. **Friction?** → **200 N** (net force is zero)
+Before a concert a sitar player tightens a string. Tension changes the frequency, and frequency sets the pitch. Put your ear to a railway line and you hear a train before the air brings the sound: sound is fastest in solids such as **steel**, and cannot cross a vacuum.
 
----
+At the clinic, an X-ray of your wrist. X-rays carry no charge, so no electric or magnetic field can bend them. Alpha particles, helium nuclei with a charge of **+2**, can be bent.
 
-## 2. Electricity & magnetism (11 questions)
+> **Close the page and write five lines:** what inertia, friction, Ohm's law, latent heat and charge each explained in your day.
 
-### The core formulas
+## The picture: one house circuit, six exam facts
+
+<div>
+<svg viewBox="0 0 680 238" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="12">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6f8b"/></marker></defs>
+<rect x="10" y="35" width="80" height="115" rx="6" fill="#eef5f8" stroke="#1f6f8b"/>
+<text x="20" y="78" font-weight="bold">MAINS</text><text x="20" y="94">220 V AC</text><text x="20" y="110">50 Hz</text>
+<line x1="90" y1="50" x2="600" y2="50" stroke="#1d232b" stroke-width="2"/><text x="100" y="42" font-weight="bold">LIVE</text>
+<line x1="90" y1="140" x2="600" y2="140" stroke="#1d232b" stroke-width="2"/><text x="100" y="158" font-weight="bold">NEUTRAL</text>
+<rect x="160" y="40" width="70" height="20" fill="#fff6e5" stroke="#c98a1b" stroke-width="1.5"/><text x="176" y="54" font-weight="bold">FUSE</text>
+<text x="240" y="42" fill="#444" font-size="11">in series with live</text>
+<line x1="330" y1="50" x2="330" y2="72" stroke="#1d232b" stroke-width="2"/><circle cx="330" cy="90" r="18" fill="#fff" stroke="#1d232b" stroke-width="2"/>
+<path d="M317,77 L343,103 M343,77 L317,103" stroke="#1d232b"/>
+<line x1="330" y1="108" x2="330" y2="140" stroke="#1d232b" stroke-width="2"/><text x="355" y="95">Bulb</text>
+<text x="218" y="88" fill="#444" font-size="11">in parallel: each</text><text x="218" y="101" fill="#444" font-size="11">gets full 220 V</text>
+<line x1="450" y1="50" x2="450" y2="70" stroke="#1d232b" stroke-width="2"/>
+<rect x="430" y="70" width="40" height="45" fill="#fff" stroke="#1d232b" stroke-width="2"/>
+<path d="M436,77 l28,6 l-28,6 l28,6 l-28,6 l28,6" fill="none" stroke="#1d232b"/>
+<line x1="450" y1="115" x2="450" y2="140" stroke="#1d232b" stroke-width="2"/><text x="478" y="80">Heater</text>
+<line x1="570" y1="50" x2="570" y2="140" stroke="#c0392b" stroke-width="2.5" stroke-dasharray="7,5"/>
+<text x="580" y="80" font-weight="bold" fill="#c0392b">SHORT</text><text x="580" y="95" font-weight="bold" fill="#c0392b">CIRCUIT</text><text x="580" y="111">R ≈ 0</text>
+<line x1="470" y1="105" x2="515" y2="105" stroke="#1d232b" stroke-width="1.5" stroke-dasharray="2,3"/><line x1="515" y1="105" x2="515" y2="170" stroke="#1d232b" stroke-width="1.5" stroke-dasharray="2,3"/>
+<path d="M499,170 h32 M504,176 h22 M509,182 h12" stroke="#1d232b" stroke-width="1.5"/>
+<text x="350" y="168">EARTH wire on the metal</text><text x="350" y="182">body: protects people</text>
+<rect x="10" y="192" width="660" height="44" rx="6" fill="#eef5f8" stroke="#1f6f8b"/>
+<text x="20" y="210" font-weight="bold">Short circuit: R → 0</text>
+<path d="M150,206 L178,206" stroke="#1f6f8b" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="184" y="210" font-weight="bold">I = V / R becomes huge</text>
+<path d="M330,206 L358,206" stroke="#1f6f8b" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="364" y="210" font-weight="bold">heat (I²R) soars</text>
+<path d="M470,206 L498,206" stroke="#1f6f8b" stroke-width="1.5" marker-end="url(#ar)"/>
+<text x="504" y="210" font-weight="bold">fuse melts first</text>
+<text x="20" y="228" fill="#333">Power P = VI = I²R = V²/R (never IR²)  ·  Energy = P × t  ·  1 unit = 1 kWh = 3.6 × 10⁶ J</text>
+</svg>
+</div>
+
+## The core
+
+### 1. Force, motion and energy · Prelims ×11
+
+- ★ **Inertia:** bus turns right → **passengers lean left** (68th); bus brakes → you fall forward.
+- ★ **F = ma = rate of change of momentum.** The goalkeeper pulls his hands back to **decrease the rate of change of momentum** (68th).
+- **Friction:** static > sliding > rolling, so ball bearings convert static friction into **rolling friction** (68th). Friction turns **kinetic energy into heat** (68th).
+- ★ **Constant velocity → net force zero → friction = applied force** (71st).
+- **Magnetic force is a non-contact force** (70th). **Centripetal force** keeps a body **moving along a circular path** (68th).
+- **Free fall:** all masses fall with the same g, so two masses dropped together on the Moon have **the same velocity at any instant** (69th).
+- **No atmosphere on the Moon:** gas molecules' rms speed beats its low **escape velocity** (Moon about 2.4 km/s, Earth 11.2 km/s) (70th re-exam).
+- **W = F × d** (joule) · **P = W/t** (watt; 1 HP ≈ 746 W) · KE = ½mv² · PE = mgh. A falling body's lost PE becomes KE: **conservation of energy is not violated** (71st).
+
+> **Worked example → your turn** (answers on the last page)
+>
+> **A.** A horse pulls a cart with 300 N over 20 m. W = 300 × 20 = **6,000 J**. *Your turn:* 250 N over 8 m.
+>
+> **B.** A 1,000 kg car starts from rest and covers 100 m in 10 s. From s = ½at², a = 2s/t² = 2 m/s², so F = ma = **2,000 N**. *Your turn:* a 2,000 kg van covers 90 m in 6 s from rest.
+>
+> **C.** A box slides at constant speed under a 50 N push: friction = **50 N**. *Your turn:* the push is 120 N.
+
+### 2. Electricity and magnetism · Prelims ×11
 
 | Quantity | Formula | Unit |
 |---|---|---|
-| Ohm's law | **V = IR** → **R = V / I** | ohm (Ω) |
-| Resistance of a wire | R = ρL / A (longer → more; thicker → less) | Ω |
-| **Power** | **P = VI = I²R = V²/R** | watt |
-| Energy | E = P × t; **1 unit = 1 kWh = 3.6 × 10⁶ J** | joule / kWh |
+| Ohm's law | **V = IR, so R = V/I** (70th); also R = ρL/A | ohm (Ω) |
+| ★ Power | **P = VI = I²R = V²/R**; **IR² is not power** (71st) | watt |
+| ★ Energy | E = P × t; **1 unit = 1 kWh = 3.6 × 10⁶ J** (71st) | joule, kWh |
+| Electron through V volts | gains **eV** (70th re-exam); 1 eV = 1.6 × 10⁻¹⁹ J | joule |
 
-> **Trap from the 71st:** "Which does *not* denote power?" → **IR²**. The right form is **I²R**. Watch where the square goes.
+- ★ **Short circuit:** R → almost 0, so the current becomes **very high** (71st). The **fuse** (low-melting wire, in series on the live wire) is BPSC's answer for protecting equipment from shock (71st).
+- **AC is produced by a dynamo** (69th). **Current density (J = I/A) is a vector**, though current is a scalar (69th).
+- ★ **Magnetic field unit: tesla** (70th re-exam) = **N/(A·m)** (70th) = Wb/m².
+- **Capacitive reactance** Xc = 1/(2πfC) is **inversely proportional to frequency** (70th re-exam).
 
-### Safety and circuits
-- **Short circuit:** live and neutral touch, **R → almost 0, so I becomes very high** (Ohm's law), causing heat and fire.
-- **Fuse:** a wire with a low melting point, connected **in series** with the live wire. It melts when too much current flows. BPSC's 71st answer calls it "the device that protects equipment from electric shock". In real life the fuse/MCB protects *equipment*, and **earthing** protects *people*. If both appear as options, think it through.
-- Houses are wired **in parallel**, so each appliance gets the full voltage and works independently. India's supply: **AC, 220–230 V, 50 Hz**.
+> **Worked example → your turn.** **D.** A home uses 100 units: 100 × 3.6 × 10⁶ = **3.6 × 10⁸ J**. *Your turn:* a 2 kW heater runs for 3 hours. Units? Joules?
 
-### AC, DC and magnetism
-- **AC is produced by a dynamo or generator** (electromagnetic induction, Faraday). **DC** comes from cells and batteries. Transformers work **only on AC**.
-- **Current is a scalar, but current density (J = I/A) is a vector.**
-- **Magnetic field unit: the tesla**, where 1 T = 1 **N/(A·m)** = 1 Wb/m² (asked twice: 70th and 70th re-exam). 1 T = 10⁴ gauss.
-- **Capacitive reactance Xc = 1/(2πfC)**, so it's **inversely proportional to frequency**. (Inductive reactance X_L = 2πfL is directly proportional.)
-- An electron accelerated through V volts gains energy **eV** joules. 1 eV = 1.6 × 10⁻¹⁹ J.
+### 3. Light and colour · Prelims ×6
 
----
+<div style="width:90%">
+<svg viewBox="0 0 680 200" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="12">
+<defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d232b"/></marker></defs>
+<line x1="30" y1="100" x2="600" y2="100" stroke="#8a96a3"/>
+<path d="M592,20 Q622,100 592,180" fill="none" stroke="#1d232b" stroke-width="3"/>
+<text x="610" y="30">concave</text><text x="610" y="44">mirror</text>
+<line x1="360" y1="96" x2="360" y2="104" stroke="#1d232b"/><text x="367" y="115" font-weight="bold">C</text>
+<line x1="480" y1="96" x2="480" y2="104" stroke="#1d232b"/><text x="474" y="118" font-weight="bold">F</text>
+<line x1="360" y1="100" x2="360" y2="62" stroke="#1f6f8b" stroke-width="3" marker-end="url(#ar2)"/><text x="300" y="66" fill="#1f6f8b">object</text>
+<line x1="360" y1="100" x2="360" y2="138" stroke="#c98a1b" stroke-width="3" stroke-dasharray="0" marker-end="url(#ar2)"/><text x="296" y="142">image</text>
+<path d="M360,60 L598,60" stroke="#1d232b" fill="none" marker-end="url(#ar2)"/>
+<path d="M598,60 L362,139" stroke="#1d232b" fill="none" marker-end="url(#ar2)"/>
+<path d="M360,60 L598,140" stroke="#1d232b" fill="none" stroke-dasharray="4,3" marker-end="url(#ar2)"/>
+<path d="M598,140 L364,140" stroke="#1d232b" fill="none" stroke-dasharray="4,3"/>
+<text x="40" y="170" fill="#444">beyond C:</text><text x="40" y="184" fill="#444">smaller, real</text>
+<text x="368" y="170" fill="#444">C to F:</text><text x="368" y="184" fill="#444">larger, real</text>
+<text x="488" y="170" fill="#444">inside F:</text><text x="488" y="184" fill="#444">virtual, upright</text>
+<text x="40" y="30" font-weight="bold">Object at C → image at C, same size, real, inverted</text>
+<text x="40" y="46" fill="#444">Ray 1: parallel → reflects through F.  Ray 2 (dashed): through F → reflects parallel.</text>
+</svg>
+</div>
 
-## 3. Light & colour (6 questions)
-
-### Mirrors: the one table to learn
-
-| Object position (concave mirror) | Image | Use |
+| Object (concave mirror) | Image | Use |
 |---|---|---|
-| At infinity | At F, point-sized, real, inverted | Solar furnace, concentrating sunlight |
-| Beyond C | Between F and C, smaller, real, inverted | |
-| **At C** | **At C, same size, real, inverted** (69th) | |
-| Between C and F | Beyond C, larger, real, inverted | |
-| At F | At infinity | **Torch or headlight** (bulb placed at F) |
-| Between F and the mirror | Behind the mirror, larger, **virtual, upright** | **Shaving or make-up mirror** |
+| At infinity | At F; point-sized, real, inverted | Solar furnace |
+| Beyond C | Between F and C; smaller, real, inverted | |
+| ★ **At C** | **At C; same size, real, inverted** (69th) | |
+| Between C and F | Beyond C; larger, real, inverted | |
+| At F | At infinity | Torch (bulb at F) |
+| Inside F | Behind the mirror; larger, virtual, upright | Shaving mirror |
 
-- **Convex mirror:** the image is always virtual, upright and smaller, giving a wide view. Used for **rear-view mirrors**.
-- **Plane mirror:** **focal length = infinity** (71st). The image is virtual, the same size, as far behind the mirror as the object is in front, and **laterally inverted** (left and right swap).
+- **Convex mirror:** virtual, upright, smaller, wide view: the **rear-view mirror**. **Plane mirror: focal length = infinity** (71st).
+- **Shadows:** **rectilinear propagation** of light (70th re-exam). Black strips on a lens: **whole image, less bright** (68th).
+- A bigger objective lens **increases a telescope's resolution** (70th re-exam).
+- **Colours:** red + green = yellow · green + blue = **cyan** · red + blue = **magenta** (69th). BPSC's key: teal = blue + green + white; mauve = blue + red + white.
+- **Scattering:** blue scatters most (blue sky); at sunset the long path strips the blue (red sun); red scatters least, so danger signals are red.
 
-### Other light facts BPSC used
-- **Shadows** exist because light travels in straight lines (**rectilinear propagation**, 70th re-exam).
-- Paint black strips across a lens and you still get the **whole image, only dimmer**, because every part of the lens forms the full image (68th).
-- A telescope with a **bigger objective lens has higher resolution** (resolving power ∝ diameter, 70th re-exam).
+### 4. Heat and sound · Prelims ×6
 
-### Colour
-- **Additive primaries: red, green, blue.** Red + green = **yellow** · green + blue = **cyan** · red + blue = **magenta** · all three = **white** (69th: magenta = red + blue, cyan = green + blue).
-- **The sky is blue** because air scatters short wavelengths most (Rayleigh scattering). **Sunsets are red** because the light travels a longer path, so blue is scattered away. **Danger signals are red** because red scatters least and is visible from farthest away.
-- **A rainbow** is dispersion plus internal reflection in water droplets.
+<div style="width:90%">
+<svg viewBox="0 0 680 130" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="12">
+<defs><marker id="ar3" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6f8b"/></marker></defs>
+<path d="M40,45 L40,105 L140,105 L140,45" fill="none" stroke="#1d232b" stroke-width="2.5"/>
+<line x1="140" y1="55" x2="200" y2="42" stroke="#1d232b" stroke-width="4"/>
+<path d="M65,98 C55,80 55,62 72,55 M118,55 C132,62 132,80 118,98 M72,55 C85,50 105,50 118,55" fill="none" stroke="#1f6f8b" stroke-width="1.5" marker-end="url(#ar3)"/>
+<path d="M60,122 l8,-10 l8,10 l8,-10 l8,10 l8,-10 l8,10 l8,-10 l8,10" fill="none" stroke="#c98a1b" stroke-width="2"/>
+<text x="10" y="16" font-weight="bold">CONVECTION: hot water rises,</text><text x="10" y="30">cool water sinks. Needs a fluid.</text>
+<text x="210" y="60" font-weight="bold">CONDUCTION: heat creeps</text><text x="210" y="74">along the handle. Needs a</text><text x="210" y="88">medium, mostly solids.</text>
+<circle cx="630" cy="60" r="28" fill="#fff6e5" stroke="#c98a1b" stroke-width="2"/><text x="617" y="65" font-weight="bold">Sun</text>
+<path d="M598,60 q-8,-8 -16,0 t-16,0 t-16,0 t-16,0 t-16,0 t-16,0 t-16,0" fill="none" stroke="#1d232b" stroke-width="1.5" marker-end="url(#ar3)"/>
+<circle cx="460" cy="60" r="13" fill="#eef5f8" stroke="#1f6f8b" stroke-width="1.5"/><text x="444" y="92">Earth</text>
+<text x="420" y="112" font-weight="bold">RADIATION: crosses empty space.</text><text x="420" y="126">Needs NO medium.</text>
+</svg>
+</div>
 
----
+- ★ **Radiation is the heat transfer that needs no medium** (70th): sunlight crosses the vacuum of space.
+- ★ **Steam burns are worse** than air at 100 °C: steam's **high latent heat of vaporisation** (about 2.26 × 10⁶ J/kg) is released as it condenses (70th re-exam).
+- **Infrared** relieves body aches (70th); UV sterilises; X-rays image bones.
+- ★ **Speed of sound:** solids > liquids > gases. Roughly **steel** 5,000–6,000 m/s, water 1,500, air 340 (71st). None in a vacuum.
+- **Pitch depends on frequency** (BPSC's 68th answer: **wavelength**, its inverse, as frequency wasn't offered). Tuning a sitar **matches its frequency** to the others (68th).
 
-## 4. Heat (3 questions)
+### 5. Modern physics, space and instruments · Prelims ×10
 
-| Mode | Needs a medium? | Example |
-|---|---|---|
-| Conduction | Yes (mostly solids) | A metal spoon heating up in tea |
-| Convection | Yes (fluids) | Sea breeze, boiling water |
-| **Radiation** | **No, it works in a vacuum** (70th) | Sunlight reaching Earth |
-
-- **A steam burn at 100 °C is worse than air at 100 °C** because of steam's **large latent heat of vaporisation** (about 2,260 kJ/kg). When steam condenses on skin, it releases all that extra heat (70th re-exam).
-- **Infrared** gives heat therapy for body aches (70th). Remember the spectrum by use: **IR** = heat and remotes · **UV** = sterilising and vitamin D · **X-rays** = imaging bones · **microwaves** = cooking and radar · **radio** = communication.
-
----
-
-## 5. Sound (3 questions)
-
-| Property | Depends on |
-|---|---|
-| **Pitch / shrillness** | **Frequency.** BPSC's 68th answer was "**wavelength**", because frequency and wavelength are inversely related. If frequency isn't an option, pick wavelength. |
-| Loudness | Amplitude |
-| Quality (timbre) | Waveform (why a sitar and a flute sound different at the same note) |
-
-- **Speed of sound: solids > liquids > gases.** Roughly **steel 5,000+ m/s**, water about 1,500 m/s, air about 340 m/s. Sound **can't travel in a vacuum**.
-- Human hearing is **20 Hz – 20 kHz**. Below that is **infrasound** (elephants, earthquakes); above it is **ultrasound** (bats, SONAR, medical scans).
-- **Tuning a sitar** means matching its frequency to the other instruments, which is **resonance** (68th). It's also why soldiers break step on bridges.
-
----
-
-## 6. Modern physics & space (9 questions)
-- **Radioactivity:** **α** = helium nucleus, **positive (+2)** (68th) · **β** = electron, negative · **γ** = no charge, the most penetrating.
-- **X-rays have no charge**, so electric and magnetic fields **don't deflect them** (70th re-exam).
-- **Photoelectric effect:** light knocks electrons out of a metal (Einstein, Nobel 1921). A **photoelectric or photovoltaic cell turns light into electricity** (69th). ⚠️ BPSC's 68th answer said the photovoltaic cell is "most suitable for digital applications"; textbooks would say photodiode. Keep BPSC's answer in mind but don't over-learn it.
-- **Manhattan Project:** the US programme during World War II that built **the first atomic bombs** (69th).
-- **Pulsars** are **rapidly rotating neutron stars** (69th). **Comets** have **highly elongated elliptical orbits** (70th).
-- **Solar constant ≈ 1.36 kW/m²** (BPSC's option: **1.4 kW/m²**, 70th). That's the sunlight power reaching the top of the atmosphere.
-
-### Instruments (a classic BPSC filler)
+- ★ **Alpha** = helium nucleus, **positive** (68th); beta = electron; gamma has no charge. **X-rays** have no charge, so they are deflected by **neither** field (70th re-exam).
+- **A photoelectric cell converts light into electric energy** (69th).
+- ⚠️ **Disputed key (68th):** BPSC chose the **photovoltaic cell** as "most suitable for digital applications"; textbooks would say the photodiode.
+- **Manhattan Project** built **the first nuclear weapons** (69th). **Pulsars** are **rotating neutron stars** (69th); **comets** have **highly elongated elliptical orbits** (70th).
+- **Solar constant ≈ 1.36 kW/m²** (NASA: 1,361 W/m²); BPSC's option was **1.4 kW/m²** (70th).
+- ◆ **Aryabhata** worked at Kusumapura (Pataliputra) and held that the Earth rotates on its axis. ◆ **Taregna** (Patna district) drew crowds for the total solar eclipse of 22 July 2009.
 
 | Instrument | Measures | Instrument | Measures |
 |---|---|---|---|
-| **Odometer** | Distance a vehicle has travelled (70th) | Speedometer | Speed |
+| **Odometer** | Distance travelled (70th) | Speedometer | Speed |
 | Barometer | Air pressure | Hygrometer | Humidity |
-| Ammeter | Current (connected in series) | Voltmeter | Voltage (connected in parallel) |
-| Anemometer | Wind speed | Seismograph | Earthquakes |
-| Lactometer | Milk purity | Hydrometer | Density of liquids |
-| Pyrometer | Very high temperatures | Sphygmomanometer | Blood pressure |
+| Ammeter | Current (in series) | Voltmeter | Voltage (in parallel) |
+| Anemometer | Wind speed | Lactometer | Milk purity |
 
----
+## Traps and don't-confuse
 
-## Bihar angle
-Physics questions in BPSC are not Bihar-specific, but two links are worth knowing:
-- **Aryabhata** (5th century) worked at **Kusumapura (Pataliputra, now Patna)** and wrote that the Earth rotates on its axis. This can appear in science-history questions.
-- **Taregna** (near Masaurhi, Patna district) became famous as a viewing site for the **total solar eclipse of 22 July 2009**.
+- **I²R is power; IR² is not.** Watch where the square sits.
+- **"Weight of 7 tons" in a BPSC sum means mass 7,000 kg**, as BPSC's own 71st key says.
+- **Fuse vs earthing:** a fuse cuts overcurrent; the earth wire protects people. With no earthing option, BPSC's "shock" answer is the fuse.
+- **Hydrogen is the fastest gas for sound** (about 1,300 m/s) but still slower than water and steel.
 
----
+## Exam corner
 
-## Memory hooks
-- **"Bus right, body left."** Inertia always pushes you *opposite* to the turn.
-- **"Pull back = soft catch."** More time means less force (goalkeeper, airbags, sand pits).
-- **"I square R, never I R square."** The power trap.
-- **"Concave at C = carbon copy."** Same size, real, inverted.
-- **"Steam stores secret heat."** Latent heat.
-- **"Sound loves steel, hates space."**
-- **"Alpha is a plus-two helium."**
+### Why this matters
+About nine Prelims marks a paper at Class 10 level; the 71st had four one-line sums.
+Mains has not asked physics in any of its four years.
 
-## Don't confuse
+### PYQs as real MCQs (answers on the last page)
 
-| X | vs | Y |
-|---|---|---|
-| Fuse (protects equipment from overcurrent) | | Earthing (protects people from shock) |
-| Current (scalar) | | Current density (vector) |
-| Pitch (frequency) | | Loudness (amplitude) |
-| Concave mirror (converges light: torches, shaving) | | Convex mirror (wide view: rear-view) |
-| Odometer (distance) | | Speedometer (speed) |
-| Centripetal (real, towards the centre) | | Centrifugal (apparent, in a rotating frame) |
+**1.** A bus is moving along a straight path and takes a sharp turn to the right side suddenly. The passengers sitting in the bus will *(BPSC 68th Prelims)*\
+(A) fall in the forward direction (B) bent towards left side (C) bent towards right side (D) More than one of the above (E) None of the above
 
----
+**2.** A truck starts from rest down a hill with a constant acceleration. It achieves 400 meters in 20 seconds. If the weight of the truck is 7 tons then what will be the force acting on it? *(BPSC 71st Prelims)*\
+(A) 11000 Newtons (B) 12000 Newtons (C) 13000 Newtons (D) 14000 Newtons
 
-## Previous-year questions (with official answers)
+**3.** Energy consumed in a home is 250 units then the total energy in Joule will be: *(BPSC 71st Prelims)*\
+(A) 9 × 10⁵ (B) 8 × 10⁶ (C) 9 × 10⁸ (D) 10⁵
 
-| Paper | Question (short) | Answer | Why |
-|---|---|---|---|
-| 68th | Bus turns right suddenly; passengers… | **lean left** | Inertia of direction |
-| 68th | Goalkeeper pulls hands back to… | **reduce rate of change of momentum** | F = Δp/Δt, larger Δt |
-| 68th | Ball bearings convert static friction into… | **rolling friction** | Rolling < sliding < static |
-| 68th | Positively charged radioactive emission | **Alpha** | He nucleus, +2 |
-| 68th | Shrillness of sound determined by | **wavelength** | Pitch ∝ frequency ∝ 1/λ |
-| 69th | Masses falling freely near the Moon | **same velocity at any instant** | Same g for all masses |
-| 69th | Concave mirror image real, inverted, same size; object is | **at C** | Mirror table |
-| 69th | AC current produced by | **dynamo** | Electromagnetic induction |
-| 69th | Current density is | **a vector** | J has direction |
-| 69th | Pulsars are | **rotating neutron stars** | |
-| 70th | Heat transfer without a medium | **radiation** | |
-| 70th | Equivalent to tesla | **N/(A·m)** | F = BIL |
-| 70th | Solar constant | **1.4 kW/m²** | ≈ 1.36 |
-| 70th | Highly elongated elliptical orbit | **comet** | |
-| 70th | Radiation for relief from body aches | **infrared** | Heat therapy |
-| 70th re-exam | No atmosphere on the Moon because | **escape velocity < rms speed of gas molecules** | |
-| 70th re-exam | Steam burn vs air burn at 100 °C | **steam worse: latent heat** | |
-| 70th re-exam | Shadows are due to | **rectilinear propagation** | |
-| 70th re-exam | Capacitive reactance is | **∝ 1/frequency** | Xc = 1/(2πfC) |
-| 70th re-exam | X-rays deflected by | **none of these** | No charge |
-| 71st | Speed of sound is maximum in | **steel** | Solids are fastest |
-| 71st | Focal length of a plane mirror | **infinity** | |
-| 71st | Not a form of electric power | **IR²** | P = I²R |
-| 71st | Current in a short circuit | **very high** | R → 0 |
-| 71st | 250 units in joules | **9 × 10⁸ J** | 1 kWh = 3.6 MJ |
+**4.** Which term in the following does not denote the electric power in electric circuit? *(BPSC 71st Prelims)*\
+(A) I²R (B) IR² (C) VI (D) V²/R
 
----
+**5.** Which of the following is equivalent to tesla? *(BPSC 70th Prelims)*\
+(A) Newton per Coulomb (B) Ampere per Newton (C) Newton per ampere meter (D) Newton per ampere-second
 
-## Mains angle
-Physics isn't asked directly in Mains (0 marks in 4 years). The concepts feed **GS2 science & technology** answers, though: solar energy and the photovoltaic effect, nuclear energy, semiconductors. One accurate physics line (e.g. *"photovoltaic cells convert light directly into electricity via the photoelectric effect"*) makes a tech answer look informed.
+**6.** The image formed by concave mirror is real, inverted and of the same size as that of the object. The position of the object should be *(BPSC 69th Prelims)*\
+(A) at the focus (B) at the centre of curvature (C) between the focus and centre of curvature (D) beyond the centre of curvature
 
----
+**7.** In which medium, the speed of sound is maximum? *(BPSC 71st Prelims)*\
+(A) Steel (B) Water (C) Air (D) Hydrogen
 
-## Self-test (answers below; cover them first)
+**8.** One of the properties associated with X-rays is that they can be deflected by *(BPSC 70th Prelims, re-exam)*\
+(A) Magnetic fields only (B) Both electric and magnetic fields together (C) Electric fields only (D) None of the above
+
+### Self-test
+
 1. A car brakes suddenly. Which way do the passengers move, and why?
-2. Why do cricketers lower their hands while catching?
-3. A 2 kW heater runs for 3 hours. How many units (kWh) does it use? How many joules?
-4. A box moves at constant speed when pushed with 50 N. What's the friction force?
-5. Which is the correct power formula: I²R or IR²?
-6. Where do you place a bulb in a torch's concave reflector?
-7. Why is the sky blue but the sunset red?
-8. Sound is fastest in which of these: air, water or iron?
-9. Which radioactive emission has no charge?
-10. What does a lactometer measure?
-
-> **Answers:** 1. Forward, because of inertia of motion · 2. It increases the stopping time, which reduces the force · 3. 6 kWh = 6 × 3.6 × 10⁶ = **2.16 × 10⁷ J** · 4. **50 N** · 5. **I²R** · 6. **At the focus (F)** · 7. Short (blue) wavelengths scatter most; at sunset light travels a longer path, so blue is scattered away and red remains · 8. **Iron** · 9. **Gamma** · 10. **Milk purity**
-
----
+2. Why do cricketers lower their hands while taking a catch?
+3. Which mode of heat transfer brings sunlight to Earth?
+4. Where is the bulb placed in a torch's concave reflector?
+5. Which radioactive emission carries no charge?
+6. If the frequency doubles, what happens to a capacitor's reactance?
+7. **Order** by speed of sound, slowest first: water, air, steel, hydrogen.
+8. **Match:** (a) odometer (b) hygrometer (c) lactometer (d) anemometer → (1) humidity (2) milk purity (3) wind speed (4) distance.
 
 ## One-page summary
 
 | Topic | Remember |
 |---|---|
-| Newton 1 | Inertia: **bus right → body left**; brakes → forward |
-| Newton 2 | F = ma = Δp/Δt; **pull back → less force** |
-| Friction | Static > sliding > rolling; **constant velocity → friction = applied force** |
-| Free fall | Same g for all masses; Moon g ≈ ⅙ Earth's |
-| Escape velocity | Earth 11.2 km/s, Moon about 2.4 km/s → Moon has no air |
-| Work / power | W = Fd · P = W/t · 1 HP ≈ 746 W |
-| Energy | KE = ½mv² · PE = mgh · total conserved |
-| Ohm | V = IR · R = ρL/A |
-| Power | **P = VI = I²R = V²/R** (not IR²) |
-| Units of energy | **1 kWh = 3.6 × 10⁶ J** · 1 eV = 1.6 × 10⁻¹⁹ J |
-| Safety | Short circuit → I huge · fuse in series · earthing for people |
-| AC / DC | Dynamo → AC · battery → DC · India 220–230 V, 50 Hz |
-| Magnetism | Tesla = N/(A·m) · current density is a vector |
-| Reactance | Xc ∝ 1/f · X_L ∝ f |
-| Mirrors | Concave at C → same size · bulb at F · plane mirror f = ∞ · convex = rear-view |
-| Light | Shadows: straight-line travel · striped lens → dimmer full image |
-| Colour | R+G = yellow · G+B = cyan · R+B = magenta · RGB = white |
-| Scattering | Blue sky, red sunset, red danger signals |
-| Heat | Radiation needs no medium · steam burns worse (latent heat) |
-| Spectrum | IR heat · UV sterilise · X-ray bones · microwave radar |
-| Sound | Steel > water > air; no sound in vacuum · pitch = frequency · loudness = amplitude |
-| Hearing | 20 Hz – 20 kHz · infra < · ultra > |
-| Nuclear | α +2 (He) · β −1 · γ 0 · X-rays not deflected |
-| Space | Pulsar = rotating neutron star · comets: elongated orbits · solar constant ≈ 1.4 kW/m² |
+| Inertia | ★ Bus right → body left · brakes → forward |
+| Momentum | F = Δp/Δt · ★ pull hands back → longer time, smaller force |
+| Friction | Static > sliding > rolling · ★ constant velocity → friction = push · KE → heat |
+| Gravity | Same g for all masses · Moon g ≈ ⅙ Earth · escape: Earth 11.2, Moon ~2.4 km/s |
+| Work, energy | W = Fd · P = W/t · 1 HP ≈ 746 W · KE + PE stays constant |
+| Ohm, power | R = V/I · ★ P = VI = I²R = V²/R (not IR²) · R = ρL/A |
+| Units | ★ 1 kWh = 3.6 × 10⁶ J · 1 eV = 1.6 × 10⁻¹⁹ J · electron through V gains eV |
+| Safety | ★ Short circuit: R → 0, I huge · fuse in series · earthing for people · parallel wiring |
+| AC, magnetism | Dynamo → AC · ★ tesla = N/(A·m) · current density is a vector · Xc ∝ 1/f |
+| Mirrors | ★ Concave, object at C → same size, real, inverted · plane mirror f = ∞ · convex = rear-view |
+| Light | Shadow = straight-line travel · striped lens → dimmer full image · bigger lens → better resolution |
+| Colour | R+G = yellow · G+B = cyan · R+B = magenta · blue sky, red sunset |
+| Heat | ★ Radiation needs no medium · ★ steam: high latent heat · IR for body aches |
+| Sound | ★ Steel > water > air, none in vacuum · pitch = frequency · loudness = amplitude |
+| Modern | ★ α = He, +2 · β − · γ and X-rays uncharged, not deflected · photocell: light → electricity |
+| Space | Pulsar = rotating neutron star · comet = elongated orbit · solar constant ≈ 1.4 kW/m² |
+| Instruments | Odometer = distance · hygrometer = humidity · lactometer = milk |
 
----
+**Mnemonics:** "**Bus right, body left.**" · "**I-square-R, never I-R-square.**" · "**Sound loves steel, hates space.**"
+
+**Review:** ☐ next day · ☐ 1 week · ☐ 1 month
 
 ## Sources
-- NCERT Science, Class 9: *Motion; Force and Laws of Motion; Gravitation; Work and Energy; Sound*
-- NCERT Science, Class 10: *Light: Reflection and Refraction; The Human Eye and the Colourful World; Electricity; Magnetic Effects of Electric Current*
-- NCERT Physics, Class 11–12, for latent heat, the photoelectric effect and AC circuits (reactance)
-- BPSC final answer keys, 68th–71st Prelims, with BPSC's own remarks (bpsc.bihar.gov.in)
-- PYQs: BPSC 68th–71st Prelims question papers (44 physics questions)
+NCERT Science Class 9 (*Force and Laws of Motion; Gravitation; Work and Energy; Sound*) and Class 10 (*Light; The Human Eye and the Colourful World; Electricity; Magnetic Effects of Electric Current*) · NCERT Physics Class 11–12 (latent heat, photoelectric effect, AC reactance) · NCERT *Our Pasts I*, Class 6 (Aryabhata) · NASA Goddard, solar irradiance (earth.gsfc.nasa.gov) · HyperPhysics, speed of sound in gases (hyperphysics.gsu.edu) · NASA eclipse bulletin, total solar eclipse of 22 July 2009 (eclipse.gsfc.nasa.gov) · BPSC 68th–71st Prelims papers and final answer keys (bpsc.bihar.gov.in).
+
+<div style="break-before: page; font-size: 8.5pt">
+
+## Answers
+
+**Before you read:** 1. Left: the body keeps going straight (inertia of direction). 2. Steam releases its large latent heat as it condenses on the skin. 3. It rises sharply (R ≈ 0, I = V/R); the fuse melts and breaks the circuit.
+
+**Your turn:** A. 250 × 8 = 2,000 J. B. a = 2 × 90 / 6² = 5 m/s², F = 2,000 × 5 = 10,000 N. C. 120 N. D. 2 kW × 3 h = 6 units; 6 × 3.6 × 10⁶ = 2.16 × 10⁷ J.
+
+**PYQs (official keys):** 1. B (inertia of direction) · 2. D (a = 2 × 400 / 20² = 2 m/s²; 7,000 kg × 2 = 14,000 N) · 3. C (250 × 3.6 × 10⁶ = 9 × 10⁸ J) · 4. B · 5. C (from F = BIL) · 6. B · 7. A · 8. D (no charge).
+
+**Self-test:** 1. Forward, by inertia of motion. 2. To stretch the stopping time, which cuts the force. 3. Radiation. 4. At the focus F. 5. Gamma. 6. It halves (Xc ∝ 1/f). 7. Air, hydrogen, water, steel. 8. a-4, b-1, c-2, d-3.
+
+</div>
