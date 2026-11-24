@@ -89,7 +89,7 @@ Bihar's leaders, hoping for a hearing from British officials, kept to constituti
 | When | What | Remember |
 |---|---|---|
 | 1894 ⚠️ | *The Bihar Times* | **Mahesh Narayan** (editor), **Sachchidananda Sinha**; their 1906 pamphlet |
-| 1908 | First Bihar Provincial Conference | President **Ali Imam** (Law Member, Viceroy's Council, 1910) |
+| 1908 | First Bihar Provincial Conference | President **Ali Imam** ⚠️ (one source: Hasan Imam); Law Member, 1910 |
 | ★ 1912 | Bihar and Orissa | Durbar, 12 Dec 1911; **proclaimed 22 Mar** (Bihar Diwas), **in force 1 Apr 1912**; Lieutenant-Governor **Charles Bayley** |
 | ★ 1916 | **Patna High Court** | Stone laid 1 Dec 1913; opened 3 Feb, Letters Patent 9 Feb 1916; Chief Justice Chamier |
 | ★ 1917 | **Patna University** | **1 Oct 1917**; seventh-oldest in India; Bihar, Orissa, Nepal |
