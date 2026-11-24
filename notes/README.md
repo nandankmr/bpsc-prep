@@ -17,3 +17,11 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 | 11 | 5 | National Movement 3B: War, Freedom and Partition (1939–1947) | [PDF](H6-national-movement/03b-war-freedom-and-partition-1939-1947.pdf) | — |
 
 **Folder names** use the syllabus bucket codes from `tools/TAGGING.md` (e.g. `H6` = National movement). These codes never appear inside the PDFs.
+
+## Current affairs (monthly digests)
+Format: question-shaped facts, Bihar first with a district map, ≠/⚓ markers, 25 MCQs, Holders Register. Design: [CA-current-affairs/DESIGN.md](CA-current-affairs/DESIGN.md).
+
+| Month | English | Hindi | Status |
+|---|---|---|---|
+| Oct 2026 | [PDF](CA-current-affairs/2026-10.pdf) | — | **Draft**: Top 20 and flagged facts verified; about 25 lower-priority items still to verify |
+
