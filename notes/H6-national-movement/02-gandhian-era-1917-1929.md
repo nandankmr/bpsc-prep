@@ -1,6 +1,6 @@
 # National Movement, Part 2: The Gandhian Era (1917–1929)
 
-*Bucket **H6** · Block 2 (Modern history) · Week 4 (21–27 Dec 2026) · about 13 hours · Part 1 (1858–1918) came before; Part 3 (1929–1947) follows in Week 5*
+*Bucket **H6** · Block 2 (Modern history) · Week 4 (21–27 Dec 2026) · about 13 hours · Part 1 (docs 1A and 1B, 1858–1918) came before; Part 3 (1929–1947) follows in Week 5*
 
 **Read alongside:** Spectrum, *A Brief History of Modern India* (Rajiv Ahir), the chapters from Gandhi's arrival to the Nehru Report. **Part 1** ended with the Montford Report (1918) and Gandhi's return (1915); this doc picks up there.
 
