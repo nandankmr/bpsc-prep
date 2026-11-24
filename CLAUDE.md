@@ -39,7 +39,14 @@ The goal is easy to understand, intuitive, and exam-focused. Write in Markdown, 
 
 **Length:** 5–7 pages; split anything bigger into parts (1A, 1B…). Maths and science docs can keep a lighter story section, since the concepts carry them.
 
-**Hindi versions:** a doc's Hindi version is `NN-topic.hi.md` (and its `.pdf`). It is **not a word-for-word translation**. Use the terms BPSC itself uses in its Hindi papers, then standard Hindi sources (NCERT Hindi, the Hindi editions of standard books), recorded in the shared glossary.
+**Hindi versions:** a doc's Hindi version is `NN-topic.hi.md` (and its `.pdf`). It is **not a word-for-word translation**. Write natural exam Hindi.
+- **Terms, in this order:**
+  1. **BPSC's own Hindi**, from `papers/catalog/glossary.jsonl` and the `question_hi` of the topic's PYQs.
+  2. **Terms checked against real Hindi sources**: web-search Hindi coaching material (Drishti Hindi, NEXT IAS, PW and similar), NCERT Hindi, or the Hindi text of the Constitution.
+  3. Anything still unconfirmed is marked **⚠️ अपुष्ट** with the English term kept beside it. **Never present my own coinage as standard.**
+- **Every Hindi doc ends its exam corner with a term table** (English ↔ हिंदी ↔ आधार: BPSC / स्रोत ✓ / ⚠️ अपुष्ट), and cites the sources used.
+- **PYQs** are quoted in BPSC's own Hindi wording (`question_hi`), with Hindi answers.
+- **Template:** Doc 06's Hindi pilot, `notes/H6-national-movement/01a-the-awakening-1858-1905.hi.md`.
 
 ## Accuracy rules
 - Facts come from official or standard sources first: BPSC, government sites, NCERTs, standard books. Cross-check anything from coaching sites.
