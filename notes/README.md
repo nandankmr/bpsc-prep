@@ -19,6 +19,7 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 | 13 | 7 | Bihar Freedom Movement 2: Making Bihar, and Bihar in the Struggle (1905–1947) | [PDF](H7-bihar-freedom-movement/02-bihar-in-the-struggle-1905-1947.pdf) | [PDF](H7-bihar-freedom-movement/02-bihar-in-the-struggle-1905-1947.hi.pdf) |
 | 14 | 8 | Colonial Rule 1: Expansion, Administration and Economy (1757–1857) | [PDF](H4-colonial-rule/01-colonial-rule-administration-economy.pdf) | — |
 | 15 | 9 | Colonial Rule 2: The 19th-Century Resurgence (social and religious reform) | [PDF](H4-colonial-rule/02-19th-century-resurgence.pdf) | — |
+| 16 | 9 | Colonial Rule 3: Western Education and the Press in Bihar (1813–1947) | [PDF](H4-colonial-rule/03-western-education-and-press-in-bihar.pdf) | — |
 | 17 | 9 | National Movement 4: Gandhi, Tagore and Nehru, Ideas and Legacy | [PDF](H6-national-movement/04-gandhi-tagore-nehru.pdf) | — |
 
 **Folder names** use the syllabus bucket codes from `tools/TAGGING.md` (e.g. `H6` = National movement). These codes never appear inside the PDFs.
