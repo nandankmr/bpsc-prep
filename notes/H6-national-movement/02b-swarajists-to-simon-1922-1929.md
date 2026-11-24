@@ -1,178 +1,271 @@
 # Between the Storms: Swarajists to Simon (1922–1929)
 
-*Doc 09 · Week 4 · National Movement 2B · two sittings of about 1 hour each*
+*Doc 09 · Week 4 · National Movement 2B: Between the Storms, Swarajists to Simon (1922–1929) · two sittings of about 1 hour each*
 
-> **How to read this:** read **the story** like an article first, with no notes. Then study **the core**, where ★ marks the must-know facts. Leave the **exam corner** for your PYQ session.
+> **How to read this:** read **the story** first, with no notes, then **the core**. Keep the **exam corner** for a separate session. Answers are on the last page.
+>
+> **Legend:** ★ = must-know (asked before, or very likely). ◆ = Bihar link. Everything else is good to know.
 
----
+<div style="break-inside: avoid">
+
+| **Before you read:** guess these three | **From earlier docs:** answer from memory |
+|---|---|
+| 1. In 1922 the Congress met in Bihar and split over one question. Where, and what was it? | 1. Who was hanged for the Muzaffarpur bomb of 1908? |
+| 2. Why did every Indian party boycott a commission that arrived in 1928? | 2. Where and when did the Congress and the League sign a pact? |
+| 3. Bhagat Singh threw bombs into the Assembly in 1929 but made sure no one died. Why? | 3. What was the tinkathia system, and where? |
+| | 4. What did the Rowlatt Act allow, and what happened on 13 April 1919? |
+| | 5. Why did Gandhi call off Non-Cooperation in February 1922? |
+
+</div>
 
 ## The story (read this first)
 
-When Gandhi went to jail in March 1922, he left behind a movement that had been stopped at its height (Doc 08: Gandhi Arrives). What should the Congress do now? It split into two camps.
+Gandhi's jailing in March 1922 left the Congress with a stopped movement and no plan. Should it enter the councils set up by the 1919 reforms? C. R. Das and Motilal Nehru said yes: sit inside and **wreck them from within**. Rajendra Prasad, Vallabhbhai Patel and C. Rajagopalachari said no: keep the boycott and work in the villages.
 
-**C. R. Das and Motilal Nehru** said: the councils are where the government sits, so **enter them and wreck them from within**. These were the "pro-changers". **Rajendra Prasad, Vallabhbhai Patel and C. Rajagopalachari** said: keep boycotting, go to the villages and do **constructive work**. These were the "no-changers". At the **Gaya session (December 1922)**, with Das himself presiding, council entry was voted down. So on **1 January 1923** Das and Motilal formed their own **Swaraj Party**, and a special session at Delhi later that year let them contest. They did well: they outvoted the government again and again, and **Vithalbhai Patel** became President of the Central Legislative Assembly (1925). But when **C. R. Das died in June 1925**, the party began to fade.
+The clash came in Bihar, at the **Gaya Congress of December 1922**: Das presided, yet council entry was voted down. On 1 January 1923 he and Motilal formed the **Swaraj Party**, and a special session at Delhi later that year let them contest. The Swarajists often outvoted the government, and in 1925 Vithalbhai Patel became the first Indian President of the Central Legislative Assembly. But Das died that June, and the party faded.
 
-Gandhi, released in 1924, took the quiet road. He promoted **khadi and the spinning wheel** (the All-India Spinners' Association, 1925), national schools, and the fight against untouchability, as in the **Vaikom Satyagraha** in Travancore. When Hindu-Muslim riots broke out he fasted **21 days for communal unity** (1924). The historian Bipan Chandra calls this rhythm **"Struggle-Truce-Struggle"**: a mass struggle, then a pause to build, then struggle again. The quiet years built the cadre for the next storm.
+Gandhi, released in 1924, chose the quieter road. He spread khadi through the All-India Spinners' Association (1925), backed the Vaikom Satyagraha for lower castes' use of temple roads, and fasted 21 days for Hindu-Muslim unity. The historian Bipan Chandra calls this rhythm **Struggle-Truce-Struggle**: mass struggle, a pause to build strength, then struggle again.
 
-Not everyone accepted quiet. Young men angered by the sudden end of Non-Cooperation, and inspired by the **Russian Revolution**, turned to armed revolution. The **Hindustan Republican Association** (Kanpur, 1924) robbed a government train at **Kakori** (1925), and four of its members, including **Ram Prasad Bismil and Ashfaqulla Khan**, were hanged. In 1928 **Chandrashekhar Azad and Bhagat Singh** renamed it the **Hindustan Socialist Republican Association**: the goal was now a socialist India. Workers and peasants were organising too. Trade unions had a national body, the **AITUC** (1920), and gained legal status in 1926. At **Bardoli** (1928) peasants beat a revenue hike under Vallabhbhai Patel, whom the women there named **"Sardar"**. In Bihar, **Swami Sahajanand Saraswati** founded the **Bihar Provincial Kisan Sabha** at the Sonepur fair (1929).
+Others would not wait. Young men angry at Non-Cooperation's sudden end, and stirred by the Russian Revolution, took up arms. The **Hindustan Republican Association** (Kanpur, 1924) robbed a government train at **Kakori** in 1925, and four of its men, among them Ram Prasad Bismil and Ashfaqulla Khan, were hanged. In 1928 Chandrashekhar Azad and Bhagat Singh added "Socialist" to its name: the aim was now a socialist India.
 
-Then Britain made a blunder that united everyone. In **November 1927** it appointed the **Simon Commission** to review the reforms: seven British MPs and **not one Indian**. When it landed in **February 1928** it was met with black flags, hartals and the cry **"Simon Go Back"**. In Lahore the police beat **Lala Lajpat Rai**, who died weeks later. Bhagat Singh's group shot the police officer **Saunders** in revenge, and in **April 1929** Bhagat Singh and **B. K. Dutt** threw harmless bombs into the Central Legislative Assembly and calmly courted arrest.
+Workers and peasants organised too. The AITUC, founded in 1920 under Lala Lajpat Rai, gave trade unions a national voice. In Awadh, Baba Ram Chandra, once an indentured labourer in Fiji, roused peasants with the Ramayana. At **Bardoli** (1928) peasants beat a revenue hike under Vallabhbhai Patel, whom the women there called "Sardar". In Bihar, Swami Sahajanand Saraswati founded the **Bihar Provincial Kisan Sabha** at the Sonepur fair in 1929.
 
-A British minister, Lord Birkenhead, taunted Indians that they could not even agree on a constitution. The answer was the **Nehru Report (1928)**: dominion status, joint electorates and fundamental rights. But **Jinnah**'s amendments were rejected, and in 1929 he put forward his own **14 points**, a sign of the separate road the League would take. The Congress gave Britain **one year** to grant dominion status. Viceroy Irwin's promise (October 1929) gave no date. So in **December 1929, at Lahore**, under **Jawaharlal Nehru**, the Congress declared its goal: **Purna Swaraj**, complete independence. That story is **Doc 10: The Road to Independence**.
+Then Britain made a blunder that united everyone. In November 1927 it appointed the **Simon Commission** to review the reforms: seven British MPs, not one Indian. It was met with black flags and "Simon Go Back". At Lahore the police beat Lala Lajpat Rai, who died weeks later. Bhagat Singh's group shot a police officer in revenge, and in April 1929 Bhagat Singh and B. K. Dutt threw **harmless bombs** into the Central Legislative Assembly and waited to be arrested.
 
----
+Britain had taunted Indians that they could not agree on a constitution. The answer was the **Nehru Report** (1928): dominion status, joint electorates, fundamental rights. Jinnah's amendments were rejected, and in 1929 he issued his own 14 points. The Congress gave Britain a year to grant dominion status. None came, and in December 1929, at Lahore, it declared a new goal: **Purna Swaraj**, complete independence.
 
-## The picture: from the quiet years to Purna Swaraj
+> **Close the page and write five lines:** the split over the councils, what Gandhi did in the truce, the revolutionaries, who else organised, and how Simon revived the struggle.
 
-<svg viewBox="0 0 680 222" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="11" text-anchor="middle">
-<rect x="34" y="104" width="311" height="18" rx="4" fill="#e67e22"/><text x="189" y="117" fill="#fff" font-weight="bold">Swarajists &amp; constructive work</text>
-<rect x="345" y="104" width="325" height="18" rx="4" fill="#1f6f8b"/><text x="507" y="117" fill="#fff" font-weight="bold">Revival: Simon to Lahore</text>
-<g fill="#1d232b">
-<line x1="45" y1="66" x2="45" y2="104" stroke="#999"/><text x="45" y="30" font-weight="bold">1922</text><text x="45" y="44">Gaya:</text><text x="45" y="57">C. R. Das</text>
-<line x1="125" y1="122" x2="125" y2="156" stroke="#999"/><text x="125" y="170" font-weight="bold">1923</text><text x="125" y="183">Swaraj</text><text x="125" y="196">Party</text>
-<line x1="205" y1="66" x2="205" y2="104" stroke="#999"/><text x="205" y="30" font-weight="bold">1924</text><text x="205" y="44">HRA;</text><text x="205" y="57">Vaikom</text>
-<line x1="285" y1="122" x2="285" y2="156" stroke="#999"/><text x="285" y="170" font-weight="bold">1925</text><text x="285" y="183">Kakori;</text><text x="285" y="196">AISA</text>
-<line x1="405" y1="66" x2="405" y2="104" stroke="#999"/><text x="405" y="30" font-weight="bold">1927</text><text x="405" y="44">Simon</text><text x="405" y="57">Commission</text>
-<line x1="485" y1="122" x2="485" y2="156" stroke="#999"/><text x="485" y="170" font-weight="bold">1928</text><text x="485" y="183">Nehru Report;</text><text x="485" y="196">HSRA, Bardoli</text>
-<line x1="565" y1="66" x2="565" y2="104" stroke="#999"/><text x="565" y="30" font-weight="bold" fill="#c0392b">1929</text><text x="565" y="44" fill="#c0392b">Bihar Kisan</text><text x="565" y="57" fill="#c0392b">Sabha ★</text>
-<line x1="630" y1="122" x2="630" y2="156" stroke="#999"/><text x="630" y="170" font-weight="bold">Dec 1929</text><text x="630" y="183">Lahore:</text><text x="630" y="196">Purna Swaraj</text>
+<div style="break-inside: avoid">
+
+## The picture: a truce, not a surrender
+
+After 1922 mass action fell, but four streams kept the movement alive until Simon.
+
+<div style="width:88%">
+<svg viewBox="0 6 680 250" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="11">
+<line x1="22" y1="190" x2="22" y2="46" stroke="#8a96a3" stroke-width="1.5"/>
+<path d="M17,54 L22,44 L27,54" stroke="#8a96a3" stroke-width="1.5" fill="none"/>
+<text transform="rotate(-90 14 150)" x="14" y="150" font-size="10" fill="#5b6573">mass action</text>
+<path d="M40,58 C90,50 140,50 166,58 C180,110 195,172 228,175 L505,175 C530,172 545,140 560,120 C585,92 610,72 640,52" stroke="#1f6f8b" stroke-width="3.5" fill="none"/>
+<text x="44" y="38" font-weight="bold">STRUGGLE: Non-Cooperation, 1920–22</text>
+<text x="676" y="30" text-anchor="end" font-weight="bold">STRUGGLE again:</text>
+<text x="676" y="44" text-anchor="end" font-weight="bold">Purna Swaraj, Dec 1929</text>
+<text x="236" y="92" font-weight="bold">Four streams in the lull</text>
+<text x="236" y="110">Councils: Swarajists (◆ Bihar: S. K. Singh)</text>
+<text x="236" y="127">Villages: khadi, Vaikom, 21-day fast</text>
+<text x="236" y="144">Underground: HRA, Kakori → HSRA</text>
+<text x="236" y="161">Fields, mills: AITUC, Bardoli, ◆ Kisan Sabha</text>
+<text x="552" y="160" font-size="10.5">← Simon unites all</text>
+<text x="366" y="195" text-anchor="middle" font-weight="bold">TRUCE, 1922–27</text>
+<line x1="40" y1="205" x2="640" y2="205" stroke="#1d232b" stroke-width="1.5"/>
+<g font-size="9.5" text-anchor="middle" fill="#333">
+<text x="40" y="218">1920</text><text x="100" y="218">21</text><text x="160" y="218">22</text><text x="220" y="218">23</text><text x="280" y="218">24</text><text x="340" y="218">25</text><text x="400" y="218">26</text><text x="460" y="218">27</text><text x="520" y="218">28</text><text x="580" y="218">1929</text>
 </g>
-<text x="340" y="218" font-size="10" fill="#5b6573">Red = Bihar event</text>
+<g font-size="10" text-anchor="middle">
+<text x="160" y="233">Chauri Chaura</text>
+<text x="280" y="233">HRA · Vaikom</text>
+<text x="505" y="233">Simon appointed</text>
+<text x="676" y="233" text-anchor="end">◆ Kisan Sabha</text>
+<text x="222" y="247">◆ Gaya · Swaraj Party</text>
+<text x="338" y="247">Kakori</text>
+<text x="548" y="247">Bardoli · Nehru Report</text>
+</g>
 </svg>
+</div>
 
----
+</div>
 
 ## The core
 
-**Legend:** ★ = must-know (asked before, or very likely). Everything else is good to know.
+### 1. Councils or villages? Swarajists and no-changers (1922–1927) · Prelims ×1
 
-### 1. Swarajists vs no-changers (1922–27) ★
+<div style="break-inside: avoid">
 
-| ★ **Pro-changers (Swarajists)** | **No-changers** |
-|---|---|
-| **C. R. Das, Motilal Nehru**, Vithalbhai Patel | **Rajendra Prasad**, Vallabhbhai Patel, C. Rajagopalachari, M. A. Ansari |
-| **Enter the councils and "wreck them from within"** | Keep boycotting; do **constructive work** |
-
-- ★ **Gaya session (December 1922), president C. R. Das** (70th re-exam): council entry **voted down**. Das and Motilal formed the **Congress-Khilafat Swaraj Party (1 January 1923)**.
-- **Delhi special session (September 1923), Abul Kalam Azad** (youngest president, 35): Swarajists **allowed** to contest.
-- **Achievements:** outvoted the government often; **Vithalbhai Patel became President of the Central Legislative Assembly (1925)**. **Decline:** **C. R. Das died (June 1925)**; "responsivists" broke away; a walkout in 1926.
-- ★ **Bihar:** BPSC says the Swaraj Dal in Bihar was set up by **Shri Krishna Singh** (68th). ⚠️ Only quiz sites state this; standard books are silent. Learn BPSC's answer.
-
-### 2. Gandhi's constructive programme ★
-Gandhi was released in 1924. The **All-India Spinners' Association (September 1925)** ⚠️ (some accounts tie it to that month's AICC meeting at Patna; unconfirmed); national schools; the **Vaikom Satyagraha** (Travancore, 1924–25, temple roads for lower castes); a **21-day fast for Hindu-Muslim unity** (1924).
-
-> ★ **"Struggle-Truce-Struggle" (S-T-S):** historian Bipan Chandra's name for the Congress rhythm: mass struggle, then a pause for construction, then struggle again. The 1922–27 years are the "truce". (BPSC asked about it in the 70th, then deleted the question.)
-
-### 3. Revolutionaries, phase two (1924–29) ★
-**Why the revival?** The sudden end of Non-Cooperation, and **socialism** after the Russian Revolution.
-
-| Event | Date | Key people |
+| | Pro-changers (Swarajists) | No-changers |
 |---|---|---|
-| ★ **Hindustan Republican Association (HRA)** | **Oct 1924, Kanpur** | **Sachindranath Sanyal, Ram Prasad Bismil** |
-| ★ **Kakori train robbery** (near Lucknow) | **9 Aug 1925** | Hanged 1927: **Bismil, Ashfaqulla Khan, Roshan Singh, Rajendra Lahiri** |
-| ★ **HSRA** ("Socialist" added) | **8–9 Sept 1928, Feroz Shah Kotla, Delhi** | **Chandrashekhar Azad, Bhagat Singh**, Sukhdev |
-| **Saunders** shot, to avenge Lajpat Rai (beaten at a Simon protest, died 17 Nov 1928) | **17 Dec 1928**, Lahore | Bhagat Singh, **Rajguru**, Azad |
-| ★ **Harmless bombs in the Central Legislative Assembly**, against the Public Safety and Trade Disputes Bills; they courted arrest shouting *Inquilab Zindabad* | **8 Apr 1929** | **Bhagat Singh and Batukeshwar Dutt** (70th re-exam) |
-| **Jatin Das** dies after a hunger strike of about 63 days | 13 Sept 1929 | Lahore jail |
+| Leaders | **C. R. Das, Motilal Nehru**, Vithalbhai Patel | **Rajendra Prasad**, Vallabhbhai Patel, C. Rajagopalachari, M. A. Ansari |
+| Plan | Enter the councils and **"wreck them from within"** | Keep the boycott; do **constructive work** in the villages |
 
-**Bihar:** **Yogendra Shukla** (Muzaffarpur) was a founding member of the HSRA. The executions of 23 March 1931 are in Doc 10.
+</div>
 
-### 4. Workers and peasants organise (1918–29) ★
-**Workers:** Madras Labour Union (1918, B. P. Wadia); ★ **AITUC: 31 October 1920, Bombay, first president Lala Lajpat Rai** (70th re-exam); the **Trade Unions Act 1926** gave unions legal status; after the 1928 strikes came the **Meerut Conspiracy Case (March 1929)** against 31 labour leaders.
+- ★ ◆ **Gaya Congress, December 1922**, president **C. R. Das**: council entry **voted down** (70th re-exam).
+- ★ **Swaraj Party, 1 January 1923** (Congress-Khilafat Swaraj Party): Das president, Motilal secretary.
+- **Delhi special session, September 1923**, president **Abul Kalam Azad** (about 35, the youngest): Swarajists **allowed** to contest.
+- **Vithalbhai Patel**, first Indian President of the Central Legislative Assembly (August 1925). **Das died in June 1925**.
 
-| Movement | Year | Leader | Note |
+### 2. Gandhi's constructive programme (1924–1928) · Mains ×1, Prelims ×1 (deleted)
+
+<div style="break-inside: avoid">
+
+| Work | Remember |
+|---|---|
+| Khadi | **All-India Spinners' Association**, September 1925 |
+| Untouchability | **Vaikom Satyagraha**, Travancore (March 1924–November 1925): the right of lower castes to use the roads round the temple |
+| Communal unity | **21-day fast**, Delhi, September–October 1924, after riots at Kohat |
+
+</div>
+
+> ★ **Struggle-Truce-Struggle (S-T-S):** Bipan Chandra's name for the Congress rhythm; 1922–27 was a "truce". BPSC asked about it (70th), then deleted the question.
+
+<div style="break-inside: avoid">
+
+### 3. Revolutionaries, phase two (1924–1929) · Prelims ×1
+
+**Why the revival?** Non-Cooperation's sudden end, and socialism after the Russian Revolution.
+
+| Event | When, where | Who |
+|---|---|---|
+| ★ **HRA founded → Kakori train robbery** | Oct 1924, Kanpur → **9 Aug 1925**, near Lucknow | Sachindranath Sanyal, **Ram Prasad Bismil**. Hanged Dec 1927: Bismil, **Ashfaqulla Khan**, Roshan Singh, Rajendra Lahiri |
+| HSRA ("Socialist" added) | 8–9 Sep 1928, Feroz Shah Kotla, Delhi | **Chandrashekhar Azad, Bhagat Singh**, Sukhdev; ◆ Yogendra Shukla |
+| Saunders shot (mistaken for Scott) | 17 Dec 1928, Lahore | Bhagat Singh, **Rajguru**, Azad |
+| ★ **Harmless bombs in the Central Legislative Assembly**, against the Public Safety and Trade Disputes Bills | **8 Apr 1929** | **Bhagat Singh and Batukeshwar Dutt**; courted arrest shouting *Inquilab Zindabad* (70th re-exam) |
+
+</div>
+
+### 4. Workers and peasants organise (1920–1929) · Prelims ×2
+
+**Workers:** ★ **AITUC, 31 October 1920, Bombay**, first president **Lala Lajpat Rai** (70th re-exam). The **Trade Unions Act 1926** made unions legal. The **Meerut Conspiracy Case** (March 1929) put 31 labour leaders on trial.
+
+<div style="break-inside: avoid">
+
+| Movement | Year | Leader | Remember |
 |---|---|---|---|
-| ★ **Awadh Kisan Sabha** | 1920 | **Baba Ram Chandra**, Jawaharlal Nehru | Baba Ram Chandra: ex-**indentured labourer in Fiji** who recited **Tulsidas's Ramayana** (68th) |
-| **Eka movement** | 1921–22 | **Madari Pasi** | Hardoi, Bahraich (UP) |
-| ★ **Darbhanga tenants** (Bihar) | 1919–20 | **Swami Vidyanand** | Against rent rises (68th; Doc 08) |
-| ★ **Bardoli Satyagraha** | 1928 | **Vallabhbhai Patel** | Against a 22% revenue hike; women gave him the title **"Sardar"** |
-| ★ **Bihar Provincial Kisan Sabha** | **1929, Sonepur fair** | **Swami Sahajanand Saraswati** | All-India Kisan Sabha 1936 (Doc 10) |
+| ★ **Awadh Kisan Sabha** | 1920 | **Baba Ram Chandra**, with Jawaharlal Nehru | Ex-indentured labourer in **Fiji**; recited **Tulsidas's Ramayana** (68th) |
+| ★ **Bardoli Satyagraha** | 1928 | **Vallabhbhai Patel** | Against a revenue hike of about 22%; the women named him **"Sardar"** |
+| ★ ◆ **Bihar Provincial Kisan Sabha** | **1929**, Sonepur fair | **Swami Sahajanand Saraswati** | Its leader in Bihar (71st); All India Kisan Sabha, 1936 |
 
-### 5. Simon Commission, Nehru Report and Jinnah's 14 points (1927–29) ★
-- ★ **Simon Commission (appointed November 1927):** seven British MPs under **Sir John Simon** (Attlee among them), **no Indian member** (71st), two years ahead of the 1919 Act's review date. The **Madras Congress (December 1927, M. A. Ansari)** resolved to boycott it, and also declared **complete independence** the goal. It landed at **Bombay on 3 February 1928** to a hartal and **"Simon Go Back"**. Lajpat Rai was fatally injured at Lahore.
-- ★ **Nehru Report (August 1928):** India's answer to Lord Birkenhead's taunt that Indians couldn't agree on a constitution. Committee chaired by **Motilal Nehru**, with **Sir Ali Imam of Bihar**, Tej Bahadur Sapru and Subhas Bose among its members. It asked for **dominion status**, **joint electorates** with reserved seats for minorities, **linguistic provinces**, **19 fundamental rights** and **universal adult suffrage**. Jawaharlal and Bose wanted full independence; at the **Calcutta All Parties Convention (December 1928)** Jinnah's amendments were rejected.
-- ★ **Jinnah's 14 points (March 1929):** a federation with **residuary powers to provinces**; **one-third Muslim seats** at the centre; **separate electorates to stay**; Muslim majorities in Punjab, Bengal and NWFP untouched; **Sindh separated from Bombay**; a Muslim share in services. These became the League's base demands.
-- **The bridge to Doc 10:** the **Calcutta Congress (December 1928, Motilal Nehru)** gave Britain **one year** to grant dominion status. **Irwin's declaration (31 October 1929)** gave no date, so the **Lahore Congress (December 1929, Jawaharlal Nehru)** adopted **Purna Swaraj**.
+</div>
 
----
+### 5. From Simon to Jinnah's 14 points (1927–1929) · Prelims ×1
 
-## Bihar in this period ★
-*(More in the Bihar freedom-movement docs.)*
-- ★ **Shri Krishna Singh**: BPSC's answer for founding the Swaraj Dal in Bihar (68th; ⚠️ see §1).
-- **Gaya (1922):** the Congress session in Bihar where council entry was voted down, under C. R. Das (70th re-exam).
-- **Yogendra Shukla:** a founding member of the HSRA (1928).
-- **Sir Ali Imam** sat on the Nehru Committee (1928).
-- ★ **Swami Sahajanand Saraswati** founded the **Bihar Provincial Kisan Sabha** at the **Sonepur fair (1929)**.
+- ★ **Simon Commission**, appointed **November 1927**: seven British MPs (Attlee among them), **no Indian member** (71st); two years before the 1919 Act's review date.
+- **Boycott:** resolved at Madras (December 1927). Landed at Bombay, **3 February 1928**: **"Simon Go Back"**. Lajpat Rai, beaten at Lahore, died 17 November 1928.
+- ★ **Nehru Report, August 1928**, the answer to Lord Birkenhead's taunt: committee under **Motilal Nehru** (◆ Ali Imam, Sapru, Subhas Bose). **Dominion status**, **joint electorates** with reserved seats, linguistic provinces, 19 fundamental rights.
+- **Jinnah's 14 points, 28 March 1929**: residuary powers to provinces, **one-third of central seats** for Muslims, **separate electorates**, Sindh out of Bombay.
+- **Bridge:** Calcutta Congress (December 1928, Motilal) gave **one year**; Irwin (31 October 1929) named no date; **Lahore** (December 1929, Jawaharlal): **Purna Swaraj**.
+
+### 6. Bihar in this period · Prelims ×1
+
+<div style="break-inside: avoid">
+
+| Who | Remember |
+|---|---|
+| ◆ Swaraj Dal in Bihar | **Shri Krishna Singh**, says BPSC (68th). ⚠️ Not confirmed in standard histories; learn BPSC's answer |
+| ◆ Yogendra Shukla | Of Muzaffarpur district (now Vaishali); a founder member of the **HSRA** (1928) |
+| ◆ Sir Ali Imam | A member of the **Nehru Committee** (1928) |
+
+</div>
+
+## Traps and don't-confuse
+
+- **HRA** (1924, Kanpur, Bismil) → **HSRA** (1928, Delhi, Azad, Bhagat Singh).
+- Patel *assisted* at **Kheda** (1918) but *led* at **Bardoli** (1928).
+- Nehru Report: **joint** electorates. Jinnah's 14 points: **separate** ones.
+- **Vidyanand**: Darbhanga tenants (1919–20). **Sahajanand**: Kisan Sabha.
+- Assembly bombs: Bhagat Singh and **B. K. Dutt**. Saunders: shot as **Scott**.
 
 ## Exam corner
 
 ### Why this matters
-- **Mains:** *"Assess the constructive works of Mahatma Gandhi"* (70th, 38 marks), and the end of the 71st's 38-marker on *constitutional agitation → mass mobilisation, with Bihar's role*.
-- **Prelims:** 6 counted questions (68th: 2, 70th re-exam: 3, 71st: 1) plus 1 deleted (70th).
+Prelims: 8 questions (68th–71st), one later deleted; three on Bihar.
+Mains: constructive work (70th, 38 marks); this period in a 71st 38-marker.
 
-### Previous-year questions (official answers)
+### PYQs as real MCQs (answers on the last page)
 
-| Paper | Question (short) | Answer |
-|---|---|---|
-| 68th | The "sanyasi from Fiji with Tulsidas's Ramayana" | **Baba Ram Chandra** |
-| 68th | Established the Swaraj Dal in Bihar | **Shri Krishna Singh** (⚠️ BPSC's answer; not in standard books) |
-| 70th | "Struggle-Truce-Struggle" came into prominence with a call for… | **Deleted by BPSC** |
-| 70th re-exam | AITUC was formed in | **1920** |
-| 70th re-exam | Threw harmless bombs in the Central Legislative Assembly | **More than one** (Bhagat Singh, B. K. Dutt) |
-| 70th re-exam | President of the Gaya session, 1922 | **C. R. Das** |
-| 71st | Commission that angered all parties for having no Indian member | **Simon Commission** |
-| Mains 70th | Assess the constructive works of Mahatma Gandhi (38) | skeleton A |
-| Mains 71st | Constitutional agitation → mass mobilisation, with Bihar (38) | skeleton B (this period's part) |
+<div style="columns: 2; column-gap: 22pt; font-size: 9.5pt">
 
-### Mains skeletons
-**A. "Assess the constructive works of Mahatma Gandhi" (70th, 38 marks, about 400 words)**
-- *Introduction:* for Gandhi, Swaraj meant **self-reform plus freedom**. He listed **18 items** in *Constructive Programme: Its Meaning and Place* (**1941**, revised 1945).
-- *Economic:* **khadi and charkha** (AISA 1925), **village industries** (AIVIA 1934), self-reliant villages.
-- *Social:* **untouchability** (Vaikom; **Harijan Sevak Sangh 1932**, 68th; the paper *Harijan*), **communal unity**, **prohibition**, women, adivasis.
-- *Education:* national schools (1920–21), **Nai Talim / Wardha scheme (1937)**, adult education, Hindustani.
-- *Political role:* built a **cadre and mass base**; filled the "truce" years of S-T-S.
-- *Bihar:* Champaran's **schools and sanitation work (1917)**; **Bihar Vidyapith and Sadaqat Ashram (1921)**.
-- *Assessment:* **gains:** mass base, dignity of labour, a moral core to nationalism; echoed in the **Directive Principles** (Articles 40, 43, 47) and **Article 17**. **Limits:** khadi couldn't compete with mills; Ambedkar said it didn't attack caste at the root; communal unity failed.
-- *Conclusion:* "Constructive work made Indians **fit for** Swaraj while they fought **for** it."
+**1.** Who was the President of the Indian National Congress at the Gaya Session of 1922? *(BPSC 70th Prelims, re-exam)*\
+(A) Chittaranjan Das (B) Mahatma Gandhi (C) Hakim Ajmal Khan (D) None of the above
 
-**B. 71st, "Constitutional agitation → mass mobilisation, with Bihar's role" (38), the 1922–29 part** (Doc 08 has 1917–22; Doc 10 adds Civil Disobedience and Quit India):
-- *1922–28:* Swarajists in the councils, constructive work in villages (**Gaya 1922**); AITUC and kisan sabhas (**Bihar Kisan Sabha 1929**).
-- *1928–29:* the Simon boycott, socialist youth (HSRA; **Yogendra Shukla**), the Nehru Report (**Ali Imam**), and the goal shifts to **Purna Swaraj**.
-- *Link line:* "In these twelve years (1917–29) the **method** moved from petition to satyagraha, the **base** from the educated to the masses, and the **goal** from self-government to complete independence."
+**2.** Who established Swaraj Dal in Bihar? *(BPSC 68th Prelims)*\
+(A) Shri Krishna Singh (B) Ramlal Shah (C) Bankim Chandra Mitra (D) More than one of the above (E) None of the above
 
-### Memory hooks and don't-confuse
-- **Revolutionaries: 24-25-28-28-29** = HRA, Kakori, HSRA, Saunders, Assembly bomb.
-- **Presidents:** Das (Gaya 1922) · Azad (Delhi 1923) · Gandhi (Belgaum 1924) · Sarojini (Kanpur 1925) · Ansari (Madras 1927) · Motilal (Calcutta 1928) · Jawaharlal (Lahore 1929).
+**3.** The political strategy Struggle-Truce-Struggle or S-T-S came into prominence with a call for *(BPSC 70th Prelims)*\
+(A) Quit India (B) Swadeshi Movement (C) Khilafat issue (D) Boycott of Simon Commission
 
-| X | vs | Y |
-|---|---|---|
-| **HRA 1924** (Kanpur; Sanyal, Bismil) | | **HSRA 1928** (Delhi; Azad, Bhagat Singh) |
-| **Kheda 1918** (Patel assists; Doc 08) | | **Bardoli 1928** (Patel leads, becomes "Sardar") |
-| **Nehru Report 1928:** dominion status, joint electorates | | **Jinnah's 14 points 1929:** separate electorates, one-third seats |
+**4.** "A Sanyasi who came to that district after a spell as an indentured labourer in Fiji, carrying a copy of Tulsidas *Ramayana* on his back from which he would recite verses to rural audience." The peasant leader referred to here is *(BPSC 68th Prelims)*\
+(A) Jhinguri Singh (B) Yadunandan Sharma (C) Baba Ram Chandra (D) More than one of the above (E) None of the above
 
-### Self-test (answers below)
-1. Who formed the Swaraj Party, when, and after which session?
-2. What does "Struggle-Truce-Struggle" mean?
-3. Who threw the bombs in the Assembly, when, and against which bills?
-4. Who founded the Bihar Provincial Kisan Sabha, where and when?
-5. Why was the Simon Commission boycotted, and what was India's answer?
+**5.** All India Trade Union Congress was formed in the year *(BPSC 70th Prelims, re-exam)*\
+(A) 1918 (B) 1920 (C) 1919 (D) More than one of the above
 
-> **Answers:** **1.** C. R. Das and Motilal Nehru, 1 Jan 1923, after the Gaya session voted down council entry. **2.** Bipan Chandra's name for the rhythm of mass struggle, then a pause for constructive work, then struggle again. **3.** Bhagat Singh and B. K. Dutt, 8 April 1929; the Public Safety and Trade Disputes Bills. **4.** Swami Sahajanand Saraswati, at the Sonepur fair, 1929. **5.** It had no Indian member; the Nehru Report (1928).
+**6.** Who was the prominent leader of Kisan Sabha movement in Bihar? *(BPSC 71st Prelims)*\
+(A) Raj Kumar Shukla (B) Sahajanand Saraswati (C) Acharya Narendra Dev (D) Baba Ram Chandra
+
+**7.** Who threw harmless bombs in the Central Legislative Assembly? *(BPSC 70th Prelims, re-exam)*\
+(A) Bhagat Singh (B) Jatin Das (C) Batukeshwar Dutt (D) More than one of the above
+
+**8.** Which Commission accentuated the discontent in all the political groups and parties for not associating any Indian member in it? *(BPSC 71st Prelims)*\
+(A) Welby Commission (B) Cripps Mission (C) Simon Commission (D) Cabinet Mission
+
+</div>
+
+### Mains
+
+<div style="break-inside: avoid">
+
+**Model short note.** *The Swaraj Party* (likely; not yet asked by BPSC; 8 marks)
+
+> *Origin.* After Non-Cooperation ended (1922), the Congress split over entering the councils of the 1919 Act. At Gaya (December 1922) the no-changers, led by Rajendra Prasad and Vallabhbhai Patel, defeated council entry, so C. R. Das and Motilal Nehru formed the Swaraj Party (1 January 1923). *Aim.* To **obstruct the councils from within**. *Work.* Allowed to contest in 1923, Swarajists repeatedly defeated the government, and Vithalbhai Patel became President of the Central Legislative Assembly (1925). *Decline.* Das's death (1925) and splits. *Assessment.* It **kept nationalism alive** in the lull between two mass movements.
+
+</div>
+
+**Long-answer skeleton.** *Assess the constructive works of Mahatma Gandhi.* (BPSC 70th Mains GS1, 38 marks; about 580 words)
+
+- *Intro (about 55 words, write it like this):* "For Gandhi, swaraj had two halves: freedom from British rule, and Indians making themselves fit for it. Constructive work was the second half. It filled the truces between the great struggles, and in 1941 he set it out in eighteen items in *Constructive Programme: Its Meaning and Place*."
+- *Body (470 words):* Economic (110): khadi, AISA 1925; village industries (1934) · Social (130): untouchability (Vaikom; Harijan Sevak Sangh 1932), unity (1924 fast), prohibition · Education (80): national schools, ◆ Bihar Vidyapith (1921), Nai Talim (1937) · Politics (70): cadre, mass base, S-T-S · ◆ Bihar (40): Champaran schools (1917) · Limits (40): khadi lost to mills; Ambedkar's critique; unity failed.
+- *Conclusion (about 50 words, write it like this):* "Constructive work made Indians fit for swaraj while they fought for it, and built the village base that made each struggle bigger than the last. Its limits were real, but free India wrote much of it into the Directive Principles (Articles 40, 43 and 47) and abolished untouchability (Article 17)."
+
+### Self-test
+
+<div style="columns: 2; column-gap: 22pt; font-size: 9.5pt">
+
+1. "Wreck the councils from within": whose plan, and what did it mean?
+2. Two parts of Gandhi's constructive work, 1924–25?
+3. Why did the HRA add "Socialist" to its name?
+4. Why did the Assembly bombs kill no one?
+5. Why was the Simon Commission boycotted?
+6. Three demands of the Nehru Report?
+7. Bihar Provincial Kisan Sabha: founder, place, year?
+8. *Order:* Kakori · Simon Commission appointed · Gaya session · Assembly bomb · HRA founded.
+9. *Match:* (a) Bardoli (b) Awadh Kisan Sabha (c) AITUC (d) 14 points → (1) Jinnah (2) Lajpat Rai (3) Baba Ram Chandra (4) Vallabhbhai Patel.
+
+</div>
 
 ## One-page summary
 
-| Year | Event | Remember |
+| Year | What | Remember |
 |---|---|---|
-| 1920–22 | ★ **AITUC (31 Oct 1920)** · Awadh Kisan Sabha · Eka | Lajpat Rai · Baba Ram Chandra (Fiji) · Madari Pasi |
-| 1922 | ★ **Gaya** (Dec) | C. R. Das · council entry voted down |
-| 1923 | ★ **Swaraj Party (1 Jan)** · Delhi special (Azad) | Das, Motilal · council entry allowed |
-| 1924 | ★ **HRA** · Belgaum (Gandhi) · Vaikom · 21-day fast · Caliphate abolished | Sanyal, Bismil · Gandhi released |
-| 1925 | ★ **Kakori (9 Aug)** · AISA · V. Patel, Assembly President · Kanpur (Sarojini) | C. R. Das dies (June) |
-| 1926 | Trade Unions Act | Unions get legal status |
-| 1927 | ★ **Simon Commission (Nov)** · Madras (Ansari) | All-British · boycott · complete independence resolution |
-| 1928 | ★ **Simon lands (3 Feb) · Nehru Report (Aug) · Bardoli · HSRA · Saunders (17 Dec)** · Calcutta | Ali Imam · "Sardar" · Lajpat Rai dies · one-year ultimatum |
-| 1929 | ★ **14 points (Mar) · Meerut case · Assembly bomb (8 Apr) · Bihar Kisan Sabha · Lahore (Dec)** | Bhagat Singh, B. K. Dutt · Sahajanand · Irwin (31 Oct) · **Purna Swaraj → Doc 10** |
+| 1920 | ★ **AITUC** · Awadh Kisan Sabha | Lajpat Rai, 31 Oct · ★ **Baba Ram Chandra** (Fiji) |
+| 1922 | ★ ◆ **Gaya Congress** (Dec) | **C. R. Das** · council entry voted down |
+| 1923 | ★ **Swaraj Party** (1 Jan) · Delhi special (Sep) | Das, Motilal · Azad lets them contest |
+| 1924 | HRA, Kanpur · Vaikom · 21-day fast | Sanyal, Bismil · Gandhi released (Feb) |
+| 1925 | ★ **Kakori** (9 Aug) · AISA · V. Patel heads the Assembly | Das dies (June) |
+| 1926 | Trade Unions Act | Unions become legal |
+| 1927 | ★ **Simon Commission** (Nov) · Madras Congress | **No Indian** · boycott · independence resolution |
+| 1928 | Simon lands (3 Feb) · ★ **Nehru Report** · ★ **Bardoli** · HSRA · Saunders | ◆ Ali Imam · "Sardar" · Lajpat Rai dies (17 Nov) |
+| 1929 | 14 points (Mar) · ★ **Assembly bomb** (8 Apr) · ★ ◆ **Bihar Kisan Sabha** · Lahore (Dec) | **B. K. Dutt** · **Sahajanand**, Sonepur · Purna Swaraj |
+
+**Mnemonics:** "**24-25-28-28-29**": HRA, Kakori, HSRA, Saunders, Assembly bomb. · "**Councils or charkha**": the 1922 split. · "**Insult, answer, counter, goal**": Simon, Nehru Report, 14 points, Purna Swaraj.
+
+**Review:** ☐ next day · ☐ 1 week · ☐ 1 month
+
+<div style="break-before: page"></div>
 
 ## Sources
-- Spectrum (Rajiv Ahir), *A Brief History of Modern India* · Bipan Chandra et al., *India's Struggle for Independence* · NCERT Class 12 *Mahatma Gandhi and the Nationalist Movement* · BPSC 68th–71st question papers and final answer keys
-- Web-checked: Nehru Committee, Yogendra Shukla, Sahajanand (Wikipedia) · Constructive Programme 1941 ([Cambridge](https://resolve.cambridge.org/core/books/gandhi-hind-swaraj-and-other-writings/constructive-programme-its-meaning-and-place-1941-rev-1945/7D9EFA347BD10652BF8BEF754457D1A4)) · AISA 1925 ([The India Forum](https://www.theindiaforum.in/politics/lessons-khadi-century-ago)) · Swami Vidyanand ([Henningham 1979](https://econpapers.repec.org/RePEc:sae:indeco:v:16:y:1979:i:1:p:53-75))
+Spectrum, *A Brief History of Modern India* · Bipan Chandra et al., *India's Struggle for Independence* · NCERT Class 12, *Themes in Indian History III* · M. K. Gandhi, *Constructive Programme: Its Meaning and Place* (1941) · Britannica: Swaraj Party, Simon Commission · Banglapedia: Fourteen Points · Central Legislative Assembly debates, 24 August 1925 (eparlib.sansad.in) · UK Commons debates, 25 March 1929 (Meerut arrests) · The India Forum, "Lessons of Khadi from a Century Ago" · Wikipedia: Nehru Report, Vaikom and Bardoli Satyagrahas, Yogendra Shukla, Sahajanand Saraswati, AITUC · BPSC 68th–71st papers and final answer keys (bpsc.bihar.gov.in).
+
+## Answers
+
+<div style="font-size: 8.5pt; columns: 2; column-gap: 14pt">
+
+**Before you read:** 1. Gaya, December 1922: whether to enter the councils (voted down). 2. It had no Indian member. 3. See self-test 4.
+
+**From earlier docs:** 1. Khudiram Bose. 2. Lucknow, 1916. 3. Indigo forced on 3 kathas in every 20, Champaran. 4. Jail without trial; Dyer fired on a crowd at Jallianwala Bagh. 5. A crowd at Chauri Chaura burned a police station, killing 22 policemen.
+
+**PYQs (official keys):** 1. A · 2. A (BPSC's answer; not confirmed in standard histories) · 3. Deleted by BPSC (S-T-S describes Gandhi's whole strategy, not one call) · 4. C · 5. B · 6. B · 7. D (Bhagat Singh and B. K. Dutt) · 8. C.
+
+**Self-test:** 1. Das and Motilal Nehru: obstruct the government from inside the councils. 2. Any two: khadi (AISA, 1925), Vaikom, the 21-day fast. 3. After the Russian Revolution they wanted a socialist India. 4. To be heard, not to kill: they courted arrest and used the trial to spread their message. 5. It had no Indian member. 6. Any three: dominion status, joint electorates, linguistic provinces, fundamental rights. 7. Swami Sahajanand Saraswati, Sonepur fair, 1929. 8. Gaya (1922) → HRA (1924) → Kakori (1925) → Simon appointed (1927) → Assembly bomb (1929). 9. a-4, b-3, c-2, d-1.
+
+</div>
