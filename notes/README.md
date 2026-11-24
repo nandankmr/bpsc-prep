@@ -29,6 +29,7 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 | 23 | 12 | Polity 6: Parliament: the Two Houses, their Officers and Members | [PDF](P3-union-executive-parliament/02-parliament-houses.pdf) | — |
 | 24 | 13 | Polity 7: How Parliament Works: Bills, the Budget, Motions and Committees | [PDF](P3-union-executive-parliament/03-parliament-procedure.pdf) | — |
 | 25 | 14 | Polity 8: The States: Governor, Chief Minister and State Legislature | [PDF](P4-states-judiciary/01-state-executive-legislature.pdf) | — |
+| 26 | 14 | Polity 9: The Judiciary: Supreme Court, High Courts, Judicial Review and the Collegium | [PDF](P4-states-judiciary/02-judiciary.pdf) | — |
 
 **Folder names** use the syllabus bucket codes from `tools/TAGGING.md` (e.g. `H6` = National movement). These codes never appear inside the PDFs.
 
