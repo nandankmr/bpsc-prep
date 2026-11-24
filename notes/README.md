@@ -9,9 +9,9 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 | 03 | 2 | Arithmetic | [PDF](M1-arithmetic/01-arithmetic.pdf) | — |
 | 04 | 2 | Data Interpretation (Mains) | [PDF](M3-data-interpretation/01-data-interpretation.pdf) | — |
 | 05 | 2 | IT, AI & Cyber | [PDF](T2-it-ai-cyber/01-it-ai-cyber.pdf) | — |
-| 06 | 3 | National Movement 1A: The Awakening (1858–1905) | [PDF](H6-national-movement/01a-the-awakening-1858-1905.pdf) | [PDF](H6-national-movement/01a-the-awakening-1858-1905.hi.pdf) (pilot; follows the earlier English version, to be redone) |
-| 07 | 3 | National Movement 1B: Swadeshi to Home Rule (1905–1918) | [PDF](H6-national-movement/01b-swadeshi-to-home-rule-1905-1918.pdf) | — |
-| 08 | 4 | National Movement 2A: Gandhi Arrives, from Champaran to Non-Cooperation (1917–1922) | [PDF](H6-national-movement/02a-gandhi-to-non-cooperation-1917-1922.pdf) | — |
+| 06 | 3 | National Movement 1A: The Awakening (1858–1905) | [PDF](H6-national-movement/01a-the-awakening-1858-1905.pdf) | [PDF](H6-national-movement/01a-the-awakening-1858-1905.hi.pdf) |
+| 07 | 3 | National Movement 1B: Swadeshi to Home Rule (1905–1918) | [PDF](H6-national-movement/01b-swadeshi-to-home-rule-1905-1918.pdf) | [PDF](H6-national-movement/01b-swadeshi-to-home-rule-1905-1918.hi.pdf) |
+| 08 | 4 | National Movement 2A: Gandhi Arrives, from Champaran to Non-Cooperation (1917–1922) | [PDF](H6-national-movement/02a-gandhi-to-non-cooperation-1917-1922.pdf) | [PDF](H6-national-movement/02a-gandhi-to-non-cooperation-1917-1922.hi.pdf) |
 | 09 | 4 | National Movement 2B: Between the Storms, Swarajists to Simon (1922–1929) | [PDF](H6-national-movement/02b-swarajists-to-simon-1922-1929.pdf) | — |
 | 10 | 5 | National Movement 3A: Purna Swaraj to Provincial Power (1929–1939) | [PDF](H6-national-movement/03a-purna-swaraj-to-provincial-power-1929-1939.pdf) | — |
 | 11 | 5 | National Movement 3B: War, Freedom and Partition (1939–1947) | [PDF](H6-national-movement/03b-war-freedom-and-partition-1939-1947.pdf) | — |
