@@ -1,337 +1,396 @@
 # Data Interpretation for BPSC Mains
 
-*Doc 04 · Week 2 · Data Interpretation for Mains · about 5 hours of technique, then one timed data set every fortnight*
+*Doc 04 · Week 2 · Data Interpretation for Mains · two sittings of about 2 hours, then one timed data set every fortnight*
+
+> **How to read this:** read **the story** first. Then work through **the core** with a pen: study each *worked example*, cover it, and do **your turn** before checking the last page. ★ marks a must-know rule. Keep the **exam corner** for a separate, timed session.
+
+**Before you read**, try these three. The answers are on the last page.
+
+1. A price goes from ₹40 to ₹50, then back to ₹40. Find the % rise and the % fall.
+2. A slice of a pie chart is 72°. What percentage of the whole is it?
+3. Ten students average 60 marks and thirty average 80. Is the combined average 70?
 
 ---
 
-## Why it matters
+## The story
 
-> **Data interpretation is 72 of GS Paper 1's 300 marks, every year.** It is Section III, **Q7 and Q8**. Each question offers **two data sets** (joined by "OR"), and you answer **one set per question**. Each set is about **36 marks**, split into 5–6 short sub-questions of 5–10 marks. It was asked in this form in **all four papers, 68th to 71st**. It is the only part of GS 1 where a full-marks answer is possible: no opinions, no word limits, and a number is either right or wrong.
+General Studies Paper 1 of BPSC Mains is 300 marks in 3 hours. In its Section III, Q7 and Q8 each print two data sets joined by "OR", and you answer one set from each: **144 marks of data are printed but only 72 count**. Each set is 36 marks in five or six parts. All four papers from the 68th to the 71st followed this exactly.
 
-If you're comfortable with maths, these are the **most reliable 72 marks in Mains**. Candidates who are uneasy with numbers lose marks here to slow arithmetic and messy working. Your job is not to learn maths. It is to **read the data exactly, answer the question that was actually asked, and lay the working out so the examiner can tick it in seconds.**
+The 16 sets were 6 pie-chart sets, 4 tables, 4 bar graphs and 2 line graphs; Q7's first set was a table every time. Tables and labelled bars print every number, while a line graph makes you read values off a grid: **the riskiest choice**.
 
-### What the 16 data sets looked like (4 papers × 2 questions × 2 sets)
+The 82 parts use five moves: a share or a value from a share (31), a two-step "what-if" (19), a ratio (15), a percentage change (11) and an average (6). The danger in each is the base. "A as a percentage of B" divides by B; a change divides by the old value, so **a rise from 40 to 50 is 25%, but the fall back is 20%**. Two-step parts use the formulas twice: ₹186 after a 24% mark-up was 186 ÷ 1.24 = ₹150, and a 20% rise then a 20% cut leaves you 4% down.
 
-| Chart type | Sets | Where |
-|---|---|---|
-| **Table** | **4** | **Q7, first set, in every paper** (68th, 69th, 70th, 71st) |
-| **Pie chart(s)** | **6** | 68th Q8 (2nd), 69th Q7 (2nd), 69th Q8 (1st, two pies), 70th Q8 (1st, two pies **in degrees**), 71st Q8 (1st, two pies), 71st Q8 (2nd, pie + small table) |
-| **Bar graph** | **4** | 68th Q8 (1st), 69th Q8 (2nd), 70th Q7 (2nd), 71st Q7 (2nd); grouped or simple bars, all **with values printed on the bars** |
-| **Line graph** | **2** | 68th Q7 (2nd, profit %), 70th Q8 (2nd, exports); **no values printed**, so you read them off the grid |
+Pies hide two traps. Degrees become percentages when divided by 3.6, and **two pies with different totals cannot be compared by their percentages**: 21% of 24,700 and 14% of 27,300 are not in the ratio 3 : 2. A combined average is total marks over total students, so the bigger group weighs more. And a share moving from 40% to 44% has risen 4 percentage points, a 10% rise.
 
-**Patterns worth knowing:**
-1. **Q7's first set has been a table four years running.** Tables are the safest choice: every number is printed, nothing is read off a scale.
-2. **Pie charts are the most common chart.** Expect at least one pair of pies (two families, two exams) whose totals differ: the trap is comparing percentages when the question asks about amounts.
-3. **Line graphs are the riskiest.** Values must be read off gridlines. Avoid them when the other set is a table or labelled bars; if you must, write down the values you read before calculating.
-4. The paper is **bilingual**, so every chart is printed **twice** (English, then Hindi). If a number is smudged in one copy, read it from the other.
+The syllabus also asks you to spot "deficiencies, limitations or inconsistencies"; the 71st paper's NEET pie added up to 101%, so **check that the parts make the whole**. BPSC publishes no Mains answers and the examiner marks only your sheet, so use six steps: read the frame, find the base, formula, working, answer with unit, sanity-check. A set is worth 22 minutes; aim for 18.
 
-### What the 82 sub-questions asked
-
-*My classification of all 82 sub-questions (68th–71st Mains), one main type each.*
-
-| Type | Count | Typical wording (real examples) |
-|---|---|---|
-| **Value from a share** (% or angle × total) | **18** | "How many students qualify for NEET from states M and S?" (71st) |
-| **Ratio / "how many times"** | **17** | "Ratio of Neurology patients to Cardiology patients among male patients?" (71st) |
-| **Percentage of / share** | **15** | "Total production of maize is what percentage of the total production of the three crops?" (70th) |
-| **What-if** (change some values, recompute) | **11** | "If food and house rent rise 20% and 30%, what is the % increase in total expenditure?" (70th) |
-| **Percentage change / growth** | **9** | "During which year was the maximum percentage increase registered?" (69th) |
-| **Average** | **6** | "Combined average marks of all five subjects in 2015?" (68th) |
-| Other (central angle, max/min, differences) | 6 | "Central angle of the sector for software?" (69th) |
-
-> **Read this table as a to-do list.** Five formulas (share, ratio, % of, % change, average) cover about 80% of all sub-questions (65 of 82). The what-if type is just those formulas applied twice; the 70th paper alone had 8 of them.
+Close the page and write five lines: how DI marks count, the five moves, the six steps.
 
 ---
 
-## The big picture: what a DI answer is
+## The picture: one table, five questions, one routine
 
-DI in Mains is **not** like Prelims. There are no options to check against. The examiner sees only your sheet, and **BPSC publishes no official answers for Mains**, so marks come from the working as much as from the final number.
-
-```
- Data on the page ──► What is asked? ──► Formula ──► Numbers in ──► Answer + unit ──► Does it make sense?
-   (units, totals)     (base = ?)        (written)    (shown)        (underlined)       (one-line check)
-```
-
-An answer with the right formula and one arithmetic slip usually keeps some marks; a bare correct number with no working may not. ⚠️ BPSC does not publish its marking scheme, so treat this as standard practice for written numerical answers, not an official rule.
+<div>
+<svg viewBox="0 0 680 262" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="12">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f6f8b"/></marker></defs>
+<text x="10" y="42" font-weight="bold">Sales (₹ lakh)</text>
+<g stroke="#1f6f8b" fill="none"><rect x="10" y="50" width="170" height="90" rx="4"/><path d="M10,80 H180 M10,110 H180 M70,50 V140 M125,50 V140"/></g>
+<g text-anchor="middle"><text x="40" y="70" font-weight="bold">Year</text><text x="97" y="70" font-weight="bold">A</text><text x="152" y="70" font-weight="bold">B</text>
+<text x="40" y="100">2023</text><text x="97" y="100">40</text><text x="152" y="100">60</text>
+<text x="40" y="130">2024</text><text x="97" y="130">50</text><text x="152" y="130">75</text></g>
+<text x="10" y="160" fill="#444" font-size="11">One small table can be asked</text><text x="10" y="174" fill="#444" font-size="11">five different ways →</text>
+<g stroke="#1f6f8b" stroke-width="1.4" fill="none">
+<path d="M180,95 L238,24" marker-end="url(#ar)"/>
+<path d="M180,95 L238,64" marker-end="url(#ar)"/>
+<path d="M180,95 L238,104" marker-end="url(#ar)"/>
+<path d="M180,95 L238,144" marker-end="url(#ar)"/>
+<path d="M180,95 L238,184" marker-end="url(#ar)"/>
+</g><g>
+<rect x="240" y="6" width="430" height="36" rx="5" fill="#eef5f8" stroke="#1f6f8b"/><text x="250" y="21" font-weight="bold">% change · ×11</text><text x="250" y="36">A, 2023 → 2024: (50 − 40) ÷ 40 × 100 = 25%   (divide by the OLD value)</text>
+<rect x="240" y="46" width="430" height="36" rx="5" fill="#eef5f8" stroke="#1f6f8b"/><text x="250" y="61" font-weight="bold">Share, and value from a share · ×31</text><text x="250" y="76">A's share of 2024 sales: 50 ÷ (50 + 75) × 100 = 40%</text>
+<rect x="240" y="86" width="430" height="36" rx="5" fill="#eef5f8" stroke="#1f6f8b"/><text x="250" y="101" font-weight="bold">Ratio · ×15</text><text x="250" y="116">A : B in 2024 = 50 : 75 = 2 : 3   (keep the order asked; cancel by 25)</text>
+<rect x="240" y="126" width="430" height="36" rx="5" fill="#eef5f8" stroke="#1f6f8b"/><text x="250" y="141" font-weight="bold">Average · ×6</text><text x="250" y="156">A's yearly average = (40 + 50) ÷ 2 = 45</text>
+<rect x="240" y="166" width="430" height="36" rx="5" fill="#eef5f8" stroke="#1f6f8b"/><text x="250" y="181" font-weight="bold">Two-step (what-if) · ×19</text><text x="250" y="196">If B's 2024 sales were 20% lower: 75 × 0.8 = 60, so A : B = 50 : 60 = 5 : 6</text>
+</g>
+<text x="10" y="222" font-weight="bold">Every part, the same six steps:</text>
+<g font-size="11.5" text-anchor="middle">
+<rect x="10" y="228" width="98" height="30" rx="4" fill="#1f6f8b"/><text x="59" y="247" fill="#fff">1 Read the frame</text>
+<rect x="122" y="228" width="98" height="30" rx="4" fill="#1f6f8b"/><text x="171" y="247" fill="#fff">2 Find the base</text>
+<rect x="234" y="228" width="98" height="30" rx="4" fill="#1f6f8b"/><text x="283" y="247" fill="#fff">3 Formula</text>
+<rect x="346" y="228" width="98" height="30" rx="4" fill="#1f6f8b"/><text x="395" y="247" fill="#fff">4 Show working</text>
+<rect x="458" y="228" width="98" height="30" rx="4" fill="#1f6f8b"/><text x="507" y="247" fill="#fff">5 Answer + unit</text>
+<rect x="570" y="228" width="100" height="30" rx="4" fill="#1f6f8b"/><text x="620" y="247" fill="#fff">6 Sanity-check</text>
+</g><g stroke="#1f6f8b" stroke-width="1.4"><path d="M108,243 H120" marker-end="url(#ar)"/><path d="M220,243 H232" marker-end="url(#ar)"/><path d="M332,243 H344" marker-end="url(#ar)"/><path d="M444,243 H456" marker-end="url(#ar)"/><path d="M556,243 H568" marker-end="url(#ar)"/></g>
+</svg>
+</div>
 
 ---
 
-## The method: six steps for every sub-question
+## The core
 
-| Step | Do this | Why |
+**Legend:** ★ = must-know rule. All data sets are from BPSC Mains GS Paper 1. With no official key, all working is our own, recomputed.
+
+### 1. Percentage change and differences · Mains ×11
+
+★ **% change = (new − old) ÷ old × 100.** The base is the earlier value, or what follows "compared to", "over" or "than". "A exceeds B by what %" is (A − B) ÷ B × 100.
+
+★ **A difference of two percentages is in percentage points:** 40% → 44% is 4 points, a 10% rise.
+
+<div style="break-inside: avoid">
+
+*Data (69th, Q8 OR, bar graph): additional tax collected by a state, ₹ crore*
+
+| Year | 2014-15 | 2015-16 | 2016-17 | 2017-18 | 2018-19 | 2019-20 | 2020-21 |
+|---|---|---|---|---|---|---|---|
+| Tax | 685 | 382 | 271 | 533 | 716 | 273 | 431 |
+
+</div>
+
+*Worked example (a, 7 marks): % decrease in 2020-21 compared to 2018-19.* (431 − 716) ÷ 716 × 100 = **−39.80%, a 39.80% decrease**. Dividing by 431 gives a wrong 66.13%.
+
+*Worked example (c, 8 marks): the highest % rise over the preceding year.* Only three years rose: 262 ÷ 271 = 96.68% (2017-18), 183 ÷ 533 = 34.33%, 158 ÷ 273 = 57.88%. **Answer: 2017-18.**
+
+<div style="break-inside: avoid">
+
+| Your turn Y1 | Y2 | Y3 |
 |---|---|---|
-| **1. Read the frame** | Title, **units** ("in thousand", "₹ crore", "%", "degrees"), totals, years, footnotes. Write the total in the margin. | Units are an easy slip: answering 6,669 when the chart is in thousands, or mixing % with amounts. |
-| **2. Restate the demand** | One line: *"Female patients as % of each department's patients."* Find the **base** (the word after "of", "over", "compared to"). | "A is what % of B": B is the base. "Increase over 2016": 2016 is the base. |
-| **3. Write the formula** | In words or symbols: *% change = (new − old) ÷ old × 100*. | Earns method marks even if the arithmetic slips. |
-| **4. Compute, shown** | Substitute the numbers visibly. For **"which is highest/lowest"**, make a small table with **every** candidate. | The examiner checks each line; a table proves you compared all of them. |
-| **5. State the answer** | Underline or box it, **with units**, rounded to 2 decimals (keep the fraction too, e.g. 19 : 14). If the wording is ambiguous, state your reading in one line. | Fast to mark; an ambiguity note protects you either way. |
-| **6. Sanity-check** | Do the parts add up to the total? Is a share under 100%? Is the ratio the right way round? Is the size plausible? | Catches a slip before the examiner does. |
+| Same data, part (e): between which two consecutive years was the % decrease smallest? | A price goes from ₹80 to ₹100, then back to ₹80. Find the % rise and the % fall. | A vote share goes from 20% to 25%. Find the rise in points and in percent. |
 
-### How to lay it out on the answer sheet
+</div>
 
-```
-7(a)  Female patients as % of each department's patients
-      Female % = Female ÷ (Female + Male) × 100
-      Department     Female   Total   Female %
-      Cardiology       37       70     52.86
-      Gen. Medicine    38       80     47.50
-      Neurology        18       35     51.43
-      Orthopedic       23       51     45.10
-      Pediatrics       32       64     50.00
-      Answer: Cardiology, 52.86% of its patients are female.
-      (Check: totals 70+80+35+51+64 = 300 = all patients ✓)
-```
+### 2. Shares, pies and value from a share · Mains ×31
 
-- **Label, demand, formula, working, answer**, in that order, each sub-question on a new line. **Underline the answer** and put the unit in it.
-- **One small table per "which highest" question**: faster than prose, and it shows every comparison.
-- **Rough work goes in the margin or on the last page, struck through** with one line. Write **fractions before decimals** (6/19 ≈ 0.32).
+★ **Share = part ÷ whole × 100, and value = share × total.**
 
-### Time budget
+★ **Pie in degrees: % = angle ÷ 3.6, and value = angle ÷ 360 × total.**
 
-GS 1 is **3 hours for 300 marks: 36 seconds a mark**, so a 36-mark set is worth **about 22 minutes**. Aim for **18 minutes a set** and bank about 8 minutes across the two for the long answers in Sections I and II:
-**0–2 min** choose the set (prefer the table or labelled chart, and unambiguous wording) · **2–4** read the frame and add up the totals you'll reuse, once · **4–16** the sub-questions, about 2½ minutes each (stuck for 4 minutes? leave space, move on) · **16–18** the skipped one, then sanity-checks.
+<div style="break-inside: avoid">
 
-> **Consider doing Section III first:** it's the most certain 72 marks. Try both orders in mocks and keep whichever scores better.
+*Data (70th, Q8, two pie charts in degrees): spending of two families*
 
-## Worked BPSC set 1: 71st, Q7 (hospital table)
+| Family (total spending) | Food | Clothing | House rent | Fuel | Miscellaneous |
+|---|---|---|---|---|---|
+| A (₹30,000) | 144° | 60° | 72° | 30° | 54° |
+| B (₹45,000) | 136° | 64° | 72° | 24° | 64° |
 
-**Table 1: A hospital's data for July 2025** (number of patients). *Copied from the page image (PDF page 5; the English and Hindi copies agree). Worked solutions are mine; BPSC publishes no Mains answers.*
+</div>
 
-| Department | Gender | Specialized care | Cured | Improved | Referred | **Total** |
-|---|---|---|---|---|---|---|
-| Cardiology | Female | 4 | 19 | 10 | 4 | **37** |
-|  | Male | 2 | 17 | 8 | 6 | **33** |
-| General Medicine | Female | 0 | 24 | 10 | 4 | **38** |
-|  | Male | 3 | 26 | 8 | 5 | **42** |
-| Neurology | Female | 3 | 10 | 5 | 0 | **18** |
-|  | Male | 3 | 9 | 4 | 1 | **17** |
-| Orthopedic | Female | 1 | 15 | 6 | 1 | **23** |
-|  | Male | 1 | 15 | 7 | 5 | **28** |
-| Pediatrics | Female | 0 | 16 | 12 | 4 | **32** |
-|  | Male | 1 | 18 | 8 | 5 | **32** |
+*Shortcut:* for A, 12° = ₹1,000 (30,000 ÷ 360 × 12); for B, 8° = ₹1,000. So part (a), total spending on food, is 144 ÷ 12 + 136 ÷ 8 = 12 + 17 = **₹29,000**.
 
-The **Total** column is mine (step 1: add it once). **All females = 148, all males = 152, all patients = 300.** Department totals: Cardiology 70, General Medicine 80, Neurology 35, Orthopedic 51, Pediatrics 64 (sum 300 ✓).
+*Worked example (b, 6 marks): the two families' fuel spending as a % of their clothing spending.* Fuel 2,500 + 3,000 = 5,500; clothing 5,000 + 8,000 = 13,000. 5,500 ÷ 13,000 × 100 = **42.31%**. Clothing is the base: it follows "of".
 
-**(a) Which department has the highest percentage of female patients? [8]**
-Reading: female patients as a % of *that department's* patients. Working as in the layout example above: Cardiology **52.86%**, Neurology 51.43%, Pediatrics 50.00%, General Medicine 47.50%, Orthopedic 45.10%.
-**Answer: Cardiology (37 of 70 = 52.86%).**
-*Ambiguity note to write:* if it means "share of all female patients", General Medicine is highest (38 of 148 = 25.68%). One line covering this costs 20 seconds.
+<div style="break-inside: avoid">
 
-**(b) Ratio of Neurology to Cardiology patients among males? [6]**
-Neurology males = 3 + 9 + 4 + 1 = 17; Cardiology males = 2 + 17 + 8 + 6 = 33.
-**Answer: 17 : 33** (≈ 0.52). 17 is prime, so it doesn't simplify.
+*Your turn data (69th, Q8, two pies in %):* family I, income ₹4 lakh: food 38%, mixed items 31%, house 19%, education 12%. Family II, ₹5 lakh: food 33%, mixed items 32%, house 27%, education 8%.
 
-**(c) Which departments have more than one-fourth of the total admissions in each gender? [8]**
-
-| | One-fourth | Departments above it |
+| Your turn Y4 | Y5 | Y6 |
 |---|---|---|
-| Female | 148 ÷ 4 = **37** | General Medicine (38). **Cardiology = 37 exactly, not "more than"** |
-| Male | 152 ÷ 4 = **38** | General Medicine (42). Next is Cardiology, 33 |
+| Part (a): how much less or more does family II spend on education than family I? | Part (d): the angle at the centre for family I's housing. | Part (e): the two families' total spending on mixed items. |
 
-**Answer: General Medicine, for both females and males.** The trap is Cardiology's females at exactly 25%: say so in one line.
+</div>
 
-**(d) Highest ratio of specialized care to cured, males and females combined? [6]**
+### 3. Ratios and "how many times" · Mains ×15
+
+★ **Keep the order the question gives, and cancel common factors.** "A to B" is A : B; "how many times is A of B" is A ÷ B.
+
+★ **Two pies, two totals: turn shares into numbers before taking a ratio.**
+
+<div style="break-inside: avoid">
+
+*Data (71st, Q8, two pie charts): qualified candidates, seven states, 2010. NEET total 27,300; JEE total 24,700.*
+
+| State | M | N | P | Q | R | S | T |
+|---|---|---|---|---|---|---|---|
+| NEET | 17% | 12% | 12% | 13% | 18% | 14% | 15% |
+| JEE | 8% | 15% | 12% | 13% | 14% | 21% | 17% |
+
+</div>
+
+*Worked example (d, 8 marks): JEE to NEET qualifiers in state S.* 1% of NEET = 273 = 13 × 21; 1% of JEE = 247 = 13 × 19. So (21 × 247) : (14 × 273) = (21 × 13 × 19) : (14 × 13 × 21) = **19 : 14**. Writing 21 : 14 = 3 : 2 is the classic trap.
+
+<div style="break-inside: avoid">
+
+| Your turn Y7 | Y8 | Y9 |
+|---|---|---|
+| Part (e): JEE qualifiers from S to NEET qualifiers from Q. | Part (a): NEET qualifiers from M and S together. | Back to section 2, part (c): the proportion of money families I and II spend on education. |
+
+</div>
+
+### 4. Averages: simple and weighted · Mains ×6
+
+★ **Total = average × count; a combined average = combined total ÷ combined count**, never the average of the averages.
+
+<div style="break-inside: avoid">
+
+*Data (69th, Q7, table; its 2013 row): three companies, the only ones in the market, sell identical soap bars. "Total sales = Selling price × Units sold."*
+
+| 2013 | X | Y | Z |
+|---|---|---|---|
+| Unit price (₹/unit) | 7 | 5 | 8 |
+| Sales (₹ lakh) | 3.5 | 4.5 | 4 |
+
+</div>
+
+*Worked example (a, 8 marks): the average price of soap in 2013.* Units = sales ÷ price: X 0.5 lakh, Y 0.9 lakh, Z 0.5 lakh. Average price = total sales ÷ total units = 12 ÷ 1.9 = **₹6.32 per unit**. The plain average of the prices, ₹6.67, ignores that Y sold nearly twice as many bars: mention it in one line.
+
+<div style="break-inside: avoid">
+
+| Your turn Y10 | Y11 | Y12 |
+|---|---|---|
+| 68th, Q7 (e): the 2013 Maths average was 55 and 50 students sat. Their total marks? | 30 students average 60 and 20 average 70. Combined average? | 68th, Q7 (a): 2015 averages were English 55, Hindi 50, Maths 65, Science 55, History 60. Combined average of all five? |
+
+</div>
+
+### 5. Two-step questions: what-if, required change, reverse % · Mains ×19
+
+★ **Successive changes of a% and b%: net = a + b + ab ÷ 100.** +20% then −20% is −4%.
+
+★ **Reverse percentage: original = new ÷ (1 + r).** With a 24% mark-up, cost = marked price ÷ 1.24.
+
+A what-if: write the new values first. Profit % on expenditure (68th): income = expenditure × (1 + p ÷ 100).
+
+*Worked example (70th, Q8 (c), 8 marks; the families above): food spending rises 20% and house rent 30%. Find the % rise in the two families' combined total.* Food 29,000 × 20% = 5,800. House rent 6,000 + 9,000 = 15,000, × 30% = 4,500. Rise 10,300 on 75,000 = **13.73%**.
+
+*Worked example (69th, Q7 OR (c), 8 marks).* A pie splits a calculator's cost: hardware 25.5%, machinery 22.5%, R & D 22%, miscellaneous 17.5%, software 12.5%. Marked price ₹186 is 24% above cost; find R & D. Cost = 186 ÷ 1.24 = ₹150; R & D = 22% of 150 = **₹33**.
+
+<div style="break-inside: avoid">
+
+| Your turn Y13 | Y14 | Y15 |
+|---|---|---|
+| 70th, Q7 OR (d): over 2002–05 a country grew 266 tons of paddy and 127 of maize. By what % must maize change to be exactly half of paddy? | Families A and B, part (d): clothing spending rises 15%. By what % must each family cut miscellaneous to keep its total unchanged? | Calculator, part (e): the marked price is ₹192 and the maker's profit is 20%. Find the miscellaneous charges. |
+
+</div>
+
+### 6. Flaws, limits and inconsistencies · Mains ×0, but the syllabus names it
+
+★ **Ask four questions of every chart**, as the syllabus wants you to "point out deficiencies, limitations or inconsistencies": do the parts add up to the whole? Is each percentage's base stated? Are values read off a grid? Can the question be read two ways?
+
+*Worked example (71st, Q8).* The NEET shares in section 3 add up to **101%**. Use each printed share of the printed total and write one line: "NEET shares as printed total 101%; each is taken of 27,300." Don't rescale silently. If a question has two readings, answer the likelier and give the other in a line.
+
+<div style="break-inside: avoid">
+
+| Your turn Y16 | Y17 |
+|---|---|
+| A state-budget pie shows education 28%, health 12%, roads 25%, agriculture 20%, others 18%. What is wrong, and what will you do? | Registered crime cases rose from 1,000 (2020) to 1,500 (2024); a report says "crime rose 50% because policing got worse". Give two limitations. |
+
+</div>
+
+---
+
+## Traps and don't-confuse
+
+- **Steepest rise** = largest absolute increase (70th), not the **highest % increase**.
+- **"More than one-fourth" excludes exactly one-fourth**; "at least" includes it.
+- **Ratio of shares** (21% : 14%) ≠ **ratio of numbers** when the pies' totals differ.
+- **Average of averages** ≠ **combined average**, unless the groups are equal in size.
+
+---
+
+## Exam corner
+
+### Why this matters
+- 72 of 300 GS 1 marks in every paper: the one part of Mains where full marks are realistic.
+- It needs no reading list: five moves, six steps and timed practice.
+
+### PYQs as BPSC set them
+Answers on the last page. Time yourself: 18 minutes for Set A, 12 for Set B.
+
+**Set A** · *BPSC 71st Mains, GS Paper 1, Q8 (OR).* "Study Fig. 3 and Table 2 which reflects data from seven towns of a country C in the year 2010 and answer the questions that follow:"
+
+<div style="text-align: center; break-inside: avoid">
+<svg viewBox="0 0 610 240" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="12" width="420" height="165">
+<text x="150" y="14" text-anchor="middle" font-weight="bold" font-size="11">Fig. 3: Proportion of married population</text>
+<text x="150" y="27" text-anchor="middle" font-weight="bold" font-size="11">in seven towns in 2010</text>
+<path d="M150,138 L150.0,60.0 A78,78 0 0 1 215.9,96.2 z" fill="#dfeaf0" stroke="#1d232b" stroke-width="1"/>
+<text x="195" y="60" text-anchor="start">R, 16%</text>
+<path d="M150,138 L215.9,96.2 A78,78 0 0 1 227.4,147.8 z" fill="#ffffff" stroke="#1d232b" stroke-width="1"/>
+<text x="242" y="121" text-anchor="start">S, 11%</text>
+<path d="M150,138 L227.4,147.8 A78,78 0 0 1 187.6,206.4 z" fill="#dfeaf0" stroke="#1d232b" stroke-width="1"/>
+<text x="228" y="195" text-anchor="start">Y, 15%</text>
+<path d="M150,138 L187.6,206.4 A78,78 0 0 1 112.4,206.4 z" fill="#ffffff" stroke="#1d232b" stroke-width="1"/>
+<text x="150" y="236" text-anchor="middle">X, 16%</text>
+<path d="M150,138 L112.4,206.4 A78,78 0 0 1 79.4,171.2 z" fill="#dfeaf0" stroke="#1d232b" stroke-width="1"/>
+<text x="81" y="206" text-anchor="end">V, 10%</text>
+<path d="M150,138 L79.4,171.2 A78,78 0 0 1 100.3,77.9 z" fill="#ffffff" stroke="#1d232b" stroke-width="1"/>
+<text x="58" y="121" text-anchor="end">T, 21%</text>
+<path d="M150,138 L100.3,77.9 A78,78 0 0 1 150.0,60.0 z" fill="#dfeaf0" stroke="#1d232b" stroke-width="1"/>
+<text x="118" y="54" text-anchor="end">Z, 11%</text>
+<g font-size="12">
+<text x="370" y="30" font-weight="bold">Table 2</text>
+<rect x="370" y="40" width="230" height="176" fill="none" stroke="#1d232b"/>
+<rect x="370" y="40" width="230" height="22" fill="#eef5f8" stroke="#1d232b"/>
+<text x="378" y="55" font-weight="bold">Towns</text><text x="432" y="55" font-weight="bold">Divorced Population (in%)</text>
+<path d="M370,62 H600" stroke="#1d232b"/><text x="378" y="77">X</text><text x="432" y="77">38</text>
+<path d="M370,84 H600" stroke="#1d232b"/><text x="378" y="99">Y</text><text x="432" y="99">52</text>
+<path d="M370,106 H600" stroke="#1d232b"/><text x="378" y="121">Z</text><text x="432" y="121">42</text>
+<path d="M370,128 H600" stroke="#1d232b"/><text x="378" y="143">R</text><text x="432" y="143">51</text>
+<path d="M370,150 H600" stroke="#1d232b"/><text x="378" y="165">S</text><text x="432" y="165">49</text>
+<path d="M370,172 H600" stroke="#1d232b"/><text x="378" y="187">T</text><text x="432" y="187">46</text>
+<path d="M370,194 H600" stroke="#1d232b"/><text x="378" y="209">V</text><text x="432" y="209">58</text>
+<path d="M425,40 V216" stroke="#1d232b"/>
+</g>
+</svg>
+</div>
+
+1. Find the number of married people in Town S, if divorced Population of Town X is 12160. *[8]*
+2. Find the ratio of divorced population in Town T to that of divorced population in Town Z. *[6]*
+3. If the number of married in Town R is 32000, then what will be divorced population of Town Y? *[8]*
+4. If in the year 2011, married population of towns Y and V increase by 10% each and percentage of divorced population remains unchanged for all the towns, then find divorced population of Town V in the year 2011, given that married population of Town Y in the year 2010 was 30,000. *[8]*
+5. If in the year 2012, the married population of Town R increases by 10%, while that of Town Z reduces by 5% as compared to that in 2010, and divorced population percentage remains unchanged for all towns, then find the approximate ratio of divorced population of Town R to divorced population of Town Z for year 2012. *[6]*
+
+**Set B** · *BPSC 71st Mains, GS Paper 1, Q7.* "In respect of hospital data given in Table 1, answer the following questions:" (Table 1: A Hospital Data for July 2025; BPSC's female and male rows are merged here as "female, male".)
+
+<div style="break-inside: avoid">
+
+| Department | Specialized Care | Cured | Improved | Referred |
+|---|---|---|---|---|
+| Cardiology | 4, 2 | 19, 17 | 10, 8 | 4, 6 |
+| General Medicine | 0, 3 | 24, 26 | 10, 8 | 4, 5 |
+| Neurology | 3, 3 | 10, 9 | 5, 4 | 0, 1 |
+| Orthopedic | 1, 1 | 15, 15 | 6, 7 | 1, 5 |
+| Pediatrics | 0, 1 | 16, 18 | 12, 8 | 4, 5 |
+
+</div>
+
+6. (a) Which department has highest percentage of female patients? *[8]*
+7. (c) Which departments have more than one-fourth of the total admissions, respectively in each gender category? *[8]*
+8. (e) If one more female was admitted to specialized care and cured category each and one less male under cured category in the Cardiology department, then what would be the overall ratios of specialized care to cured under each gender? *[8]*
+
+### Mains: Set B's part (d) written in full, and a skeleton for a whole set
+
+**Model answer**, Set B part (d) *[6]*: "Which department has highest ratio of specialized care to cured ratio for male and female combined group?" As written in the booklet:
+
+<div style="break-inside: avoid; border: 1px solid #d7dde3; border-left: 4px solid #1f6f8b; padding: 2pt 10pt">
+
+**7(d)** Required: the department with the highest ratio of specialized care to cured, males and females together. Ratio = (specialized care, F + M) ÷ (cured, F + M).
 
 | Department | Specialized care | Cured | Ratio |
 |---|---|---|---|
-| Cardiology | 4 + 2 = 6 | 19 + 17 = 36 | 1/6 ≈ 0.167 |
-| General Medicine | 0 + 3 = 3 | 24 + 26 = 50 | 3/50 = 0.060 |
-| **Neurology** | 3 + 3 = 6 | 10 + 9 = 19 | **6/19 ≈ 0.316** |
-| Orthopedic | 1 + 1 = 2 | 15 + 15 = 30 | 1/15 ≈ 0.067 |
-| Pediatrics | 0 + 1 = 1 | 16 + 18 = 34 | 1/34 ≈ 0.029 |
+| Cardiology | 4 + 2 = 6 | 19 + 17 = 36 | 6/36 = 1/6 ≈ 0.17 |
+| General Medicine | 0 + 3 = 3 | 24 + 26 = 50 | 3/50 = 0.06 |
+| Neurology | 3 + 3 = 6 | 10 + 9 = 19 | 6/19 ≈ 0.32 |
+| Orthopedic | 1 + 1 = 2 | 15 + 15 = 30 | 2/30 = 1/15 ≈ 0.07 |
+| Pediatrics | 0 + 1 = 1 | 16 + 18 = 34 | 1/34 ≈ 0.03 |
 
-**Answer: Neurology, 6 : 19.**
+**Answer: Neurology, 6 : 19 (about 0.32)**, nearly twice the next, Cardiology (1 : 6). Check: 6/19 vs 1/6 by cross-multiplying, 36 > 19 ✓.
 
-**(e) One more female in specialized care and in cured, one fewer male in cured (Cardiology). Overall specialized-care : cured ratio for each gender? [8]**
-Before: females 8 specialized (4+0+3+1+0), 84 cured (19+24+10+15+16); males 10 specialized (2+3+3+1+1), 85 cured (17+26+9+15+18).
-After: females **9 : 85**; males 10 : 84 = **5 : 42**.
-**Answer: females 9 : 85 (≈ 0.106), males 5 : 42 (≈ 0.119).**
-*Reading note:* "overall" = whole hospital. If the examiner meant Cardiology alone, it would be females 5 : 20 = 1 : 4 and males 2 : 16 = 1 : 8. Write the main answer, add the other in one line.
+</div>
 
----
+**Skeleton for a whole 36-mark set, in 18 minutes:**
 
-<div style="break-before: page"></div>
+- **0–2 min, choose:** prefer the table or labelled chart; avoid a line graph if the other set prints its numbers.
+- **2–4 min, opening line:** "Totals: female 148, male 152, all 300."
+- **4–16 min, the parts:** 2½ minutes each: label → demand → formula → working → answer. Stuck at 3 minutes? Leave space; return at the end.
+- **16–18 min, closing line:** "Check: 70 + 80 + 35 + 51 + 64 = 300 ✓".
 
-## Worked BPSC set 2: 71st, Q8 (NEET and JEE pie charts)
-
-*Data copied from the page image (PDF page 9, both copies checked). Worked solutions are mine.*
-
-**Fig. 2: Qualified candidates from seven states of country C, 2010**
-
-| State | NEET share | JEE share | NEET number | JEE number |
-|---|---|---|---|---|
-| M | 17% | 8% | 4,641 | 1,976 |
-| N | 12% | 15% | 3,276 | 3,705 |
-| P | 12% | 12% | 3,276 | 2,964 |
-| Q | 13% | 13% | 3,549 | 3,211 |
-| R | 18% | 14% | 4,914 | 3,458 |
-| S | 14% | 21% | 3,822 | 5,187 |
-| T | 15% | 17% | 4,095 | 4,199 |
-| **Total** | **101%** ⚠️ | **100%** | 27,300 (stated) | 24,700 (stated) |
-
-> ⚠️ **The NEET shares as printed add up to 101%**, not 100%. That's a flaw in the question. The standard approach, and what the questions intend, is to **use each printed percentage of the printed total**, and add a one-line note saying so. Don't silently re-scale. (This is exactly what step 6, sanity-check, is for: you should notice it within the first minute.)
-
-**Shortcut first:** 27,300 = 273 × 100 and 24,700 = 247 × 100, so **1% of NEET = 273** and **1% of JEE = 247**. Both are multiples of 13 (273 = 13 × 21, 247 = 13 × 19), which makes the ratios fall out cleanly.
-
-**(a) NEET qualifiers from M and S? [8]**
-(17 + 14)% of 27,300 = 31 × 273 = **8,463 candidates.**
-
-**(b) JEE qualifiers from N and P? [6]**
-(15 + 12)% of 24,700 = 27 × 247 = **6,669 candidates.**
-
-**(c) NEET + JEE qualifiers in state R? [8]**
-NEET: 18 × 273 = 4,914. JEE: 14 × 247 = 3,458. **Total = 8,372 candidates.**
-
-**(d) Ratio of JEE to NEET qualifiers from S? [8]**
-(21 × 247) : (14 × 273) = 5,187 : 3,822. Cancel: 21 × 13 × 19 : 14 × 13 × 21 = **19 : 14** (≈ 1.36).
-
-**(e) Ratio of JEE qualifiers from S to NEET qualifiers from Q? [6]**
-(21 × 247) : (13 × 273) = 5,187 : 3,549 = 21 × 13 × 19 : 13 × 13 × 21 = **19 : 13** (≈ 1.46).
-
-> **The lesson of this set:** never write "21% : 14% = 3 : 2". The two pies have **different totals**, so you must convert to numbers (or multiply each share by its own total) before taking a ratio. It's the classic pie-chart trap.
-
----
-
-## The sub-question types and their formulas
-
-| Type | Formula | Watch out for |
-|---|---|---|
-| **Percentage change** | (new − old) ÷ **old** × 100 | Base is the *earlier* value. 69th: ₹716 cr (2018-19) → ₹431 cr (2020-21) is (431 − 716) ÷ 716 = **−39.80%**; dividing by 431 gives a wrong 66.13% |
-| **Percentage share** | part ÷ whole × 100 | Shares within one chart add to 100% (check it) |
-| **"A is what % of B"** | A ÷ B × 100 | B is the base, even if B is smaller |
-| **"A exceeds B by what %"** | (A − B) ÷ B × 100 | 25% more ≠ 25% less the other way: **if A is 25% more than B, B is 20% less than A** |
-| **Ratio** | A : B, divide by the HCF | Keep the order the question gives. Different totals → convert to numbers first |
-| **Average** | sum ÷ count · total = average × count | **Combined average = weighted**: (n₁a₁ + n₂a₂) ÷ (n₁ + n₂), not (a₁ + a₂) ÷ 2. 68th: 50 students, Maths average 55 → total 2,750 |
-| **Pie: degrees ↔ %** | angle = % × 3.6° · % = angle ÷ 3.6 | 70th pies were in **degrees**; value = angle ÷ 360 × total |
-| **Successive changes** | net % = a + b + ab ÷ 100 | +20% then −20% = **−4%**, not 0 |
-| **Reverse percentage** | original = new ÷ (1 + r) | Marked price ₹186 is 24% above cost → cost = 186 ÷ 1.24 = ₹150 (69th) |
-| **Profit %** (68th) | profit % = (income − exp.) ÷ exp. × 100 → **income = exp. × (1 + p/100)** | Base is expenditure, not income |
-| **Required change** | to make X become Y: (Y − X) ÷ X × 100 | "Increase or decrease": the sign is the answer |
-| **CAGR-lite** | growth rate r over n years: (end ÷ start)^(1/n) − 1 | Simple average (total % ÷ n) **overstates** it. 40 → 72 in 3 years: simple 26.7%, true **21.6%** |
-
-### Difference of percentages vs percentage difference (the classic trap)
-
-A share rises from **40% to 44.4%**.
-- **Change in percentage points** = 44.4 − 40 = **4.4 percentage points**.
-- **Percentage change in the share** = 4.4 ÷ 40 × 100 = **11.1%**.
-
-They answer different questions. If the question says "by how much did the share rise", give the points and add the percent in brackets. Write **"percentage points"** in full; never write "4.4%" for a difference of two percentages.
-
-### Approximation tricks (for "which is highest" questions)
-
-You need the **exact** value only for the one that's asked; for comparing, rough is enough.
-
-| 1/3 | 1/6 | 1/7 | 1/8 | 3/8 | 1/9 | 1/11 | 1/12 |
-|---|---|---|---|---|---|---|---|
-| 33.33% | 16.67% | 14.29% | 12.5% | 37.5% | 11.11% | 9.09% | 8.33% |
-
-- **Cancel before you multiply.** 27,300 and 24,700 share the factor 13; 6/19 vs 1/6 → cross-multiply 36 vs 19, done.
-- **Compare fractions by cross-multiplying**, not by dividing: is 37/70 > 18/35? 37 × 35 = 1,295 vs 18 × 70 = 1,260, so yes.
-- **For growth rates, compare the increase ÷ base roughly** (271 → 533 almost doubles; 533 → 716 is about a third), then compute the winner exactly.
-- **Round only at the end.** Carry fractions through; give the final answer to 2 decimals.
-
----
-
-## Memory hooks
-
-- **"Read, restate, formula, work, answer, check"**: the six steps, one per line of your answer.
-- **"Of = over"**: the word after *of* (or *over*, *compared to*) goes in the denominator.
-- **"Two pies, two totals"**: convert to numbers before comparing across pies.
-- **"Exactly a quarter is not more than a quarter"**: read the inequality words (more than, at least, exceeds).
-- **"+25% up = −20% down"**: the base moves.
-- **"Points for differences, percent for growth"**.
-
-## Don't confuse
-
-| X | vs | Y |
-|---|---|---|
-| Change in a share (percentage points) | | Percentage change in that share |
-| Ratio of shares (21% : 14%) | | Ratio of numbers (21% of 24,700 : 14% of 27,300) |
-| Simple average of averages | | Weighted (combined) average |
-| Steepest rise (largest absolute increase) | | Highest **percentage** increase |
-
----
-
-## Previous-year questions: the 16 data sets
-
-*The data are printed only in the question papers (BPSC Mains GS Paper 1); page numbers below are pages of the official question-paper PDFs. BPSC publishes no Mains answers.*
-
-| Paper | Q | Chart | Topic | PDF pages |
-|---|---|---|---|---|
-| 68th | 7 (1st) | Table | Highest and average marks, 5 subjects, 2012–17 | 3–4 |
-| 68th | 7 (2nd) | Line graph | Profit % of companies ABC and DEF, 2001–06 | 5–6 |
-| 68th | 8 (1st) | Grouped bar | Book sales of 6 branches, 2000 vs 2001 | 6–7 |
-| 68th | 8 (2nd) | Pie (%) | A company's expenditure by head, 2015 | 7–8 |
-| 69th | 7 (1st) | Table | Unit price and sales of bar soaps, companies X, Y, Z, 2011–15 | 3–4 |
-| 69th | 7 (2nd) | Pie (%) | Cost heads of manufacturing a calculator | 5–6 |
-| 69th | 8 (1st) | Two pies (%) | Spending of families I and II (incomes ₹4 L, ₹5 L) | 6–7 |
-| 69th | 8 (2nd) | Bar graph | A state's additional tax collected, 2014-15 to 2020-21 | 7–8 |
-| 70th | 7 (1st) | Table | Candidates appeared/qualified/selected, 5 states, 1994–2000 | 4–6 |
-| 70th | 7 (2nd) | Grouped bar | Paddy, wheat, maize production, 2002–05 | 6–7 |
-| 70th | 8 (1st) | Two pies (degrees) | Spending of families A and B (₹30,000, ₹45,000) | 7–9 |
-| 70th | 8 (2nd) | Line graph | Exports of companies X, Y, Z, 1993–99 | 9–11 |
-| 71st | 7 (1st) | Table | Hospital patients by department, gender, outcome (worked above) | 5–6 |
-| 71st | 7 (2nd) | Grouped bar | Persons aged 60+ by gender and residence, states A–D | 7–8 |
-| 71st | 8 (1st) | Two pies (%) | NEET and JEE qualifiers, 7 states (worked above) | 9–10 |
-| 71st | 8 (2nd) | Pie (%) + table | Married population and divorced %, 7 towns | 11–12 |
-
-**This week:** do the two worked sets above yourself first, without looking, then **one more set per paper** (68th Q7 table, 69th Q8 bar graph, 70th Q8 pies in degrees), timed at 18 minutes each. Save the rest for a fortnightly timed drill.
-
-## Mains angle and Bihar angle
-
-The skeleton answer is the layout above: **label → demand → formula → working table → underlined answer with units → check**. For *"which X is highest"*, tabulate every candidate; for *"if A rises x% and B y%"*, tabulate the new values first, then apply the formula.
-**Bihar angle:** none in the data (BPSC uses made-up companies and states), but the same skill strengthens GS 2 **Bihar economy** answers: a growth rate or share worked out correctly from the *Economic Survey of Bihar*.
-
----
-
-## Self-test (answers below; cover them first)
-
-**Two-wheeler sales in a district (thousand units)**
-
-| Year | 2021 | 2022 | 2023 | 2024 |
-|---|---|---|---|---|
-| **Company A** | 40 | 50 | 45 | 72 |
-| **Company B** | 60 | 66 | 75 | 90 |
-
-1. Percentage change in A's sales from 2022 to 2023?
-2. In which year did B have the highest percentage growth over the previous year?
-3. A's share of the two companies' combined sales in 2024?
-4. Ratio of A's total to B's total over the four years?
-5. Average annual sales of B?
-6. A's share of combined sales went from 40% (2021) to 44.44% (2024). By how much did it rise, in percentage points and in percent?
-7. A's average annual growth rate (CAGR) from 2021 to 2024?
-8. If B grows in 2025 by the same percentage as in 2024, what will its 2025 sales be?
-
-> **Answers:** **1.** (45 − 50) ÷ 50 × 100 = **−10%** · **2.** 2022: 6/60 = 10%, 2023: 9/66 = 13.64%, 2024: 15/75 = 20%, so **2024** · **3.** 72/162 = **44.44%** · **4.** 207 : 291 = **69 : 97** (HCF 3) · **5.** 291 ÷ 4 = **72.75 thousand units** · **6.** **4.44 percentage points**, which is an **11.11%** rise in the share (4.44 ÷ 40) · **7.** 72/40 = 1.8 over 3 years → 1.8^(1/3) − 1 ≈ **21.6% a year** (not 80 ÷ 3 = 26.7%) · **8.** 90 × 1.20 = **108 thousand units**
-
----
+### Self-test
+1. Write the formula for percentage change, and name the base.
+2. A pie slice is 54°. What percentage is it?
+3. Expenditure is ₹80 crore and profit on expenditure is 25%. What is the income?
+4. A share goes from 30% to 33%. What is the rise in points and in percent?
+5. Why is 21% of 24,700 to 14% of 27,300 not 3 : 2?
+6. Which chart type was Q7's first data set in all four papers, 68th to 71st?
+7. **Ordering:** (1) formula (2) sanity-check (3) read the frame (4) answer with unit (5) find the base (6) working.
+8. **Matching:** (a) % change (b) degrees to % (c) reverse % (d) combined average; (i) angle ÷ 3.6 (ii) new ÷ (1 + r) (iii) (new − old) ÷ old × 100 (iv) total ÷ total count.
 
 ## One-page summary
 
 | Item | Remember |
 |---|---|
-| **Weight** | GS 1, Section III, **Q7 + Q8**, two sets each, answer one per question: **72 of 300 marks**, every year 68th–71st |
-| **Choose** | Q7's first set has been a **table** every year; prefer tables and labelled charts over line graphs |
-| **Time** | 36 s a mark → 22 min a set; **aim for 18**: 2 to choose, 2 to read, 12 for the parts, 2 to check |
-| **Six steps** | Read the frame (units, totals) → restate the demand (find the base) → formula → working shown → **answer with units, boxed** → sanity-check |
-| **Layout** | Label 7(a); demand; formula; small table for "which highest"; underlined answer; one-line check; rough work struck through |
-| **% change** | (new − old) ÷ old × 100 |
-| **A as % of B** | A ÷ B × 100 · "exceeds by" = (A − B) ÷ B × 100 |
-| **Ratio** | Keep the asked order; cancel common factors; **two pies → convert to numbers first** |
-| **Average** | sum ÷ n · combined = **weighted** · total = average × n |
-| **Pie** | degrees = % × 3.6 · value = share × total |
-| **Successive** | a + b + ab/100 (+20% then −20% = −4%) |
-| **Reverse %** | original = new ÷ (1 + r) |
-| **Profit % (68th)** | on expenditure: income = exp. × (1 + p/100) |
-| **CAGR** | (end ÷ start)^(1/n) − 1; simple average overstates it |
-| **Points vs percent** | 40% → 44.4% = 4.4 **points** = 11.1% rise |
-| **Traps** | "More than ¼" excludes exactly ¼ · ambiguous wording → state your reading · shares that don't add to 100% → note it, use as printed |
-| **Fractions** | 1/6 = 16.67 · 1/7 = 14.29 · 1/8 = 12.5 · 1/9 = 11.11 · 1/11 = 9.09 · 1/12 = 8.33 |
-| **Practice** | First: 2 worked sets + 3 more PYQ sets, 18 min each · then one set every fortnight |
+| **Weight** | GS 1, Section III: Q7 and Q8, each two data sets joined by OR; answer one per question. **72 of 300 marks count** (144 printed) |
+| **Shapes (16 sets)** | Pies 6 · tables 4 (Q7's first set every year) · bars 4 · lines 2 (read off a grid: riskiest) |
+| **Moves (82 parts)** | Share or value from share 31 · two-step 19 · ratio 15 · % change 11 · average 6 |
+| **Six steps** | Read the frame → find the base → formula → working → **answer with unit** → sanity-check |
+| **Time** | 22 min a set at 36 s a mark; **aim for 18**: 2 choose, 2 read, 12 parts, 2 check |
+| **% change** | (new − old) ÷ **old** × 100 · "exceeds by" = (A − B) ÷ B × 100 |
+| **Points vs percent** | 40% → 44% = 4 **points** = a 10% rise |
+| **Share, value** | part ÷ whole × 100 · value = share × total |
+| **Pie in degrees** | % = angle ÷ 3.6 · value = angle ÷ 360 × total |
+| **Ratio** | Asked order · cancel · **two pies → numbers first** |
+| **Average** | total = average × count · combined = combined total ÷ combined count |
+| **Two-step** | Successive: a + b + ab ÷ 100 · reverse: new ÷ (1 + r) · profit on cost: income = exp. × (1 + p ÷ 100) |
+| **Flaws** | Parts add to 100? Base stated? Read off a grid? Two readings? Note it in one line |
+| **Fractions** | 1/6 = 16.67% · 1/7 = 14.29% · 1/8 = 12.5% · 1/9 = 11.11% · 1/12 = 8.33% |
+
+**Mnemonics**
+- **"Read, restate, formula, work, answer, check"**: the six steps, one line each on the sheet.
+- **"Of = over"**: the word after "of", "over" or "compared to" goes underneath.
+- **"Two pies, two totals"**: convert to numbers before comparing across pies.
+
+**Review:** ☐ next day · ☐ 1 week · ☐ 1 month
 
 ## Sources
-- BPSC 68th–71st Mains GS Paper 1 question papers (bpsc.bihar.gov.in); all 16 data sets checked on the page images; the 71st Table 1 and Fig. 2 transcribed from both the English and Hindi copies
-- 71st paper header for the paper's length and marks: "Full Marks: 300, Time: 3 Hours"
-- Type counts for the 82 sub-questions are my own classification
-- Worked solutions are mine and were recomputed by script; **BPSC publishes no official Mains answers**
-- For extra practice: any standard DI book, e.g. R. S. Aggarwal, *Quantitative Aptitude* (data interpretation chapters)
+BPSC 68th–71st Mains, General Studies Paper 1 question papers (bpsc.bihar.gov.in): data sets copied from the printed pages, English and Hindi copies compared, and the marks (Q1–Q6 at 38, Q7 and Q8 at 36, total 300) checked on each paper. BPSC CCE syllabus, Mains GS Paper 1. BPSC publishes no Mains answers: all working is independent and recomputed, and the type counts are our own classification. Practice: R. S. Aggarwal, *Quantitative Aptitude* (S. Chand).
+
+<div style="break-before: page; font-size: 8.5pt">
+
+## Answers
+
+**Before you read:** (1) 25% rise (10 ÷ 40); 20% fall (10 ÷ 50). (2) 20% (72 ÷ 3.6). (3) No: (600 + 2,400) ÷ 40 = 75.
+
+**Your turn**
+
+| # | Answer and working | # | Answer and working |
+|---|---|---|---|
+| Y1 | **2015-16 to 2016-17** (29.06%); the other falls were 44.23% and 61.87% | Y10 | **2,750 marks**: 50 × 55 |
+| Y2 | **25% rise, 20% fall**: 20 ÷ 80, then 20 ÷ 100 | Y11 | **64**: (1,800 + 1,400) ÷ 50 |
+| Y3 | **5 percentage points, a 25% rise**: 5 ÷ 20 | Y12 | **57 marks**: (55 + 50 + 65 + 55 + 60) ÷ 5; no student counts are given, so take the simple average and say so in one line |
+| Y4 | **₹8,000 less**: II 8% of 5 L = 40,000; I 12% of 4 L = 48,000 | Y13 | **Increase by 4.72%**: half of 266 = 133; (133 − 127) ÷ 127 |
+| Y5 | **68.4°**: 19 × 3.6 | Y14 | **A 16.67%, B 15%**: A +750 on misc 4,500; B +1,200 on misc 8,000 |
+| Y6 | **₹2,84,000**: 1,24,000 + 1,60,000 | Y15 | **₹28**: cost = 192 ÷ 1.2 = 160; 17.5% of 160 |
+| Y7 | **19 : 13**: (21 × 13 × 19) : (13 × 13 × 21) | Y16 | Shares total **103%**: note it in one line, then use each printed share |
+| Y8 | **8,463**: (17 + 14) × 273 | Y17 | Any two: **registered cases are not crimes committed** (more reporting raises them); no per-population rate; the data show a rise, **not its cause** |
+| Y9 | **6 : 5**: ₹48,000 : ₹40,000 | | |
+
+**PYQs** (no official key; independent working, recomputed). In Set A, BPSC's parts treat a town's divorced % as a percentage of that town's married population.
+
+| Q | Answer and working | Q | Answer and working |
+|---|---|---|---|
+| 1 | **22,000**: married X = 12,160 ÷ 0.38 = 32,000 = 16%, so all married = 2,00,000; S = 11% | 5 | **About 2 : 1** (2.05 : 1): (16 × 1.1 × 51) : (11 × 0.95 × 42) = 897.6 : 438.9 |
+| 2 | **23 : 11**: (21 × 46) : (11 × 42) = 966 : 462 | 6 | **Cardiology, 52.86%** (37 of 70); reading it as share of all 148 female patients gives General Medicine (25.68%): add it in one line |
+| 3 | **15,600**: R 16% = 32,000, so all = 2,00,000; Y 15% = 30,000; 52% of it | 7 | **General Medicine, in both**: female ¼ = 148 ÷ 4 = 37, GM 38 (Cardiology's 37 is exactly ¼, not more); male ¼ = 38, GM 42 |
+| 4 | **12,760**: Y 15% = 30,000, so V 10% = 20,000; × 1.1 = 22,000; 58% of it | 8 | **Females 9 : 85, males 5 : 42** (whole hospital: 8 : 84 → 9 : 85; 10 : 85 → 10 : 84). If "overall" meant Cardiology only: 1 : 4 and 1 : 8 |
+
+**Self-test:** (1) (new − old) ÷ old × 100; the old value. (2) 15%. (3) ₹100 crore (80 × 1.25). (4) 3 points; a 10% rise. (5) Different totals: 5,187 : 3,822 = 19 : 14. (6) A table. (7) 3, 5, 1, 6, 4, 2. (8) a-iii, b-i, c-ii, d-iv.
+
+</div>
