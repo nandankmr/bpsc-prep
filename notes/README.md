@@ -4,7 +4,7 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 
 | Doc | Week | Topic | English | Hindi |
 |---|---|---|---|---|
-| 01 | 1 | Physics for Prelims | [PDF](S1-physics/01-physics.pdf) | — |
+| 01 | 1 | Physics for Prelims | [PDF](S1-physics/01-physics.pdf) | [PDF](S1-physics/01-physics.hi.pdf) |
 | 02 | 1 | Reasoning | [PDF](M2-reasoning/01-reasoning.pdf) | [PDF](M2-reasoning/01-reasoning.hi.pdf) |
 | 03 | 2 | Arithmetic | [PDF](M1-arithmetic/01-arithmetic.pdf) | [PDF](M1-arithmetic/01-arithmetic.hi.pdf) |
 | 04 | 2 | Data Interpretation (Mains) | [PDF](M3-data-interpretation/01-data-interpretation.pdf) | [PDF](M3-data-interpretation/01-data-interpretation.hi.pdf) |
