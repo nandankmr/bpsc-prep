@@ -1,211 +1,245 @@
-# IT, AI & Cyber for BPSC
+# IT, AI and Cyber Security
 
-*Doc 05 · Week 2 · IT, AI & Cyber · about 5 hours · facts checked as of Nov 2026*
+*Doc 05 · Week 2 · IT, AI & Cyber · two sittings of about 2 hours each · facts checked as of Nov 2026*
 
----
+> **How to read this:** read **the story** first, with no notes. Then study **the core**. Keep the **exam corner** for a separate session.
+>
+> **Legend:** ★ = must-know (asked before, or very likely). ◆ = Bihar link. ⚠️ = unconfirmed or may change. Everything else is good to know.
 
-## Why it matters
+**Before you read**, guess these three:
 
-> **Prelims: small (8 questions in 5 papers, none in the 71st). Mains: big. About 29 marks a year count, and cyber security has been asked every year from the 68th to the 71st.** You know the technology already; this doc covers the **law, policy and Bihar layer**.
-
-**Counted Mains marks:** 68th **51** · 69th **16** · 70th **24** · 71st **24**, so **115 in 4 years** (188 raw). Either/or questions (36–38 marks) count half, because you answer only (a) or (b); short parts (6–8 marks) count fully.
-
-**Related, other buckets:** Industry 4.0 (71st, T3) · the Online Gaming Act (71st GS1) · UPI's full form (70th re-exam) · essays on the internet (68th) and on AI and human values (71st).
-
----
-
-## The big picture
-
-| Cluster | Prelims | Mains |
-|---|---|---|
-| **Cyber security and crime** | – | **68, 70, 71, 71**: the core |
-| **Digital divide and telecom** | CANI cable | 68 (twice), including Bihar's tele-density |
-| **AI and robotics** | GPT, Optimus (twice), Manav | 69 (AI in legislatures) |
-| **Computers, internet, Wi-Fi** | Programming languages | 68 (intranet), 69 (computers), 70 (Wi-Fi) |
-| **5G and supercomputers** | 5G features, PARAM Kamrupa | – |
-
-**Pattern:** Prelims asks **"what was in the news"**; Mains asks for **impact, government steps and a way forward**.
-
-> **The story in dates:** **2000** IT Act → **2008** amendment adds the cyber crime sections → **2013** National Cyber Security Policy → **2015** Digital India, and Shreya Singhal strikes down 66A → **2016** UPI → **2017** privacy becomes a fundamental right (Puttaswamy) → **2020** I4C and helpline 1930 → **2022** CERT-In's 6-hour rule, 5G → **2023** DPDP Act, Telecommunications Act, Amended BharatNet → **2024** IndiaAI Mission → **2025** DPDP Rules, Online Gaming Act → **2026** India AI Impact Summit, New Delhi.
+1. Within how many hours must a company report a cyber attack?
+2. Which part of India has the fewest phone connections per 100 people?
+3. Which IT Act section was struck down for hurting free speech, and in which case?
 
 ---
 
-## 1. The law: IT Act 2000
+## The story (read this first)
 
-India's first law on e-commerce, digital signatures and cyber crime, **in force from 17 Oct 2000** and based on the **UNCITRAL Model Law** (the UN's model law on e-commerce). The **IT (Amendment) Act 2008**, in force from **27 Oct 2009**, added most of the crime sections. It's administered by **MeitY**.
+BPSC asks about technology in two ways. Prelims picks a name from the news: a robot, a supercomputer, an undersea cable. Mains asks what technology is doing to India and Bihar, and what the state is doing about it. One chain of cause and effect links the two, and this doc follows it.
+
+It starts with the computer: a machine that follows a program written in a language such as Python or Java. Link the computers inside one office and you have an intranet; link them to the world and you have the internet. Huge problems, such as weather forecasting, need supercomputers: President Murmu inaugurated **PARAM Kamrupa at IIT Guwahati** in October 2022.
+
+Networks need pipes. Optical fibre carries most traffic, so the Prime Minister dedicated the **CANI submarine cable**, Chennai to Port Blair, on 10 August 2020, and BharatNet takes fibre to every gram panchayat. Wi-Fi covers the last few metres. **5G**, launched on 1 October 2022, is more than speed: it enables the Internet of Things, edge computing and network slicing.
+
+The pipes have not reached everyone equally. Urban India has more than one phone connection per person; rural India has about 61 per 100. **Bihar has the lowest tele-density of any telecom circle: 64.49%, against India's 95.52%** (TRAI, September 2026). This digital divide shuts people out of online services, classes and jobs, and makes first-time users easy prey for fraud.
+
+Cheap data produced oceans of data, which trained machines. The GPT in ChatGPT stands for **Generative Pre-trained Transformer**: a model pre-trained on huge amounts of text that then generates new text. Tesla showed its humanoid **Optimus** in 2022 (BPSC asked it twice), and India's first 3D-printed humanoid was Manav. The government's IndiaAI Mission (March 2024, ₹10,371.92 crore) gives Indian startups the computing power to build their own models.
+
+Everything connected can be attacked: one shared OTP can empty a UPI account; ransomware can lock a hospital. India answers in layers. The IT Act 2000 defines the crimes: identity theft, cheating by personation, cyber terrorism. Section 66A, which punished "offensive" posts, was **struck down in Shreya Singhal (2015)** for violating free speech. A citizen who is cheated calls helpline 1930, run by the Home Ministry's I4C. An organisation that is hacked must report to CERT-In **within 6 hours**.
+
+The newest layer is privacy. In 2017 the Supreme Court held that privacy is a fundamental right, and Parliament answered with the **Digital Personal Data Protection Act 2023**, with fines of up to ₹250 crore. Its rules were notified in November 2025, and most duties apply from May 2027.
+
+So the logic runs one way: more connection, more data, smarter machines, more risk, more law. A Mains answer that follows this chain and ends with Bihar already has its structure.
+
+> **Close the page and write five lines:** one each on the pipes, the divide, AI, the crimes and the law that answers them.
+
+## The picture: an attack, and who responds at each step
+
+<div style="width:94%">
+<svg viewBox="0 0 680 244" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="11.5">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d232b"/></marker></defs>
+<text x="10" y="16" font-weight="bold" font-size="12.5">A. A CITIZEN IS CHEATED</text>
+<rect x="10" y="24" width="150" height="66" rx="6" fill="#fff6e5" stroke="#c98a1b" stroke-width="1.5"/>
+<text x="18" y="42" font-weight="bold">1. Attack</text><text x="18" y="57">Fake call, OTP shared,</text><text x="18" y="71">money gone</text><text x="18" y="85" fill="#444">Crime: IT Act 66C / 66D</text>
+<path d="M162,57 L180,57" stroke="#1d232b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="182" y="24" width="150" height="66" rx="6" fill="#eef5f8" stroke="#1f6f8b" stroke-width="1.5"/>
+<text x="190" y="42" font-weight="bold">2. Report fast</text><text x="190" y="57" font-weight="bold">Call 1930 or</text><text x="190" y="71">cybercrime.gov.in</text><text x="190" y="85" fill="#444">I4C, Home Ministry</text>
+<path d="M334,57 L352,57" stroke="#1d232b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="354" y="24" width="150" height="66" rx="6" fill="#eef5f8" stroke="#1f6f8b" stroke-width="1.5"/>
+<text x="362" y="42" font-weight="bold">3. Police act</text><text x="362" y="57">State cyber police</text><text x="362" y="71">◆ Bihar: 44 stations</text><text x="362" y="85" fill="#444">under the EOU</text>
+<path d="M506,57 L524,57" stroke="#1d232b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="526" y="24" width="144" height="66" rx="6" fill="#fff" stroke="#1d232b" stroke-width="1.5"/>
+<text x="534" y="42" font-weight="bold">4. Outcome</text><text x="534" y="57">Money frozen,</text><text x="534" y="71">accused charged</text>
+<text x="10" y="122" font-weight="bold" font-size="12.5">B. AN ORGANISATION IS HACKED</text>
+<rect x="10" y="130" width="150" height="66" rx="6" fill="#fff6e5" stroke="#c98a1b" stroke-width="1.5"/>
+<text x="18" y="148" font-weight="bold">1. Attack</text><text x="18" y="163">Ransomware locks a</text><text x="18" y="177">hospital or bank</text><text x="18" y="191" fill="#444">Worst case: 66F (life)</text>
+<path d="M162,163 L180,163" stroke="#1d232b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="182" y="130" width="150" height="66" rx="6" fill="#eef5f8" stroke="#1f6f8b" stroke-width="1.5"/>
+<text x="190" y="148" font-weight="bold">2. Report fast</text><text x="190" y="163" font-weight="bold">CERT-In within 6 hours</text><text x="190" y="177">IT Act sec. 70B</text><text x="190" y="191" fill="#444">Under MeitY</text>
+<path d="M334,163 L352,163" stroke="#1d232b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="354" y="130" width="150" height="66" rx="6" fill="#eef5f8" stroke="#1f6f8b" stroke-width="1.5"/>
+<text x="362" y="148" font-weight="bold">3. If it is critical</text><text x="362" y="163">Power, banking, telecom:</text><text x="362" y="177">NCIIPC, sec. 70A</text><text x="362" y="191" fill="#444">Under NTRO</text>
+<path d="M506,163 L524,163" stroke="#1d232b" stroke-width="1.5" marker-end="url(#ar)"/>
+<rect x="526" y="130" width="144" height="66" rx="6" fill="#fff" stroke="#1d232b" stroke-width="1.5"/>
+<text x="534" y="148" font-weight="bold">4. If data leaked</text><text x="534" y="163">Data Protection</text><text x="534" y="177">Board (DPDP 2023)</text><text x="534" y="191" fill="#444">Appeal: TDSAT</text>
+<rect x="10" y="212" width="660" height="28" rx="6" fill="#f4f4f4" stroke="#8a96a3"/>
+<text x="20" y="230" font-weight="bold">Two numbers to hold:</text><text x="160" y="230">citizens call 1930 (I4C, Home Ministry)  ·  organisations report in 6 hours (CERT-In, MeitY)</text>
+</svg>
+</div>
+
+## The core
+
+### 1. Computers, networks and supercomputers · Prelims ×2, Mains ×3
+
+- ★ **PARAM Kamrupa** supercomputer, **IIT Guwahati**: inaugurated by **President Murmu, 13 Oct 2022** (68th), under the National Supercomputing Mission.
+- **Languages:** Python, Java, Cobra and Squirrel are **all** languages (69th). *Computers in society* (69th Mains): governance, health, banking.
+- **Internet vs intranet** (68th Mains): the internet is public; an **intranet** is private to one organisation; an extranet opens part of it to partners.
+- **Wi-Fi** (70th Mains): a **wireless local area network** (IEEE 802.11). Link it to UPI, PM-WANI hotspots and ◆ Bihar's free college Wi-Fi (**22 Mar 2017**, *Saat Nishchay*).
+
+### 2. Telecom and the digital divide · Prelims ×2, Mains ×2
+
+- ★ **5G** (launched **1 Oct 2022**) enables **Internet of Things, edge computing and network slicing**: all three (69th).
+- ★ **CANI:** Chennai–Port Blair submarine fibre (about 2,300 km, built by BSNL). **Dedicated by the PM on 10 Aug 2020** (70th).
+- **BharatNet:** fibre to every **gram panchayat** (amended Aug 2023, about ₹1.39 lakh crore). **Telecom Act 2023** replaces the Telegraph Act 1885; USOF → **Digital Bharat Nidhi**.
+
+<div style="break-inside: avoid">
+
+| Tele-density, end of Sep 2026 (TRAI) | Connections per 100 people |
+|---|---|
+| All India | **95.52** (85.41 without machine-to-machine SIMs) |
+| Urban / rural | 155.85 / **61.30** |
+| ★ ◆ **Bihar circle (lowest of all)** | **64.49** |
+
+</div>
+
+- *The Bihar circle includes Jharkhand.* **Why Bihar lags** (68th Mains): rural and poor; few women own phones; floods hit towers; weak power; low revenue per user.
+
+### 3. AI and robots · Prelims ×4, Mains ×1
+
+| Asked in BPSC | Answer |
+|---|---|
+| ★ **GPT** in ChatGPT (69th) | **Generative Pre-trained Transformer** |
+| ★ Tesla's humanoid, Oct 2022 (68th **and** 69th) | **Optimus**. Not Sophia, Atlas or Pepper |
+| India's first 3D-printed humanoid (70th re-exam) | **Manav**, by A-SET, Delhi (2014–15). Not ISRO's **Vyommitra** |
+
+- ★ **IndiaAI Mission:** approved **7 Mar 2024**, **₹10,371.92 crore**, MeitY. **7 pillars:** compute, innovation centre, datasets, applications, FutureSkills, startup financing, Safe & Trusted AI. Over 38,000 GPUs by Mar 2026.
+- **AI Impact Summit, New Delhi, Feb 2026:** first in the Global South; non-binding **New Delhi Declaration** (21 Feb).
+- **AI in legislatures** (69th Mains): summarising bills, translating debates, reading public comments; risks: bias, deepfakes. **AI advises; members decide.**
+
+### 4. The law: IT Act, privacy and the new rules · Mains ×1
+
+The **IT Act 2000** (in force 17 Oct 2000, MeitY) is India's cyber law; the **2008 amendment** (in force 27 Oct 2009) added most crime sections.
+
+<div style="break-inside: avoid">
 
 | Section | What it covers |
 |---|---|
-| 43 / 66 | Damage to a computer: compensation (43); done dishonestly, it's the crime of hacking (66) |
-| **66A** | "Offensive" messages online. **Struck down in Shreya Singhal v. UoI (24 Mar 2015)** as vague and overbroad, violating **Art. 19(1)(a)** |
+| ★ **66A** | "Offensive" messages. **Struck down in Shreya Singhal v. UoI (24 Mar 2015)** under **Art. 19(1)(a)** |
 | **66C / 66D** | **Identity theft** (passwords, OTPs) / **cheating by personation** (phishing, fake customer care) |
-| **66F** | **Cyber terrorism**: **up to life imprisonment**, the harshest in the Act |
-| 66E / 67 | Privacy violation (66E) / obscene and child sexual abuse material (67, 67A, 67B) |
-| 69 / **69A** | Government interception (69) / **blocking websites and apps (69A)**. 69A was **upheld** in Shreya Singhal and used for the 2020 Chinese app bans |
-| **70A / 70B** | **NCIIPC** (protects critical infrastructure) / **CERT-In** (national incident response) |
-| 79 | **Safe harbour** for platforms that follow due diligence (set out in the IT Rules 2021). Shreya Singhal read it down so takedowns need a court or government order |
+| **66F** | **Cyber terrorism**: up to **life imprisonment**, the harshest in the Act |
+| 69A | **Blocking** websites and apps. **Upheld** in Shreya Singhal |
+| 79 | **Safe harbour** for platforms that do due diligence; takedowns need a court or government order |
 
-**Newer laws next to it:**
-- **Telecommunications Act 2023** (assent **24 Dec 2023**) replaces the **Indian Telegraph Act 1885**. The USOF becomes the **Digital Bharat Nidhi**.
-- **Online Gaming Act 2025** (assent **22 Aug 2025**) bans real-money games and promotes e-sports. ⚠️ Commencement date not confirmed.
-- A **Digital India Act** to replace the IT Act has been proposed. ⚠️ No bill found in Parliament as of Nov 2026.
+</div>
 
-## 2. Data protection: the DPDP Act 2023
+- ★ **DPDP Act 2023:** born of **Puttaswamy (2017)** (privacy a fundamental right, Art. 21). **Data Principal** = you; **Data Fiduciary** = the company or department; **Data Protection Board** decides; appeals to **TDSAT**. Fines up to **₹250 crore**.
+- **DPDP Rules 2025**, notified 14 Nov 2025: most duties from **May 2027**. ⚠️ A cut to 12 months was proposed in 2026, not notified by Oct 2026.
+- **IT Rules amendment 2026** (in force 20 Feb 2026): AI-made audio and video must be **labelled**; takedown orders met within **3 hours** (was 36).
+- **Online Gaming Act 2025** (in force **1 May 2026**): bans real-money games, promotes e-sports. A Digital India Act is only proposed. ⚠️
+- **Social media "force multiplier"** (71st Mains): block under 69A with reasons, not 66A-style punishment.
 
-- **Why it exists:** in **Puttaswamy (2017)**, nine judges held that **privacy is a fundamental right under Art. 21**.
-- **The cast:** **Data Principal** = you · **Data Fiduciary** = the company or department · **Data Protection Board of India** = the referee, working fully online, with **appeals to TDSAT**.
-- **Rules:** consent and notice, erasure, **verifiable parental consent for under-18s**, **penalties up to ₹250 crore**.
-- **Criticism (for Mains):** wide **exemptions for the government** (sec. 17), a weakened **RTI Act** for personal information, a Board appointed by the executive, and no compensation for victims.
-- **DPDP Rules 2025:** notified **mid-Nov 2025** (PIB says 14 Nov; the gazette is dated 13 Nov). Most duties apply after **18 months, so by about May 2027**. **As of Nov 2026, the Act is only partly in force.**
+### 5. Cyber threats and who responds · Mains ×3
 
-## 3. Who does what
+<div style="break-inside: avoid">
 
 | Body | Under | Job |
 |---|---|---|
-| **CERT-In** (since 2004, sec. 70B) | **MeitY** | Incident response. **Directions of 28 Apr 2022: report incidents within 6 hours**, keep logs for 180 days |
-| **NCIIPC** (sec. 70A) | NTRO | Protects **critical information infrastructure** (power, banking, telecom) |
-| **I4C** (Jan 2020) | **MHA** | Coordinates police action. Runs **cybercrime.gov.in** and **helpline 1930** |
+| ★ **CERT-In** (sec. 70B) | **MeitY** | National incident response. **Directions of 28 Apr 2022:** report incidents **within 6 hours**; keep logs for 180 days |
+| **NCIIPC** (sec. 70A) | NTRO | Protects **critical information infrastructure**: power, banking, telecom |
+| ★ **I4C** | **MHA** | Police coordination. Since **10 Jan 2020**; runs **cybercrime.gov.in** and helpline **1930** |
 
-**National Cyber Security Policy 2013** (Jul 2013, weeks after the Snowden revelations): aims for a **"safe and resilient cyberspace"**, a **workforce of 5 lakh cyber security professionals in 5 years**, and a 24×7 NCIIPC. **For Mains:** it's 13 years old and predates cloud, 5G, AI and UPI-scale fraud. The **National Cyber Security Strategy** (a 2020 draft by the National Security Council Secretariat) ⚠️ has no officially released final version as of Nov 2026.
+</div>
 
-## 4. Digital public infrastructure
+- **National Cyber Security Policy 2013:** "safe and resilient cyberspace", **5 lakh professionals** in 5 years. ⚠️ The new strategy was still a draft in Nov 2026.
+- **PMLA link** (71st Mains): since 7 Mar 2023, crypto providers must do KYC and report suspicious deals.
+- ◆ **Bihar:** cabinet approved **44 cyber police stations** under the **Economic Offences Unit** (May 2023).
 
-- **Digital India (1 Jul 2015):** 3 vision areas (**infrastructure as a utility, services on demand, digital empowerment**) and 9 pillars (broadband highways, mobile connectivity, public internet access, e-governance, **e-Kranti**, information for all, electronics manufacturing, IT for jobs, early harvest). **Expansion: ₹14,903 crore** for 2021-22 to 2025-26 (approved 16 Aug 2023).
-- **BharatNet:** fibre to every **gram panchayat** (GP). It started as the National Optical Fibre Network in 2011. The **Amended BharatNet Programme (Aug 2023) is worth ₹1,39,579 crore** and connects about 2.64 lakh GPs in a ring topology. About **2.15 lakh GPs (97%) of the earlier target are connected** (DoT, Jan 2026). **PM-WANI** (Dec 2020) adds public Wi-Fi through local shops.
-- **UPI:** built by **NPCI**. RBI Governor Raghuram Rajan launched the pilot on **11 Apr 2016** with 21 banks. **Oct 2026: a record 25.47 billion transactions worth ₹31.53 lakh crore** (NPCI data, reported Nov 2026).
-- **DPI ("India Stack"):** **Aadhaar (identity) → UPI (payments) → DigiLocker and Account Aggregator (data)**. India's **G20 presidency (2023)** produced a DPI framework and a Global DPI Repository.
+## Traps and don't-confuse
 
-## 5. AI, supercomputers and the news items
+- **CERT-In** (MeitY, technical response, 6 hours) vs **I4C** (Home Ministry, police, 1930).
+- **66A struck down, 69A upheld**: both in Shreya Singhal (speech). **Puttaswamy** is privacy.
+- **NCIIPC (70A) guards critical assets; CERT-In (70B) is the brigade that responds.**
+- **Manav** (3D-printed humanoid) vs **Vyommitra** (ISRO's Gaganyaan humanoid) vs **Optimus** (Tesla).
 
-- **IndiaAI Mission:** approved **7 Mar 2024**, **₹10,371.92 crore over 5 years**, run by MeitY through the Digital India Corporation. **7 pillars:** Compute · Innovation Centre (Indian foundation models) · Datasets (AIKosh) · Applications · FutureSkills · Startup Financing · Safe & Trusted AI. **Over 38,000 GPUs onboarded** at subsidised rates, against a target of 10,000 (MeitY, Feb 2026).
-- **India AI Impact Summit:** **New Delhi, Feb 2026**. It adopted the **New Delhi Declaration on AI Impact**, the first summit in the series held in the Global South (Bletchley 2023 → Seoul 2024 → Paris 2025, **co-chaired by India** → Delhi 2026). ⚠️ Reports put the number of endorsers anywhere from 86 to 92.
-- **National Supercomputing Mission (2015, about ₹4,500 crore, DST + MeitY):** **PARAM Kamrupa** at **IIT Guwahati** (838 teraflops) was inaugurated by **President Murmu on 13 Oct 2022**. **PARAM Rudra**: 3 systems in Sep 2024.
+## Exam corner
 
-| News item BPSC asked | Fact |
-|---|---|
-| **GPT** (ChatGPT) | **Generative Pre-trained Transformer** |
-| **Optimus** | Tesla's humanoid (30 Sep 2022). **Asked twice.** Not Sophia, Atlas or Pepper |
-| **Manav** | **India's first 3D-printed humanoid**, by A-SET, Delhi (2015). ISRO's Gaganyaan humanoid is **Vyommitra** |
-| **CANI** | Chennai–Andaman submarine fibre, 2,312 km, built by BSNL. **Dedicated by the PM on 10 Aug 2020** |
-| **5G** | **Launched 1 Oct 2022.** Enables **IoT, edge computing and network slicing** |
+### Why this matters
+Prelims: 8 questions in five papers, none in the 71st; mostly names from the news.
+Mains: 10 questions in four years; cyber security in three (68th, 70th, 71st).
 
-## 6. The Bihar angle
+### PYQs as real MCQs (answers on the last page)
 
-| Fact | Detail |
-|---|---|
-| **Lowest tele-density in India** | **64.49% against India's 95.52% (TRAI, Sep 2026)**. The 68th question quoted 53.71% against 85.91% (Dec 2021). *TRAI's Bihar figure includes Jharkhand, and 2026 figures count machine-to-machine SIMs.* |
-| **RTPS Act 2011** | Time-bound delivery of certificates and licences. One of India's early service-guarantee laws |
-| **Grievance Redressal Act 2015** | A **legal right to a hearing and redressal within 60 working days**, rolled out **5 Jun 2016**. The OECD cites it as good practice |
-| **Free campus Wi-Fi** | A **Saat Nishchay** scheme (the state's "seven resolves" programme), launched **22 Mar 2017** (Bihar Diwas) through BELTRON, Bihar's state electronics corporation |
-| **Cyber policing** | **44 cyber police stations** approved in 2023 under the **Economic Offences Unit** |
-| **Bihar IT Policy 2024** | Subsidies for IT firms. MoU with NBCC for Patna's first tech park approved Oct 2026 |
+**1.** The President of India inaugurated 'PARAM KAMRUPA' Supercomputer facility at which of the following IITs? *(BPSC 68th Prelims)*\
+(A) Kharagpur (B) Bombay (C) Guwahati (D) More than one of the above (E) None of the above
 
-**Why Bihar lags (68th):** mostly rural and poor, low female literacy and phone ownership, Kosi floods damage towers and fibre, weak power, and low revenue per user puts operators off.
+**2.** What is the name of Tesla humanoid robot launched in October 2022? *(BPSC 68th Prelims)*\
+(A) Optimus (B) Atlas (C) Pepper (D) More than one of the above (E) None of the above
 
----
+**3.** Which of the following technologies will be enabled by the 5G mobile communication networks? 1. Internet of Things 2. Edge Computing 3. Network Slicing *(BPSC 69th Prelims)*\
+(A) Only 1 and 2 (B) Only 2 and 3 (C) Only 1 and 3 (D) 1, 2 and 3
 
-## Memory hooks
-- **Section 66 runs C-D-E-F:** **C**redentials stolen · **D**eception by personation · **E**ye (privacy) · **F**atal (terror, up to life).
-- **"66A Abolished, 69A Approved"** (Shreya Singhal, 2015).
-- **"70A guards Assets, 70B is the Brigade that responds."**
-- **DPDP = P-F-B:** Principal, Fiduciary, Board. The cap is **₹250 crore**.
-- **"CERT-In: 6 hours. Citizens: 1930."**
+**4.** Which of the following are computer languages? 1. Cobra 2. Python 3. Squirrel 4. Java *(BPSC 69th Prelims)*\
+(A) Only 1 and 2 (B) Only 3 and 4 (C) Only 1, 2 and 3 (D) All of the above
 
-**Don't confuse:** **CERT-In** (MeitY, technical response) vs **I4C** (MHA, police, 1930) · **internet** (public) vs **intranet** (one organisation) vs extranet (opened to partners) · **BharatNet** (fibre to the panchayat) vs **PM-WANI** (public Wi-Fi) · **Puttaswamy** (privacy) vs **Shreya Singhal** (speech) · **NCSP 2013** (released) vs the **Cyber Security Strategy** (draft).
+**5.** What is the full form of GPT in ChatGPT, recently seen in the news? *(BPSC 69th Prelims)*\
+(A) Glutamic Pyruvic Transaminase (B) GUID Partition Table (C) Grooved Pegboard Test (D) Generative Pre-Trained Transformer
 
----
+**6.** What is the name of Tesla's humanoid robot launched in October 2022? *(BPSC 69th Prelims)*\
+(A) Sophia (B) Atlas (C) Pepper (D) Optimus
 
-## Previous-year questions (with official answers)
+**7.** When was the undersea cable-based Chennai-Andaman and Nicobar (CANI) Project inaugurated and dedicated to the nation by Prime Minister Shri Narendra Modi? *(BPSC 70th Prelims)*\
+(A) August 10, 2019 (B) August 15, 2022 (C) August 10, 2020 (D) January 26, 2023
 
-| Paper | Question (short) | Official answer |
-|---|---|---|
-| 68th | PARAM Kamrupa inaugurated at which IIT? | **(C) Guwahati** |
-| 68th | Tesla's humanoid robot (Oct 2022) | **(A) Optimus** |
-| 69th | 5G enables IoT, edge computing, network slicing? | **(D) all three** |
-| 69th | Cobra, Python, Squirrel, Java: which are languages? | **(D) all four** |
-| 69th | GPT in ChatGPT | **(D) Generative Pre-trained Transformer** |
-| 69th | Tesla's humanoid robot (Oct 2022), **a repeat of the 68th** | **(D) Optimus** |
-| 70th | CANI inaugurated on | **(C) 10 Aug 2020** |
-| 70th re-exam | India's first 3D-printed humanoid | **(B) Manav** |
-| *70th re-exam (Economy)* | *Full form of UPI* | *(A) Unified Payment Interface* (officially "Payment**s**") |
-| *71st (Current Affairs)* | *Who developed the NUIS blueprint with MoHUA?* | *(B) NIUA* |
+**8.** Name of first 3d printed humanoid robot in India is *(BPSC 70th Prelims, re-exam)*\
+(A) Mitra (B) Manav (C) Robcop (D) Indro
 
-**No official answer looks wrong.** Optimus was unveiled on 30 Sep 2022 US time, which was already 1 Oct in India, so "Oct 2022" holds.
+### Mains
 
-*All 10 Mains questions appear under the skeletons below.*
+**Model short note.** *Discuss the incidence and effects of Rural-Urban digital divide in India. Examine the steps taken by the government to reduce it.* (68th GS2, 7)
 
----
+> The **digital divide** is the gap between those who have a device, a connection and the skill to use them, and those who don't. *Incidence:* rural tele-density is 61% against 156% in towns (TRAI, Sep 2026); women and the poor are least connected; Bihar is lowest at 64.49%. *Effects:* villagers miss online services, e-learning and jobs; first-time users fall prey to fraud. *Steps:* BharatNet fibre to gram panchayats, PM-WANI public Wi-Fi, Common Service Centres and the Digital Bharat Nidhi. *Way forward:* last-mile fibre, cheap phones, local-language content, digital literacy through self-help groups. Closing the gap turns Digital India into digital inclusion.
 
-## Mains angle: three skeletons
+**Long-answer skeleton.** Cyber threats and the Centre's measures (68th GS2, 36); a strategy with digital sovereignty and PMLA (71st GS2, 36). 450 words:
 
-**A. Cyber security.** Asked: 68th 8a *areas of cyber threat to data and the Centre's measures* (36, either/or) · 71st 8a *a security strategy using digital sovereignty and the PMLA* (36, either/or) · 70th 7b *cyber crime: types, and how technology helps* (6) · 71st 7f *social media as a "force multiplier" for internal security threats; security vs civil liberty* (6)
+- *Intro (50 words, write it like this):* "India had 1.37 billion phone connections in September 2026, and UPI carried 25.47 billion payments in October 2026. Each is a door an attacker can try. So cyber security is internal security: one breach can empty savings or stop a hospital."
+- *Threats and crime types (100):* OTP fraud, phishing, ransomware · data leaks · attacks on power, banks, telecom · cyber terror · radicalisation · crypto laundering.
+- *Measures (120):* IT Act 66C/D/F, 69A · CERT-In 6 hours · NCIIPC · I4C, 1930 · DPDP 2023 · 2026 IT Rules · PMLA on crypto.
+- *Digital sovereignty (60):* Indian data centres, chips and AI models; Indians' data under Indian law.
+- *Gaps → way forward (60):* old policy, draft strategy, few experts → final strategy, cyber cadre, cyber hygiene.
+- *Conclusion (50 words, write it like this):* "Cyber security is not bought once; laws, agencies and citizens must keep it up together. A final national strategy, sovereign digital infrastructure and cyber police in every district (Bihar has 44 cyber police stations) would keep India's digital growth safe as well as fast."
 
-- **Intro:** 1.37 billion telecom connections and about 25 billion UPI transactions a month make a huge attack surface. Cite the AIIMS Delhi ransomware attack (2022)
-- **Threats:** Financial fraud (phishing, "digital arrest" scams) · breaches of government data · attacks on critical infrastructure · cyber terrorism and espionage · fake news and radicalisation on social media · money laundering through crypto and mule accounts
-- **Measures:** IT Act 66C/D/F, **CERT-In's 6-hour rule**, NCIIPC, **I4C + 1930**, **DPDP Act**, Telecom Act 2023, PMLA now covering crypto (virtual digital asset) providers
-- **Gaps:** NCSP 2013 is outdated and the strategy is still a draft · a shortage of skilled staff · low conviction rates · thin state police capacity
-- **Way forward:** Release the strategy · **digital sovereignty** (Indian data centres, chips and software) · a dedicated cyber cadre · cyber hygiene taught in schools · global cooperation
-- **Bihar line:** 44 cyber police stations under the EOU
+### Self-test
 
-**B. Digital divide.** Asked: 68th 4e *rural–urban divide: incidence, effects, steps* (7) · 68th 5b *Bihar tele-density 53.71% against 85.91%: reasons, impact, steps* (38, either/or) · 71st 7b *digital divide in Bihar's STEM education* (T4, 6)
-
-- **Define + data:** Unequal access to devices, connectivity and skills, split by rural/urban, gender, income and region. **Rural tele-density is about 61% against 156% urban; Bihar 64.49%** (TRAI, Sep 2026)
-- **Effects:** Shut out of direct benefit transfers, e-governance, online learning (the COVID-19 lockdowns) and jobs · first-time users are easy targets for fraud
-- **Steps:** BharatNet · PM-WANI · PMGDISHA (rural digital literacy) · Common Service Centres · Digital Bharat Nidhi · Bihar's campus Wi-Fi
-- **Way forward:** Last-mile fibre, cheap devices, content in Hindi, Bhojpuri and Maithili, digital literacy for women through **JEEViKA** (Bihar's self-help group network), reliable power for towers
-
-**C. AI and governance.** Asked: 69th GS1 4c *role of AI in the decision-making of legislatures* (8) · 71st 7a *India's self-reliance in AI and robotics* (T4, 6)
-
-- **Uses:** Drafting and summarising bills, translating debates (Bhashini), searching past debates, analysing public comments; in government, crop advice, diagnostics, fraud detection
-- **India's push:** **IndiaAI Mission** (₹10,372 crore, 7 pillars, 38,000+ GPUs) · AI Impact Summit 2026
-- **Risks → fixes:** Bias, black-box decisions, deepfakes, privacy, accountability → a **human in the loop**, audits, Safe & Trusted AI, skilling. **AI advises; elected members decide.**
-
-**The other three:** *68th 7c, internet vs intranet (7):* a definition table plus 3 impacts each. *70th 8b, Wi-Fi and the economy, infrastructure and higher education (36, either/or):* what it is (wireless LAN, IEEE 802.11) → the economy (UPI, gig work) → infrastructure (PM-WANI) → higher education (Bihar's campus Wi-Fi). *69th 7a, role of computers in society (8):* governance (RTPS online), health, education, banking.
-
----
-
-## Self-test (answers below; cover them first)
-1. Which section did Shreya Singhal strike down, and which blocking section did it uphold?
-2. Which section covers cyber terrorism, and what is the maximum punishment?
-3. Within how many hours must an incident be reported to CERT-In?
-4. Under the DPDP Act, are you the Data Principal or the Data Fiduciary? Where do appeals go?
-5. When was the IndiaAI Mission approved, and with what outlay?
-6. What is the cyber crime helpline number, and which ministry runs it?
-
-> **Answers:** 1. **66A** struck down; **69A** upheld · 2. **66F**, life imprisonment · 3. **6 hours** · 4. The **Data Principal**; appeals go to **TDSAT** · 5. **7 Mar 2024**, **₹10,371.92 crore** · 6. **1930**, run by **MHA** (I4C)
-
----
+1. Which IT Act section covers cyber terrorism, and its maximum punishment?
+2. Under the DPDP Act, who is the Data Fiduciary? Where do appeals go?
+3. Which ministry runs I4C, and what is its helpline number?
+4. What does section 69A allow, and did Shreya Singhal uphold it?
+5. IndiaAI Mission: date approved and outlay?
+6. What must platforms do with AI-made videos since Feb 2026?
+7. **Order**, earliest first: DPDP Act · Shreya Singhal · CERT-In 6-hour rule · IT Act.
+8. **Match:** (a) CERT-In (b) NCIIPC (c) I4C (d) Data Protection Board → (1) MHA (2) incident response (3) data complaints (4) critical assets.
 
 ## One-page summary
 
 | Topic | Remember |
 |---|---|
-| Weightage | Prelims about 1.6 Q/paper · **Mains about 29 counted marks a year**; cyber security asked every year |
-| IT Act | 17 Oct 2000 · amended 2008 (in force 27 Oct 2009) · UNCITRAL model · MeitY |
-| Sections | **66C** identity theft · **66D** personation · 66E privacy · **66F** terror (life) · **69A** blocking · **70A** NCIIPC · **70B** CERT-In · 79 safe harbour |
-| Shreya Singhal | 24 Mar 2015: **66A struck down** (Art. 19(1)(a)); 69A upheld; 79 read down |
-| DPDP | 11 Aug 2023 · Principal, Fiduciary, Board (appeals to TDSAT) · ≤ ₹250 crore · Rules Nov 2025 → **fully in force by about May 2027** |
-| Privacy | Puttaswamy 2017, Art. 21 |
-| Agencies | **CERT-In** (MeitY, **6 h**) · **NCIIPC** (NTRO) · **I4C** (MHA, **1930**) |
-| NCSP 2013 | Safe, resilient cyberspace · **5 lakh professionals** · strategy still a draft ⚠️ |
-| Telecom | 5G on 1 Oct 2022 · Telecom Act 24 Dec 2023 (replaces the 1885 Act) · USOF → Digital Bharat Nidhi |
-| Digital India | 1 Jul 2015 · 3 vision areas · 9 pillars · ₹14,903 crore expansion |
-| BharatNet | NOFN 2011 · **₹1,39,579 crore** amended programme (2023) · about 2.15 lakh GPs connected |
-| UPI / DPI | NPCI · 11 Apr 2016 · **25.47 billion transactions in Oct 2026** · Aadhaar → UPI → data · G20 2023 |
-| IndiaAI | **7 Mar 2024 · ₹10,371.92 crore · 7 pillars · 38,000+ GPUs** · Summit in Delhi, Feb 2026 |
-| Supercomputers | NSM 2015 · **PARAM Kamrupa, IIT Guwahati** (2022) · PARAM Rudra (2024) |
-| News items | GPT · **Optimus** (asked twice) · **Manav** (3D-printed) · **CANI 10 Aug 2020** |
-| Other laws | Online Gaming Act 22 Aug 2025 · Digital India Act only proposed ⚠️ |
-| Bihar | **Tele-density 64.49%, the lowest** · RTPS 2011 · grievance act (60 days) · campus Wi-Fi 2017 · 44 cyber police stations · IT Policy 2024 |
-| Mains formula | Define → data → threats or effects → government steps → gaps → way forward → Bihar line |
+| Computers | ★ **PARAM Kamrupa, IIT Guwahati** (Oct 2022) · intranet = one organisation · ◆ campus Wi-Fi 2017 |
+| 5G | ★ 1 Oct 2022 · **IoT + edge computing + network slicing** |
+| Fibre, law | ★ **CANI, 10 Aug 2020** · BharatNet to panchayats · Telecom Act 2023 replaces the 1885 Act |
+| Divide | All India 95.52 · rural 61.30 · urban 155.85 · ★ ◆ **Bihar 64.49, lowest** (Sep 2026) |
+| AI | ★ GPT = Generative Pre-trained Transformer · ★ **Optimus** (asked twice) · Manav (3D-printed) |
+| IndiaAI | ★ 7 Mar 2024 · ₹10,371.92 crore · 7 pillars · AI Impact Summit, Delhi, Feb 2026 |
+| IT Act | 2000, amended 2008 · 66C/66D theft, personation · **66F terror (life)** · ★ **66A struck down**, 69A upheld (Shreya Singhal, 2015) |
+| Privacy | Puttaswamy 2017 (Art. 21) · ★ **DPDP 2023**: Principal, Fiduciary, Board → TDSAT · ≤ ₹250 crore · main duties May 2027 |
+| New rules | AI labels, 3-hour takedowns (Feb 2026) · Online Gaming Act in force 1 May 2026 · PMLA covers crypto (2023) |
+| Agencies | ★ **CERT-In 6 h** (MeitY) · NCIIPC (NTRO) · ★ **I4C 1930** (MHA) · NCSP 2013; new strategy a draft ⚠️ |
 
----
+**Mnemonics:** "**66A Abolished, 69A Approved.**" · "**CERT-In: 6 hours. Citizens: 1930.**" · "**Section 66 runs C-D-F: Credentials, Deception, Fatal.**"
+
+**Review:** ☐ next day · ☐ 1 week · ☐ 1 month
 
 ## Sources
-- **IT Act:** [India Code, 2008 amendment](https://www.indiacode.nic.in/bitstream/123456789/15386/1/it_amendment_act2008.pdf) · [Business Standard, 27 Oct 2009](https://www.business-standard.com/article/economy-policy/amended-it-act-comes-into-effect-109102800053_1.html) · [UNODC, sec. 66F](https://sherloc.unodc.org/cld/fr/legislation/ind/the_information_technology_act_2000/chapter_xi/section_66f/section_66f.html) · [Columbia GFoE, Shreya Singhal](https://globalfreedomofexpression.columbia.edu/cases/singhal-v-union-of-india/)
-- **DPDP:** [India Code, Act 22 of 2023](https://www.indiacode.nic.in/handle/123456789/22037) · [PIB on the Rules, Nov 2025](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251117695301.pdf) · [Bar & Bench](https://www.barandbench.com/view-point/meity-notifies-final-digital-personal-data-protection-rules-2025)
-- **Cyber:** [CERT-In 2022 directions (Internet Society)](https://www.internetsociety.org/wp-content/uploads/2022/06/IIB-India-CERT-In-Directions-2022.pdf) · [NCSP 2013 text](https://www.nciipc.gov.in/documents/National_Cyber_Security_Policy-2013.pdf) · [Strategy status (Vajiram & Ravi)](https://vajiramandravi.com/current-affairs/draft-national-cyber-security-strategy) · [MHA, I4C](https://www.mha.gov.in/en/divisionofmha/cyber-and-information-security-cis-division)
-- **Digital India, BharatNet, UPI:** [Digital India FAQ](https://www.digitalindia.gov.in/faq/) · [PIB, 16 Aug 2023](https://pib.gov.in/PressReleasePage.aspx?PRID=1949426) · [USOF, Amended BharatNet](https://usof.gov.in/en/amended-bharatnet-program) · [DoT, Jan 2026](https://www.dot.gov.in/static/uploads/2026/02/8bf9d30ae8ceac2c484dacced224d175.pdf) · [NPCI, 11 Apr 2016](https://www.npci.org.in/PDF/npci/press-releases/2016/UPI_Launch_Press_Release_April_11_2016.pdf) · [Inc42, Oct 2026](https://inc42.com/buzz/upi-transactions-rise-5-8-mom-to-record-25-47-bn-in-october/)
-- **AI and supercomputers:** [PIB, IndiaAI, 7 Mar 2024](https://pib.gov.in/PressReleasePage.aspx?PRID=2012355) · [Digital India, 38,000 GPUs](https://www.digitalindia.gov.in/press_release/indiaai-mission-expands-ai-ecosystem-with-affordable-compute-and-startup-support/) · [PIB, AI Impact Summit](https://pib.gov.in/PressReleasePage.aspx?PRID=2238195) · [NeGD, New Delhi Declaration](https://negd.gov.in/press_release/ai-impact-summit-2026-concludes-with-adoption-of-new-delhi-declaration/) · [President's Secretariat, PARAM Kamrupa](https://presidentofindia.gov.in/press_releases/president-india-assam-inaugurates-supercomputer-facility-and-laboratory-design-and) · [DST, NSM](https://dst.gov.in/national-supercomputing-mission-1)
-- **Telecom and news items:** [PIB, 5G launch](https://pib.gov.in/PressReleasePage.aspx?PRID=1864246) · [Telecommunications Act 2023 (TRAI copy)](https://www.trai.gov.in/sites/default/files/2024-09/Telecommunications_01012024.pdf) · [TRAI PR 140/2026, Sep 2026 data](https://trai.gov.in/sites/default/files/2026-10/PR_No140of2026.pdf) · [News On AIR, Online Gaming Act](https://www.newsonair.gov.in/president-murmu-gives-assent-to-promotion-and-regulation-of-online-gaming-bill) · [PIB, CANI](https://pib.gov.in/PressReleasePage.aspx?PRID=1644067) · [3DPrint.com, Manav](https://3dprint.com/35204/3d-printed-manav-robot/)
-- **Bihar:** [RTPS Act](https://betastate.bihar.gov.in/righttoact) · [OECD-OPSI, grievance act](https://oecd-opsi.org/wp-content/uploads/2018/09/BRPGRA_Best-Practice.pdf) · [Bihar Vikas Mission](https://bvm.bihar.gov.in/submission/youth-sub-mission/) · [CollegeDekho, Wi-Fi](https://www.collegedekho.com/news/bihar-cm-launches-free-wifi-in-universities-and-colleges-18789) · [ThePrint, cyber police stations](https://theprint.in/india/bihar-govt-to-open-44-dedicated-cyber-police-stations/1571218) · [Careers360, Patna tech park](https://news.careers360.com/bihar-cabinet-approves-establishment-of-patnas-first-tech-park-expects-5000-jobs-employment-opportunities-local-youth)
+India Code: IT Act 2000 and 2008 amendment, DPDP Act 2023, Telecommunications Act 2023 · Supreme Court: *Shreya Singhal v. Union of India* (2015), *K. S. Puttaswamy v. Union of India* (2017) · PIB: IndiaAI Mission (7 Mar 2024), DPDP Rules (17 Nov 2025), 5G launch (1 Oct 2022), CANI (7 Aug 2020) · CERT-In directions under sec. 70B (28 Apr 2022) · I4C, MHA · TRAI Press Release 140/2026 (Sep 2026 data) · President's Secretariat, PARAM Kamrupa (13 Oct 2022) · News On AIR: Online Gaming Act in force (1 May 2026), New Delhi Declaration (21 Feb 2026) · Gazette: IT Rules amendment G.S.R. 120(E) (10 Feb 2026), PMLA notification S.O. 1072(E) (7 Mar 2023) · USOF, Amended BharatNet · NPCI UPI statistics (Oct 2026) · National Cyber Security Policy 2013 · Bihar Police, Economic Offences Unit · BPSC 68th–71st papers and final answer keys (bpsc.bihar.gov.in).
+
+## Answers
+
+<div style="font-size: 8.5pt; columns: 2; column-gap: 14pt">
+
+**Before you read:** 1. Six hours (CERT-In, 28 Apr 2022). 2. The Bihar telecom circle: 64.49% (TRAI, Sep 2026). 3. Section 66A, in *Shreya Singhal v. Union of India* (2015).
+
+**PYQs (official keys):** 1. C · 2. A · 3. D · 4. D (all four are languages) · 5. D · 6. D · 7. C · 8. B.
+
+**Self-test:** 1. Section 66F; life imprisonment. 2. The company or department that decides how your data is used; TDSAT. 3. The Home Ministry (MHA); 1930. 4. Blocking websites and apps; yes, upheld (it has safeguards and needs written reasons). 5. 7 Mar 2024; ₹10,371.92 crore. 6. Label it clearly as synthetic. 7. IT Act (2000) → Shreya Singhal (2015) → CERT-In rule (2022) → DPDP Act (2023). 8. a-2, b-4, c-1, d-3.
+
+</div>
