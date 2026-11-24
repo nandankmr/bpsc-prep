@@ -123,7 +123,7 @@ Each of these caught a real error in this repo. They are not optional.
 - **Delegated work gets reviewed like my own.** Agents' docs go through the same checks before they're committed.
 
 ## Weekly log: consistency is the user's main job, so support it
-- `practice/log.md` has one row per week (W0–W49) plus a mocks table. **At the start of every session, read it.** If last week's row is empty, ask for it in one line.
+- `practice/log.md` has one row per week (W0–W49) plus a mocks table. **At the start of every session, read it**, along with `notes/CA-current-affairs/VERIFY-QUEUE.md` (open fact-checks; digests stay "Draft" until their section is clear). If last week's row is empty, ask for it in one line.
 - When the user reports a week (e.g. "log W1: 17h, physics done"), fill in the row yourself, then commit and push.
 - Apply the drift rules written in the log: **two 🟡/🔴 weeks in a row → propose the re-plan that Sunday** (push dates, take time from Block 8). Never suggest doubling up.
 - Mock scores go in the mocks table. Use the subject breakdown to re-tune `tools/priority.py` hours.
