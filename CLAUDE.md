@@ -56,6 +56,7 @@ Each of these caught a real error in this repo. They are not optional.
 - **Always put a blank line before a table.** A table directly under a line of text renders as plain text: Part 1 lost 2 tables and the study plan lost 5. After building, compare the number of Markdown tables with the number of `<table>` tags in pandoc's output.
 - **Look at every PDF page after building.** pandoc silently dropped `$`-wrapped text, and an orphan line made a near-empty page.
 - **Test links and paths.** Relative links from `by-subject/` were one level short, so 1,155 links were dead. After generating Markdown, check that every relative link resolves.
+- **Hindi read from images still slips.** Agents' transcriptions were about 99% right, but 69-P-092's "क्वार्टजाइट" came back as "कार्टजाइट". Spot-check Hindi against the zoomed page image before using it, especially technical words and names.
 - **Delegated work gets reviewed like my own.** Agents' docs go through the same checks before they're committed.
 
 ## Weekly log: consistency is the user's main job, so support it

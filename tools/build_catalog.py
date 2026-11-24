@@ -71,6 +71,58 @@ for s in SUBJECTS:
         out += [block(q) for q in group if q["topic"] == topic]
     open(f"{CAT}/by-subject/{s.replace(' & ', '-and-').replace(' ', '-')}.md", "w", encoding="utf-8").write("\n".join(out) + "\n")
 
+# Hindi question bank: BPSC's own Hindi text (question_hi), grouped by subject, then study bucket.
+SUBJ_HI = {"History": "इतिहास", "Geography": "भूगोल", "Polity": "भारतीय राजव्यवस्था", "Economy": "अर्थव्यवस्था",
+           "General Science": "सामान्य विज्ञान", "Science & Tech": "विज्ञान एवं प्रौद्योगिकी", "Environment": "पर्यावरण",
+           "Current Affairs": "समसामयिकी", "Mental Ability": "मानसिक क्षमता", "Essay": "निबंध"}
+BUCKET_HI = {  # headings only (my labels), not exam content
+    "H1": "प्राचीन भारत", "H2": "प्राचीन बिहार एवं धर्म", "H3": "मध्यकालीन भारत", "H4": "औपनिवेशिक शासन, शिक्षा एवं प्रेस",
+    "H5": "1857 का विद्रोह, जनजातीय एवं किसान आंदोलन", "H6": "राष्ट्रीय आंदोलन (1885–1947)", "H7": "बिहार में स्वतंत्रता आंदोलन",
+    "H8": "कला एवं संस्कृति", "G1": "भौतिक भूगोल", "G2": "विश्व भूगोल", "G3": "भारत का भौतिक भूगोल", "G4": "भारत का आर्थिक भूगोल",
+    "G5": "बिहार का भूगोल", "P1": "संविधान की मूल बातें एवं संशोधन", "P2": "मौलिक अधिकार, नीति-निदेशक तत्व, मौलिक कर्तव्य",
+    "P3": "संघ की कार्यपालिका एवं संसद", "P4": "राज्य की कार्यपालिका एवं विधानमंडल", "P5": "न्यायपालिका", "P6": "पंचायती राज एवं नगरीय निकाय",
+    "P7": "संवैधानिक निकाय एवं संघवाद", "P8": "राजनीति एवं शासन के मुद्दे", "E1": "समष्टि अर्थशास्त्र, बजट एवं राजकोष",
+    "E2": "मुद्रा एवं बैंकिंग", "E3": "योजना, गरीबी एवं योजनाएँ", "E4": "कृषि एवं उद्योग", "E5": "बाह्य क्षेत्र", "E6": "बिहार की अर्थव्यवस्था",
+    "S1": "भौतिकी", "S2": "रसायन विज्ञान", "S3": "जीव विज्ञान: मानव शरीर एवं स्वास्थ्य", "S4": "जीव विज्ञान: पादप, कोशिका, आनुवंशिकी",
+    "T1": "अंतरिक्ष एवं रक्षा प्रौद्योगिकी", "T2": "सूचना प्रौद्योगिकी, एआई एवं साइबर", "T3": "ऊर्जा एवं उभरती प्रौद्योगिकी",
+    "T4": "विकास में विज्ञान-प्रौद्योगिकी", "V1": "पारिस्थितिकी एवं जैव विविधता", "V2": "जलवायु, प्रदूषण एवं संरक्षण",
+    "C1": "राष्ट्रीय समसामयिकी", "C2": "अंतरराष्ट्रीय समसामयिकी", "C3": "पुरस्कार, खेल एवं व्यक्तित्व", "C4": "बिहार समसामयिकी",
+    "M1": "अंकगणित", "M2": "तार्किक क्षमता", "M3": "आँकड़ों का विश्लेषण", "X1": "निबंध: दार्शनिक/सूक्ति", "X2": "निबंध: समाज एवं शिक्षा",
+    "X3": "निबंध: अर्थव्यवस्था एवं कृषि", "X4": "निबंध: विज्ञान एवं पर्यावरण", "X5": "निबंध: राष्ट्र एवं विश्व"}
+
+
+def block_hi(q):
+    exam = f"{q['exam']}वीं" + (" (पुनर्परीक्षा)" if q.get("sitting") == "2025-01-04" else "")
+    where = f"प्रारंभिक परीक्षा, प्रश्न {q['qno']}" if q["stage"] == "prelims" else f"मुख्य परीक्षा {q['paper']}, प्रश्न {q['qno']}"
+    marks = f" · {q['marks']} अंक" if q.get("marks") else ""
+    flag = " · 🏛️ बिहार" if q.get("bihar") else ""
+    out = [f"**{q['id']}** · {exam} {where}{marks}{flag} · {link(q, '../../')}", "", q["question_hi"].replace("\n", " "), ""]
+    opts = q.get("options_hi") or {}
+    if opts:
+        out += [f"- **({k})** {v}" for k, v in opts.items()] + [""]
+    if q.get("answer"):
+        a = q["answer"]
+        text = "BPSC द्वारा प्रश्न निरस्त (Deleted)" if a == "Deleted" else f"**({a})** {opts.get(a, q['options'].get(a, ''))}"
+        out += ["<details><summary>उत्तर देखें</summary>", "", text, "", f"*English:* {q['question'][:160]}", "", "</details>", ""]
+    if q.get("hi_note"):
+        out += [f"*⚠️ {q['hi_note']}*", ""]
+    return "\n".join(out + ["---", ""])
+
+
+hi_qs = [q for q in qs if q.get("question_hi")]
+if hi_qs:
+    os.makedirs(f"{CAT}/by-subject-hi", exist_ok=True)
+    for s in SUBJECTS:
+        group = [q for q in hi_qs if q["subject"] == s]
+        if not group:
+            continue
+        out = [f"# {SUBJ_HI[s]}: पिछले वर्षों के प्रश्न ({s})\n",
+               f"BPSC 68वीं–71वीं परीक्षाओं के {len(group)} प्रश्न, BPSC के अपने हिंदी पाठ में। पहले प्रश्न हल करें, फिर **उत्तर देखें** पर क्लिक करें।\n"]
+        for code, n in collections.Counter(q.get("subtopic") for q in group).most_common():
+            out.append(f"\n## {BUCKET_HI.get(code, code)} ({n})\n")
+            out += [block_hi(q) for q in group if q.get("subtopic") == code]
+        open(f"{CAT}/by-subject-hi/{s.replace(' & ', '-and-').replace(' ', '-')}.md", "w", encoding="utf-8").write("\n".join(out) + "\n")
+
 hdr = " | ".join(f"{e}th {'P' if st == 'prelims' else 'M'}".replace("71th", "71st") for st, e in exams)
 rows = [f"| [{s}](by-subject/{s.replace(' & ', '-and-').replace(' ', '-')}.md) | " +
         " | ".join(str(count[(s, st, e)]) for st, e in exams) + f" | {sum(count[(s, st, e)] for st, e in exams)} |"

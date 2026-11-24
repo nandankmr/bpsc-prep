@@ -52,3 +52,20 @@ Rebuild after editing a `.tagged.jsonl` with `python3 tools/build_catalog.py`. T
 - The 4 **General Hindi** papers aren't OCR'd, because Vision can't read Hindi. Use the PDFs.
 - **90 entries** have an `ocr_note`. Most are mains data-interpretation questions whose table or chart is only in the PDF; a few are prelims figure questions.
 - Mains has no official answers. BPSC doesn't publish model answers for written papers.
+
+---
+
+## हिंदी / Hindi (added 24 Nov 2026)
+Every BPSC paper prints each question in English and Hindi. The Hindi side was OCR'd with Tesseract (`tools/ocr_hi.sh`; raw text in `text-hi/`), then **paired with its English twin and transcribed from the page images**. Every question in the catalog now carries BPSC's own Hindi (`question_hi`, `options_hi`).
+
+| Path | What it is |
+|---|---|
+| [catalog/by-subject-hi/](catalog/by-subject-hi/) | **Hindi PYQ bank**: all 1,055 questions in BPSC's own Hindi, by subject (विषय) and topic, with answers hidden (उत्तर देखें) |
+| [catalog/glossary.md](catalog/glossary.md) | **467 English → Hindi exam terms** exactly as BPSC printed them, with alternative forms where BPSC used more than one |
+| `text-hi/` | Raw Hindi OCR per paper, including the 4 General Hindi papers |
+
+**Known limits:**
+- Terms in the glossary sometimes appear in the inflected form they had in the question (e.g. "सतत विकास लक्ष्यों").
+- Transcription from images was spot-checked: 4 of 5 entries were exact and 1 had a single-word slip, which is fixed.
+- Report any error you find. The source of truth is the page image.
+

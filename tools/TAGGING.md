@@ -23,6 +23,18 @@ Each question is one JSON object per line (JSONL), UTF-8, written with `ensure_a
 | `page` | int | PDF page the English text came from |
 | `ocr_note` | str | Only when something is still uncertain after checking the image (e.g. `table/figure not captured`, `option C unreadable`). Otherwise omit. |
 
+## Hindi fields (from BPSC's own bilingual papers)
+| Field | Type | Notes |
+|---|---|---|
+| `question_hi` | str | BPSC's printed Hindi version of the question, cleaned of OCR noise. **Never translate it yourself.** If the Hindi is unreadable even on the page image, leave it out and set `hi_note`. |
+| `options_hi` | obj | `{"A": …}`, the Hindi options as printed (numbers and English names may stay as printed) |
+| `hi_page` | int | The PDF page the Hindi came from |
+| `hi_note` | str | Only when something is uncertain, e.g. `option C partly hidden by watermark` |
+
+**Glossary** (`papers/catalog/glossary.jsonl`): one exam term per line, `{"en": "Indian Councils Act", "hi": "भारतीय परिषद अधिनियम", "alt_hi": [], "subject": "History", "source": ["69-M-GS1-1a"], "basis": "bpsc"}`.
+- `basis` is `bpsc` when the term was taken from BPSC's own papers (the preferred source), or `ncert`, `book` or `other` when it was added later from those sources, with a note.
+- If BPSC used two Hindi forms, the most frequent one goes in `hi`, and the others go in `alt_hi`.
+
 ## `subtopic`: one fixed study bucket per question (use exactly these codes)
 These match the syllabus and standard book chapters, and the study-priority ranking is built on them. Pick the bucket you'd **study** to answer the question. A Bihar-specific question goes to the Bihar bucket of its subject.
 
