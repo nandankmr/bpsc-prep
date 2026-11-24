@@ -16,7 +16,7 @@
 
 ## The story (read this first)
 
-BPSC asks about **nine physics questions in every Prelims paper** (44 in the five papers from the 68th to the 71st, never fewer than 8 in one), at the level of Class 9–10 science. It rarely asks a bare formula. It asks about things you saw today. So follow one ordinary day.
+BPSC asks about nine physics questions in every Prelims paper (44 in the five papers from the 68th to the 71st, as the 70th was held twice; never fewer than 8 in one), at the level of Class 9–10 science. It rarely asks a bare formula. It asks about things you saw today. So follow one ordinary day.
 
 You board a bus. It turns sharply right and your body swings left. Nothing pushed you left: your body simply kept going straight while the bus turned under you. That is **inertia**, Newton's first law: a body keeps doing what it is doing until a force acts. When the bus brakes, you lurch forward for the same reason.
 
@@ -76,7 +76,7 @@ At the clinic, an X-ray of your wrist. X-rays carry no charge, so no electric or
 
 ## The core
 
-### 1. Force, motion and energy · Prelims ×11
+### 1. Force, motion and energy · Prelims ×12
 
 - ★ **Inertia:** bus turns right → **passengers lean left** (68th); bus brakes → you fall forward.
 - ★ **F = ma = rate of change of momentum.** The goalkeeper pulls his hands back to **decrease the rate of change of momentum** (68th).
@@ -84,7 +84,7 @@ At the clinic, an X-ray of your wrist. X-rays carry no charge, so no electric or
 - ★ **Constant velocity → net force zero → friction = applied force** (71st).
 - **Magnetic force is a non-contact force** (70th). **Centripetal force** keeps a body **moving along a circular path** (68th).
 - **Free fall:** all masses fall with the same g, so two masses dropped together on the Moon have **the same velocity at any instant** (69th).
-- **No atmosphere on the Moon:** gas molecules' rms speed beats its low **escape velocity** (Moon about 2.4 km/s, Earth 11.2 km/s) (70th re-exam).
+- **No atmosphere on the Moon:** its **escape velocity** is low (Moon about 2.4 km/s, Earth 11.2 km/s), so the fastest gas molecules leak away; BPSC's option: escape velocity is less than the molecules' rms velocity (70th re-exam).
 - **W = F × d** (joule) · **P = W/t** (watt; 1 HP ≈ 746 W) · KE = ½mv² · PE = mgh. A falling body's lost PE becomes KE: **conservation of energy is not violated** (71st).
 
 > **Worked example → your turn** (answers on the last page)
@@ -172,9 +172,9 @@ At the clinic, an X-ray of your wrist. X-rays carry no charge, so no electric or
 - ★ **Steam burns are worse** than air at 100 °C: steam's **high latent heat of vaporisation** (about 2.26 × 10⁶ J/kg) is released as it condenses (70th re-exam).
 - **Infrared** relieves body aches (70th); UV sterilises; X-rays image bones.
 - ★ **Speed of sound:** solids > liquids > gases. Roughly **steel** 5,000–6,000 m/s, water 1,500, air 340 (71st). None in a vacuum.
-- **Pitch depends on frequency** (BPSC's 68th answer: **wavelength**, its inverse, as frequency wasn't offered). Tuning a sitar **matches its frequency** to the others (68th).
+- **Pitch depends on frequency** (BPSC's 68th answer: **wavelength**, which falls as frequency rises; frequency wasn't offered). Tuning a sitar **matches its frequency** to the others (68th).
 
-### 5. Modern physics, space and instruments · Prelims ×10
+### 5. Modern physics, space and instruments · Prelims ×9
 
 - ★ **Alpha** = helium nucleus, **positive** (68th); beta = electron; gamma has no charge. **X-rays** have no charge, so they are deflected by **neither** field (70th re-exam).
 - **A photoelectric cell converts light into electric energy** (69th).
