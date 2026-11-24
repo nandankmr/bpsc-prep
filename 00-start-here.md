@@ -67,6 +67,7 @@ Which post you get depends on your **final rank plus the preference order you fi
   - **EWS** (if you qualify): the 71st prelims cutoff was **82.33**, 5.67 marks below UR. In the 70th final it matched UR (528).
 
 ### Stage 2: Mains (descriptive; you can write in Hindi or English)
+
 | Paper | Marks | Counts for rank? |
 |---|---|---|
 | General Hindi | 100 | ❌ Qualifying only (30% needed) |
@@ -156,6 +157,7 @@ Prelims cutoffs (about 88/150) mean you can't skip anything outright. The order 
 - [ ] One quick pass at General Hindi grammar
 
 ### Sample week
+
 | Day | Slot | Work |
 |---|---|---|
 | Mon–Fri | 30 min morning | Newspaper and current-affairs notes |
@@ -187,6 +189,7 @@ Prelims cutoffs (about 88/150) mean you can't skip anything outright. The order 
 The often-quoted **₹60–72k** figure is out of date. It doesn't include the recent dearness allowance (DA) increases.
 
 **SDM / DSP today (Level 9, Bihar DA 63% from Jul 2026):**
+
 | Item | ₹/month |
 |---|---|
 | Basic | 53,100 |
@@ -281,6 +284,7 @@ So **notification to final result takes about 1.5 years**, and **to the actual j
 **Takeaway:** about 35–40 questions (science plus mental ability) are on familiar ground for you. History, Bihar and current affairs are where your hours should go.
 
 ### Mains: what each paper covers
+
 | Paper | Sections |
 |---|---|
 | **GS 1** (300) | ① Modern Indian history and culture, including **Bihar's role in the freedom movement** · ② Current events, national and international · ③ **Statistics: graphs, tables, data interpretation** (an engineer's edge) |

@@ -30,6 +30,7 @@ The 42 reasoning questions from the 68th–71st papers, by type:
 ## Your toolkit (learn these first)
 
 ### Letter positions: the one table that solves half of everything
+
 | A | B | C | D | E | F | G | H | I | J | K | L | M |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | 1 | 2 | 3 | 4 | **5** | 6 | 7 | 8 | 9 | **10** | 11 | 12 | 13 |
@@ -40,6 +41,7 @@ The 42 reasoning questions from the 68th–71st papers, by type:
 - **Reverse position = 27 − n** (A↔Z, B↔Y, M↔N). Pairs that add up to 27: **A–Z, B–Y, C–X, … M–N.**
 
 ### Formulas
+
 | Topic | Formula |
 |---|---|
 | Ranking | **Total = rank from left + rank from right − 1** |
@@ -166,6 +168,7 @@ None. Reasoning is pure skill, and the same everywhere. Its value to you is that
 - **Codes: substitute → shift → shuffle → number, and check for alternation.**
 
 ## Don't confuse
+
 | X | vs | Y |
 |---|---|---|
 | Hands coincide 22 times a day | | Hands at right angles 44 times a day |
@@ -237,6 +240,7 @@ None directly. Reasoning isn't in Mains. Its cousin, **data interpretation** (72
 ---
 
 ## One-page summary
+
 | Type | Method |
 |---|---|
 | Letters | **EJOTY** = 5, 10, 15, 20, 25 · reverse = **27 − n** · A–Z, B–Y… M–N pairs |

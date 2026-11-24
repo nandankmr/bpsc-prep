@@ -46,6 +46,7 @@ Each of these caught a real error in this repo. They are not optional.
 - **Check how marks actually count before ranking or weighing anything.** Mains either/or questions and data-interpretation choices made "marks offered" double the "marks counted". Verify that each paper totals 300.
 - **OCR is a draft.** When a symbol, number or code drives an answer, check the page image. OCR turned `$` into `5` (71-P-010).
 - **Re-solve before teaching.** Solve every PYQ yourself and compare with the official key. If a pattern search fails, widen it (the 68th's alternating code) rather than assuming the key is wrong.
+- **Always put a blank line before a table.** A table directly under a line of text renders as plain text: Part 1 lost 2 tables and the study plan lost 5. After building, compare the number of Markdown tables with the number of `<table>` tags in pandoc's output.
 - **Look at every PDF page after building.** pandoc silently dropped `$`-wrapped text, and an orphan line made a near-empty page.
 - **Test links and paths.** Relative links from `by-subject/` were one level short, so 1,155 links were dead. After generating Markdown, check that every relative link resolves.
 - **Delegated work gets reviewed like my own.** Agents' docs go through the same checks before they're committed.

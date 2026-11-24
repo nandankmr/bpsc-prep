@@ -48,6 +48,7 @@ The 70th asked *"How far was British policy responsible?"* The best answer is **
 - **Pre-Congress political associations** gave practice in organising (table below).
 
 **Pre-Congress associations (70th re-exam matched these):**
+
 | Association | Year | Founder / leader |
 |---|---|---|
 | Landholders' Society | 1838 | Dwarkanath Tagore |
@@ -68,6 +69,7 @@ The 70th asked *"How far was British policy responsible?"* The best answer is **
 - A newspaper of the time, **The Indian Mirror**, called the Congress the nucleus of a future Parliament (70th re-exam).
 
 **Early sessions BPSC likes:**
+
 | Year | Place | President | Why remembered |
 |---|---|---|---|
 | 1885 | Bombay | W. C. Bonnerjee | First session |
@@ -193,6 +195,7 @@ The 70th asked *"How far was British policy responsible?"* The best answer is **
 - **Safety valve vs lightning conductor:** Lajpat Rai used the safety-valve theory to attack; Bipan Chandra's lightning-conductor view defends the early Congress.
 
 ## Don't confuse
+
 | X | vs | Y |
 |---|---|---|
 | Councils Act **1892** (budget *discussion*) | | Councils Act **1909** (resolutions, *supplementary* questions, elections) |
@@ -280,6 +283,7 @@ The 70th asked *"How far was British policy responsible?"* The best answer is **
 ---
 
 ## One-page summary
+
 | Year | Event | Remember |
 |---|---|---|
 | 1861 | Indian Councils Act | First nominated Indians · portfolio system · ordinances |

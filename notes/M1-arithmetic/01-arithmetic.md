@@ -198,6 +198,7 @@ GS1 Q7 and Q8 are data sets (table, graph or pie chart), 5–6 parts each; you a
 ---
 
 ## One-page summary
+
 | Topic | Remember |
 |---|---|
 | Successive % | **a + b + ab/100** · +x then −x = **−x²/100** · order doesn't matter |

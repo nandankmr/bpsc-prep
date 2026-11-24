@@ -11,6 +11,7 @@
 ---
 
 ## Weekly template (20 h)
+
 | Day | Time | What |
 |---|---|---|
 | Mon–Fri | 30 min, morning | Newspaper and current affairs notes, **handwritten** (this doubles as handwriting practice) |
@@ -46,6 +47,7 @@
 
 ### Block 1: Quick wins (W1–W2, 30 Nov – 13 Dec)
 *Your strengths: about 20 prelims questions per paper, plus about 100 mains marks, for about 30 hours.*
+
 | Week | Starts | Topics | Source |
 |---|---|---|---|
 | W1 | 30 Nov | **S1** Physics · **M2** Reasoning | NCERT Science 9–10 (physics chapters) · reasoning PYQs from the catalog |
@@ -53,6 +55,7 @@
 
 ### Block 2: Modern history (W3–W9, 14 Dec – 31 Jan)
 *The largest history block, about 16 prelims questions per paper, and Bihar themes that come up in **every** Mains.*
+
 | Week | Starts | Topics |
 |---|---|---|
 | W3–W5 | 14 Dec | **H6** National movement 1885–1947 (Spectrum) |
@@ -63,6 +66,7 @@
 
 ### Block 3: Polity (W10–W17, 1 Feb – 28 Mar)
 *Laxmikanth, read once. P8 + P7 are worth about 94 mains marks a year.*
+
 | Week | Starts | Topics |
 |---|---|---|
 | W10 | 1 Feb | **P1** Making, preamble, schedules, amendments, basic structure |
@@ -75,6 +79,7 @@
 
 ### Block 4: Bihar special (W18–W23, 29 Mar – 9 May)
 *About 16 prelims questions per paper plus Bihar angles throughout Mains: the differentiator. The Bihar Economic Survey 2026–27 should be out by now (it comes with the Feb–Mar state budget).*
+
 | Week | Starts | Topics | Source |
 |---|---|---|---|
 | W18–W19 | 29 Mar | **G5** Bihar geography: rivers, climate, soils, minerals, makhana, population, migration | A Bihar GK book plus PYQs |
@@ -85,6 +90,7 @@
 📌 **73rd notification expected around May 2027. Apply as soon as it's out.** It also gives the real prelims date. **Re-check this plan against that date the same week.**
 
 ### Block 5: Science & tech (W24–W29, 10 May – 20 Jun)
+
 | Week | Starts | Topics |
 |---|---|---|
 | W24 | 10 May | **S2** Chemistry |
@@ -96,6 +102,7 @@
 *Source: NCERT Science 6–10, plus any general science compendium.*
 
 ### Block 6: Geography (W30–W36, 21 Jun – 8 Aug)
+
 | Week | Starts | Topics |
 |---|---|---|
 | W30 | 21 Jun | **G1** Physical geography basics (lean, PYQ-driven) |
@@ -106,6 +113,7 @@
 *Source: NCERT Class 11 (Physical Geography; India: Physical Environment), Class 12 (India: People & Economy), a school atlas.*
 
 ### Block 7: Economy & environment (W37–W43, 9 Aug – 26 Sep)
+
 | Week | Starts | Topics |
 |---|---|---|
 | W37 | 9 Aug | **E1** National income, inflation, budget, fiscal |
@@ -120,6 +128,7 @@
 
 ### Block 8: Ancient, medieval, 1857 (W44–W49, 27 Sep – 7 Nov)
 *The most hours per mark, so it comes last but isn't skipped.*
+
 | Week | Starts | Topics |
 |---|---|---|
 | W44–W46 | 27 Sep | **H1** Ancient India |
@@ -145,6 +154,7 @@
 ---
 
 ## Monthly mock (last Sunday of each month, 2 h + 1 h review)
+
 | Month | Paper | Target score (−⅓ applied) |
 |---|---|---|
 | Nov 2026 (W0) | 71st prelims (baseline) | just measure |

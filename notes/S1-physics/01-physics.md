@@ -46,6 +46,7 @@ Where the 44 questions came from:
 ## 1. Mechanics (11 questions)
 
 ### Newton's three laws, the way BPSC asks them
+
 | Law | Plain meaning | BPSC examples |
 |---|---|---|
 | **1st (inertia)** | A body keeps its state of rest or motion unless a force acts | **Bus turns right → passengers lean left** (inertia of direction) · bus brakes → you fall forward (inertia of motion) · dust leaves a carpet when you beat it |
@@ -77,6 +78,7 @@ Where the 44 questions came from:
 ## 2. Electricity & magnetism (11 questions)
 
 ### The core formulas
+
 | Quantity | Formula | Unit |
 |---|---|---|
 | Ohm's law | **V = IR** → **R = V / I** | ohm (Ω) |
@@ -103,6 +105,7 @@ Where the 44 questions came from:
 ## 3. Light & colour (6 questions)
 
 ### Mirrors: the one table to learn
+
 | Object position (concave mirror) | Image | Use |
 |---|---|---|
 | At infinity | At F, point-sized, real, inverted | Solar furnace, concentrating sunlight |
@@ -128,6 +131,7 @@ Where the 44 questions came from:
 ---
 
 ## 4. Heat (3 questions)
+
 | Mode | Needs a medium? | Example |
 |---|---|---|
 | Conduction | Yes (mostly solids) | A metal spoon heating up in tea |
@@ -140,6 +144,7 @@ Where the 44 questions came from:
 ---
 
 ## 5. Sound (3 questions)
+
 | Property | Depends on |
 |---|---|
 | **Pitch / shrillness** | **Frequency.** BPSC's 68th answer was "**wavelength**", because frequency and wavelength are inversely related. If frequency isn't an option, pick wavelength. |
@@ -161,6 +166,7 @@ Where the 44 questions came from:
 - **Solar constant ≈ 1.36 kW/m²** (BPSC's option: **1.4 kW/m²**, 70th). That's the sunlight power reaching the top of the atmosphere.
 
 ### Instruments (a classic BPSC filler)
+
 | Instrument | Measures | Instrument | Measures |
 |---|---|---|---|
 | **Odometer** | Distance a vehicle has travelled (70th) | Speedometer | Speed |
@@ -189,6 +195,7 @@ Physics questions in BPSC are not Bihar-specific, but two links are worth knowin
 - **"Alpha is a plus-two helium."**
 
 ## Don't confuse
+
 | X | vs | Y |
 |---|---|---|
 | Fuse (protects equipment from overcurrent) | | Earthing (protects people from shock) |
@@ -256,6 +263,7 @@ Physics isn't asked directly in Mains (0 marks in 4 years). The concepts feed **
 ---
 
 ## One-page summary
+
 | Topic | Remember |
 |---|---|
 | Newton 1 | Inertia: **bus right → body left**; brakes → forward |

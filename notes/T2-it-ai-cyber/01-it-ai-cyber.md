@@ -177,6 +177,7 @@ India's first law on e-commerce, digital signatures and cyber crime, **in force 
 ---
 
 ## One-page summary
+
 | Topic | Remember |
 |---|---|
 | Weightage | Prelims about 1.6 Q/paper · **Mains about 29 counted marks a year**; cyber security asked every year |
