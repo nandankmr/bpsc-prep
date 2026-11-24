@@ -7,8 +7,13 @@ The July–October 2026 digests were written on 24 Nov 2026, when the session's 
 - [x] **Service chiefs:** CDS Gen N. S. Raja Subramani from 31 May 2026 · COAS Gen Dhiraj Seth (31st) from 30 Jun · CNS Adm Krishna Swaminathan (27th) from 31 May · CAS ACM A. P. Singh till the forenoon of 31 Oct, then ACM Ashutosh Dixit (29th; announced 6 Oct).
 - [x] **Patna HC Chief Justice:** Meenakshi Madan Rai retired 11 Jul; Sudhir Singh acting from 12 Jul; V. Kameswar Rao recommended 6 Aug, notified 5 Sep, oath 13 Sep. So acting CJ on 31 Jul and 31 Aug; Rao on 30 Sep and 31 Oct.
 
-## October 2026 (2610), not yet checked
-The Top 20 and the author's flagged facts were verified on 24 Nov. Still open: I01 ("25th" edition), I06, I09, N05–N07, N11, N14, N17, N18, P04, P05, P08, P12–P19, B02–B05, B10–B15. Also: the Vinay Kumar CIC oath date (⚠️ about 1 Oct); the Henley (84th), WJP (88th) and SCO-chair rows in the Holders Register (⚠️); the B13 Buxa item (PIB page unreachable).
+## October 2026 (2610): clear except three single-source items
+- [x] I01 25th SCO CHG confirmed; SCO-CHG chair Uzbekistan · I06 INDRA "mid-Oct" (start date reported as 13 or 15 Oct) · I09 SIMBEX corrected to 21–26 Oct · N05, N06, N07, N14, N17, N18 confirmed · N11 "first major warship from a private yard" removed · Henley 84th and WJP 88th confirmed · P04, P05, P08, P13–P19 confirmed · P12 Advani final 22 Oct, Great Wyrley · B02, B04, B10, B12, B14 confirmed · B03 Motipur 266.66 acres · B13 confirmed from PIB ("about 3 years old" removed) · B15 "scheduled", 2–10 Dec · CIC Vinay Kumar "sworn in by 3 Oct; exact date not reported"
+- [x] ≠ notes checked: LIC became IDBI's promoter in Jan 2019; the 2024 Living Planet Report also gave 73%
+- [x] Register: Air Chief Ashutosh Dixit (29th) from the afternoon of 31 Oct; Deputy CMs and Patna HC CJ rows added
+- [ ] B03 Warisaliganj mill by-products, 28 Oct (Indian Masterminds only) ⚠️
+- [ ] B05 the 12 Oct Cabinet card (Patna Press only) ⚠️
+- [ ] B11 JEEViKA 13.06 lakh SHGs and Lakhpati figures (Indian Masterminds only; a BRLPS report has 11.40 lakh as of Sep 2025) ⚠️
 
 ## July 2026 (2607): clear except one figure
 - [ ] B02 Punaura Dham "50.89 acres": only IANS gives it; kept with ⚠️ and dropped from "Numbers to hold"
@@ -29,5 +34,5 @@ The Top 20 and the author's flagged facts were verified on 24 Nov. Still open: I
 ## After verification
 1. Look-back quizzes (Aug: from Jul; Sep: from Aug; Oct: from Sep + Jul) and the "What changed" boxes.
 2. The **Q3 2026 compendium** (July–September by type, ★ and above, re-verified).
-3. Trim October to 16 pages.
+3. Trim October to 16 pages (19 now).
 4. Hindi editions.
