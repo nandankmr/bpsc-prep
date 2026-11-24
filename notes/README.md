@@ -21,6 +21,7 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 | 15 | 9 | Colonial Rule 2: The 19th-Century Resurgence (social and religious reform) | [PDF](H4-colonial-rule/02-19th-century-resurgence.pdf) | [PDF](H4-colonial-rule/02-19th-century-resurgence.hi.pdf) |
 | 16 | 9 | Colonial Rule 3: Western Education and the Press in Bihar (1813–1947) | [PDF](H4-colonial-rule/03-western-education-and-press-in-bihar.pdf) | [PDF](H4-colonial-rule/03-western-education-and-press-in-bihar.hi.pdf) |
 | 17 | 9 | National Movement 4: Gandhi, Tagore and Nehru, Ideas and Legacy | [PDF](H6-national-movement/04-gandhi-tagore-nehru.pdf) | [PDF](H6-national-movement/04-gandhi-tagore-nehru.hi.pdf) |
+| 18 | 10 | Polity 1: Making of the Constitution, Sources, Preamble and Schedules | [PDF](P1-constitution-basics/01-making-preamble-schedules.pdf) | — |
 
 **Folder names** use the syllabus bucket codes from `tools/TAGGING.md` (e.g. `H6` = National movement). These codes never appear inside the PDFs.
 
