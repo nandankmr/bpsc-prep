@@ -562,7 +562,7 @@ Tillyardembi Fossils of the world’s first plant pollinators, called Tillyardem
 
 **68-P-068** · 68th · Prelims Q68 · [📄 68th-prelims-GS.pdf, page 22](../../prelims/68th-prelims-GS.pdf#page=22)
 
-The President of India inaugurated 'PARAM KAMRUPA' Supercomputer facility at which of the following ITs?
+The President of India inaugurated 'PARAM KAMRUPA' Supercomputer facility at which of the following IITs?
 
 - **(A)** Kharagpur
 - **(B)** Bombay

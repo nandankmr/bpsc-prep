@@ -121,6 +121,7 @@ Each of these caught a real error in this repo. They are not optional.
 - **The official syllabus outranks past-question counts.** Ranking by PYQs alone pushed the Santhal Uprising, 1857 in Bihar and the Birsa movement, all **named** in the Mains syllabus, to the last week. Before scheduling or skipping a topic, check `papers/syllabus/SYLLABUS-MAP.md`.
 - **My own memory is not verification.** I "confirmed" India's Hangzhou tallies (107; Para 111) from memory. The final official figures were 106 and 108. Check every fact against a source, including the ones I feel sure of.
 - **Parallel agents never write to the same file.** I once briefed four verifiers to tick items in one shared queue file, which risked lost edits. Give each agent its own files; shared files (queues, indexes, CLAUDE.md) are updated by me from their reports.
+- **BPSC's keyed option is not an explanation.** Doc 01 said lunar gas escapes because its rms speed beats the Moon's escape velocity (the 70th re-exam's keyed option). In fact rms is about 0.6 km/s against 2.4 km/s; gas leaks through its fastest molecules. Check every "because" independently.
 - **Delegated work gets reviewed like my own.** Agents' docs go through the same checks before they're committed.
 
 ## Weekly log: consistency is the user's main job, so support it

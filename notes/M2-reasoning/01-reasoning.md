@@ -54,7 +54,7 @@ Close the page and write five lines: how many reasoning questions BPSC sets, the
 <text x="326" y="75">Differences → n², n(n+1) → ×k + c → primes;</text><text x="326" y="89">grid: find the rule between columns</text>
 <text x="326" y="122">Draw it: North up, East right;</text><text x="326" y="136">right turn = clockwise</text>
 <text x="326" y="169">Draw a family tree; rows:</text><text x="326" y="183">total = left + right − 1</text>
-<text x="326" y="216">Clock |30H − 5.5M| · days mod 7 ·</text><text x="326" y="230">swapped signs: rewrite, then BODMAS</text>
+<text x="326" y="216">Clock: 30H − 5.5M, drop the sign · days mod 7 ·</text><text x="326" y="230">swapped signs: rewrite, then BODMAS</text>
 <text x="326" y="263">Shared rule → the one that breaks it;</text><text x="326" y="277">logic: accept only what is forced</text>
 </g>
 <g transform="translate(615,150)">
@@ -139,7 +139,7 @@ Grid rules are usually one operation between the outer columns, times a constant
 
 </div>
 
-*Worked example (diagonals, 69th).* M is 4 km North of N; P is 2 km South of O; N is 1 km Southeast of O. Distance M–P? ★ A **1 km diagonal step is 0.71 km along each axis** (1 ÷ √2). From O, N is 0.71 E and 0.71 S; M is 4 km above N; P is 2 km below O. Across: 0.71. Up-down: 4 + 2 − 0.71 = 5.29. Distance = √(0.71² + 5.29²) = √28.5 = **5.34 km**. Option C was 28.5, the square: a deliberate trap.
+*Worked example (diagonals, 69th).* M is 4 km North of N; P is 2 km South of O; N is 1 km Southeast of O. Distance M–P? ★ A **1 km diagonal step is 0.71 km along each axis** (1 ÷ √2). From O, N is 0.71 E and 0.71 S; M is 4 km above N; P is 2 km below O. Across: 0.71. Up-down: 4 + 2 − 0.71 = 5.29. Distance = √(0.71² + 5.29²) = √28.5 = **5.34 km**. Option C was 28.5, the square: a trap.
 
 <div style="break-inside: avoid">
 
@@ -165,7 +165,7 @@ Grid rules are usually one operation between the outer columns, times a constant
 
 </div>
 
-*Worked example (68th, long form).* B says R is the daughter of his sister A, the only daughter of T. X is the child of T and Z, and Z is H's grandmother. K is the mother of M, H's only sister. X is unmarried. S is A's spouse. How is K related to S? T and Z's children are A, B and X. H is their grandchild, so H's parent is one of them: not X (unmarried), not A (H's mother is K). So B is H's father and K is B's wife. B is S's brother-in-law, so K is the **wife of S's brother-in-law** (BPSC's answer; more exact than the other option, "sister-in-law").
+*Worked example (68th, long form).* B says R is the daughter of his sister A, the only daughter of T. X is the child of T and Z, and Z is H's grandmother. K is the mother of M, H's only sister. X is unmarried. S is A's spouse. How is K related to S? T and Z's children include A, B and X. H is their grandchild, so one of H's parents is their child: not X (unmarried), not A (H's mother is K, and A is T's only daughter). So H's father is a son of T and Z (B, or a brother not named), and K is his wife. He is A's brother, so S's brother-in-law: K is the **wife of S's brother-in-law** (BPSC's answer; more exact than the other option, "sister-in-law").
 
 <div style="break-inside: avoid">
 
@@ -277,8 +277,8 @@ Answers on the last page. Time yourself: 8 minutes for all ten.
 6. 1, 8, 27, 64, ?
 7. If 1 March of a year is a Monday, what day is 1 April of that year?
 8. "Arun is the son of Bina's only brother." How is Bina related to Arun?
-9. **Ordering:** put these in dictionary order: (1) Pradeep (2) Prabhat (3) Pramod (4) Prakash.
-10. **Matching:** match each topic with its tool. (a) Ranking (b) Clock angle (c) Calendar (d) Mirror letter, with (i) 27 − n (ii) |30H − 5.5M| (iii) left + right − 1 (iv) days between, divided by 7
+9. *Ordering:* put these in dictionary order: (1) Pradeep (2) Prabhat (3) Pramod (4) Prakash.
+10. *Matching:* match each topic with its tool. (a) Ranking (b) Clock angle (c) Calendar (d) Mirror letter, with (i) 27 − n (ii) |30H − 5.5M| (iii) left + right − 1 (iv) days between, divided by 7
 
 ---
 

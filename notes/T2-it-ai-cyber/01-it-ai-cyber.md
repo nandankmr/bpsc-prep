@@ -107,11 +107,11 @@ So the logic runs one way: more connection, more data, smarter machines, more ri
 - **AI Impact Summit, New Delhi, Feb 2026:** first in the Global South; non-binding **New Delhi Declaration** (21 Feb).
 - **AI in legislatures** (69th Mains): summarising bills, translating debates, reading public comments; risks: bias, deepfakes. **AI advises; members decide.**
 
+<div style="break-inside: avoid">
+
 ### 4. The law: IT Act, privacy and the new rules · Mains ×1
 
 The **IT Act 2000** (in force 17 Oct 2000, MeitY) is India's cyber law; the **2008 amendment** (in force 27 Oct 2009) added most crime sections.
-
-<div style="break-inside: avoid">
 
 | Section | What it covers |
 |---|---|
@@ -124,7 +124,7 @@ The **IT Act 2000** (in force 17 Oct 2000, MeitY) is India's cyber law; the **20
 </div>
 
 - ★ **DPDP Act 2023:** born of **Puttaswamy (2017)** (privacy a fundamental right, Art. 21). **Data Principal** = you; **Data Fiduciary** = the company or department; **Data Protection Board** decides; appeals to **TDSAT**. Fines up to **₹250 crore**.
-- **DPDP Rules 2025**, notified 14 Nov 2025: most duties from **May 2027**. ⚠️ A cut to 12 months was proposed in 2026, not notified by Oct 2026.
+- **DPDP Rules 2025**, notified 13 Nov 2025: most duties from **May 2027**. ⚠️ MeitY proposed (Jan 2026) a cut to 12 months, mainly for significant data fiduciaries; not notified as of Nov 2026.
 - **IT Rules amendment 2026** (in force 20 Feb 2026): AI-made audio and video must be **labelled**; takedown orders met within **3 hours** (was 36).
 - **Online Gaming Act 2025** (in force **1 May 2026**): bans real-money games, promotes e-sports. A Digital India Act is only proposed. ⚠️
 - **Social media "force multiplier"** (71st Mains): block under 69A with reasons, not 66A-style punishment.
@@ -149,7 +149,7 @@ The **IT Act 2000** (in force 17 Oct 2000, MeitY) is India's cyber law; the **20
 
 - **CERT-In** (MeitY, technical response, 6 hours) vs **I4C** (Home Ministry, police, 1930).
 - **66A struck down, 69A upheld**: both in Shreya Singhal (speech). **Puttaswamy** is privacy.
-- **NCIIPC (70A) guards critical assets; CERT-In (70B) is the brigade that responds.**
+- **NCIIPC** (70A) guards critical assets; **CERT-In** (70B) is the brigade that responds.
 - **Manav** (3D-printed humanoid) vs **Vyommitra** (ISRO's Gaganyaan humanoid) vs **Optimus** (Tesla).
 
 ## Exam corner
@@ -190,25 +190,29 @@ Mains: 10 questions in four years; cyber security in three (68th, 70th, 71st).
 
 > The **digital divide** is the gap between those who have a device, a connection and the skill to use them, and those who don't. *Incidence:* rural tele-density is 61% against 156% in towns (TRAI, Sep 2026); women and the poor are least connected; Bihar is lowest at 64.49%. *Effects:* villagers miss online services, e-learning and jobs; first-time users fall prey to fraud. *Steps:* BharatNet fibre to gram panchayats, PM-WANI public Wi-Fi, Common Service Centres and the Digital Bharat Nidhi. *Way forward:* last-mile fibre, cheap phones, local-language content, digital literacy through self-help groups. Closing the gap turns Digital India into digital inclusion.
 
-**Long-answer skeleton.** Cyber threats and the Centre's measures (68th GS2, 36); a strategy with digital sovereignty and PMLA (71st GS2, 36). 450 words:
+**Long-answer skeleton.** Cyber threats and the Centre's measures (68th GS2, 36); a strategy with digital sovereignty and PMLA (71st GS2, 36). About 420 words:
 
-- *Intro (50 words, write it like this):* "India had 1.37 billion phone connections in September 2026, and UPI carried 25.47 billion payments in October 2026. Each is a door an attacker can try. So cyber security is internal security: one breach can empty savings or stop a hospital."
+- *Intro (about 40 words, write it like this):* "India had 1.37 billion phone connections in September 2026, and UPI carried 25.47 billion payments in October 2026. Each is a door an attacker can try. So cyber security is internal security: one breach can empty savings or stop a hospital."
 - *Threats and crime types (100):* OTP fraud, phishing, ransomware · data leaks · attacks on power, banks, telecom · cyber terror · radicalisation · crypto laundering.
 - *Measures (120):* IT Act 66C/D/F, 69A · CERT-In 6 hours · NCIIPC · I4C, 1930 · DPDP 2023 · 2026 IT Rules · PMLA on crypto.
-- *Digital sovereignty (60):* Indian data centres, chips and AI models; Indians' data under Indian law.
-- *Gaps → way forward (60):* old policy, draft strategy, few experts → final strategy, cyber cadre, cyber hygiene.
-- *Conclusion (50 words, write it like this):* "Cyber security is not bought once; laws, agencies and citizens must keep it up together. A final national strategy, sovereign digital infrastructure and cyber police in every district (Bihar has 44 cyber police stations) would keep India's digital growth safe as well as fast."
+- *Digital sovereignty (60):* Indian data centres, chips, AI models; data under Indian law.
+- *Gaps → way forward (60):* draft strategy, few experts → final strategy, cyber cadre, hygiene.
+- *Conclusion (about 40 words, write it like this):* "Cyber security is not bought once; laws, agencies and citizens must keep it up together. A final national strategy, sovereign digital infrastructure and cyber police in every district (Bihar has 44 cyber police stations) would keep India's digital growth safe as well as fast."
 
 ### Self-test
 
-1. Which IT Act section covers cyber terrorism, and its maximum punishment?
-2. Under the DPDP Act, who is the Data Fiduciary? Where do appeals go?
-3. Which ministry runs I4C, and what is its helpline number?
-4. What does section 69A allow, and did Shreya Singhal uphold it?
+<div style="columns: 2; column-gap: 22pt; font-size: 9.5pt">
+
+1. IT Act section for cyber terrorism, and its maximum punishment?
+2. DPDP Act: who is the Data Fiduciary? Where do appeals go?
+3. Which ministry runs I4C? Its helpline number?
+4. What does 69A allow? Did Shreya Singhal uphold it?
 5. IndiaAI Mission: date approved and outlay?
-6. What must platforms do with AI-made videos since Feb 2026?
-7. **Order**, earliest first: DPDP Act · Shreya Singhal · CERT-In 6-hour rule · IT Act.
-8. **Match:** (a) CERT-In (b) NCIIPC (c) I4C (d) Data Protection Board → (1) MHA (2) incident response (3) data complaints (4) critical assets.
+6. Platforms' duty for AI-made videos since Feb 2026?
+7. *Order*, earliest first: DPDP Act · Shreya Singhal · CERT-In 6-hour rule · IT Act.
+8. *Match:* (a) CERT-In (b) NCIIPC (c) I4C (d) Data Protection Board → (1) MHA (2) incident response (3) data complaints (4) critical assets.
+
+</div>
 
 ## One-page summary
 
@@ -228,6 +232,8 @@ Mains: 10 questions in four years; cyber security in three (68th, 70th, 71st).
 **Mnemonics:** "**66A Abolished, 69A Approved.**" · "**CERT-In: 6 hours. Citizens: 1930.**" · "**Section 66 runs C-D-F: Credentials, Deception, Fatal.**"
 
 **Review:** ☐ next day · ☐ 1 week · ☐ 1 month
+
+<div style="break-before: page"></div>
 
 ## Sources
 India Code: IT Act 2000 and 2008 amendment, DPDP Act 2023, Telecommunications Act 2023 · Supreme Court: *Shreya Singhal v. Union of India* (2015), *K. S. Puttaswamy v. Union of India* (2017) · PIB: IndiaAI Mission (7 Mar 2024), DPDP Rules (17 Nov 2025), 5G launch (1 Oct 2022), CANI (7 Aug 2020) · CERT-In directions under sec. 70B (28 Apr 2022) · I4C, MHA · TRAI Press Release 140/2026 (Sep 2026 data) · President's Secretariat, PARAM Kamrupa (13 Oct 2022) · News On AIR: Online Gaming Act in force (1 May 2026), New Delhi Declaration (21 Feb 2026) · Gazette: IT Rules amendment G.S.R. 120(E) (10 Feb 2026), PMLA notification S.O. 1072(E) (7 Mar 2023) · USOF, Amended BharatNet · NPCI UPI statistics (Oct 2026) · National Cyber Security Policy 2013 · Bihar Police, Economic Offences Unit · BPSC 68th–71st papers and final answer keys (bpsc.bihar.gov.in).

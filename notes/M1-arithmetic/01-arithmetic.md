@@ -18,7 +18,7 @@
 
 BPSC tests arithmetic in two places, and they pay very differently.
 
-In Prelims it is small. The five sittings from the 68th to the 71st set only **7 arithmetic questions**: five in the 68th (a block at Q142–148), one each in the 69th and 71st, none in either 70th sitting. Three reasoning questions hide more: a sequence term and two sign-swap sums. The level is Class 8–10, one formula per question; the difficulty sits in the options. In the 68th, "None of the above" (option E) was right twice in five.
+In Prelims it is small. The five sittings from the 68th to the 71st set only **7 arithmetic questions**: five in the 68th (a block at Q142–148, with two reasoning items in between), one each in the 69th and 71st, none in either 70th sitting. Three reasoning questions hide more: a sequence term and two sign-swap sums. The level is Class 8–10, one formula per question; the difficulty sits in the options. In the 68th, "None of the above" (option E) was right twice in five.
 
 In Mains it is large. GS Paper 1 ends with Q7 and Q8, data interpretation. Each offers two data sets worth 36 marks and you answer one, so **72 of the paper's 300 marks** run on percentages, ratios and averages read off a table or a pie chart.
 
@@ -190,13 +190,13 @@ For fractions, **work with what is left**. For ratios, one part = total ÷ sum o
 
 ### 6. Speed tricks for data interpretation · Mains DI ×82
 
-Of the 82 data-interpretation parts in the 68th–71st Mains, 59 ask outright for a percentage, a ratio or an average. Most of the rest are a share of a total, a profit worked backwards or a pie angle.
+Of the 82 data-interpretation parts in the 68th–71st Mains, about 60 ask outright for a percentage, a ratio or an average. Most of the rest are totals and differences read off the data; a few are pie angles or a profit worked backwards.
 
 ★ **Pie chart: angle = % × 3.6°; amount = % × total.** Percentage change = (new − old) ÷ old × 100. A rate moving from 10% to 12% has risen by 2 percentage points, which is a 20% rise.
 
 <div style="break-inside: avoid">
 
-| ½ | ⅓ | ¼ | ⅕ | ⅙ | ⅐ | ⅛ | ⅑ | 1/11 | 1/12 | 1/16 | 1/20 |
+| 1/2 | 1/3 | 1/4 | 1/5 | 1/6 | 1/7 | 1/8 | 1/9 | 1/11 | 1/12 | 1/16 | 1/20 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | 50% | 33.3% | 25% | 20% | 16.7% | 14.3% | 12.5% | 11.1% | 9.09% | 8.33% | 6.25% | 5% |
 
@@ -205,7 +205,7 @@ Of the 82 data-interpretation parts in the 68th–71st Mains, 59 ask outright fo
 - **x% of y = y% of x:** 16% of 25 = 25% of 16 = 4. **Squares ending in 5:** n × (n + 1), then write 25: 35² → 3 × 4 → 1,225.
 - **Digit-sum check:** reduce each number to one digit; the results must match. 47 × 23 = 1,081: 2 × 5 = 10 → 1, and 1 + 0 + 8 + 1 = 10 → 1 ✓.
 
-*Worked example (a DI-style set).* A family spends ₹60,000 a month: food 30%, rent 25%, the rest on other items. Food = 0.3 × 60,000 = **₹18,000**, and its slice is 30 × 3.6 = **108°**. If food costs rise 20% and rent 10%, the total rises by the weighted sum 30% × 0.2 + 25% × 0.1 = 6 + 2.5 = **8.5%**. In Mains, write formula → numbers → answer with units, in three or four lines.
+*Worked example (a DI-style set).* A family spends ₹60,000 a month: food 30%, rent 25%, the rest on other items. Food = 0.3 × 60,000 = **₹18,000**, and its slice is 30 × 3.6 = **108°**. If food costs rise 20% and rent 10%, the total rises by the weighted sum 30% × 0.2 + 25% × 0.1 = 6% + 2.5% = **8.5%**. In Mains, write formula → numbers → answer with units, in three or four lines.
 
 <div style="break-inside: avoid">
 
@@ -266,18 +266,18 @@ Answers on the last page. Time yourself: 8 minutes for the eight Prelims questio
 
 **10.** If the machinery charges of a single unit be ₹58.50 and the marked price is 30% more than the cost price, then what is the marked price of the calculator? *(8 marks)*
 
+**Model answer**, part (a) of the same set (6 marks), as written in the booklet: *7(a) Central angle of software = 12.5 × 360° ÷ 100 =* **45°**. *Check: 45° = 1/8 of 360° = 12.5% ✓*
+
 ### Self-test
 
 1. A price rises 10% and then another 10%. What is the net rise?
 2. What is ⅛ as a percentage?
 3. At 8% simple interest, in how many years does money double?
 4. A is 50% more than B. By what % is B less than A?
-5. 40 students average 50 marks and 60 students average 60. What is the overall average?
-6. An interest rate goes from 10% to 12%. What is the rise in percentage points, and in per cent?
-7. **Ordering:** put these in increasing order: 3/8, 0.4, 35%, 1/3.
-8. **Matching:** (a) two successive changes (b) average speed over equal distances (c) pie-chart angle (d) CI − SI over 2 years, with (i) 2xy/(x + y) (ii) % × 3.6° (iii) a + b + ab/100 (iv) P(R/100)²
-
----
+5. 40 students average 50 and 60 students average 60. Overall average?
+6. A rate goes from 10% to 12%. Rise in percentage points, and in per cent?
+7. *Ordering:* put these in increasing order: 3/8, 0.4, 35%, 1/3.
+8. *Matching:* (a) two successive changes (b) average speed over equal distances (c) pie-chart angle (d) CI − SI over 2 years, with (i) 2xy/(x + y) (ii) % × 3.6° (iii) a + b + ab/100 (iv) P(R/100)²
 
 ## One-page summary
 
@@ -289,7 +289,7 @@ Answers on the last page. Time yourself: 8 minutes for the eight Prelims questio
 | Profit, discount | Profit on **CP** · discount on **MP** · SP = CP(1 + p) = MP(1 − d) · tax on the discounted price |
 | Ratio, fractions | 1 part = total ÷ sum of parts · join ratios through the common term · work with what is left |
 | Averages, ages | **Sum = average × count** · unequal groups: total ÷ total · ages: test the options |
-| Interest | SI = PRT/100, doubles in 100/R years · CI = P(1 + R/100)ⁿ · 2-year CI − SI = P(R/100)² · rule of 72 |
+| Interest | SI = PRT/100, doubles in 100/R years · CI = P(1 + R/100)ⁿ · 2-year CI − SI = P(R/100)² |
 | Work | LCM units · **add rates, never times** · a leak is a negative rate |
 | Speed | × 5/18 · equal distances **2xy/(x + y)** · trains add lengths · relative speed |
 | Shapes | Rectangle l + w = P/2, lw = A: **check both** · circle πr², 2πr · cylinder πr²h · cone ⅓πr²h · sphere (4/3)πr³ · scale k → area k², volume k³ |

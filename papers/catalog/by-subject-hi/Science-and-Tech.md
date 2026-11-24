@@ -133,7 +133,7 @@ BPSC 68वीं–71वीं परीक्षाओं के 60 प्र�
 
 **(C)** गुवाहाटी
 
-*English:* The President of India inaugurated 'PARAM KAMRUPA' Supercomputer facility at which of the following ITs?
+*English:* The President of India inaugurated 'PARAM KAMRUPA' Supercomputer facility at which of the following IITs?
 
 </details>
 
