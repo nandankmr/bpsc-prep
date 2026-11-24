@@ -45,7 +45,7 @@ The goal is easy to understand, intuitive, and exam-focused. Write in Markdown, 
 9. **Sources**, then **Answers** (last page, small): all PYQ, self-test, "before you read" and "from earlier docs" answers.
 
 **Rules:**
-- **Length and density:** 5–7 pages and **2,200–2,600 words** for history (skills and science docs can trade story words for worked examples). No bullet longer than three lines. Every ★ fact must appear in the story or the picture.
+- **Length and density:** **at most 8 pages** (the one-page summary and the sources-and-answers page are two fixed pages; raised from 5–7 on 2026-11-24 at the user's choice) and **2,200–2,600 words** for history (skills and science docs can trade story words for worked examples). No bullet longer than three lines. Every ★ fact must appear in the story or the picture.
 - **Bold** marks the answer phrase only.
 - **Layout:** A4, read on laptop or in print. Prose is capped at about 72 characters per line; tables run full width. Never split a table shorter than half a page, and never signal anything by colour alone.
 - **Images:** maps and diagrams first; a photo only if a question could be asked about what it shows.
@@ -69,7 +69,7 @@ The goal is easy to understand, intuitive, and exam-focused. Write in Markdown, 
 - Only **public-domain or openly licensed** images, mostly from Wikimedia Commons. **Check the licence on the file's Commons page before downloading**, and download at 800 px wide or less. Never take images from coaching material or other copyrighted sources.
 - Store them in `notes/<topic>/img/` and **log each one in `img/SOURCES.md`** (file, doc, Commons page, licence). Embed them as `<figure class="wide|side"><img src="img/…"><figcaption>caption only</figcaption></figure>`, with a **blank line after `</figure>`**; without it, the Markdown that follows (e.g. bold) breaks. The user wants **no licence or link in the PDF caption**; provenance stays in SOURCES.md. Use `side` for portraits, which float beside a list or paragraph, and `wide` for photos and maps.
 - Downloading counts as a file download, so ask the user first (name the files, the source and the sizes).
-- With images, a doc can run to 8 pages.
+- With images, a doc can run to 9 pages.
 
 ## Current-affairs digests (monthly; design based on Fable's proposal)
 BPSC asks about **19 current-affairs MCQs per prelims paper**: awards, sports and people 32%, national 31%, international 26%, Bihar 12%. Almost all come from the **12–18 months before the exam**. One digest per month: `notes/CA-current-affairs/YYYY-MM.md` (Hindi: `.hi.md`), indexed in `notes/README.md`. The full design notes and mock-ups are in `notes/CA-current-affairs/DESIGN.md`.
