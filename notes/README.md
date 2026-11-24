@@ -23,10 +23,10 @@ Format: question-shaped facts, Bihar first with a district map, ≠/⚓ markers,
 
 | Month | English | Hindi | Status |
 |---|---|---|---|
-| Jul 2026 | [PDF](CA-current-affairs/2026-07.pdf) | — | **Draft**: 12 facts + memory facts to verify |
-| Aug 2026 | [PDF](CA-current-affairs/2026-08.pdf) | — | **Draft**: 12 facts + memory facts to verify |
-| Sep 2026 | [PDF](CA-current-affairs/2026-09.pdf) | — | **Draft**: 12 facts to verify; some areas not yet searched |
+| Jul 2026 | [PDF](CA-current-affairs/2026-07.pdf) | — | Verified 24 Nov 2026; one single-source figure kept with ⚠️ (B02) |
+| Aug 2026 | [PDF](CA-current-affairs/2026-08.pdf) | — | Verified 24 Nov 2026 |
+| Sep 2026 | [PDF](CA-current-affairs/2026-09.pdf) | — | Verified 24 Nov 2026; one single-source figure kept with ⚠️ (B04); some areas not yet searched |
 | Oct 2026 | [PDF](CA-current-affairs/2026-10.pdf) | — | **Draft**: Top 20 verified; about 25 lower-priority items to verify |
 
-Open checks are listed in [CA-current-affairs/VERIFY-QUEUE.md](CA-current-affairs/VERIFY-QUEUE.md). A digest loses "Draft" only when its queue section is clear.
+Open checks are listed in [CA-current-affairs/VERIFY-QUEUE.md](CA-current-affairs/VERIFY-QUEUE.md). A digest loses "Draft" only when every item in its queue section has been checked. A figure that only one outlet reports stays in the text marked ⚠️.
 
