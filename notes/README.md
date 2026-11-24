@@ -30,6 +30,8 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 | 24 | 13 | Polity 7: How Parliament Works: Bills, the Budget, Motions and Committees | [PDF](P3-union-executive-parliament/03-parliament-procedure.pdf) | — |
 | 25 | 14 | Polity 8: The States: Governor, Chief Minister and State Legislature | [PDF](P4-states-judiciary/01-state-executive-legislature.pdf) | — |
 | 26 | 14 | Polity 9: The Judiciary: Supreme Court, High Courts, Judicial Review and the Collegium | [PDF](P4-states-judiciary/02-judiciary.pdf) | — |
+| 27 | 15 | Polity 10: Panchayati Raj and Urban Local Bodies | [PDF](P6-local-government/01-panchayati-raj.pdf) | — |
+| 28 | 15 | Polity 11: Community Development and Planning in India and Bihar | [PDF](P6-local-government/02-community-development-planning.pdf) | — |
 
 **Folder names** use the syllabus bucket codes from `tools/TAGGING.md` (e.g. `H6` = National movement). These codes never appear inside the PDFs.
 
