@@ -96,7 +96,7 @@ def block_hi(q):
     where = f"प्रारंभिक परीक्षा, प्रश्न {q['qno']}" if q["stage"] == "prelims" else f"मुख्य परीक्षा {q['paper']}, प्रश्न {q['qno']}"
     marks = f" · {q['marks']} अंक" if q.get("marks") else ""
     flag = " · 🏛️ बिहार" if q.get("bihar") else ""
-    out = [f"**{q['id']}** · {exam} {where}{marks}{flag} · {link(q, '../../')}", "", q["question_hi"].replace("\n", " "), ""]
+    out = [f"**{q['id']}** · {exam} {where}{marks}{flag} · {link({**q, 'page': q.get('hi_page') or q.get('page')}, '../../')}", "", q["question_hi"].replace("\n", " "), ""]
     opts = q.get("options_hi") or {}
     if opts:
         out += [f"- **({k})** {v}" for k, v in opts.items()] + [""]
