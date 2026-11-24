@@ -29,15 +29,29 @@ The goal is easy to understand, intuitive, and exam-focused. Write in Markdown, 
 
 **Header line:** `*Doc NN · Week N · <series & part> · <sittings/hours>*`. The serial number NN and the reading order are tracked in `notes/README.md`; add each new doc there.
 
-**Shape (story-first):**
-1. **Title** and the header line, then a one-line "how to read this" box.
-2. **The story (read this first):** 1–2 pages of plain narrative prose, read like an article. No tables, light bold.
-3. **The picture:** one inline SVG diagram (a cause → effect flow or a timeline). Keep labels short so they fit their boxes, and check the rendered page.
-4. **The core:** short sections with tables. **★ = must-know** (asked before, or very likely), and everything else is plainly secondary. Include a Bihar angle wherever one exists.
-5. **Exam corner, at the end:** why it matters (counts from the PYQs), PYQs with official answers, Mains skeletons, memory hooks and don't-confuse, and a self-test with answers.
-6. **One-page summary** (it starts its own page) and **sources**.
+**Shape (revised 2026-11-24 after Fable's review; same headings in every doc):**
+1. Title, the header line, then a "how to read this" box and **Before you read**: three questions.
+2. **From earlier docs**: five recall questions (skip in the first doc of a series).
+3. **The story**: 450–600 words of cause-and-effect prose. No tables, no ★, at most two bold phrases per paragraph. Ends with a prompt: "close the page, write five lines".
+4. **The picture**: one diagram that makes an argument or shows time or space, simple enough to redraw by hand in a minute. History docs also get a small timeline strip if the picture isn't one. Bihar geography uses `tools/bihar_map.py`.
+5. **The core**: 4–6 sections. Each heading carries its PYQ evidence ("· Prelims ×2, Mains ×1"). Mark **★ on at most ~12 rows or bullets per doc**, and always include the legend line. Bihar facts get ◆ inline; add a "Bihar in this period" section only if there are 3 or more.
+6. **Traps and don't-confuse**: 3–6 lines in every doc.
+7. **Exam corner**:
+   - *Why this matters* (two lines)
+   - **PYQs as real MCQs** (8–10, with BPSC's options; answers *not* beside them)
+   - **Mains**: **one fully written model short note** (about 110 words) plus one 38-mark skeleton with a written intro and conclusion and a word budget
+   - **Self-test**: 8–10 questions, mixing recall, one ordering and one matching item
+8. **One-page summary** (on its own page): the table, the doc's 1–3 mnemonics, and a **review strip** ("☐ next day · ☐ 1 week · ☐ 1 month").
+9. **Sources**, then **Answers** (last page, small): all PYQ, self-test, "before you read" and "from earlier docs" answers.
 
-**Length:** 5–7 pages; split anything bigger into parts (1A, 1B…). Maths and science docs can keep a lighter story section, since the concepts carry them.
+**Rules:**
+- **Length and density:** 5–7 pages and **2,200–2,600 words** for history (skills and science docs can trade story words for worked examples). No bullet longer than three lines. Every ★ fact must appear in the story or the picture.
+- **Bold** marks the answer phrase only.
+- **Layout:** A4, read on laptop or in print. Prose is capped at about 72 characters per line; tables run full width. Never split a table shorter than half a page, and never signal anything by colour alone.
+- **Images:** maps and diagrams first; a photo only if a question could be asked about what it shows.
+- **Skills docs** (reasoning, maths): each pattern runs *worked example → your turn*, with answers at the end.
+- **Science docs:** every table describing geometry or a process gets a diagram.
+- **Empty sections are left out**, not filled with padding.
 
 **Hindi versions:** a doc's Hindi version is `NN-topic.hi.md` (and its `.pdf`). It is **not a word-for-word translation**. Write natural exam Hindi.
 - **Terms, in this order:**
@@ -46,7 +60,7 @@ The goal is easy to understand, intuitive, and exam-focused. Write in Markdown, 
   3. Anything still unconfirmed is marked **⚠️ अपुष्ट** with the English term kept beside it. **Never present my own coinage as standard.**
 - **Every Hindi doc ends its exam corner with a term table** (English ↔ हिंदी ↔ आधार: BPSC / स्रोत ✓ / ⚠️ अपुष्ट), and cites the sources used.
 - **PYQs** are quoted in BPSC's own Hindi wording (`question_hi`), with Hindi answers.
-- **English in brackets:** the **first** time each key term appears, add its English, e.g. धन-निष्कासन (Drain of Wealth). Don't repeat it after that, so the Hindi reads smoothly.
+- **English in brackets, sparingly (user rule, 2026-11-24):** add the English at first appearance **only where it helps**: technical or less familiar terms (e.g. धन-निष्कासन (Drain of Wealth), अध्यादेश (Ordinance)) and transliterated English names. **No brackets on everyday Hindi terms** (उदारवादी, राष्ट्रीय आंदोलन). Don't overdo it. Use one spelling per word in body text, build mnemonics in Hindi or drop them, and write model answers in Hindi.
 - **Transliterated English** (titles, papers, organisations, acts, British names written in Devanagari) always gets the **original English** in brackets at first use, e.g. न्यू लैम्पस फॉर द ओल्ड (New Lamps for Old), द इंडियन मिरर (The Indian Mirror), इल्बर्ट बिल (Ilbert Bill), लिटन (Lytton). Indian names and terms don't need it.
 - **Font:** `tools/pdf.sh` automatically applies `tools/doc-hi.css` to `*.hi.md`. It uses **Noto Serif Devanagari**, an open-licence (OFL) traditional book face with real bold, from `tools/fonts/` (the OFL text is alongside). SVG text in Hindi docs uses `font-family="'Noto Serif Devanagari', serif"`.
 - **Template:** Doc 06's Hindi pilot, `notes/H6-national-movement/01a-the-awakening-1858-1905.hi.md`.
@@ -56,6 +70,37 @@ The goal is easy to understand, intuitive, and exam-focused. Write in Markdown, 
 - Store them in `notes/<topic>/img/` and **log each one in `img/SOURCES.md`** (file, doc, Commons page, licence). Embed them as `<figure class="wide|side"><img src="img/…"><figcaption>caption only</figcaption></figure>`, with a **blank line after `</figure>`**; without it, the Markdown that follows (e.g. bold) breaks. The user wants **no licence or link in the PDF caption**; provenance stays in SOURCES.md. Use `side` for portraits, which float beside a list or paragraph, and `wide` for photos and maps.
 - Downloading counts as a file download, so ask the user first (name the files, the source and the sizes).
 - With images, a doc can run to 8 pages.
+
+## Current-affairs digests (monthly; design based on Fable's proposal)
+BPSC asks about **19 current-affairs MCQs per prelims paper**: awards, sports and people 32%, national 31%, international 26%, Bihar 12%. Almost all come from the **12–18 months before the exam**. One digest per month: `notes/CA-current-affairs/YYYY-MM.md` (Hindi: `.hi.md`), indexed in `notes/README.md`. The full design notes and mock-ups are in `notes/CA-current-affairs/DESIGN.md`.
+- **The unit is a question-shaped fact, not a news story.** Include an item only if a one-token BPSC MCQ could be written on it; otherwise drop it or turn it into a Mains brief.
+- **Size:** about **16 pages, about 60 items**. Bihar always gets at least 10.
+- **Order:**
+  1. Cover: **Top 20 of the month** + a revision tracker (day 0 / 2 / 7 / 30 / 90)
+  2. **Bihar** (with the district map from `tools/bihar_map.py`, items numbered on it)
+  3. **Awards, sports and people**
+  4. **National**
+  5. **International**
+  6. **Mains briefs** (2–3, one page each, one always Bihar)
+  7. **Recall** (25 MCQs + a look-back quiz: 10 questions from month −1, 5 from month −3, 5 from month −6; "What changed" box; answers on a separate page)
+
+  Inside a section, group by **type**, never by date.
+- **Only two shapes:**
+  - **Fixed-column tables** for tuple facts (awards, results, appointments, indices, days, exercises, GI tags)
+  - **4-row fact cards** for things with parts (schemes, projects, summits, missions, Bihar items)
+
+  Use the same columns every month. The **answer is always in the right-hand column**, so a folded sheet can cover it.
+- **Markers on every item:**
+  - **≠** the nearest confusable (last year's winner, a sound-alike, another exercise with the same country)
+  - **⚓** a static link to a syllabus topic
+  - **⟳** a fact that will change
+  - **🅱** a Bihar angle
+- **Tiers:** ★★ (the Top 20) and ★ (about 20 more). **Stable IDs** `yymm-S-nn` (B/P/N/I), the same in Hindi.
+- **Other rules:**
+  - Each section ends with a **"Numbers to hold"** strip. At most 5 mnemonics per issue. Tables of at most 7 rows. Every list states its count.
+  - **No "recently"**: every fact has a date and a primary source (PIB, the ministry, the Bihar government, the awarding body). Summarise in our own words, never copy coaching material. Sources go at the end.
+  - **Facts that change** live in a 2-page **Holders Register**, reissued each month with "as of" dates. Published PDFs are versioned and never silently edited.
+- **Consolidation:** a **quarterly compendium** (★ and above, organised by type across months, re-verified), and a **"last 100 days" annual** before prelims.
 
 ## Accuracy rules
 - Facts come from official or standard sources first: BPSC, government sites, NCERTs, standard books. Cross-check anything from coaching sites.
