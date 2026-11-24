@@ -16,6 +16,7 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 | 10 | 5 | National Movement 3A: Purna Swaraj to Provincial Power (1929–1939) | [PDF](H6-national-movement/03a-purna-swaraj-to-provincial-power-1929-1939.pdf) | [PDF](H6-national-movement/03a-purna-swaraj-to-provincial-power-1929-1939.hi.pdf) |
 | 11 | 5 | National Movement 3B: War, Freedom and Partition (1939–1947) | [PDF](H6-national-movement/03b-war-freedom-and-partition-1939-1947.pdf) | [PDF](H6-national-movement/03b-war-freedom-and-partition-1939-1947.hi.pdf) |
 | 12 | 6 | Bihar Freedom Movement 1: Santhal Hul, 1857 and Birsa (1855–1900) | [PDF](H7-bihar-freedom-movement/01-santhal-1857-birsa.pdf) | — |
+| 13 | 7 | Bihar Freedom Movement 2: Making Bihar, and Bihar in the Struggle (1905–1947) | [PDF](H7-bihar-freedom-movement/02-bihar-in-the-struggle-1905-1947.pdf) | — |
 
 **Folder names** use the syllabus bucket codes from `tools/TAGGING.md` (e.g. `H6` = National movement). These codes never appear inside the PDFs.
 
