@@ -22,6 +22,7 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 | 16 | 9 | Colonial Rule 3: Western Education and the Press in Bihar (1813–1947) | [PDF](H4-colonial-rule/03-western-education-and-press-in-bihar.pdf) | [PDF](H4-colonial-rule/03-western-education-and-press-in-bihar.hi.pdf) |
 | 17 | 9 | National Movement 4: Gandhi, Tagore and Nehru, Ideas and Legacy | [PDF](H6-national-movement/04-gandhi-tagore-nehru.pdf) | [PDF](H6-national-movement/04-gandhi-tagore-nehru.hi.pdf) |
 | 18 | 10 | Polity 1: Making of the Constitution, Sources, Preamble and Schedules | [PDF](P1-constitution-basics/01-making-preamble-schedules.pdf) | — |
+| 19 | 10 | Polity 2: Amending the Constitution, the Basic Structure, Secularism and Constitutional Morality | [PDF](P1-constitution-basics/02-amendments-basic-structure.pdf) | — |
 
 **Folder names** use the syllabus bucket codes from `tools/TAGGING.md` (e.g. `H6` = National movement). These codes never appear inside the PDFs.
 
