@@ -102,9 +102,9 @@ Elections tell us who won. Affidavits tell us what candidates declared. Bihar El
 
 | Issue | What to remember |
 |---|---|
-| ★ The national census | **Union List Entry 69** and the **Census Act, 1948**. The Registrar General and Census Commissioner runs Census 2027. Caste enumeration is part of phase II, the population count. ⚠️ Check the local schedule before quoting dates. |
-| ★ ◆ Bihar’s survey | State exercise for policy. The Patna High Court upheld it on **1 August 2023**. Figures released on **2 October 2023** put EBCs at about **36.0%** and BCs at **27.1%**. SCs were 19.7%, STs 1.7%, and the general category 15.5%. Figures are rounded. |
-| ★ ◆ Bihar’s quota amendments | The 2023 laws raised the SC, ST, EBC and BC share from 50% to **65%** in covered state jobs and admissions. The Patna High Court struck the amendments down on **20 June 2024**. The Supreme Court declined interim relief on **29 July 2024**. ⚠️ Check for any later order. |
+| ★ The national census | **Union List Entry 69** and the **Census Act, 1948**. Phase II includes caste. ◆ Bihar’s enumeration is scheduled for **25 January–28 February 2027**, with **1 March 2027** as the reference date. |
+| ★ ◆ Bihar’s survey | The Patna High Court upheld the state survey on **1 August 2023**. Figures released on **2 October 2023** put EBCs at about **36.0%** and BCs at **27.1%**. SCs were 19.7%, STs 1.7%, and the general category 15.5%. |
+| ★ ◆ Bihar’s quota amendments | Two 2023 laws raised the SC, ST, EBC and BC share from 50% to **65%** in covered state jobs and admissions. Patna High Court struck them down on **20 June 2024**. On **29 July 2024**, the Supreme Court granted leave to appeal and declined interim relief. ⚠️ Check for later orders. |
 | SC and ST lists | **Articles 341 and 342.** The President initially specifies the lists for each state or Union Territory by notification. **Parliament by law** can add or remove entries. ◆ In 2024 the Supreme Court invalidated Bihar’s attempt to treat Tanti-Tantwa as a Scheduled Caste. |
 
 </div>
@@ -141,7 +141,7 @@ Regional parties can bring state priorities into national decisions and check ex
 | 1990 | Lalu Prasad took office. Backward-class mobilisation brought new claims to political representation. |
 | 2005 | Nitish Kumar took office in November. Governance and service delivery became central themes alongside identity and representation. |
 | 2015–2024 | JD(U) contested with the Grand Alliance in 2015, returned to the NDA in 2017, joined the Grand Alliance government in 2022 and returned to the NDA in January 2024. |
-| ★ 2025–2026 | NDA won **202 of 243** seats in November 2025. BJP won **89**, JD(U) **85** and RJD **25**. **Samrat Choudhary** took oath as Chief Minister on **15 April 2026**. ⚠️ Officeholder can change. |
+| ★ 2025–2026 | NDA won **202 of 243** seats in November 2025. BJP won **89**, JD(U) **85** and RJD **25**. Nitish Kumar was sworn in on **20 November 2025**. **Samrat Choudhary** succeeded him on **15 April 2026**. ⚠️ Officeholder can change. |
 
 </div>
 
@@ -160,7 +160,7 @@ For a Bihar coalition answer, weigh state priorities, stable government at the C
 | ★ Nomination | **Section 33A** of the Representation of the People Act, 1951 and the **Form 26 affidavit** provide for disclosure. The affidavit also supplies information such as assets, liabilities and education. |
 | ★ Conviction | **Section 8** disqualifies on conviction for specified offences. Under **Section 8(3)**, the general rule for other offences is a sentence of **at least two years**, with disqualification from conviction until six years after release. |
 | Sitting member | In ***Lily Thomas* (2013)** the Supreme Court struck down Section 8(4), which had protected sitting MPs and MLAs during the appeal window. Filing an appeal alone does not halt disqualification. A court can stay the conviction itself. |
-| Party duties | The 2020 ***Rambabu Singh Thakur*** order requires parties to publish case details and justify selection on merits beyond winnability. ***Brajesh Singh* (2021)** clarified publication within **48 hours of selection**. |
+| Party duties | ***Rambabu Singh Thakur* (2020)** requires parties to publish case details and give merit-based reasons for selection. ***Brajesh Singh* (2021), para. 73(v)** sets publication within **48 hours of selection** and drops the earlier two-week deadline linked to nominations. |
 | ★ ◆ Bihar evidence | ADR and Bihar Election Watch analysed all 243 winners in 2025. **130 (53%)** declared criminal cases, including **102 (42%)** with cases classed as serious by ADR. These are affidavit disclosures. |
 
 </div>
@@ -227,7 +227,7 @@ Bihar’s 2023 caste survey made the size of different social groups visible. Ex
 
 ### Mains answer skeleton · 38 marks
 
-*Trace the evolution from one-party dominance to coalition government. Has coalition politics undermined the authority of the Prime Minister? Give reasons.* **70th BPSC Mains, GS II, Q2(a), 19 + 19 marks.**
+*“Trace the Evolution of Political Parties in India from one party dominance to the era of Coalition Governments. Has the coalition politics undermined the authority of the Prime Minister in India? Give reasons.”* **70th BPSC Mains, GS II, Q2(a), 19 + 19 marks.**
 
 **Introduction · about 35 words.** India moved from Congress dominance to a system in which regional parties and national parties often share power. That change increased the Prime Minister’s need to negotiate while leaving the constitutional position of the office intact.
 
@@ -237,7 +237,7 @@ Bihar’s 2023 caste survey made the size of different social groups visible. Ex
 
 **Conclusion · about 30 words.** Coalition government changes how a Prime Minister exercises authority. A clear shared programme and a dependable majority can preserve effective leadership while giving regional interests a voice in national decisions.
 
-**Second short-answer drill.** Explain how criminalisation of politics and politicisation of criminals reinforce each other in Bihar. Give one statistic, one legal safeguard and one reform. *(70th BPSC Mains, GS II, Q1(b), 8 marks.)*
+**Second short-answer drill.** “Criminalisation of politics and politicisation of Criminals”. Analyse this statement in the context of Bihar State. *(70th BPSC Mains, GS II, Q1(b), 8 marks.)* In practice, try using one statistic, one legal safeguard and one reform.
 
 ### Self-test and polity review
 
@@ -284,9 +284,9 @@ Bihar’s 2023 caste survey made the size of different social groups visible. Ex
 
 ## Sources
 
-- [Constitution of India, Legislative Department](https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf), Articles 32, 75, 164, 341 and 342, Seventh and Tenth Schedules. [Census Act, 1948](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_5_40_00002_194837_1517807319480&filename=a1948-37.pdf&type=actfile) and [PIB on Census 2027](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255461) and the [Registrar General’s notifications](https://www.censusindia.gov.in/census.website/en).
-- Bihar survey release covered by [Akashvani, 2 October 2023](https://newsonair.gov.in/bihar-govt-releases-findings-of-its-caste-based-survey-obcs-and-ebcs-comprise-more-than-63-of-states-population/). Patna High Court judgments on the [survey, 1 August 2023](https://patnahighcourt.gov.in/viewjudgment/MTUjNTU0MiMyMDIzIzEjTg%3D%3D-NYcrBhRVIWE%3D) and [reservation, 20 June 2024](https://patnahighcourt.gov.in/viewjudgment/MTUjMTY3NjAjMjAyMyMxI04%3D-QTRWlRjIeAA%3D). Supreme Court [interim order, 29 July 2024](https://api.sci.gov.in/supremecourt/2024/28544/28544_2024_1_10_54146_Order_29-Jul-2024.pdf) and [Tanti-Tantwa follow-up judgment](https://api.sci.gov.in/supremecourt/2023/31355/31355_2023_13_1501_57977_Judgement_13-Dec-2024.pdf).
-- NCERT, [*Politics in India Since Independence*, chapter 8](https://www.ncert.nic.in/textbook/pdf/leps208.pdf). ECI [statistical reports](https://www.eci.gov.in/statistical-reports/), Lok Sabha Secretariat [2024 election results](https://eparlib.sansad.in/bitstream/123456789/3015196/1/JPI_September_2024.pdf), and PIB [Bihar 2025 results](https://newindiasamachar.pib.gov.in/WriteReadData/Magazine/2025/Dec/M202512011.pdf). [Bihar Chief Minister’s Secretariat](https://cm.bihar.gov.in/users/home1.aspx).
+- [Constitution of India, Legislative Department](https://www.legislative.gov.in/static/uploads/2025/08/b9a933fb88c0a5afba254256bc55a3f0.pdf), Articles 32, 75, 164, 341 and 342, Seventh and Tenth Schedules. [Census Act, 1948](https://upload.indiacode.nic.in/showfile?actid=AC_CEN_5_40_00002_194837_1517807319480&filename=a1948-37.pdf&type=actfile), [PIB on caste enumeration](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2255461) and [Bihar Gazette, 13 November 2026](https://egazette.bihar.gov.in/GazettePrinting/GazettePublished/1422_2_2026.pdf).
+- Bihar survey release covered by [Akashvani, 2 October 2023](https://newsonair.gov.in/bihar-govt-releases-findings-of-its-caste-based-survey-obcs-and-ebcs-comprise-more-than-63-of-states-population/). Patna High Court judgments on the [survey, 1 August 2023](https://patnahighcourt.gov.in/viewjudgment/MTUjNTU0MiMyMDIzIzEjTg%3D%3D-NYcrBhRVIWE%3D) and [reservation, 20 June 2024](https://patnahighcourt.gov.in/viewjudgment/MTUjMTY3NjAjMjAyMyMxI04%3D-QTRWlRjIeAA%3D). Supreme Court [interim order, 29 July 2024](https://api.sci.gov.in/supremecourt/2024/28544/28544_2024_1_10_54146_Order_29-Jul-2024.pdf) and [Tanti-Tantwa judgment, 15 July 2024](https://api.sci.gov.in/supremecourt/2017/20542/20542_2017_7_1504_53695_Judgement_15-Jul-2024.pdf).
+- NCERT, [*Politics in India Since Independence*, chapter 8](https://www.ncert.nic.in/textbook/pdf/leps208.pdf). ECI [statistical reports](https://www.eci.gov.in/statistical-reports/), Lok Sabha Secretariat [2024 election results](https://eparlib.sansad.in/bitstream/123456789/3015196/1/JPI_September_2024.pdf), and PIB [Bihar 2025 results](https://newindiasamachar.pib.gov.in/WriteReadData/Magazine/2025/Dec/M202512011.pdf). Bihar Chief Minister’s Secretariat, [tenures](https://cm.bihar.gov.in/users/home1.aspx) and [oath notice, 15 April 2026](https://cm.bihar.gov.in/users/downloadrelease.aspx?id=11096).
 - [Representation of the People Act, 1951](https://www.indiacode.nic.in/bitstream/123456789/2096/1/195143.pdf), Sections 8 and 33A. Supreme Court orders in [*Lily Thomas*](https://api.sci.gov.in/jonew/judis/40545.pdf), [*Rambabu Singh Thakur*](https://api.sci.gov.in/supremecourt/2018/44369/44369_2018_4_1501_20493_Judgement_13-Feb-2020.pdf) and [*Brajesh Singh*](https://api.sci.gov.in/supremecourt/2020/24482/24482_2020_32_1502_29152_Judgement_10-Aug-2021.pdf). [ADR’s Bihar 2025 affidavits analysis](https://www.adrindia.org/content/Winners-Report-Bihar-2025).
 - [Bihar Right to Public Services Act, 2011](https://www.indiacode.nic.in/bitstream/123456789/7873/1/4-11.pdf), Sections 3–7, and [Bihar ServicePlus](https://serviceonline.bihar.gov.in/).
 - BPSC 69th Prelims Series A and final key, 69th and 70th Mains GS II. Ministry of Tribal Affairs [reply on ST identification](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2201425). [CPI(M) on the 1925 Kanpur conference](https://cpim.org/left-indias-freedom-movement-and-free-india/) and [NCERT, “Political Parties”](https://cse.ap.gov.in/downloadBooks/Social%20Books/10_Social_Politics_textbook_2024-25.pdf/10).
