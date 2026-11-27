@@ -34,6 +34,7 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 | 28 | 15 | Polity 11: Community Development and Planning in India and Bihar | [PDF](P6-local-government/02-community-development-planning.pdf) | — |
 | 31 | 17 | Polity 14: Politics and Governance in India and Bihar | [PDF](P8-politics-governance/01-politics-and-governance.pdf) | — |
 | 32 | 18 | Bihar Geography 1: Relief, Rivers, Climate and Soils | [PDF](G5-bihar-geography/01-physical-geography.pdf) | — |
+| 33 | 19 | Bihar Geography 2: Crops, Minerals and Population | [PDF](G5-bihar-geography/02-crops-minerals-population.pdf) | — |
 
 **Folder names** use the syllabus bucket codes from `tools/TAGGING.md` (e.g. `H6` = National movement). These codes never appear inside the PDFs.
 
