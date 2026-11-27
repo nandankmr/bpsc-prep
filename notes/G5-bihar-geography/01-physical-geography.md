@@ -29,11 +29,11 @@ th, td { padding: 3pt 4.5pt; }
 
 Follow the **Ganga from west to east** across Bihar. Most of the state lies in the Middle Ganga Plain, built from sediment carried out of the Himalayas and the peninsular uplands. The river divides this plain into two parts. In the far north-west, the Someshwar hills in West Champaran belong to the Himalayan foothills. South of the plain, older rock forms the Kaimur–Rohtas uplands and scattered hills towards Gaya, Jamui and Munger. A journey from the foothills across the Ganga to the southern uplands crosses three different kinds of terrain.
 
-The Ganga is a good reference line for the drainage. Face downstream, roughly east, and the **northern bank is on your left**. The Gandak, called Narayani in Nepal, enters near Valmikinagar and meets the Ganga near Hajipur. The Kosi comes from a Himalayan catchment shared across borders and joins the Ganga at Kursela. Between them, the Burhi Gandak is a separate river with a source in West Champaran. Looking south instead, the Son comes from **Amarkantak in the Maikal Range** and joins the Ganga near Maner. Farther west, the Karmanasa rises in the Kaimur hills. At Gaya, the Phalgu is formed by the Mohana and Lilajan.
+The Ganga is a good reference line for the drainage. Face downstream, roughly east, and the **northern bank is on your left**. The Gandak, called Narayani in Nepal, enters near Valmikinagar and meets the Ganga near Hajipur. The Kosi comes from a Himalayan catchment shared across borders and joins the Ganga at Kursela. Between them, the Burhi Gandak is a separate river with a source in West Champaran. Looking south instead, the Son comes from **Amarkantak in the Maikal Range** and joins the Ganga near Maner. Farther west, the Karmanasa rises in the Kaimur hills. The Mohana and Lilajan meet near Bodh Gaya to form the Phalgu.
 
 When a mountain river reaches a flat plain, its current slows and drops sediment. Over time, deposits can build up the riverbed and the river can find another path. The Kosi’s repeated floods earned it the name **‘Sorrow of Bihar’**. On 18 August 2008 an embankment failed at Kusaha in Nepal and the river broke onto an older course. The event shows why a flood plan has to include the upstream catchment, where rain and river levels can affect villages many kilometres away. Embankments reduce routine spilling, while drainage, warnings and safe routes address risks that embankments alone cannot remove.
 
-Annual rainfall tells only part of the story. In the India Meteorological Department’s 1971–2020 normal, about **85 per cent** of Bihar’s rain fell from June to September. The North-East Alluvial Plain generally receives more rain than the other agro-climatic zones. Heat ahead of the monsoon can dry fields, a late onset can delay rice establishment, and heavy rain can drown seedlings. When the rains retreat, a field that drains in time can support winter wheat or lentils. Summer crops such as moong may need irrigation after the winter crop is harvested.
+Annual rainfall tells only part of the story. The India Meteorological Department (IMD) puts about **85%** of Bihar’s rain in June–September in its 1971–2020 normal. The North-East Alluvial Plain generally receives more rain than the other agro-climatic zones. Heat ahead of the monsoon can dry fields, a late onset can delay rice planting, and heavy rain can drown seedlings. When the rains retreat, a field that drains in time can support winter wheat or lentils. Summer crops such as moong may need irrigation after the winter harvest.
 
 The soil underfoot helps explain these differences. **Khadar** is newer alluvium on active floodplains, where fresh river deposits can renew the soil. **Bhangar** is older alluvium on higher surfaces. Sandy deposits near a river may dry quickly once floodwater falls, while a low clayey depression can hold water well into the next season. When you explain Bihar’s agricultural geography, start with how water arrives, where it collects and when the soil becomes workable again.
 
@@ -82,60 +82,22 @@ The soil underfoot helps explain these differences. **Khadar** is newer alluvium
 <path d="M349.9,316.7 L350.4,318.2 L351.8,319.4 L351.6,319.9 L351.7,320.1 L353.6,320.7 L354.4,319.8 L356.7,320.6 L360.2,321.3 L360.3,323.2 L360.8,323.5 L360.9,324.2 L361.2,324.5 L360.9,326.2 L361.2,326.7 L361.7,327.2 L362.0,325.5 L362.2,325.4 L363.1,326.5 L364.1,327.2 L365.0,328.2 L365.0,328.8 L367.8,328.4 L369.0,327.2 L369.3,327.0 L369.7,327.1 L372.9,324.3 L374.0,324.1 L373.8,323.3 L374.4,322.5 L374.9,322.4 L375.7,321.6 L377.9,320.4 L378.5,319.7 L379.4,318.0 L378.5,316.4 L378.7,316.1 L378.9,316.0 L379.2,316.3 L379.4,317.6 L380.3,317.5 L380.8,316.7 L380.3,315.3 L380.8,314.5 L381.4,314.2 L381.7,314.4 L382.5,314.2 L383.5,314.3 L383.2,314.0 L383.2,313.8 L384.3,313.5 L384.7,313.0 L385.1,313.0 L385.8,312.3 L386.8,312.2 L386.2,311.5 L386.9,310.4 L387.2,309.7 L388.3,309.2 L389.3,308.1 L389.4,309.9 L390.0,309.8 L390.9,309.0 L391.1,307.6 L391.6,307.4 L392.7,306.3 L394.5,306.2 L395.3,305.3 L396.3,305.7 L397.0,305.4 L398.1,306.1 L398.0,306.4 L398.7,307.4 L399.1,306.7 L400.3,305.8 L400.5,303.7 L400.8,303.3 L404.0,303.9 L404.6,304.2 L405.0,303.3 L404.3,303.2 L404.0,301.1 L403.4,301.4 L403.3,302.2 L402.4,301.5 L398.1,299.1 L396.6,297.2 L395.7,295.2 L395.1,295.0 L395.0,294.3 L393.2,293.5 L393.3,292.7 L393.9,292.2 L394.0,291.8 L393.8,291.1 L392.4,291.3 L392.1,291.2 L391.9,290.6 L390.4,290.3 L390.0,290.7 L389.7,291.8 L389.0,292.6 L389.1,293.7 L388.3,293.7 L387.2,294.2 L386.6,294.0 L386.7,293.3 L387.3,292.5 L386.9,292.5 L387.0,292.3 L386.8,292.1 L386.6,292.2 L386.4,293.3 L385.3,294.1 L384.9,294.2 L384.7,293.5 L384.2,293.2 L385.1,293.1 L386.4,292.1 L386.7,291.6 L386.3,290.9 L385.4,291.4 L384.2,291.5 L383.9,291.9 L384.0,292.7 L383.7,293.0 L383.4,293.0 L382.4,292.4 L383.6,290.9 L383.4,290.8 L382.8,291.4 L382.1,291.7 L382.8,290.7 L382.9,289.3 L382.3,289.2 L381.4,289.8 L381.2,289.5 L381.5,289.3 L381.6,288.6 L380.7,288.2 L380.5,287.4 L380.0,287.4 L379.6,287.1 L378.9,287.6 L379.4,285.8 L378.7,285.8 L378.4,284.6 L377.5,285.0 L377.4,284.8 L377.7,280.4 L378.9,280.6 L379.1,280.5 L378.6,280.1 L378.3,279.5 L377.5,279.2 L377.0,278.0 L377.1,276.9 L377.6,275.9 L378.0,275.8 L378.2,275.4 L378.5,274.0 L378.8,273.7 L379.5,272.2 L379.4,271.4 L378.9,270.8 L378.1,270.9 L376.8,272.2 L375.9,271.6 L375.3,271.8 L374.6,271.5 L373.9,270.6 L374.0,269.7 L373.1,269.8 L372.1,269.3 L367.9,268.9 L366.0,268.1 L365.6,267.5 L365.1,264.6 L365.0,263.1 L365.2,262.5 L364.7,261.7 L364.8,261.0 L364.6,260.7 L364.9,260.2 L364.5,260.2 L363.2,259.2 L363.2,260.0 L362.2,259.7 L361.4,260.3 L361.0,260.9 L360.6,260.8 L360.6,259.4 L360.9,258.5 L361.9,257.9 L362.2,257.6 L362.1,256.9 L361.2,255.6 L361.8,254.5 L362.0,253.6 L361.6,253.4 L361.6,253.1 L361.4,253.0 L360.5,253.0 L360.2,253.4 L359.7,253.5 L360.0,252.7 L359.5,251.9 L356.8,251.7 L356.2,252.2 L356.2,253.2 L356.5,253.9 L357.7,254.1 L358.5,254.9 L359.6,254.6 L360.0,254.9 L360.1,255.3 L359.4,257.1 L358.5,257.2 L357.7,256.6 L357.4,256.7 L357.3,257.2 L356.7,256.7 L356.3,257.0 L355.5,257.1 L354.9,256.7 L354.8,256.0 L354.0,255.9 L353.5,256.7 L353.0,256.2 L352.8,256.4 L352.9,257.1 L353.9,257.6 L353.8,257.9 L352.9,258.6 L351.0,258.8 L350.5,259.3 L350.0,258.8 L349.6,257.8 L348.8,257.6 L348.4,257.9 L348.8,258.5 L348.7,259.1 L348.3,259.4 L347.6,259.2 L347.6,258.4 L347.3,258.3 L347.2,259.3 L346.9,259.8 L346.2,259.5 L346.2,259.2 L345.6,259.1 L345.4,260.1 L345.0,260.5 L344.5,260.1 L344.5,259.5 L344.0,259.3 L343.4,260.5 L343.0,260.5 L343.1,261.3 L343.6,261.4 L344.1,262.2 L345.0,262.5 L345.4,263.4 L345.0,264.2 L345.0,264.6 L344.7,265.0 L343.4,265.0 L343.0,265.3 L341.7,265.0 L341.4,265.4 L341.8,265.8 L341.9,266.6 L341.7,267.1 L342.1,267.6 L342.5,267.9 L343.2,267.9 L343.7,267.3 L344.2,267.1 L344.8,268.1 L344.3,268.6 L343.5,268.7 L343.1,269.3 L343.7,269.6 L343.7,270.0 L344.5,270.1 L344.7,270.6 L344.5,270.9 L343.6,270.9 L343.2,271.3 L343.3,275.2 L342.6,277.0 L341.6,277.1 L340.9,275.7 L338.9,274.6 L338.3,273.9 L338.2,272.7 L337.7,272.3 L336.9,271.0 L336.0,270.3 L335.6,269.5 L335.0,269.5 L334.2,269.3 L334.2,269.9 L334.0,270.1 L332.3,270.2 L331.8,270.9 L331.2,271.0 L330.0,270.0 L329.7,269.1 L329.3,269.7 L328.6,269.4 L328.5,269.1 L328.9,267.4 L328.5,266.9 L327.9,266.9 L327.3,268.1 L326.8,269.7 L326.2,270.1 L324.9,270.3 L324.5,270.1 L324.0,270.5 L323.6,270.5 L323.5,270.8 L323.7,271.4 L322.9,273.4 L322.0,273.7 L323.4,275.1 L324.0,275.3 L324.3,275.6 L324.2,276.9 L324.4,277.9 L323.8,278.9 L323.6,279.9 L322.0,279.8 L319.2,279.9 L318.9,279.5 L317.9,278.8 L317.8,278.3 L317.1,278.2 L316.9,278.5 L316.5,278.6 L316.3,278.5 L316.2,278.2 L315.6,278.1 L315.4,278.4 L315.2,278.4 L314.9,278.8 L314.7,279.7 L314.2,280.2 L313.8,281.3 L313.0,281.5 L312.4,282.1 L311.7,282.4 L311.0,283.0 L311.4,283.2 L311.4,283.7 L310.9,285.3 L310.1,285.7 L309.6,287.3 L309.7,287.7 L311.0,286.4 L313.0,285.6 L315.7,285.0 L317.6,285.1 L318.7,285.6 L321.8,288.7 L321.5,290.4 L322.8,290.8 L324.6,292.2 L327.5,293.6 L328.0,293.3 L328.1,294.7 L328.7,296.4 L329.5,297.4 L330.0,297.7 L330.4,298.6 L330.4,298.8 L330.0,299.3 L328.3,298.3 L327.6,297.6 L327.0,297.5 L326.8,300.0 L325.7,302.1 L327.0,304.0 L326.9,304.9 L327.9,304.2 L329.0,304.8 L329.7,303.4 L330.0,303.2 L331.5,304.9 L332.6,305.7 L333.2,305.8 L333.9,306.4 L335.3,306.7 L335.8,306.2 L337.0,307.1 L339.7,308.6 L341.5,310.1 L341.1,311.0 L343.0,312.5 L343.5,312.2 L344.1,312.6 L345.1,312.3 L345.2,310.6 L344.8,310.0 L345.6,308.4 L346.3,308.5 L346.8,309.1 L347.0,309.1 L347.1,309.6 L347.7,310.3 L350.1,314.3 L350.5,316.3 L350.4,316.6 L349.9,316.7 Z" fill="#eef5f8" stroke="#7a8b99" stroke-width="0.6"/>
 <path d="M269.1,361.4 L271.4,359.9 L273.5,359.5 L275.6,358.6 L280.0,356.1 L284.2,354.0 L284.8,354.3 L285.0,354.0 L285.9,354.4 L286.9,352.5 L287.1,352.6 L287.0,353.2 L286.3,354.7 L286.3,355.2 L287.5,355.3 L287.9,357.3 L288.6,357.5 L289.1,357.3 L289.5,357.7 L290.7,357.8 L291.1,358.4 L291.2,357.3 L291.9,357.2 L291.8,355.3 L291.1,355.0 L290.1,354.3 L289.9,353.3 L289.4,352.9 L289.2,351.4 L290.9,349.9 L291.2,349.8 L291.4,350.3 L291.7,350.3 L292.6,350.9 L293.8,351.1 L294.4,350.7 L294.8,351.5 L295.6,352.0 L296.0,352.0 L296.8,350.5 L297.2,350.4 L297.5,350.1 L297.9,350.1 L298.2,349.4 L300.2,347.7 L300.1,347.0 L300.3,345.9 L300.7,345.8 L301.1,346.0 L301.3,347.0 L301.6,347.3 L302.1,347.2 L302.4,346.9 L302.4,346.2 L301.5,343.7 L300.5,341.9 L299.9,341.6 L299.9,340.9 L301.3,340.7 L301.6,340.2 L302.5,340.6 L303.1,340.1 L303.5,340.3 L304.1,341.0 L304.6,340.6 L304.7,340.2 L305.9,339.9 L306.2,340.2 L306.6,340.3 L307.2,340.6 L308.7,339.9 L309.3,339.4 L309.6,337.7 L310.2,337.7 L310.3,337.4 L310.3,336.9 L309.9,336.9 L310.4,335.4 L310.0,334.8 L310.5,334.8 L310.5,335.0 L310.6,334.9 L311.3,335.0 L311.5,334.8 L311.7,335.0 L311.9,335.0 L311.8,334.6 L312.3,333.9 L312.1,333.4 L312.1,332.6 L312.5,332.1 L312.3,331.3 L311.7,331.1 L311.5,330.5 L311.3,330.9 L310.9,331.0 L309.1,330.1 L309.2,329.1 L308.9,327.7 L308.6,327.2 L308.7,326.6 L308.2,325.6 L308.6,325.4 L309.1,324.7 L310.3,324.7 L311.0,323.8 L312.3,323.8 L312.5,324.0 L312.8,325.8 L313.2,326.2 L315.2,326.4 L315.7,326.3 L316.0,325.8 L317.2,325.9 L317.2,326.6 L317.0,327.0 L317.2,328.6 L318.3,328.8 L319.5,327.9 L319.7,328.0 L319.2,330.3 L319.3,331.6 L319.9,332.1 L320.4,331.7 L320.4,331.1 L320.6,330.7 L323.0,331.2 L323.1,331.9 L323.5,332.1 L324.4,331.9 L325.7,329.8 L328.5,329.8 L328.8,330.1 L329.4,330.1 L329.8,329.3 L330.6,328.2 L332.0,327.7 L332.1,326.8 L332.3,326.4 L332.1,325.7 L332.3,325.1 L332.1,324.2 L332.2,323.6 L330.7,323.2 L330.5,323.7 L330.5,324.7 L330.4,324.9 L327.5,324.6 L327.3,324.4 L327.3,322.7 L324.5,322.7 L323.7,323.0 L321.2,322.8 L320.8,322.6 L320.3,320.7 L319.8,320.0 L319.1,320.2 L317.9,319.7 L317.5,320.1 L317.1,319.8 L316.9,319.1 L314.7,318.6 L314.2,319.0 L313.0,318.4 L311.8,318.2 L311.6,317.8 L311.7,316.7 L311.6,316.5 L311.3,316.5 L311.5,316.0 L312.2,316.2 L312.5,315.9 L312.2,315.1 L312.4,314.0 L312.1,312.9 L310.0,312.7 L309.7,312.9 L308.6,312.6 L308.4,314.2 L308.3,314.3 L307.4,313.1 L307.0,312.8 L306.6,312.8 L305.7,313.6 L305.6,314.2 L305.3,314.4 L305.1,315.3 L303.0,315.4 L302.9,316.2 L302.2,316.8 L301.4,317.1 L302.0,317.6 L301.8,319.4 L301.5,319.8 L299.7,319.8 L299.7,319.1 L299.2,319.1 L299.3,318.5 L299.2,318.3 L298.5,318.5 L297.9,319.1 L297.2,319.3 L296.9,319.0 L297.1,317.4 L298.3,317.3 L298.7,316.9 L299.9,316.8 L299.9,315.4 L299.1,315.2 L298.7,314.1 L298.4,314.1 L297.9,314.7 L297.8,314.7 L298.2,313.0 L297.3,312.4 L296.8,312.4 L297.0,311.1 L296.8,310.8 L295.9,310.9 L294.7,310.6 L294.5,310.0 L294.0,309.8 L293.9,309.5 L293.5,309.6 L293.1,310.8 L292.7,310.5 L292.1,310.6 L291.7,308.8 L291.4,308.6 L290.6,308.5 L291.2,308.3 L291.2,307.1 L290.8,305.5 L290.1,305.6 L289.4,305.4 L288.8,306.0 L288.5,305.8 L288.8,305.4 L288.6,305.1 L287.4,305.6 L285.7,305.2 L285.2,305.4 L285.1,305.3 L285.4,304.8 L284.4,304.3 L283.9,305.0 L283.5,305.0 L282.0,304.0 L281.3,304.2 L280.2,303.6 L280.3,303.3 L279.8,302.9 L280.3,303.0 L280.4,302.8 L279.7,301.8 L279.0,301.9 L278.9,302.2 L279.3,302.4 L279.0,302.9 L278.5,302.8 L278.1,303.0 L277.7,302.3 L276.9,302.3 L275.7,301.6 L274.4,301.9 L274.1,302.1 L273.6,301.9 L273.7,301.4 L273.3,301.1 L273.0,301.2 L272.8,301.4 L271.9,300.9 L271.3,300.9 L271.0,300.6 L269.7,300.6 L269.4,299.8 L268.6,299.5 L268.4,299.8 L268.7,302.4 L268.4,302.4 L268.2,302.7 L267.5,302.5 L266.3,302.9 L264.9,302.8 L264.6,304.0 L264.7,304.9 L264.2,305.6 L264.3,306.5 L264.2,306.7 L262.5,306.5 L262.3,305.6 L261.8,305.3 L261.5,305.4 L261.3,306.0 L260.5,306.7 L258.7,306.5 L258.1,306.1 L257.6,306.7 L257.0,306.7 L256.8,306.5 L256.8,305.5 L255.9,306.5 L255.2,306.4 L255.2,306.1 L255.0,305.9 L254.0,305.9 L254.0,305.0 L253.6,304.9 L253.3,305.0 L253.1,305.8 L252.6,305.2 L251.1,305.5 L250.4,306.2 L250.5,305.2 L250.0,304.8 L249.8,304.1 L249.3,304.0 L248.5,304.2 L248.5,305.1 L244.3,304.9 L244.0,304.8 L244.1,304.5 L243.7,304.5 L243.1,304.5 L242.2,305.0 L242.0,305.3 L241.1,305.2 L241.3,307.3 L242.4,307.7 L242.5,309.0 L242.2,309.3 L242.5,310.0 L242.5,311.3 L242.8,312.2 L242.8,314.0 L242.5,314.3 L242.3,315.5 L242.6,315.9 L242.3,316.3 L241.8,316.1 L241.6,316.4 L242.0,316.9 L241.7,317.5 L241.8,317.8 L242.2,318.3 L242.3,319.0 L241.3,319.0 L241.3,319.4 L240.9,319.9 L241.0,321.0 L241.6,321.4 L243.0,321.5 L243.4,322.1 L243.8,322.3 L244.3,322.3 L244.9,322.0 L245.3,322.3 L245.9,322.3 L246.0,322.9 L245.9,323.4 L245.4,323.5 L243.3,322.9 L243.1,323.8 L242.5,324.0 L242.3,324.3 L241.3,324.3 L240.9,324.7 L240.7,325.9 L239.8,326.0 L240.0,326.9 L241.5,327.4 L241.9,327.9 L241.8,329.5 L241.2,329.8 L240.9,329.6 L240.8,331.2 L240.2,331.3 L240.1,331.7 L240.2,332.9 L240.9,333.9 L240.7,334.5 L240.1,335.5 L240.6,335.6 L241.6,334.9 L241.9,334.9 L241.8,335.4 L241.9,336.0 L242.6,336.0 L243.2,337.6 L243.5,337.9 L243.1,338.2 L242.3,337.9 L241.3,338.5 L241.2,340.4 L241.6,342.1 L240.7,344.7 L241.3,345.1 L241.7,344.0 L242.1,343.7 L242.3,344.0 L243.2,343.8 L243.4,343.2 L243.9,342.8 L244.9,342.7 L245.1,342.8 L245.3,343.5 L245.9,343.3 L246.4,343.5 L245.9,343.8 L245.4,344.6 L246.1,345.2 L246.6,346.3 L247.3,346.4 L247.3,347.8 L246.5,348.8 L245.7,349.5 L245.5,351.3 L245.2,351.6 L245.5,351.8 L245.9,351.5 L246.9,351.4 L247.2,350.9 L248.0,350.5 L248.6,348.8 L250.4,348.9 L250.7,351.7 L250.5,353.0 L250.7,353.7 L250.4,354.4 L251.5,354.6 L251.7,355.5 L252.0,355.8 L252.3,355.5 L252.5,355.7 L253.3,353.5 L253.4,352.9 L253.2,352.1 L253.4,351.6 L254.3,351.3 L254.5,352.0 L254.4,352.5 L255.3,352.4 L255.4,352.7 L255.8,352.7 L256.0,353.0 L257.7,352.6 L259.6,353.3 L260.7,353.9 L261.5,355.4 L262.5,355.4 L262.8,355.1 L263.6,355.0 L263.7,354.7 L263.5,354.7 L263.9,354.1 L265.2,354.2 L265.3,355.1 L265.0,355.2 L264.8,355.7 L265.3,356.6 L265.6,357.9 L267.7,357.8 L267.6,358.8 L267.2,359.8 L267.8,359.8 L268.7,361.3 L269.1,361.4 Z" fill="#eef5f8" stroke="#7a8b99" stroke-width="0.6"/>
 <path d="M569.8,326.8 L570.7,326.1 L571.4,324.7 L572.1,324.2 L572.6,324.4 L573.1,324.2 L573.3,323.6 L573.2,323.0 L573.4,322.1 L571.8,319.8 L573.1,319.7 L573.6,319.3 L573.2,318.2 L572.0,318.0 L570.9,317.5 L569.5,316.0 L568.4,315.2 L567.2,314.6 L565.9,314.7 L565.0,313.4 L564.7,312.5 L565.1,311.7 L565.4,310.3 L565.6,307.9 L564.1,308.1 L562.8,307.1 L562.4,305.6 L562.4,304.7 L562.9,303.6 L562.0,303.4 L562.0,302.7 L562.3,302.4 L562.6,302.8 L563.0,302.8 L563.5,302.5 L563.6,302.0 L563.5,301.5 L562.8,300.7 L563.3,300.1 L564.1,300.1 L564.7,297.9 L565.3,297.4 L566.1,297.8 L566.2,298.3 L566.8,298.3 L568.1,299.4 L569.4,298.9 L569.7,298.1 L570.2,297.8 L570.1,297.3 L570.4,297.0 L570.2,296.1 L570.4,296.0 L571.2,296.0 L571.2,295.2 L573.2,295.1 L573.3,294.7 L574.9,295.1 L574.9,294.4 L574.5,293.3 L574.6,292.2 L574.9,291.2 L575.5,290.7 L575.7,289.9 L577.1,289.5 L576.8,288.1 L577.6,287.9 L577.9,288.5 L578.8,288.9 L578.9,289.6 L579.3,289.7 L579.5,289.3 L580.0,289.3 L579.7,288.8 L580.2,288.4 L579.8,287.7 L580.4,287.0 L581.1,287.0 L581.2,286.0 L581.4,285.9 L581.8,286.1 L582.6,285.3 L584.7,285.5 L586.3,285.1 L587.3,285.7 L588.3,287.1 L590.0,286.9 L590.2,287.0 L590.3,287.4 L589.4,288.1 L590.1,289.9 L590.9,290.6 L592.3,291.1 L592.2,289.6 L592.7,288.9 L593.2,289.3 L592.8,289.9 L593.0,290.2 L593.7,290.2 L595.3,291.8 L595.2,292.2 L595.6,292.2 L596.0,291.3 L596.5,291.5 L596.3,292.1 L597.0,292.3 L597.5,292.7 L597.9,292.7 L597.9,292.2 L598.3,292.1 L598.7,292.5 L599.4,292.3 L599.9,292.9 L600.5,293.0 L600.2,290.7 L600.4,290.0 L600.8,289.8 L599.7,289.4 L600.3,288.5 L598.9,286.7 L599.0,286.3 L598.1,286.1 L597.8,285.7 L597.5,285.6 L597.0,285.9 L596.6,285.7 L596.2,285.2 L596.5,283.9 L595.1,283.0 L595.5,282.4 L595.4,282.1 L595.9,281.8 L596.2,282.0 L596.5,281.5 L596.0,281.2 L595.3,281.2 L594.9,280.8 L595.5,280.1 L594.5,278.9 L594.4,278.3 L595.1,278.5 L595.7,278.3 L595.6,277.8 L596.6,277.2 L596.7,276.9 L596.2,276.9 L595.5,276.6 L596.9,275.8 L596.6,275.4 L596.8,275.1 L596.1,274.2 L596.4,273.5 L596.7,272.8 L597.7,272.7 L598.5,272.0 L597.2,272.1 L596.8,271.6 L596.2,271.5 L596.2,270.9 L596.8,270.8 L597.1,271.2 L597.5,270.4 L597.6,270.6 L597.8,270.5 L597.2,269.3 L597.8,268.9 L597.8,268.6 L597.4,268.3 L597.1,266.4 L598.1,264.7 L597.8,264.1 L597.4,264.1 L597.2,263.5 L596.7,263.0 L596.1,263.6 L595.5,262.9 L595.1,262.9 L594.6,263.9 L593.8,263.9 L593.6,263.1 L594.0,262.4 L593.9,262.1 L592.6,261.9 L591.4,261.1 L590.9,260.1 L590.3,260.0 L590.3,259.5 L589.5,259.8 L589.3,260.2 L588.3,260.0 L587.0,259.4 L587.1,258.7 L586.9,258.4 L584.9,256.8 L584.9,256.2 L584.2,256.1 L584.6,255.5 L584.6,255.1 L584.1,254.8 L584.0,253.4 L583.4,253.0 L583.0,252.9 L583.0,253.4 L581.7,252.6 L580.0,252.9 L579.6,253.3 L579.2,253.2 L579.1,252.9 L579.5,251.7 L579.2,249.1 L579.7,248.8 L579.7,248.5 L579.3,248.3 L578.8,248.4 L578.9,248.1 L579.0,247.5 L579.7,247.5 L579.8,247.1 L580.4,247.7 L580.6,247.5 L580.7,247.0 L580.0,246.4 L579.3,246.2 L579.0,245.9 L578.7,245.6 L579.2,245.2 L579.0,245.0 L578.7,245.0 L578.3,245.4 L577.5,245.3 L577.4,245.1 L577.9,244.5 L578.5,244.2 L578.9,244.5 L579.1,244.3 L579.1,243.6 L580.8,241.9 L580.0,241.7 L579.4,240.8 L577.6,240.1 L577.1,241.0 L576.1,240.8 L575.8,239.9 L575.4,240.2 L575.1,239.7 L574.0,240.1 L572.4,239.6 L571.3,239.5 L569.9,239.2 L569.7,238.4 L569.0,238.2 L568.2,238.4 L567.7,238.2 L567.0,238.6 L566.9,239.0 L567.2,239.7 L568.2,239.8 L568.1,241.1 L568.6,241.0 L568.5,241.7 L567.8,243.2 L567.5,243.2 L567.3,242.7 L566.9,242.6 L565.7,242.8 L565.3,243.3 L565.7,243.9 L567.9,245.3 L568.4,246.7 L568.6,247.9 L569.0,248.3 L568.7,249.0 L568.9,249.2 L568.9,250.1 L568.1,250.2 L567.1,250.9 L566.3,251.1 L565.9,252.3 L566.6,252.5 L566.2,253.3 L565.5,253.5 L564.1,253.2 L563.3,253.9 L563.3,254.2 L564.6,255.1 L564.3,255.5 L562.9,255.6 L562.5,255.1 L562.7,254.5 L562.3,254.2 L561.6,254.2 L561.4,254.4 L560.7,254.5 L560.3,254.8 L559.6,254.9 L559.2,253.5 L558.5,253.3 L556.4,253.6 L555.3,253.6 L555.0,253.8 L555.0,254.5 L554.7,255.0 L554.2,254.9 L554.2,254.6 L553.7,254.9 L553.7,256.0 L552.6,256.0 L552.1,256.6 L552.3,256.7 L552.0,257.8 L552.2,258.0 L551.9,258.5 L551.4,258.9 L551.7,259.2 L551.5,259.9 L551.7,260.3 L551.5,260.7 L551.7,261.1 L551.6,261.8 L551.2,262.1 L550.6,261.9 L550.2,262.1 L549.4,262.0 L549.0,264.2 L548.0,264.4 L547.4,264.2 L546.9,264.7 L546.3,264.3 L546.4,263.5 L546.1,263.5 L545.7,263.6 L544.9,264.7 L543.4,265.3 L541.9,265.5 L541.7,264.8 L541.4,264.7 L539.7,265.8 L539.5,265.8 L539.2,265.3 L538.9,265.2 L538.8,265.8 L538.4,266.1 L537.8,266.0 L537.5,265.5 L536.8,265.3 L536.9,265.7 L537.3,266.1 L536.8,266.0 L536.6,266.3 L536.8,266.6 L537.3,266.4 L537.4,266.8 L537.7,266.7 L537.9,267.1 L538.8,266.9 L538.8,267.4 L539.2,268.0 L539.1,268.6 L538.8,268.9 L538.5,268.6 L538.2,269.0 L538.5,269.1 L538.3,269.2 L536.8,269.0 L536.1,268.5 L536.0,267.8 L535.0,268.1 L534.6,268.0 L534.4,267.8 L534.7,267.4 L534.4,266.3 L534.7,266.0 L534.6,265.8 L533.6,266.2 L533.7,267.5 L533.4,267.7 L533.0,267.7 L532.7,267.3 L530.5,266.6 L530.7,267.9 L530.5,268.6 L530.2,268.7 L529.9,268.4 L528.6,268.3 L528.5,267.9 L528.2,268.1 L527.8,267.5 L527.7,266.3 L527.1,266.0 L525.7,266.3 L524.2,266.3 L523.2,266.6 L521.9,266.3 L521.5,265.6 L521.1,266.6 L519.5,266.8 L519.3,266.7 L519.1,266.2 L517.5,266.0 L516.7,265.2 L516.3,265.3 L515.9,264.9 L514.6,265.7 L514.2,265.4 L513.7,265.4 L513.4,265.0 L513.1,265.0 L511.6,265.7 L510.6,265.9 L510.1,266.2 L509.1,265.5 L508.3,265.5 L507.4,264.7 L506.2,264.7 L505.8,264.0 L505.1,263.6 L502.9,263.4 L502.6,262.9 L502.6,262.4 L502.4,262.0 L500.6,261.9 L500.2,262.0 L499.6,262.9 L498.1,263.3 L498.2,264.1 L498.6,264.4 L498.9,264.9 L499.2,266.6 L499.8,266.8 L500.5,268.1 L500.2,268.5 L500.7,270.3 L501.3,270.5 L501.7,270.9 L502.7,270.9 L502.6,271.3 L501.5,271.6 L500.4,272.2 L500.1,272.9 L499.6,273.2 L499.2,274.5 L499.3,274.8 L500.3,274.7 L500.3,275.5 L499.9,276.1 L499.8,277.4 L500.5,277.4 L500.8,277.6 L501.1,278.6 L501.1,280.2 L501.6,280.8 L501.4,281.2 L502.3,281.3 L502.4,281.9 L502.0,282.4 L501.2,282.4 L501.4,281.8 L501.2,281.1 L501.0,280.9 L500.3,281.0 L500.4,281.6 L499.6,283.4 L498.7,283.7 L498.4,284.0 L498.4,285.1 L498.1,285.4 L496.8,285.5 L496.3,286.1 L496.3,287.7 L495.9,288.3 L495.8,290.0 L494.2,290.3 L494.2,291.2 L494.7,291.5 L494.9,292.0 L494.6,293.4 L494.7,294.4 L495.6,294.5 L497.0,294.2 L496.9,295.0 L497.1,295.1 L497.2,296.3 L495.3,296.8 L494.8,297.4 L495.2,297.9 L494.8,299.0 L494.5,299.5 L494.0,299.6 L493.6,300.0 L492.9,300.1 L492.2,301.0 L492.0,301.9 L492.1,302.1 L494.2,302.6 L494.2,303.6 L493.9,304.8 L494.5,305.4 L495.2,306.6 L495.6,306.9 L495.7,307.4 L496.8,307.4 L497.6,306.7 L501.5,308.0 L499.8,310.8 L500.6,310.6 L500.9,309.8 L501.4,310.0 L502.2,308.7 L502.6,307.1 L503.6,305.0 L503.5,304.2 L504.7,303.7 L505.6,303.9 L505.7,303.5 L506.3,303.0 L507.1,303.0 L509.3,301.9 L509.8,302.1 L510.6,301.9 L511.5,302.0 L512.1,301.5 L512.0,301.3 L512.6,300.8 L513.0,301.6 L512.9,301.8 L512.7,301.7 L512.4,302.0 L512.8,302.9 L514.6,303.4 L517.5,305.3 L517.9,305.2 L517.6,306.0 L517.9,306.8 L519.9,307.5 L520.2,307.4 L520.5,307.6 L521.2,306.7 L521.4,307.0 L521.4,307.9 L522.0,309.2 L523.6,309.7 L524.5,308.7 L526.5,308.8 L527.6,308.4 L527.8,308.8 L528.0,308.8 L529.4,310.8 L530.9,310.5 L532.4,311.3 L532.2,310.3 L532.6,310.2 L532.8,310.4 L532.9,311.4 L532.6,312.1 L533.7,312.8 L534.4,313.7 L534.8,313.5 L535.8,313.6 L536.9,313.4 L538.5,315.6 L540.5,317.5 L551.3,319.6 L559.5,322.2 L560.9,322.4 L569.8,326.8 Z" fill="#f6c89f" stroke="#7a8b99" stroke-width="0.6"/>
-<text x="183.2" y="338.0" fill="#33424f">Arwal</text>
-<text x="477.3" y="325.8" fill="#33424f">Bhagalpur</text>
-<text x="518.8" y="250.1" fill="#33424f">Purnia</text>
-<text x="454.4" y="251.2" fill="#33424f">Madhepura</text>
-<text x="582.9" y="183.4" fill="#33424f">Kishanganj</text>
-<text x="213.3" y="402.8" fill="#33424f">Gaya</text>
-<circle cx="213.3" cy="390.8" r="7" fill="#c0392b"/>
-<text x="213.3" y="393.8" fill="#fff" font-weight="bold" font-size="8.5">3</text>
-<text x="446.9" y="382.7" fill="#33424f">Banka</text>
-<text x="148.1" y="390.0" fill="#33424f">Aurangabad</text>
-<text x="292.8" y="386.6" fill="#33424f">Nawada</text>
-<text x="511.0" y="198.3" fill="#33424f">Araria</text>
-<text x="138.1" y="75.9" fill="#33424f">West Champaran</text>
-<circle cx="138.1" cy="63.9" r="7" fill="#c0392b"/>
-<text x="138.1" y="66.9" fill="#fff" font-weight="bold" font-size="8.5">1</text>
-<text x="259.0" y="202.8" fill="#33424f">Muzaffarpur</text>
-<text x="196.7" y="236.5" fill="#33424f">Saran</text>
-<text x="325.2" y="346.4" fill="#33424f">Sheikhpura</text>
-<text x="223.3" y="340.2" fill="#33424f">Jehanabad</text>
-<text x="414.2" y="249.6" fill="#33424f">Saharsa</text>
-<text x="140.8" y="164.6" fill="#33424f">Gopalganj</text>
-<text x="264.2" y="255.1" fill="#33424f">Vaishali</text>
-<circle cx="264.2" cy="243.1" r="7" fill="#c0392b"/>
-<text x="264.2" y="246.1" fill="#fff" font-weight="bold" font-size="8.5">8</text>
-<text x="140.3" y="203.0" fill="#33424f">Siwan</text>
-<text x="258.2" y="156.9" fill="#33424f">Sheohar</text>
-<text x="105.9" y="295.7" fill="#33424f">Buxar</text>
-<text x="371.0" y="169.1" fill="#33424f">Madhubani</text>
-<text x="443.2" y="190.6" fill="#33424f">Supaul</text>
-<circle cx="443.2" cy="178.6" r="7" fill="#c0392b"/>
-<text x="443.2" y="181.6" fill="#fff" font-weight="bold" font-size="8.5">5</text>
-<text x="247.8" y="299.3" fill="#33424f">Patna</text>
-<text x="162.4" y="296.3" fill="#33424f">Bhojpur</text>
-<text x="349.3" y="212.5" fill="#33424f">Darbhanga</text>
-<text x="325.8" y="255.4" fill="#33424f">Samastipur</text>
-<text x="46.6" y="363.6" fill="#33424f">Kaimur</text>
-<circle cx="46.6" cy="351.6" r="7" fill="#c0392b"/>
-<text x="46.6" y="354.6" fill="#fff" font-weight="bold" font-size="8.5">2</text>
-<text x="98.8" y="364.8" fill="#33424f">Rohtas</text>
-<circle cx="98.8" cy="352.8" r="7" fill="#c0392b"/>
-<text x="98.8" y="355.8" fill="#fff" font-weight="bold" font-size="8.5">4</text>
-<text x="416.0" y="291.6" fill="#33424f">Khagaria</text>
-<text x="407.0" y="334.1" fill="#33424f">Munger</text>
-<circle cx="407.0" cy="322.1" r="7" fill="#c0392b"/>
-<text x="407.0" y="325.1" fill="#fff" font-weight="bold" font-size="8.5">7</text>
-<text x="288.7" y="143.6" fill="#33424f">Sitamarhi</text>
-<text x="209.3" y="141.1" fill="#33424f">East Champaran</text>
-<text x="358.3" y="341.8" fill="#33424f">Lakhisarai</text>
-<text x="379.2" y="392.3" fill="#33424f">Jamui</text>
-<text x="357.4" y="295.0" fill="#33424f">Begusarai</text>
-<text x="276.1" y="332.3" fill="#33424f">Nalanda</text>
-<text x="547.4" y="287.0" fill="#33424f">Katihar</text>
-<circle cx="547.4" cy="275.0" r="7" fill="#c0392b"/>
-<text x="547.4" y="278.0" fill="#fff" font-weight="bold" font-size="8.5">6</text>
+<circle cx="213.3" cy="390.8" r="12" fill="#a32c25"/>
+<text x="213.3" y="396.8" fill="#fff" font-weight="bold" font-size="17">3</text>
+<circle cx="138.1" cy="63.9" r="12" fill="#a32c25"/>
+<text x="138.1" y="69.9" fill="#fff" font-weight="bold" font-size="17">1</text>
+<circle cx="264.2" cy="243.1" r="12" fill="#a32c25"/>
+<text x="264.2" y="249.1" fill="#fff" font-weight="bold" font-size="17">8</text>
+<circle cx="443.2" cy="178.6" r="12" fill="#a32c25"/>
+<text x="443.2" y="184.6" fill="#fff" font-weight="bold" font-size="17">5</text>
+<circle cx="46.6" cy="351.6" r="12" fill="#a32c25"/>
+<text x="46.6" y="357.6" fill="#fff" font-weight="bold" font-size="17">2</text>
+<circle cx="98.8" cy="352.8" r="12" fill="#a32c25"/>
+<text x="98.8" y="358.8" fill="#fff" font-weight="bold" font-size="17">4</text>
+<circle cx="407.0" cy="322.1" r="12" fill="#a32c25"/>
+<text x="407.0" y="328.1" fill="#fff" font-weight="bold" font-size="17">7</text>
+<circle cx="547.4" cy="275.0" r="12" fill="#a32c25"/>
+<text x="547.4" y="281.0" fill="#fff" font-weight="bold" font-size="17">6</text>
 </svg>
 
 <div>
@@ -144,7 +106,7 @@ The soil underfoot helps explain these differences. **Khadar** is newer alluvium
 2. **Kaimur** · Karmanasa rises in the hills.
 3. **Gaya** · the Phalgu flows past the city.
 4. **Rohtas** · Indrapuri Barrage on the Son.
-5. **Supaul** · Birpur Barrage on the Kosi.
+5. **Supaul** · Kosi Barrage near Birpur.
 6. **Katihar** · Kursela, where the Kosi meets the Ganga.
 7. **Munger** · southern hills.
 8. **Vaishali** · the Gandak meets the Ganga near Hajipur.
@@ -153,11 +115,11 @@ The soil underfoot helps explain these differences. **Khadar** is newer alluvium
 
 </div>
 
-To redraw it, put **Nepal north** and **Jharkhand south**. Draw the Ganga west to east, with the Gandak in the west and the Kosi farther east.
+The numbers mark districts. To redraw it, put **Nepal north** and **Jharkhand south**, then draw the Ganga west to east.
 
 ## The core
 
-*Counts beside headings cover directly relevant 68th–71st Bihar Public Service Commission (BPSC) questions. A repeated question counts in each sitting.*
+*Counts cover the 68th–71st Bihar Public Service Commission (BPSC) papers, including the re-exam. The exam corner has ten selected Prelims questions.*
 
 ### 1. Relief and rock systems · Prelims ×4 · Mains ×1
 
@@ -184,10 +146,10 @@ The **Ganga system** drains most of Bihar. A basin is the land from which water 
 
 | Bank or basin | River and location |
 |---|---|
-| North · west | **Ghaghara** (spelled Ghagra in one BPSC paper) reaches the Ganga near Chhapra. Its drainage reaches Bihar. |
+| North · west | **Ghaghara** (spelled Ghagra in one BPSC paper) enters Bihar from Uttar Pradesh and joins the Ganga near Chhapra. |
 | ★ North · west | **Gandak = Narayani**. Barrage at Valmikinagar, **Triveni Canal** on this river and confluence with the Ganga near Hajipur. |
-| North · central | **Burhi Gandak** rises near Chautarwa in West Champaran and joins the Ganga near Khagaria. The **Bagmati** and **Kamla Balan** enter from Nepal. The Kamla Balan reaches the Kareh, part of the Bagmati system. |
-| ★ North · east | **Kosi**. Himalayan catchment upstream, **Birpur Barrage** near the Nepal border and confluence at **Kursela** in Katihar. |
+| North · central | **Burhi Gandak** rises near Chautarwa in West Champaran and joins the Ganga near Khagaria. The **Bagmati** and **Kamla Balan** enter from Nepal. The Kamla Balan joins the Kareh (Bagmati) near Badlaghat. Their combined flow enters the Kosi. |
+| ★ North · east | **Kosi**. Himalayan catchment upstream, **Kosi Barrage near Birpur** on the India–Nepal border and confluence at **Kursela** in Katihar. |
 | Far north-east | The **Mahananda** drains part of north-eastern Bihar. It reaches the Ganga system downstream in Bangladesh. |
 | ★ South · west | **Karmanasa** rises in Kaimur and meets the Ganga near Chausa. **Son** rises at **Amarkantak in the Maikal Range**, passes Indrapuri Barrage in Rohtas and joins near Maner. |
 | ★ South · central | **Punpun** joins the Ganga at Fatuha. **Mohana + Lilajan = Phalgu** near Bodh Gaya. The Phalgu and Punpun are distinct rivers. |
@@ -202,7 +164,7 @@ The **Ganga system** drains most of Bihar. A basin is the land from which water 
 
 **Match the measure to the problem.** Inspect and repair embankments for breach risk. Maintain drains and wetland storage for waterlogging. Share upstream river data, issue local warnings and plan evacuations for fast rises. Use floodplain zoning to limit new exposure in high-risk areas.
 
-**Irrigation example.** In March 2025 the Union approved including Bihar’s **Kosi–Mechi link** in its accelerated irrigation programme. The stated kharif irrigation beneficiaries are **Araria, Purnea, Kishanganj and Katihar**.
+**Irrigation example.** In March 2025 the Union Cabinet approved the **Kosi–Mechi link** for inclusion in the Accelerated Irrigation Benefits Programme under the Pradhan Mantri Krishi Sinchai Yojana. The project is intended to extend kharif irrigation in **Araria, Purnea, Kishanganj and Katihar**.
 
 <div style="break-before: page"></div>
 
@@ -210,7 +172,7 @@ The **Ganga system** drains most of Bihar. A basin is the land from which water 
 
 ★ Bihar has a **subtropical monsoon** climate. Its inland location favours hot summers and cool winters. Moist southwest monsoon winds from the **Bay of Bengal** bring the main rains. The Himalayan foothills and the monsoon’s route help explain why the north-east is generally wetter. The timing of onset, breaks and withdrawal matters as much to farmers as the annual total.
 
-★ The **India Meteorological Department (IMD), 1971–2020 normal** gives Bihar about **1,165 mm** a year. About **992 mm (85%)** falls in June–September. July is the wettest month in that state-wide normal.
+★ The **IMD 1971–2020 rainfall normal** gives Bihar about **1,165 mm** a year. About **992 mm (85%)** falls in June–September. July is the wettest month in that statewide normal.
 
 <div style="break-inside: avoid">
 
@@ -223,11 +185,11 @@ The **Ganga system** drains most of Bihar. A basin is the land from which water 
 
 </div>
 
-The Bihar Economic Survey also uses **three broad seasons** (summer, rainy and winter). For a Mains answer, name those three and explain that the Agriculture Department’s four-part calendar counts **post-monsoon** separately. The farming seasons are **kharif, rabi and zaid**.
+The Bihar Economic Survey groups the year into **three broad seasons**: summer, rainy and winter. The Agriculture Department’s calendar above lists **October–November post-monsoon** separately. In a Mains answer, name the convention you are using. The crop seasons are **kharif, rabi and zaid**.
 
 ### 5. Agro-climatic zones and soils
 
-★ The Agriculture Department groups land by **rainfall, temperature, terrain and soil** into **three zones**. Zone III has two subdivisions.
+★ Bihar’s three main agro-climatic zones are based on **rainfall, temperature, terrain and soil**. Counting III-A and III-B separately gives four units.
 
 <div style="break-inside: avoid">
 
@@ -263,16 +225,16 @@ The Bihar Economic Survey also uses **three broad seasons** (summer, rainy and w
 **2.** Most of the Bihar comes under which of the following climate type? *(71st BPSC Prelims, Set E, Q120)*\
 (A) Subtropical Monsoon · (B) Tropical savanna · (C) Hot and dry · (D) Hot and Semi Arid
 
-**3.** Munger Hilly region is a part of which of the following physiographic region? *(70th BPSC Prelims, Set E, Q98)*\
+**3.** Munger Hilly region is a part of which of the following physiographic region? *(70th BPSC Prelims, 13 Dec 2024, Set E, Q98)*\
 (A) North Bihar Plain · (B) Southern Hilly Region · (C) South Bihar Plain · (D) Someshwar Hilly Range
 
-**4.** Which of the following drainage systems drains the lands of Bihar? *(70th BPSC Prelims, Set E, Q126)*\
+**4.** Which of the following drainage systems drains the lands of Bihar? *(70th BPSC Prelims, 13 Dec 2024, Set E, Q126)*\
 (A) Mahanadi · (B) Ghagra · (C) Narmada · (D) Yamuna
 
-**5.** Which river is known as the ‘Sorrow of Bihar’? *(70th BPSC Prelims re-exam, Set I, Q78)*\
+**5.** Which river is known as the ‘Sorrow of Bihar’? *(70th BPSC Prelims re-exam, 4 Jan 2025, Set I, Q78)*\
 (A) Kosi · (B) Ganga · (C) Gandak · (D) Son
 
-**6.** Amarkantak source place of Son river is situated at *(70th BPSC Prelims re-exam, Set I, Q96)*\
+**6.** Amarkantak source place of Son river is situated at *(70th BPSC Prelims re-exam, 4 Jan 2025, Set I, Q96)*\
 (A) Makalu range · (B) Maikal range · (C) Mahadeo hills · (D) Rajmahal hills
 
 **7.** The other name of river Gandak is *(69th BPSC Prelims, Series A, Q88)*\
@@ -291,7 +253,7 @@ The Bihar Economic Survey also uses **three broad seasons** (summer, rainy and w
 
 ### Mains model short note · 7 marks
 
-*“Divide India into major physiographic divisions and describe the region in which the land of Bihar State is included.”* *(69th BPSC Mains, GS II, Q4(e), 7 marks)*
+*“Divide India into major physiographic divisions and describe the region in which the land of Bihar State is included.”* *(69th BPSC Mains, General Studies Paper II, Q4(e), 7 marks)*
 
 India has six major physiographic divisions: the Himalayan Mountains, Northern Plains, Peninsular Plateau, Indian Desert, Coastal Plains and Islands. Most of Bihar lies in the Middle Ganga Plain, part of the Northern Plains. The Ganga crosses Bihar from west to east and divides it into northern and southern plains. Himalayan rivers such as the Gandak and Kosi deposit sediment in the northern lowlands, creating fertile soils and recurring flood risk. Peninsular rivers such as the Son enter from the south. Bihar also includes Himalayan foothills in West Champaran and the southern uplands, including Kaimur–Rohtas. These margins explain the variety of relief within a predominantly alluvial state.
 
@@ -299,7 +261,7 @@ India has six major physiographic divisions: the Himalayan Mountains, Northern P
 
 ### Mains answer outline · 38 marks
 
-*“Explain the factors affecting the climate of Bihar. In what way and in how many parts the agro-climatic zone has been divided in the State? How many seasons are found here in a year? Discuss the effect of these seasons on agriculture.”* *(69th BPSC Mains, GS II, Q5(a), 38 marks)*
+*“Explain the factors affecting the climate of Bihar. In what way and in how many parts the agro-climatic zone has been divided in the State? How many seasons are found here in a year? Discuss the effect of these seasons on agriculture.”* *(69th BPSC Mains, General Studies Paper II, Q5(a), 38 marks)*
 
 **Introduction · about 35 words.** Bihar has a subtropical monsoon climate. A large share of its annual rain falls within four months, but relief, drainage and regional rainfall differences determine whether that water helps a crop or damages it.
 
@@ -357,8 +319,8 @@ India has six major physiographic divisions: the Himalayan Mountains, Northern P
 ## Sources
 
 - [NCERT, *Contemporary India I*, “Physical Features of India”](https://www.ncert.nic.in/textbook/pdf/iess102.pdf), and the Geological Survey of India [Bihar geology chapter](https://betastate.bihar.gov.in/file_2/FileUpload/2025/Jan/24-Jan-2025/26/DyPage/a1401e87-37fa-4b44-9764-1448f54fcacc.pdf).
-- Bihar Water Resources Department, [river basins](https://www.fmiscwrdbihar.gov.in/fmis/Riverbasin.html), [flood history](https://www.fmiscwrdbihar.gov.in/fmis/historyFlood.aspx) and [flood prevention](https://www.fmiscwrdbihar.gov.in/fmis/prevent.aspx). Bihar [State Transformation Cell](https://stc.bihar.gov.in/ShowDepartmentContentSubT.aspx?Id=MTI%3D), flood-prone area.
-- [Bihar Foundation river profiles](https://biharfoundation.bihar.gov.in/know-your-bihar/natural-resources/water-and-bodies), [Valmiki Sanctuary profile](https://betastate.bihar.gov.in/forest/DyPageView?PageTitleID=10215) and [Indrapuri Barrage profile](https://tourism.bihar.gov.in/en/destinations/rohtas/indrapuri-dam). [1959 Gandak agreement](https://www.mea.gov.in/Portal/LegalTreatiesDoc/NP59B1380.pdf) and [Central Ground Water Board, Gaya aquifer report](https://www.cgwb.gov.in/old_website/AQM/NAQUIM_REPORT/Bihar/Gaya%20Final.pdf).
+- Bihar Water Resources Department, [river basins](https://www.fmiscwrdbihar.gov.in/fmis/Riverbasin.html), [flood history](https://www.fmiscwrdbihar.gov.in/fmis/historyFlood.aspx) and [flood prevention](https://www.fmiscwrdbihar.gov.in/fmis/prevent.aspx). Bihar [State Transformation Cell](https://stc.bihar.gov.in/ShowDepartmentContentSubT.aspx?Id=MTI%3D), flood-prone area. Bihar’s [Ganga action plan](https://forestonline.bihar.gov.in/RRC/Docs/Action%20Plan%20Ganga%20River.pdf), tributaries.
+- [Bihar Foundation river profiles](https://biharfoundation.bihar.gov.in/know-your-bihar/natural-resources/water-and-bodies), [Valmiki Sanctuary profile](https://betastate.bihar.gov.in/forest/DyPageView?PageTitleID=10215) and [Indrapuri Barrage profile](https://tourism.bihar.gov.in/en/destinations/rohtas/indrapuri-dam). [1959 Gandak agreement](https://www.mea.gov.in/Portal/LegalTreatiesDoc/NP59B1380.pdf). Phalgu: [Central Ground Water Board, Gaya aquifer report](https://www.cgwb.gov.in/old_website/AQM/NAQUIM_REPORT/Bihar/Gaya%20Final.pdf) and [Census 2011, Gaya district handbook](https://censusindia.gov.in/nada/index.php/catalog/266/download/714/DH_2011_1034_PART_A_DCHB_GAYA.pdf).
 - India Meteorological Department [Bihar rainfall series and normal](https://imdpune.gov.in/cmpg/subdivrainfall/bihar.html). Bihar Agriculture Department [soils, climate and crops](https://betastate.bihar.gov.in/krishi/introduction), [weather seasons](https://dbtagriculture.bihar.gov.in/krishimis/WebPortal/AboutUs.aspx) and [agro-climatic zones](https://betastate.bihar.gov.in/krishi/DyPageView?PageTitleID=10197). [Bihar Economic Survey 2019–20, Chapter 13](https://state.bihar.gov.in/finance/cache/12/Reports/Economic-Survey-2020-EN.pdf).
 - Press Information Bureau, [Kosi–Mechi project approval, 28 March 2025](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2116177&lang=2&reg=48).
 - BPSC 68th–71st Prelims papers and final answer keys, including the 70th re-exam, and 69th Mains GS II. District boundaries: [geoBoundaries](https://www.geoboundaries.org/) (ODbL).
