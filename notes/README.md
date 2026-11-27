@@ -32,6 +32,7 @@ Each PDF is self-contained and can be shared as is. This index (not the docs) tr
 | 26 | 14 | Polity 9: The Judiciary: Supreme Court, High Courts, Judicial Review and the Collegium | [PDF](P4-states-judiciary/02-judiciary.pdf) | — |
 | 27 | 15 | Polity 10: Panchayati Raj and Urban Local Bodies | [PDF](P6-local-government/01-panchayati-raj.pdf) | — |
 | 28 | 15 | Polity 11: Community Development and Planning in India and Bihar | [PDF](P6-local-government/02-community-development-planning.pdf) | — |
+| 31 | 17 | Polity 14: Politics and Governance in India and Bihar | [PDF](P8-politics-governance/01-politics-and-governance.pdf) | — |
 
 **Folder names** use the syllabus bucket codes from `tools/TAGGING.md` (e.g. `H6` = National movement). These codes never appear inside the PDFs.
 
