@@ -51,15 +51,15 @@ th, td { padding: 3pt 4.5pt; }
 
 ## The story
 
-A short journey across Bihar can take you from a rice field to a pond, a town or a rocky upland. Each offers different ways to earn a living. On the alluvial plains, the monsoon supports **kharif rice**, and wheat and pulses follow in the cooler rabi season where water and drainage permit. In the wetter north-east, the warmth, humidity and alluvium suit **jute**, while standing water serves other crops. A field that stays too wet for a winter cereal can sit beside a pond where growing an aquatic plant makes economic sense.
+A short journey across Bihar takes you from a rice field to a pond, a town or a rocky upland. Each gives people a different living. On the alluvial plains, monsoon rain waters **kharif rice**. Wheat and pulses follow in the cool rabi season wherever fields drain in time. The wetter north-east grows **jute**, because the plant needs warmth, humidity and water to soak its cut stems. Some low fields stay too wet for any winter cereal. There, farmers turn the standing water itself into a crop.
 
-That plant is **makhana**, the seed of *Euryale ferox*, which develops in warm, still water. Farmers traditionally grow it in ponds and wetlands, and field cultivation can use shallower water where the level can be controlled. Harvested seeds still have to be dried, roasted, popped, graded and packed. The **Mithila Makhana geographical indication**, certified in 2022, helps identify produce linked to its region, while the National Makhana Board, set up in September 2025, supports steps from seed to marketing. Decisions about processing and selling influence how much income stays in growing districts such as Darbhanga, Madhubani, Purnia and Katihar.
+That crop is **makhana**, the seed of *Euryale ferox*, a plant of warm, still water. Farmers grow it in ponds and wetlands. In a field, shallow water is enough if the farmer can control its level. After harvest, the seeds are dried, roasted, popped, graded and packed. Each step done locally keeps more of the price in growing districts such as Darbhanga, Madhubani, Purnia and Katihar. The **Mithila Makhana geographical indication** (a legal tag tying a product to its region) was certified in 2022. It tells buyers the produce comes from Mithila. The National Makhana Board, set up in September 2025, supports every step from seed to marketing.
 
-Head south towards the uplands and the geology changes. **Rohtas is associated with pyrite**, of which Bihar holds 94% of India’s resources, and limestone occurs in Rohtas, Kaimur and Munger. The gold-bearing ore reported at Sono in **Jamui** is best understood through two separate figures: about 223 million tonnes of gold-bearing rock and the 37.6 tonnes of gold it contains. A resource estimate describes material identified underground. Mining decisions also depend on grade, cost, infrastructure and environmental safeguards. Actual production is recorded for a particular year.
+Head south towards the uplands and the rocks change. **Rohtas has pyrite**, and Bihar holds 94% of India’s pyrite resources. Limestone occurs in Rohtas, Kaimur and Munger. At Sono in **Jamui**, the gold needs two numbers: about 223 million tonnes of gold-bearing rock, and the 37.6 tonnes of gold inside it. That is a resource, ore found and estimated underground. Whether anyone mines it depends on the grade (gold per tonne of rock), cost, roads and power, and environmental clearance. Production counts only what is actually dug out in a given year.
 
-The people using those landscapes are counted by **Census 2011**. Bihar then had about 10.41 crore people, 25.42% more than in 2001, at 1,106 per km², with 918 females per 1,000 males, 61.8% literacy and **11.29% living in urban areas**. Scheduled Castes made up 15.91% and Scheduled Tribes 1.28%, the tribal share highest in Katihar. Household surveys tell a different sex-ratio story: the National Family Health Survey put it at 1,062 in 2015–16 and 1,090 in 2019–20. A town can expand through births and migration. The state can also notify new municipalities or extend their boundaries, putting more settlements in the urban category. The Bihar Economic Survey 2021–22 reported 15.3% after the state redefined its urban centres. Quoting the year and definition for each figure helps explain why the two differ.
+**Census 2011** counted the people of these landscapes. Bihar had about 10.41 crore people, 25.42% more than in 2001. There were 1,106 people per km² and 918 females per 1,000 males. Literacy was 61.8%, and only **11.29% lived in urban areas**. Scheduled Castes made up 15.91% and Scheduled Tribes 1.28%; Katihar had the highest tribal share. A household survey gives a different sex ratio. The National Family Health Survey found 1,062 in 2015–16 and 1,090 in 2019–20. A town grows through births and migration. It also grows on paper when the state notifies new municipalities or extends their boundaries. Villages already there then count as urban. After such a redefinition, the Bihar Economic Survey 2021–22 reported 15.3%. Quote the year and definition with each figure, and the gap explains itself.
 
-Work connects villages and towns across state borders. A household with little land or only seasonal farm work may send a member elsewhere, and an existing network can help them find a job and a place to stay. **Remittances** can pay for food, schooling, repairs or business investment. Absence can increase care and farm duties for people at home, and informal work at the destination can leave migrants exposed to irregular wages and unsafe housing. **JEEViKA**, Bihar’s rural livelihoods programme, can help organise local work. Skills programmes can expand job options, and Bihar’s migrant labour accident grant addresses a specific risk faced by eligible workers. A good Mains answer traces both the opportunities and the costs.
+Work links Bihar’s villages to towns in other states. A household with little land, or only seasonal farm work, sends a member away to earn. Relatives or neighbours already there help the newcomer find a job and a room. The money sent home, **remittances**, pays for food, school fees, repairs or a small business. But the absence leaves more farm and care work to those at home. At the destination, informal jobs bring irregular wages and unsafe housing. **JEEViKA**, Bihar’s rural livelihoods programme, organises local work in the village. Skills training widens the jobs a worker can take. Bihar’s migrant labour accident grant pays eligible workers hurt in an accident away from home. A good Mains answer weighs both the gains and the costs.
 
 > **Close the page and write five lines** on crop conditions, makhana processing, resources and production, urban classification, and migration.
 
@@ -84,7 +84,7 @@ Work connects villages and towns across state borders. A household with little l
 
 The numbers mark districts. On a separate sketch, draw the Ganga and mark Rohtas and Jamui to its south. Group the makhana examples in the north and east.
 
-**Read the mineral categories.** A **resource** is identified material of potential interest. A **reserve** is the part shown to be economically mineable. **Production** is what was extracted during a stated period.
+**Read the mineral categories.** A **resource** is ore that surveys have found and estimated underground. A **reserve** is the part that would pay to mine. **Production** is what was actually extracted in a stated period.
 
 <div style="break-before: page"></div>
 
@@ -98,18 +98,18 @@ The numbers mark districts. On a separate sketch, draw the Ganga and mark Rohtas
 
 | Crop or product | Where or why it grows |
 |---|---|
-| Rice, wheat, maize | Rice is a major **kharif** crop. Wheat is a **rabi** crop. Bihar grows maize in more than one season, including rabi. |
-| ★ Jute | The wetter **North-East Alluvial Plain** has warm, humid conditions and suitable alluvial soils. Water is also needed to soften stems for fibre extraction, a process called **retting**. |
-| ★ ◆ Tea | **Kishanganj**. Pothia and **Thakurganj** are early tea-growing blocks. Thakurganj was the option keyed by BPSC. |
-| ◆ Horticulture | **Shahi Litchi** of Bihar is associated with Muzaffarpur. **Bhagalpuri Zardalu** is a mango. Both have registered geographical indications. |
+| Rice, wheat, maize | Rice is a major **kharif** (monsoon) crop. Wheat is a **rabi** (winter) crop. Bihar grows maize in more than one season, including rabi. |
+| ★ Jute | The wetter **North-East Alluvial Plain** has warm, humid conditions and suitable alluvial soils. Farmers also soak the cut stems in water to loosen the fibre, a step called **retting**. |
+| ★ ◆ Tea | **Kishanganj**. Pothia and **Thakurganj** are early tea-growing blocks. |
+| ◆ Horticulture | **Shahi Litchi** of Bihar grows mainly around Muzaffarpur. **Bhagalpuri Zardalu** is a mango. Both have registered geographical indications. |
 
 </div>
 
-**Output, 2024–25.** Bihar harvested about **99.3 lakh tonnes of rice**, 78.3 lakh t of wheat and **66.0 lakh t of maize** (Bihar Directorate of Economics and Statistics): about 6.6%, 6.6% and 15% of India’s final estimates (Agriculture Ministry, 20 November 2025). Bihar leads India in makhana and litchi. ⚠️ Crop-wise national ranks not yet confirmed in an official table.
+**Output, 2024–25.** Bihar harvested about **99.3 lakh tonnes of rice**, 78.3 lakh tonnes of wheat and **66.0 lakh tonnes of maize** (Bihar Directorate of Economics and Statistics). That is about 6.6%, 6.6% and 15% of India’s final estimates (Agriculture Ministry, 20 November 2025). Bihar leads India in makhana and litchi. ⚠️ Crop-wise national ranks not yet confirmed in an official table.
 
 ### 2. Makhana · Mains ×1
 
-★ **Species and setting.** Makhana (fox nut) is the seed of the aquatic plant ***Euryale ferox***, suited to warm, standing water. The Indian Council of Agricultural Research (ICAR) also developed a field method in about **30 cm** of water, which lets makhana rotate with other crops.
+★ **Species and setting.** Makhana (fox nut) is the seed of the aquatic plant ***Euryale ferox***, suited to warm, standing water. The Indian Council of Agricultural Research (ICAR) also developed a field method in about **30 cm** of water. It lets farmers rotate makhana with other crops.
 
 <div style="break-inside: avoid">
 
@@ -117,11 +117,11 @@ The numbers mark districts. On a separate sketch, draw the Ganga and mark Rohtas
 |---|---|
 | ◆ Growing belt | Darbhanga and Madhubani in Mithila, and Purnia and Katihar farther east, are among the main producing districts. The **ICAR research centre for makhana is in Darbhanga**. |
 | ★ Identity and value | The **Mithila Makhana geographical indication (GI)** registration certificate was issued in **2022**. Drying, popping, grading and packaging create work beyond the pond or field. |
-| ★ Support | The **National Makhana Board** was constituted in Bihar on **14 September 2025** and launched on **15 September**. The Central Sector Scheme for Development of Makhana has an outlay of **₹476.03 crore** for 2025–26 to 2030–31, covering seed, training, processing and marketing. |
+| ★ Support | The **National Makhana Board** was constituted in Bihar on **14 September 2025** and launched on **15 September**. A Central Sector Scheme (fully Union-funded) for makhana has an outlay of **₹476.03 crore** for 2025–26 to 2030–31. It pays for seed, training, processing and marketing. |
 
 </div>
 
-Bihar produced about **60,000 MT** of makhana in **2025–26** (PIB, Aug 2026).
+Bihar produced about **60,000 tonnes** of makhana in **2025–26** (Press Information Bureau, August 2026).
 
 ### 3. Minerals · Prelims ×4
 
@@ -130,9 +130,9 @@ Bihar produced about **60,000 MT** of makhana in **2025–26** (PIB, Aug 2026).
 | Mineral | Location and what the figure measures |
 |---|---|
 | ★ ◆ Pyrite | **Rohtas**. The Indian Bureau of Mines reports Bihar holds **94% of India’s pyrite resources** (*Indian Minerals Yearbook 2024*). |
-| ★ ◆ Gold | **Sono, Jamui**. Bihar’s inventory at **1 April 2020** lists about **222.9 million tonnes of ore** containing an estimated **37.6 tonnes of gold metal**, in the remaining resources category. |
-| ◆ Limestone | Occurs in **Kaimur, Munger and Rohtas**. The yearbook records **9.99 lakh tonnes** produced in **2023–24** (provisional), a cement input. |
-| ◆ Mica and iron ore | **Nawada** has mica occurrences. The yearbook also lists magnetite iron ore occurrences in **Gaya and Jamui**. |
+| ★ ◆ Gold | **Sono, Jamui**. Bihar’s inventory at **1 April 2020** lists about **222.9 million tonnes of ore** containing an estimated **37.6 tonnes of gold metal**. It is classed as remaining resources (not yet proven mineable). |
+| ◆ Limestone | Occurs in **Kaimur, Munger and Rohtas**. Output was **9.99 lakh tonnes** in **2023–24** (provisional). Cement plants use it. |
+| ◆ Mica and iron ore | **Nawada** has mica occurrences. The yearbook lists magnetite iron ore in **Gaya and Jamui**. |
 
 </div>
 
@@ -143,22 +143,22 @@ Bihar produced about **60,000 MT** of makhana in **2025–26** (PIB, Aug 2026).
 | Measure | Bihar figure and source |
 |---|---|
 | ★ Census 2011, final | **10.41 crore** people, **1,106 people per km²**, **918 females per 1,000 males** and **61.8% literacy** (ages seven and above). |
-| ★ Social geography | In Census 2011, **Scheduled Castes (SCs) 15.91%**, **Scheduled Tribes (STs) 1.28%**. Gaya’s SC share was 30.39%. **Katihar** had the highest ST share (**5.86%**). Use district shares and literacy data when discussing unequal access. |
+| ★ Social geography | In Census 2011, **Scheduled Castes (SCs) 15.91%**, **Scheduled Tribes (STs) 1.28%**. Gaya’s SC share was 30.39%. **Katihar** had the highest ST share (**5.86%**). |
 | ★ Survey sex ratio | The **National Family Health Survey (NFHS)** gives Bihar **1,062** in NFHS-4 (2015–16) and **1,090** in NFHS-5 (**2019–20** Bihar fieldwork). These are household survey estimates for the total population. |
 | Growth, 2001–11 | **25.42%** for Bihar. Districts: **Madhepura 31.12%** (highest), Kishanganj 30.40%, Siwan 22.70%, Arwal 18.89% (lowest). Gaya had **43.91 lakh** people. |
 | ★ Urban share | **11.29%** in Census 2011 (**11.3%** rounded). The **Bihar Economic Survey 2021–22** reported **15.3%** after the state’s redefinition of urban centres. |
 
 </div>
 
-**Town types and size.** A **statutory town** is designated under law. Census town criteria are **5,000 people**, **400 people per km²**, and **75% of male main workers in non-agricultural work**, each a minimum. The lower limits for size classes I–V are **1 lakh, 50,000, 20,000, 10,000 and 5,000**. Class VI is below 5,000. A census **main worker** worked for six months or more in the reference year.
+**Town types and size.** A **statutory town** has a town body set up by law, such as a municipality. A **census town** has no such body but meets three minimums: **5,000 people**, **400 people per km²**, and **75% of male main workers in non-farm work**. The lower limits for size classes I–V are **1 lakh, 50,000, 20,000, 10,000 and 5,000**. Class VI is below 5,000. A census **main worker** worked for six months or more in the reference year.
 
-**Why urbanisation was low.** Many livelihoods remained tied to agriculture, and industrial and service jobs were concentrated in relatively few towns. Some large settlements were classified as rural. Recognising new municipalities expands the legal urban network; investments such as the first **Patna Metro** section, inaugurated in October 2025, address transport within it.
+**Why urbanisation was low.** Towns grew slowly because most people still earned from farming, and factory and service jobs clustered in a few towns. Some large settlements stayed classed as rural, so their people did not count as urban. Notifying new municipalities enlarges the legal urban network. The first **Patna Metro** section, opened in October 2025, improves transport within it.
 
 ### 5. Out-migration · Mains ×1
 
-**Drivers.** Seasonal farm work, small holdings and flood shocks can limit local earnings. Higher wages, education and family or village networks can draw people elsewhere. Temporary and repeat moves are harder to capture through a single headcount.
+**Drivers.** Seasonal farm work, small holdings and floods keep local earnings low. Higher wages and education elsewhere pull people out. Family and village networks make the move cheaper. A single headcount misses temporary and repeat moves.
 
-**Consequences and response.** Remittances support households, while long absences and insecure work can increase costs at both ends. Bihar’s **Kushal Yuva Program** offers skills training, **JEEViKA** supports rural livelihoods, and the **Bihar State Migrant Labour Accident Grant Scheme** covers eligible cases of accidents. For out-migration, count people at their destination whose previous residence was in Bihar.
+**Consequences and response.** Remittances pay for food, schooling and repairs. Families left behind do more farm and care work, and migrants work without job security. Bihar runs three schemes. The **Kushal Yuva Program** trains young people in job skills. **JEEViKA** builds rural livelihoods. The **migrant labour accident grant** pays eligible workers after an accident. To measure out-migration, count people at the destination whose previous residence was in Bihar.
 
 ## Traps and don’t-confuse
 
@@ -204,21 +204,21 @@ Bihar produced about **60,000 MT** of makhana in **2025–26** (PIB, Aug 2026).
 
 *“Explain the ecological conditions suitable for the cultivation of Makhana (Fox seeds or Lotus seeds) crop. What measures are being taken by the Government to increase its production and marketing?”* *(70th BPSC Mains, General Studies Paper II, Q4(d), 7 marks)*
 
-Makhana is the seed of *Euryale ferox*, commonly called fox nut. It grows in warm, stagnant water such as ponds and wetlands, and in shallow fields where farmers can manage the water level. Darbhanga, Madhubani, Purnia and Katihar are among Bihar’s main producing districts. The Indian Council of Agricultural Research develops varieties and cultivation techniques through its Darbhanga centre. The National Makhana Board, constituted in Bihar in 2025, supports better seed, training, processing and marketing. Grading, popping and packaging can raise the value retained locally. The Mithila Makhana geographical indication helps identify produce linked to the region and supports marketing.
+Makhana is the seed of *Euryale ferox*, commonly called fox nut. It grows in warm, stagnant water such as ponds and wetlands, and in shallow fields where farmers can manage the water level. Darbhanga, Madhubani, Purnia and Katihar are among Bihar’s main producing districts. The Indian Council of Agricultural Research develops varieties and farming methods at its Darbhanga centre. The National Makhana Board, constituted in Bihar in 2025, supports better seed, training, processing and marketing. Grading, popping and packing done locally keep more of the price in Bihar. The Mithila Makhana geographical indication certifies the produce as Mithila’s, which helps it sell.
 
 ### Mains answer outline · 38 marks
 
 *“Discuss the causes and consequences of the out migration of population from Bihar and the measures taken by the State to stabilize the population.”* *(70th BPSC Mains, General Studies Paper II, Q6(a), 38 marks)*
 
-**Introduction · about 35 words.** Out-migration from Bihar links households facing seasonal or limited local work to labour markets elsewhere. It can widen earnings and job opportunities, while leaving some households and workers exposed to new risks.
+**Introduction · about 35 words.** Out-migration sends workers from households with seasonal or scarce local work to jobs in other states. It raises household earnings. It also leaves workers in insecure jobs and families short of hands at home.
 
-**Causes · about 85 words.** Seasonal farm work, small holdings, flood shocks and few non-farm jobs; destination pulls such as wages and education; networks that cut the cost of finding work and housing. Separate seasonal moves from changes of residence.
+**Causes · about 85 words.** Push: seasonal farm work, small holdings, floods and few non-farm jobs. Pull: higher wages and education. Networks cut the cost of finding work and housing. Separate seasonal moves from changes of residence.
 
 **Consequences · about 100 words.** At home, remittances fund consumption, schooling and small investment, while absences shift farm and care work. At destinations, migrants supply labour but face insecure work, poor housing or barriers to services. Outcomes differ by duration, occupation and household resources.
 
-**State measures and gaps · about 100 words.** **JEEViKA** for local livelihood groups, **Kushal Yuva Program** for employability, the **Migrant Labour Accident Grant Scheme** for eligible workers. Add food-processing jobs and portable services as priorities; judge whether measures widen choices.
+**State measures and gaps · about 100 words.** **JEEViKA** builds local livelihood groups. The **Kushal Yuva Program** trains young people for jobs. The **migrant labour accident grant** pays eligible workers after an accident. Suggest food-processing jobs and services that move with the worker. Judge each measure by whether it widens choices.
 
-**Conclusion · about 30 words.** Stable livelihoods require year-round work options in Bihar and protection when workers move. Better local employment, skills and access to services can make migration a more secure choice.
+**Conclusion · about 30 words.** Stable livelihoods need year-round work in Bihar and protection for workers who move. With more local jobs, skills and services, migration becomes a choice, not a necessity.
 
 ### Self-test
 
@@ -243,13 +243,13 @@ Makhana is the seed of *Euryale ferox*, commonly called fox nut. It grows in war
 
 | Theme | Recall from memory |
 |---|---|
-| Crop geography | **Kharif rice**, **rabi wheat**, **north-east jute**, **Kishanganj tea**. 2024–25: rice 99.3, wheat 78.3, maize 66.0 lakh t (maize ≈ 15% of India). Shahi Litchi → Muzaffarpur. |
-| ◆ Makhana | ***Euryale ferox*** → standing water or shallow managed fields. **Darbhanga research centre**. **Mithila Makhana GI 2022**. **National Makhana Board 2025**. |
-| ◆ Minerals | **Rohtas pyrite**, **Sono in Jamui gold-bearing ore**, **Kaimur–Munger–Rohtas limestone**, **Nawada mica**. Compare resources, reserves and production separately. |
-| Census 2011 | **10.41 crore** (+**25.42%** since 2001), **1,106/km²**, **918** females per 1,000 males, **61.8% literacy**. **SC 15.91%, ST 1.28%**. **Katihar** had the highest ST share. |
-| Survey and urban figures | **NFHS-4 1,062 → NFHS-5 (Bihar 2019–20) 1,090**. Census urban share **11.29%**; Bihar Economic Survey 2021–22 reported **15.3%** after redefinition. |
-| Towns | **Statutory town** by law. **Census town** uses the **5,000 / 400 / 75%** thresholds. **Class I ≥ 1 lakh**. |
-| Migration | Seasonal local work + wage gaps + networks → moves. Remittances can help; insecure work and separation can cost. Match **JEEViKA**, **Kushal Yuva Program** and the **accident grant** to the problem each addresses. |
+| Crop geography | **Kharif rice**, **rabi wheat**, **north-east jute**, **Kishanganj tea**. 2024–25: rice 99.3, wheat 78.3, maize 66.0 lakh tonnes (maize about 15% of India). Shahi Litchi → Muzaffarpur. |
+| ◆ Makhana | ***Euryale ferox*** → standing water or shallow managed fields. **Darbhanga research centre**. **Mithila Makhana geographical indication 2022**. **National Makhana Board 2025**. |
+| ◆ Minerals | **Rohtas pyrite**, **Sono in Jamui gold-bearing ore**, **Kaimur–Munger–Rohtas limestone**, **Nawada mica**. Keep resource, reserve and production apart. |
+| Census 2011 | **10.41 crore** (+**25.42%** since 2001), **1,106/km²**, **918** females per 1,000 males, **61.8% literacy**. **Scheduled Castes 15.91%, Scheduled Tribes 1.28%**. **Katihar** had the highest tribal share. |
+| Survey and urban figures | National Family Health Survey: **NFHS-4 1,062 → NFHS-5 (Bihar 2019–20) 1,090**. Census urban share **11.29%**; Bihar Economic Survey 2021–22 reported **15.3%** after redefinition. |
+| Towns | **Statutory town** by law. **Census town** uses the **5,000 / 400 / 75%** thresholds. **Class I: 1 lakh or more**. |
+| Migration | Seasonal local work, wage gaps and networks → moves. Remittances help; insecure work and separation cost. **JEEViKA**: local livelihoods. **Kushal Yuva Program**: job skills. **Accident grant**: workers hurt away from home. |
 
 </div>
 
@@ -267,7 +267,7 @@ Makhana is the seed of *Euryale ferox*, commonly called fox nut. It grows in war
 - ICAR, [Swarna Vaidehi and field cultivation](https://icar.gov.in/en/node/8984). Geographical Indications Registry, [Mithila Makhana registration, 2022](https://search.ipindia.gov.in/GIRPublicSearch/Application/Details/696). Ministry of Agriculture and Farmers Welfare, [National Makhana Board notification, 14 September 2025](https://egazette.gov.in/WriteReadData/2025/266146.pdf), [National Makhana Board first meeting, 12 December 2025](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2203165) and [Establishment of National Makhana Board, Lok Sabha reply of 11 August 2026](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298038).
 - Indian Bureau of Mines, [*Indian Minerals Yearbook 2024*, Bihar chapter, pp. 152–153](https://www.ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf#page=167). Ministry of Mines, [Gold Ore Reserves in India, 1 December 2021](https://www.pib.gov.in/PressReleaseIframePage.aspx?PRID=1776759).
 - Census 2011, [final Bihar figures and district literacy](https://censusindia.gov.in/nada/index.php/catalog/299/download/846/DH_2011_1028_PART_B_DCHB_PATNA.pdf), [town classes and worker definitions](https://censusindia.gov.in/nada/index.php/catalog/264/download/706/DH_2011_1013_PART_A_DCHB_DARBHANGA.pdf). Bihar [Statistical Handbook 2020](https://dse.bihar.gov.in/New-Publications/Bihar%20Statistics%20%20Hand%20book%202020%20.pdf), [urbanisation, Economic Survey 2021–22](https://state.bihar.gov.in/finance/cache/12/01-Mar-22/SHOW_DOCS/Press%20Release%20%28English%29.pdf). Health Ministry, [Bihar NFHS-5 factsheet](https://www.mohfw.gov.in/sites/default/files/NFHS-5_Phase-I.pdf).
-- Bihar Economic Survey 2019–20, [work and migration](https://state.bihar.gov.in/finance/cache/12/Reports/Economic-Survey-2020-EN.pdf). [JEEViKA](https://www.brlps.in/objective), [Kushal Yuva Program](https://bvm.bihar.gov.in/submission/youth-sub-mission/), [migrant labour accident grant](https://serviceonline.bihar.gov.in/getServiceDesc.html?StateID=10&serviceId=9660004) and [Patna Metro inauguration](https://biharbhawan.gov.in/docs/eMagazine/Newsletter_Dec_2025.pdf).
+- Bihar Economic Survey 2019–20, [work and migration](https://state.bihar.gov.in/finance/cache/12/Reports/Economic-Survey-2020-EN.pdf). [JEEViKA](https://www.brlps.in/objective), [Kushal Yuva Program](https://bvm.bihar.gov.in/submission/youth-sub-mission/), [Bihar State Migrant Labour Accident Grant Scheme](https://serviceonline.bihar.gov.in/getServiceDesc.html?StateID=10&serviceId=9660004) and [Patna Metro inauguration](https://biharbhawan.gov.in/docs/eMagazine/Newsletter_Dec_2025.pdf).
 - Crop output: Bihar Directorate of Economics and Statistics, [state data portal, 2024–25](https://statedata.bihar.gov.in/dataLab/); Agriculture Ministry, [final estimate of foodgrain production 2024–25, 20 November 2025](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2025/nov/doc20251120700901.pdf). District growth and Gaya: Government of Bihar, [Census 2011 sex ratio and density table](https://betastate.bihar.gov.in/sexratio).
 - BPSC 68th, 69th, 70th and 71st Prelims papers and final keys, and 70th Mains General Studies Paper II. District boundaries: [geoBoundaries](https://www.geoboundaries.org/) (ODbL).
 
