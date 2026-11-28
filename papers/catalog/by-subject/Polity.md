@@ -617,7 +617,7 @@ Match the following political parties listed in List-I with their years of estab
 
 **(A)** a-1, b-3, c-4, d-2
 
-> *BPSC's explanation:* The communist party of India was founded in 1925. The Communist Party of India (Marxist) was founded in 1964. The Bahujan Samaj Party was founded in 1984. All India Trinamul Congress was founded in 1988. Hence option 'A' is correct answer. -12-
+> *BPSC's explanation:* The communist party of India was founded in 1925. The Communist Party of India (Marxist) was founded in 1964. The Bahujan Samaj Party was founded in 1984. All India Trinamul Congress was founded in 1998. Hence option 'A' is correct answer. -12-
 
 </details>
 
