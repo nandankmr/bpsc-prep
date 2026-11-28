@@ -142,7 +142,7 @@ Left to right: the rights, the courts, and the emergency switch.
 | 18 | Titles abolished (not military or academic); Bharat Ratna is not a title (1996) |
 
 - **Reservation:** *Indra Sawhney* (1992): **50% ceiling** · EWS upheld (2022) · SCs may be sub-classified (2024).
-- **Gender:** *Handbook on Combating Gender Stereotypes*, **16 Aug 2023** (CJI **D. Y. Chandrachud**): "street sexual harassment", not "eve teasing".
+- **Gender:** *Handbook on Combating Gender Stereotypes*, **16 Aug 2023** (CJI **D. Y. Chandrachud**): "street sexual harassment", not "eve teasing". Called "too Harvard-oriented" by CJI Surya Kant (Feb 2026); not withdrawn.
 
 ### 3. Right to freedom, Arts 19–22, and Article 21 · Prelims ×1
 
@@ -317,7 +317,7 @@ Prelims: only seven questions so far (68th–71st); five are below, two on borro
 <div style="break-before: page"></div>
 
 ## Sources
-Constitution of India, as on date (legislative.gov.in): Arts 12–35, 226, 300A, 352, 358, 359 · M. Laxmikanth, *Indian Polity* · Constituent Assembly Debates, vol. VII, 9 Dec 1948 · Supreme Court judgments (sci.gov.in): *Gopalan* (1950), *ADM Jabalpur* (1976), *Maneka Gandhi* (1978), *Hussainara Khatoon* (1979), *Rudul Sah* (1983), *Indra Sawhney* (1992), *L. Chandra Kumar* (1997), *Puttaswamy* (2017), *Davinder Singh* (2024) · Supreme Court, *Handbook on Combating Gender Stereotypes* (2023) · Patna High Court: *Youth for Equality v. State of Bihar* (2023), *Gaurav Kumar v. State of Bihar* (2024) · Government of Bihar, caste-based survey report (2 Oct 2023) · LiveLaw (17 Oct 2026), SCC Online, Supreme Court Observer, Scroll · BPSC 68th–71st papers and final answer keys (bpsc.bihar.gov.in).
+Constitution of India, as on date (legislative.gov.in): Arts 12–35, 226, 300A, 352, 358, 359 · M. Laxmikanth, *Indian Polity* · Constituent Assembly Debates, vol. VII, 9 Dec 1948 · ThePrint (12 Feb 2026) and Supreme Court Observer (7 Aug 2026) on the Handbook · Supreme Court judgments (sci.gov.in): *Gopalan* (1950), *ADM Jabalpur* (1976), *Maneka Gandhi* (1978), *Hussainara Khatoon* (1979), *Rudul Sah* (1983), *Indra Sawhney* (1992), *L. Chandra Kumar* (1997), *Puttaswamy* (2017), *Davinder Singh* (2024) · Supreme Court, *Handbook on Combating Gender Stereotypes* (2023) · Patna High Court: *Youth for Equality v. State of Bihar* (2023), *Gaurav Kumar v. State of Bihar* (2024) · Government of Bihar, caste-based survey report (2 Oct 2023) · LiveLaw (17 Oct 2026), SCC Online, Supreme Court Observer, Scroll · BPSC 68th–71st papers and final answer keys (bpsc.bihar.gov.in).
 
 ## Answers
 
