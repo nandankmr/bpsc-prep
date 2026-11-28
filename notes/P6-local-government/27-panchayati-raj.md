@@ -26,17 +26,17 @@
 
 ## The story (read this first)
 
-When the draft Constitution came before the Constituent Assembly on 4 November 1948, it had no place for the village. Ambedkar defended the omission: what was the village, he asked, but **"a sink of localism"**, a den of ignorance, narrow-mindedness and communalism? Gandhians protested; on 22 November K. Santhanam's amendment produced a compromise: **Article 40**, a Directive Principle asking the State to organise village panchayats as units of self-government. It was a promise, not a command.
+When the draft Constitution came before the Constituent Assembly on 4 November 1948, it had no place for the village. Ambedkar defended the omission: what was the village, he asked, but **"a sink of localism"**, a den of ignorance, narrow-mindedness and communalism? Gandhians protested. On 22 November K. Santhanam's amendment produced a compromise, **Article 40**. This Directive Principle asks the State to organise village panchayats as units of self-government. It was a promise, not a command.
 
-The first attempt to keep it came from development, not democracy. The Community Development Programme of 1952 was run by officials and drew little response from villagers. In 1957 the **Balwant Rai Mehta Committee** named the cause, no part for the people, and prescribed "democratic decentralisation": three elected tiers, at village, block and district. Rajasthan went first, at **Nagaur on 2 October 1959**.
+The first attempt to keep it came from development, not democracy. The Community Development Programme of 1952 was run by officials and drew little response from villagers. In 1957 the **Balwant Rai Mehta Committee** named the cause: the people had no part in it. It prescribed "democratic decentralisation", meaning three elected tiers at village, block and district. Rajasthan went first, at **Nagaur on 2 October 1959**.
 
-Within a decade the bodies withered. Elections were put off, councils superseded, money and staff kept by state departments. The Ashok Mehta Committee (1978) proposed two tiers; the G. V. K. Rao Committee (1985) called development run by bureaucrats "grass without roots"; the L. M. Singhvi Committee (1986) said only the Constitution could protect local government. A bill to do that fell in the Rajya Sabha in 1989.
+Within a decade the bodies withered. Elections were put off, councils dismissed, money and staff kept by state departments. The Ashok Mehta Committee (1978) proposed two tiers. The G. V. K. Rao Committee (1985) called development run by bureaucrats "grass without roots". The L. M. Singhvi Committee (1986) said only the Constitution could protect local government. A bill to do that fell in the Rajya Sabha in 1989.
 
-The **73rd Amendment (1992)** finally did it. It added Part IX (Articles 243 to 243O) and the Eleventh Schedule, and came into force on **24 April 1993**, now National Panchayati Raj Day. Its twin, the 74th, added Part IXA for towns from 1 June 1993. Each answered a cause of decay. Against postponed polls: elections every five years, and within six months of a dissolution, run by a State Election Commission. Against starved budgets: a State Finance Commission every five years. Against capture by the powerful: seats for Scheduled Castes and Tribes by population, and at least a third of seats and chairs for women.
+The **73rd Amendment (1992)** finally did it. It added Part IX (Articles 243 to 243O) and the Eleventh Schedule. It came into force on **24 April 1993**, now National Panchayati Raj Day. Its twin, the 74th, added Part IXA for towns from 1 June 1993. Each answered a cause of decay. Against postponed polls: elections every five years, and within six months of a dissolution, run by a State Election Commission. Against starved budgets: a State Finance Commission every five years. Against capture by the powerful: seats for Scheduled Castes and Tribes (SCs/STs) by population, and at least a third of seats and chairs for women.
 
-What the amendments did not do was hand over power. Article 243G says the legislature "may" give panchayats functions; the Eleventh Schedule's 29 subjects are a menu, not an order. So the old gap survives as the "three Fs": **funds, functions and functionaries** stay largely with the state. And a "pradhan pati", the husband who works his wife's seat, fills a quota without passing on power.
+What the amendments did not do was hand over power. Article 243G says the legislature "may" give panchayats functions. The Eleventh Schedule's 29 subjects are a menu, not an order. So the old gap survives as the "three Fs": **funds, functions and functionaries** stay largely with the state. And a "pradhan pati", the husband who works his wife's seat, fills a quota without passing on power.
 
-Bihar went further than the Constitution required. The **Bihar Panchayat Raj Act, 2006** made it the first state to reserve half the seats for women, and set aside up to a fifth for extremely backward classes. It also kept the **Gram Kachahari**, a village court under an elected sarpanch that settles petty disputes. In 2021 Bihar voted in eleven phases, with voting machines for the first time; in 2022 its cities began electing mayors directly. The 2021 bodies' term ends around December 2026; as of November 2026, new polls wait on a fresh delimitation.
+Bihar went further than the Constitution required. The **Bihar Panchayat Raj Act, 2006** made it the first state to reserve half the seats for women, and set aside up to a fifth for extremely backward classes (EBCs, Bihar's sub-list of backward castes). It also kept the **Gram Kachahari**, a village court under an elected sarpanch that settles petty disputes. In 2021 Bihar voted in eleven phases, with voting machines for the first time; in 2022 its cities began electing mayors directly. The 2021 bodies' term ends around December 2026. As of November 2026, new polls wait on fresh delimitation (redrawn ward boundaries).
 
 > **Close the page and write five lines:** Ambedkar and Article 40, Mehta and Nagaur, why the bodies withered, what the 73rd fixed and what it left, Bihar's additions.
 
@@ -53,7 +53,7 @@ Bihar went further than the Constitution required. The **Bihar Panchayat Raj Act
 <rect x="192" y="86" width="108" height="30" rx="5" fill="#f6f1e7" stroke="#c98a1b" stroke-width="1.5"/>
 <g>
 <text x="18" y="30" font-weight="bold">ZILA PARISHAD · district</text><text x="18" y="43">◆ head: Adhyaksha (chosen by members)</text>
-<text x="18" y="64" font-weight="bold">PANCHAYAT SAMITI · block (intermediate)</text><text x="18" y="77">may be skipped if the state has ≤ 20 lakh people</text>
+<text x="18" y="64" font-weight="bold">PANCHAYAT SAMITI · block (intermediate)</text><text x="18" y="77">may be skipped if the state has 20 lakh or fewer</text>
 <text x="18" y="98" font-weight="bold">GRAM PANCHAYAT · village</text><text x="18" y="111">◆ head: Mukhiya</text>
 <text x="198" y="98" font-weight="bold">◆ GRAM KACHAHARI</text><text x="198" y="111">village court · Sarpanch</text>
 <text x="408" y="30" font-weight="bold">MUNICIPAL CORPORATION · larger urban area</text><text x="408" y="43">◆ Nagar Nigam · Bihar: mayor directly elected (2022)</text>
@@ -147,11 +147,11 @@ Bihar went further than the Constitution required. The **Bihar Panchayat Raj Act
 
 | Article | Rule |
 |---|---|
-| ★ 243B | **Village, intermediate, district** tiers; **intermediate optional if the state has ≤ 20 lakh people** |
+| ★ 243B | **Village, intermediate, district** tiers; **intermediate optional if the state has 20 lakh people or fewer** |
 | 243A, 243C | **Gram Sabha** of all village voters · seats by **direct election** · upper-tier chairs **by and from the members** |
-| ★ 243D | **SC/ST seats by population** · **at least ⅓ women** (SC/ST women included) · same for **chairs** · rotation |
-| ★ 243E | **Five years** · election **before expiry, or within six months** of a dissolution |
-| ★ 243F | Disqualifications by law; but **21 is enough** (not 25) |
+| ★ 243D | **SC/ST seats by population**; **at least ⅓ for women** (SC/ST women included). The same applies to **chairs**; reserved seats rotate |
+| ★ 243E | Term of **five years**; election **before expiry, or within six months** of a dissolution |
+| ★ 243F | Disqualifications are set by law, but **age 21 is enough** to contest (not 25) |
 | 243G | Legislature **"may"** give powers: **Eleventh Schedule, 29 subjects** |
 
 </div>
@@ -164,16 +164,16 @@ Bihar went further than the Constitution required. The **Bihar Panchayat Raj Act
 
 | Article | Rule |
 |---|---|
-| ★ 243I, 243J | **State Finance Commission**, set up **by the Governor** within a year of 1993, then **every five years**: shares state taxes, grants · **accounts and audit: by law of the State Legislature** (243J) |
+| ★ 243I, 243J | **State Finance Commission**, set up **by the Governor** within a year of 1993, then **every five years**. It advises on shares of state taxes and grants. **Accounts and audit** follow a **law of the State Legislature** (243J) |
 | ★ 243K | **State Election Commission**: commissioner **appointed by the Governor**, removable only **like a High Court judge**; runs all panchayat polls |
 
 </div>
 
 ### 4. Where Part IX does not apply, and PESA · no direct PYQ yet
 
-- **243M exempts:** Fifth and Sixth Schedule areas; **Nagaland, Meghalaya, Mizoram**; Manipur's hills; Darjeeling's district tier.
-- ★ **PESA, 1996** (assent **24 Dec 1996**; Bhuria Committee): extends Part IX to **Fifth Schedule areas** in **ten states**: Andhra Pradesh, Chhattisgarh, Gujarat, Himachal, Jharkhand, MP, Maharashtra, Odisha, Rajasthan, Telangana.
-- **A strong Gram Sabha:** approves plans, owns minor forest produce · ◆ **not in Bihar** (its scheduled areas went to Jharkhand, 2000).
+- **243M exempts:** Fifth and Sixth Schedule areas (tribal areas); **Nagaland, Meghalaya, Mizoram**; Manipur's hills; Darjeeling's district tier.
+- ★ **PESA**, the **Panchayats (Extension to Scheduled Areas) Act, 1996**, followed the Bhuria Committee (assent **24 Dec 1996**). It extends Part IX to **Fifth Schedule areas** in **ten states**: Andhra Pradesh, Chhattisgarh, Gujarat, Himachal, Jharkhand, Madhya Pradesh, Maharashtra, Odisha, Rajasthan, Telangana.
+- **A strong Gram Sabha** approves plans and owns minor forest produce. ◆ PESA does **not apply in Bihar**, because its scheduled areas went to Jharkhand in 2000.
 
 ### 5. The 74th Amendment: towns and cities · Mains ×2
 
@@ -181,9 +181,9 @@ Bihar went further than the Constitution required. The **Bihar Panchayat Raj Act
 
 | Article | Rule |
 |---|---|
-| ★ 243Q | **Nagar Panchayat** (area in transition), **Municipal Council** (smaller urban area), **Municipal Corporation** (larger urban area) · Governor decides by population, density, revenue · an **industrial township** may have none |
-| 243S, 243W | **Wards Committees** at **3 lakh+** people · powers the legislature **may** give: **Twelfth Schedule, 18 subjects** (urban planning, water, fire services, slums) |
-| 243ZD · 243ZE | **District Planning Committee**, **at least 4/5 elected**, in the rural-urban ratio · **Metropolitan Planning Committee** for **10 lakh+**, **at least ⅔ elected** |
+| ★ 243Q | **Nagar Panchayat** (area turning from rural to urban), **Municipal Council** (smaller urban area), **Municipal Corporation** (larger urban area). The Governor decides by population, density and revenue. An **industrial township** may have none |
+| 243S, 243W | **Wards Committees** in cities of **3 lakh or more**. The legislature **may** give powers over the **Twelfth Schedule's 18 subjects** (urban planning, water, fire services, slums) |
+| 243ZD, 243ZE | **District Planning Committee**: **at least 4/5 elected**, in the rural-urban population ratio. **Metropolitan Planning Committee** for areas of **10 lakh or more**: **at least ⅔ elected** |
 
 </div>
 
@@ -193,11 +193,11 @@ Bihar went further than the Constitution required. The **Bihar Panchayat Raj Act
 
 | Item | Exam fact |
 |---|---|
-| ★ Bihar Panchayat Raj Act, 2006 | **First state with 50% of seats for women**, also for chairs (Mukhiya, Pramukh, Adhyaksha) · **Extremely Backward Classes: up to 20%** · SC + ST + EBC within **50%** |
-| ★ Gram Kachahari | One per gram panchayat (s. 90) · elected **Sarpanch** and panches · civil suits up to **₹10,000** · fines up to ₹1,000, **no imprisonment** · a law graduate, the **Nyaya Mitra**, assists |
-| 2021 polls | **11 phases, 24 Sep–12 Dec** · six posts · **EVMs first used** (not for sarpanch, panch) |
-| City bodies | Bihar Municipal Act, 2007 · **2022 amendment: mayor, deputy mayor elected directly** · Patna High Court (4 Oct 2022) struck EBC seats lacking the **triple test** → dedicated commission → polls **Dec 2022** |
-| 24 Apr 2025 | National Panchayati Raj Day's main event at **Madhubani** |
+| ★ Bihar Panchayat Raj Act, 2006 | **First state with 50% of seats for women**, chairs too (Mukhiya, Pramukh, Adhyaksha). **EBCs get up to 20%**. SC, ST and EBC seats together stay within **50%** |
+| ★ Gram Kachahari | One per gram panchayat (section 90), with an elected **Sarpanch** and panches. It hears civil suits up to **₹10,000** and fines up to ₹1,000, but **cannot imprison**. A law graduate, the **Nyaya Mitra**, assists |
+| 2021 polls | **11 phases, 24 Sep–12 Dec**, for six posts. **Voting machines (EVMs) were used first**, though not for sarpanch and panch |
+| City bodies | Bihar Municipal Act, 2007. A **2022 amendment made the mayor and deputy mayor directly elected**. The Patna High Court (4 Oct 2022) struck down EBC seats set without the **triple test** (a three-step legal check on backwardness). A dedicated commission followed, and polls were held in **Dec 2022** |
+| 24 Apr 2025 | National Panchayati Raj Day's main event was held at **Madhubani** |
 
 </div>
 
@@ -253,14 +253,14 @@ Prelims: seven questions (68th–71st) plus one current-affairs; all eight below
 
 **Model short note.** *In the light of 73rd and 74th Amendment in the Constitution of India, discuss the role of Local Self Government in empowering the women at the grassroot level in Bihar.* (BPSC 70th Mains GS2 Q1(e), 7 marks)
 
-> *Frame.* The 73rd and 74th Amendments (1992) reserve at least one-third of seats for women in panchayats (Art 243D, chairs too) and municipalities (Art 243T, where chairs are left to state law). *Bihar's step.* The **Bihar Panchayat Raj Act, 2006** raised this to half, the first state to do so; city bodies followed. *Role.* Women now lead gram panchayats as mukhiyas and cities as directly elected mayors (since 2022), sit as sarpanches and panches in Gram Kachaharis, and shape spending on water, schools and roads. *Limits.* Proxy "mukhiya patis", little training, and few funds or staff. *Way ahead.* Training, penalties for proxies (a central panel's 2025 advice) and real devolution of funds, functions and functionaries.
+> *Frame.* The 73rd and 74th Amendments (1992) reserve at least one-third of seats for women in panchayats (Article 243D, chairs too) and municipalities (Article 243T, where chairs are left to state law). *Bihar's step.* The **Bihar Panchayat Raj Act, 2006** raised this to half, the first state to do so; city bodies followed. *Role.* Women now lead gram panchayats as mukhiyas and cities as directly elected mayors (since 2022), sit as sarpanches and panches in Gram Kachaharis, and shape spending on water, schools and roads. *Limits.* Proxy "mukhiya patis", little training, and few funds or staff. *Way ahead.* Training, penalties for proxies (a central panel's 2025 advice) and real devolution of funds, functions and functionaries.
 
 </div>
 
 **Long-answer skeleton.** *Elucidate and evaluate the local government and its working from the point of view of the empowerment of the Panchayat Raj and the City Institutions with the examples from the grassroot level in Bihar.* (BPSC 69th Mains GS2 Q3(b), 19 + 19 = 38 marks; about 550 words)
 
 - *Intro (about 50 words, write it like this):* "Local government is the third tier of Indian democracy. The 73rd and 74th Amendments (1992) gave panchayats and municipalities a constitutional frame: regular elections, reserved seats, a State Election Commission and a State Finance Commission. How empowered they are depends on what each state hands over: funds, functions and functionaries."
-- *Body (450 words):* frame: Parts IX, IXA, "shall" vs "may" (90) · ◆ Bihar's design: 2006 Act, Gram Kachahari, elected mayors (110) · gains: women leaders, regular polls (90) · weaknesses: three Fs, proxies, staff, the 2022 EBC delay (110) · way forward (50).
+- *Body (450 words):* the frame: Parts IX and IXA, "shall" versus "may" (90); ◆ Bihar's design: 2006 Act, Gram Kachahari, elected mayors (110); gains: women leaders, regular polls (90); weaknesses: three Fs, proxies, staff, the 2022 EBC delay (110); way forward (50).
 - *Conclusion (about 50 words, write it like this):* "Bihar has filled the frame generously in seats, less so in power. A panchayat with a woman mukhiya but no staff or untied funds is represented, not empowered. Devolving the three Fs, and holding the next elections on time, would make its institutions real self-government."
 
 ### Self-test
@@ -283,14 +283,17 @@ Prelims: seven questions (68th–71st) plus one current-affairs; all eight below
 | Topic | Remember |
 |---|---|
 | The idea | Constitution fixes the **frame** ("shall"); the state fills the **content** ("may") → the **three Fs** gap |
-| Origins | Art 40 · ★ **Balwant Rai Mehta 1957: three tiers** · ★ **Nagaur, Rajasthan, 2 Oct 1959** · Ashok Mehta 1978: two tiers · Singhvi 1986 · 64th Bill fell 1989 |
+| Origins | Art 40 · ★ **Balwant Rai Mehta 1957: three tiers** · ★ **Nagaur, Rajasthan, 2 Oct 1959** |
+| Revival | Ashok Mehta 1978: two tiers. Singhvi 1986; the 64th Bill fell in 1989 |
 | 73rd Amendment | **1992, in force 24 Apr 1993** · **Part IX, Arts 243–243O** · **Eleventh Schedule, 29 subjects** |
-| Structure | 243A Gram Sabha · ★ **243B: three tiers, middle optional at ≤ 20 lakh** · 243C direct elections |
-| Seats and term | ★ **243D: SC/ST by population, ≥ ⅓ women, chairs too** · ★ **243E: 5 years; re-poll in 6 months** · ★ **243F: age 21** |
+| Structure | 243A Gram Sabha · ★ **243B: three tiers, middle optional at 20 lakh or fewer** · 243C direct elections |
+| Seats and term | ★ **243D: SC/ST by population, at least ⅓ women, chairs too** · ★ **243E: 5 years; re-poll in 6 months** · ★ **243F: age 21** |
 | Money and polls | ★ **243I: State Finance Commission (Governor, every 5 years)** · ★ **243J: accounts by state law** · ★ **243K: State Election Commission** |
-| Exempt and PESA | 243M: Fifth/Sixth Schedule areas, Nagaland, Meghalaya, Mizoram · ★ **PESA 1996: ten Fifth Schedule states**; not Bihar |
-| 74th Amendment | **1 Jun 1993 · Part IXA, 243P–243ZG · Twelfth Schedule, 18** · ★ **243Q: Nagar Panchayat, Council, Corporation** · Wards 3 lakh+ · DPC 243ZD · MPC 10 lakh+ |
-| ◆ Bihar | ★ **2006 Act: first with 50% women; EBC ≤ 20%** · ★ **Gram Kachahari: Sarpanch, suits ≤ ₹10,000, no jail** · 2021: 11 phases, EVMs · 2022: mayors elected directly · next polls pending |
+| Exempt and PESA | 243M: Fifth/Sixth Schedule areas, Nagaland, Meghalaya, Mizoram · ★ **PESA (Panchayats Extension to Scheduled Areas Act) 1996: ten Fifth Schedule states**; not Bihar |
+| 74th Amendment | **1 Jun 1993 · Part IXA, 243P–243ZG · Twelfth Schedule, 18 subjects** |
+| Urban bodies | ★ **243Q: Nagar Panchayat, Council, Corporation** · Wards Committees at 3 lakh+ · planning committees: district (243ZD), metro at 10 lakh+ (243ZE) |
+| ◆ Bihar panchayats | ★ **2006 Act: first with 50% women; Extremely Backward Classes (EBCs) up to 20%** · ★ **Gram Kachahari: Sarpanch, suits up to ₹10,000, no jail** |
+| ◆ Bihar polls | 2021: 11 phases, EVMs · 2022: mayors elected directly · next polls pending |
 
 **Mnemonics:** "**Bihar's 243 seats, Part IX's Article 243**": the Assembly's size is where Part IX begins. · The 73rd's guarantees = "**5-6-21-⅓**": five-year term, six months to re-poll, age 21, a third for women. · **Eleventh → 29** (2 + 9 = 11); the Twelfth has 18.
 
