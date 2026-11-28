@@ -52,7 +52,7 @@ Self-contained study notes for the BPSC Combined Competitive Exam (Prelims and M
 | 27 | 15 | Polity 10: Panchayati Raj and Urban Local Bodies | [PDF](P6-local-government/27-panchayati-raj.pdf) | [PDF](P6-local-government/27-panchayati-raj.hi.pdf) |
 | 28 | 15 | Polity 11: Community Development and Planning in India and Bihar | [PDF](P6-local-government/28-community-development-planning.pdf) | [PDF](P6-local-government/28-community-development-planning.hi.pdf) |
 | 29 | 16 | Polity 12: Election Commission, Finance Commission, CAG and the Public Service Commissions | [PDF](P7-bodies-federalism/29-constitutional-bodies.pdf) | [PDF](P7-bodies-federalism/29-constitutional-bodies.hi.pdf) |
-| 30 | 16 | Polity 13: Federalism, Centre–State Relations and Emergency Provisions | [PDF](P7-bodies-federalism/30-federalism-emergency.pdf) | — |
+| 30 | 16 | Polity 13: Federalism, Centre–State Relations and Emergency Provisions | [PDF](P7-bodies-federalism/30-federalism-emergency.pdf) | [PDF](P7-bodies-federalism/30-federalism-emergency.hi.pdf) |
 | 31 | 17 | Polity 14: Politics and Governance in India and Bihar | [PDF](P8-politics-governance/31-politics-and-governance.pdf) | — |
 
 ## Bihar geography
