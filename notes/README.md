@@ -44,10 +44,10 @@ Self-contained study notes for the BPSC Combined Competitive Exam (Prelims and M
 | 19 | 10 | Polity 2: Amending the Constitution, the Basic Structure, Secularism and Constitutional Morality | [PDF](P1-constitution-basics/19-amendments-basic-structure.pdf) | [PDF](P1-constitution-basics/19-amendments-basic-structure.hi.pdf) |
 | 20 | 11 | Polity 3: Fundamental Rights and the Writs | [PDF](P2-rights-dpsp-duties/20-fundamental-rights.pdf) | [PDF](P2-rights-dpsp-duties/20-fundamental-rights.hi.pdf) |
 | 21 | 11 | Polity 4: Directive Principles, Fundamental Duties, Rights versus Principles | [PDF](P2-rights-dpsp-duties/21-dpsp-and-duties.pdf) | [PDF](P2-rights-dpsp-duties/21-dpsp-and-duties.hi.pdf) |
-| 22 | 12 | Polity 5: The Union Executive: President, Vice-President, PM and Council of Ministers | [PDF](P3-union-executive-parliament/22-union-executive.pdf) | — |
-| 23 | 12 | Polity 6: Parliament: the Two Houses, their Officers and Members | [PDF](P3-union-executive-parliament/23-parliament-houses.pdf) | — |
-| 24 | 13 | Polity 7: How Parliament Works: Bills, the Budget, Motions and Committees | [PDF](P3-union-executive-parliament/24-parliament-procedure.pdf) | — |
-| 25 | 14 | Polity 8: The States: Governor, Chief Minister and State Legislature | [PDF](P4-states-judiciary/25-state-executive-legislature.pdf) | — |
+| 22 | 12 | Polity 5: The Union Executive: President, Vice-President, PM and Council of Ministers | [PDF](P3-union-executive-parliament/22-union-executive.pdf) | [PDF](P3-union-executive-parliament/22-union-executive.hi.pdf) |
+| 23 | 12 | Polity 6: Parliament: the Two Houses, their Officers and Members | [PDF](P3-union-executive-parliament/23-parliament-houses.pdf) | [PDF](P3-union-executive-parliament/23-parliament-houses.hi.pdf) |
+| 24 | 13 | Polity 7: How Parliament Works: Bills, the Budget, Motions and Committees | [PDF](P3-union-executive-parliament/24-parliament-procedure.pdf) | [PDF](P3-union-executive-parliament/24-parliament-procedure.hi.pdf) |
+| 25 | 14 | Polity 8: The States: Governor, Chief Minister and State Legislature | [PDF](P4-states-judiciary/25-state-executive-legislature.pdf) | [PDF](P4-states-judiciary/25-state-executive-legislature.hi.pdf) |
 | 26 | 14 | Polity 9: The Judiciary: Supreme Court, High Courts, Judicial Review and the Collegium | [PDF](P4-states-judiciary/26-judiciary.pdf) | — |
 | 27 | 15 | Polity 10: Panchayati Raj and Urban Local Bodies | [PDF](P6-local-government/27-panchayati-raj.pdf) | — |
 | 28 | 15 | Polity 11: Community Development and Planning in India and Bihar | [PDF](P6-local-government/28-community-development-planning.pdf) | — |

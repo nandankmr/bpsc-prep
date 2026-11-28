@@ -123,6 +123,7 @@ The Lok Sabha counts heads; the Rajya Sabha counts states.
 </div>
 
 - SC and ST seats (Art 330) run to 2030; women's one-third (106th) waits for delimitation after Census 2027 ⚠️.
+- ⚠️ **Nov 2026:** the April 2026 bill to enlarge the Lok Sabha (131st Amendment) failed to get two-thirds. A new **132nd Amendment Bill** (Cabinet, 27 Nov 2026) proposes a uniform **50% rise** for every state (ceiling 850), keeping state shares on the **1971 census until 2051**.
 
 ### 2. Members: who may sit, who loses the seat · Prelims ×2
 
@@ -313,7 +314,7 @@ Only seven past MCQs exist on these topics; all are below.
 <div style="break-before: page"></div>
 
 ## Sources
-Constitution of India, as on date: Arts 79–105, 120–122, 249, 312; Fourth and Tenth Schedules (legislative.gov.in; constitutionofindia.net) · M. Laxmikanth, *Indian Polity* · Constituent Assembly Debates (Gopalaswami Ayyangar) · Representation of the People Act, 1951; Bihar Reorganisation Act, 2000 (India Code) · PRS, Bill Summary: Constitution (131st Amendment) Bill, 2026 · Supreme Court: *Kihoto Hollohan* (1992), *Jaya Bachchan* (2006), *Lily Thomas* (2013), *Sita Soren* (2024) · Gazette of India, 17 Apr 2026 (Deputy Chairman) · Drishti IAS, 18 Apr 2026 · Onmanorama, Business Standard (11 Mar 2026; 26 Jun 2024) · Tribune (12 Sep 2025) · AIR News (Census 2027) · BPSC 68th–71st papers and final answer keys (bpsc.bihar.gov.in).
+Constitution of India, as on date: Arts 79–105, 120–122, 249, 312; Fourth and Tenth Schedules (legislative.gov.in; constitutionofindia.net) · M. Laxmikanth, *Indian Polity* · Constituent Assembly Debates (Gopalaswami Ayyangar) · Representation of the People Act, 1951; Bihar Reorganisation Act, 2000 (India Code) · PRS, Bill Summary: Constitution (131st Amendment) Bill, 2026 · Supreme Court: *Kihoto Hollohan* (1992), *Jaya Bachchan* (2006), *Lily Thomas* (2013), *Sita Soren* (2024) · Gazette of India, 17 Apr 2026 (Deputy Chairman) · Drishti IAS, 18 Apr 2026 · Onmanorama, Business Standard (11 Mar 2026; 26 Jun 2024) · Tribune (12 Sep 2025) · AIR News (Census 2027) · BPSC 68th–71st papers and final answer keys (bpsc.bihar.gov.in) · On the 131st and 132nd Amendment Bills: Bar & Bench (Apr 2026), LiveLaw and Manorama Yearbook (28 Nov 2026).
 
 ## Answers
 
