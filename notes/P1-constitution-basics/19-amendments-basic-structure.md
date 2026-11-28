@@ -28,17 +28,17 @@
 
 A constitution too hard to change snaps; one too easy to change protects nobody from a passing majority. The framers chose a middle path in **Article 368**. A few matters, such as new states, need only an ordinary law. Most need a **special majority**: in each House, a majority of the total membership and two-thirds of the members present and voting. Provisions that hold the federation together, such as the President's election, the three Lists and the states' representation, also need half the state legislatures.
 
-The first test came from Bihar. Bihar's 1950 law abolishing zamindari was challenged by the Maharaja of Darbhanga, Kameshwar Singh, and in March 1951 the **Patna High Court** struck it down as violating equality. Nehru's government replied with the **First Amendment (1951)** and a Ninth Schedule: laws placed in it could not be challenged for breaking Fundamental Rights. The Bihar Land Reforms Act became entry number one.
+The first test came from Bihar. The Maharaja of Darbhanga, Kameshwar Singh, challenged Bihar's 1950 law abolishing zamindari. In March 1951 the **Patna High Court** struck it down as violating equality. Nehru's government replied with the **First Amendment (1951)** and a Ninth Schedule. Laws placed in it could not be challenged for breaking Fundamental Rights. The Bihar Land Reforms Act became entry number one.
 
 Could Parliament take away Fundamental Rights? In 1951 and 1965 the Supreme Court said yes. In 1967, in **Golaknath**, eleven judges reversed this by six to five: Fundamental Rights were beyond Parliament's reach. Parliament struck back with the 24th Amendment (1971): it could amend any part.
 
-The showdown came in **Kesavananda Bharati** (24 April 1973): thirteen judges, seven to six. Parliament, they held, can amend any part, Fundamental Rights included, but cannot destroy the **basic structure**: features such as judicial review, federalism, secularism and free elections, named case by case.
+The showdown came in **Kesavananda Bharati** (24 April 1973): thirteen judges, seven to six. Parliament, they held, can amend any part, Fundamental Rights included, but cannot destroy the **basic structure**. Its features, such as judicial review, federalism, secularism and free elections, are named case by case.
 
 In 1975, during the Emergency, the court struck down an amendment that shielded the Prime Minister's election. The **42nd Amendment (1976)** then rewrote so much that it was called a "mini-Constitution". It added "socialist", "secular" and "integrity" to the Preamble and declared Parliament's amending power unlimited. In **Minerva Mills (1980)** the court struck that clause down: a limited power to amend is itself part of the basic structure.
 
-Most amendments are not battles. The 52nd (1985) added the anti-defection law, the Tenth Schedule; in 2003 it was tightened and ministries were capped at 15% of the House. Others created panchayats and GST. The 104th (2019) ended the nomination of Anglo-Indians to the Lok Sabha, and the **106th (2023)** reserved one-third of seats for women. The bar is real: in April 2026 a bill to bring women's reservation forward won 298 votes to 230 and failed; two-thirds of 528 is 352.
+Most amendments are not battles. The 52nd (1985) added the anti-defection law, the Tenth Schedule. In 2003 it was tightened and ministries were capped at 15% of the House. Others created panchayats and the Goods and Services Tax (GST). The 104th (2019) ended the nomination of Anglo-Indians to the Lok Sabha, and the **106th (2023)** reserved one-third of seats for women. In April 2026 a bill to bring women's reservation forward won 298 votes to 230. It failed because two-thirds of the 528 voting is 352.
 
-Two ideas guard the spirit. Indian secularism is not a wall: the state keeps a principled distance from every faith but can step in to end discrimination. **S. R. Bommai (1994)** made it part of the basic structure. And in 1948 Ambedkar warned, borrowing from the historian George Grote, that **constitutional morality** "is not a natural sentiment. It has to be cultivated." In 2018 courts used it against a law and a custom that popular morality had kept.
+Two ideas guard the spirit. Indian secularism is not a wall: the state keeps a principled distance from every faith but steps in to end discrimination. **S. R. Bommai (1994)** made it part of the basic structure. And in 1948 Ambedkar warned, borrowing from the historian George Grote, that **constitutional morality** "is not a natural sentiment. It has to be cultivated." In 2018 courts used it against a law and a custom that popular morality had kept.
 
 > **Close the page and write five lines:** the three routes, Bihar and the First Amendment, Golaknath to Kesavananda, the Emergency and Minerva Mills, secularism and constitutional morality.
 
@@ -46,9 +46,9 @@ Two ideas guard the spirit. Indian secularism is not a wall: the state keeps a p
 
 ## The picture: three gates an amendment must pass
 
-Every amendment passes Parliament; federal ones also pass the states; and the court can still stop anything that touches the basic structure.
+Parliament first, then the states for federal parts, then the court.
 
-<div style="width:92%">
+<div style="width:88%">
 <svg viewBox="0 0 700 272" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="10.5">
 <defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d232b"/></marker></defs>
 <rect x="150" y="6" width="540" height="40" rx="5" fill="#f2f4f6" stroke="#5b6573" stroke-dasharray="5 4"/>
@@ -89,7 +89,7 @@ Every amendment passes Parliament; federal ones also pass the states; and the co
 <path d="M456,123 L475,123" stroke="#1d232b" stroke-width="2" marker-end="url(#ar)"/>
 <path d="M570,123 L587,123" stroke="#1d232b" stroke-width="2" marker-end="url(#ar)"/>
 <path d="M224,176 L224,198 L524,198 L524,161" stroke="#1d232b" stroke-width="1.6" fill="none" stroke-dasharray="6 4" marker-end="url(#ar)"/>
-<text x="380" y="214" text-anchor="middle" font-weight="bold">ROUTE 2 (dashed): most of the Constitution, e.g. Fundamental Rights, DPSPs</text>
+<text x="380" y="214" text-anchor="middle" font-weight="bold">ROUTE 2 (dashed): most of the Constitution, e.g. Fundamental Rights, Directive Principles</text>
 <text x="388" y="62" text-anchor="middle" font-weight="bold">ROUTE 3 (federal): President's election, Lists, states' seats, courts, GST Council</text>
 <rect x="6" y="226" width="330" height="42" rx="5" fill="#fff6e5" stroke="#c98a1b"/>
 <text x="16" y="243"><tspan font-weight="bold">FELL AT GATE 1:</tspan> 131st Bill, Lok Sabha, 17 Apr 2026</text>
@@ -113,7 +113,7 @@ Every amendment passes Parliament; federal ones also pass the states; and the co
 <line x1="20" y1="56" x2="690" y2="56" stroke="#1d232b" stroke-width="2"/>
 <g fill="#1d232b"><circle cx="40" cy="56" r="3.5"/><circle cx="100" cy="56" r="3.5"/><circle cx="150" cy="56" r="3.5"/><circle cx="200" cy="56" r="3.5"/><circle cx="250" cy="56" r="3.5"/><circle cx="300" cy="56" r="3.5"/><circle cx="345" cy="56" r="3.5"/><circle cx="390" cy="56" r="3.5"/><circle cx="430" cy="56" r="3.5"/><circle cx="470" cy="56" r="3.5"/><circle cx="520" cy="56" r="3.5"/><circle cx="575" cy="56" r="3.5"/><circle cx="625" cy="56" r="3.5"/><circle cx="672" cy="56" r="3.5"/></g>
 <g text-anchor="middle">
-<text x="40" y="44">1951</text><text x="40" y="31">◆ 1st Amdt</text><text x="40" y="19">Ninth Schedule</text>
+<text x="40" y="44">1951</text><text x="40" y="31">◆ First</text><text x="40" y="19">Ninth Schedule</text>
 <text x="200" y="44">1971</text><text x="200" y="31">24th</text>
 <text x="345" y="44">1976</text><text x="345" y="31">42nd</text>
 <text x="390" y="44">1978</text><text x="390" y="20">44th</text>
@@ -143,13 +143,13 @@ Every amendment passes Parliament; federal ones also pass the states; and the co
 
 | Route | Votes needed | Used for |
 |---|---|---|
-| Simple majority | As for any law (outside Art 368) | New states, boundaries, names (Arts 2–4) · Legislative Councils (Art 169) · Fifth, Sixth Schedules |
-| ★ Special majority | Art 368(2), **each House separately**: majority of **total membership** + **two-thirds present and voting** | Most of the Constitution: Fundamental Rights, DPSPs |
-| ★ Special + **half the states** | As above, then half the state legislatures (simple majority) | **President's election** (Arts 54, 55) · executive power (73, 162) · **GST Council** (279A) · Supreme Court, High Courts · **any List** of the Seventh Schedule · **states' representation** in Parliament · Art 368 itself |
+| Simple majority | As for any law (outside Art 368) | New states, boundaries, names (Arts 2–4) · Legislative Councils (Art 169) · Fifth and Sixth Schedules |
+| ★ Special majority | Art 368(2), **each House separately**: majority of **total membership** and **two-thirds present and voting** | Most of the Constitution: Fundamental Rights, Directive Principles of State Policy (DPSPs) |
+| ★ Special + **half the states** | As above, then half the state legislatures (simple majority) | **President's election** (Arts 54, 55), executive power (73, 162), higher courts · **any List** (Seventh Schedule), **GST Council** (279A), **states' representation** in Parliament · Art 368 |
 
 </div>
 
-- **Procedure:** bill only in Parliament, no prior nod; **no joint sitting**; President **must assent** (24th, 1971); states: **no time limit**. Source: **South Africa**. *Critics:* no special body or referendum; states cannot propose.
+- **Procedure:** bill only in Parliament, no prior permission, **no joint sitting**. The President **must assent** (24th, 1971); states have **no time limit**. From **South Africa**. *Critics:* no special body or referendum; states cannot propose.
 
 ### 2. The tug of war: Parliament against the Court · Prelims ×1, Mains ×3
 
@@ -157,31 +157,32 @@ Every amendment passes Parliament; federal ones also pass the states; and the co
 
 | Case or amendment | Year | What it decided |
 |---|---|---|
-| *Shankari Prasad* · *Sajjan Singh* | 1951 · 1965 | Amendments may touch Fundamental Rights: an amendment is not "law" under Art 13 |
-| ★ ***Golaknath*** | **1967** | **11 judges, 6:5**: Parliament **cannot abridge** Fundamental Rights |
-| 24th Amendment | 1971 | Parliament may amend any part (Arts 13(4), 368) |
-| ★ ***Kesavananda Bharati*** | **24 Apr 1973** | **13 judges, 7:6**: any part may be amended, **not the basic structure** |
-| *Indira Gandhi v. Raj Narain* | 1975 | 39th Amendment's shield for the PM's election struck: free elections are basic |
-| ★ ***Minerva Mills*** | **1980** | 42nd's Art 368(4)–(5) struck: **limited amending power** is basic |
-| *Waman Rao* · *I. R. Coelho* | 1981 · 2007 | The test covers amendments from 24 April 1973, so post-1973 Ninth Schedule laws are open to review (Coelho, 9 judges) |
-| *NJAC case* | 2015 | 4:1, 99th Amendment struck: judicial independence is basic |
+| *Shankari Prasad* · *Sajjan Singh* | 1951 · 1965 | Parliament can amend Fundamental Rights, because an amendment is not "law" under Art 13 (laws breaking rights are void) |
+| ★ ***Golaknath*** | **1967** | Parliament **cannot cut down (abridge)** Fundamental Rights; **11 judges, 6:5** |
+| 24th Amendment | 1971 | Reversed Golaknath: Parliament amends any part (Arts 13(4), 368) |
+| ★ ***Kesavananda Bharati*** | **24 Apr 1973** | Any part can be amended, **but not the basic structure** (the core identity); **13 judges, 7:6** |
+| *Indira Gandhi v. Raj Narain* | 1975 | Struck down the 39th Amendment's shield for the Prime Minister's election, because free elections are basic |
+| ★ ***Minerva Mills*** | **1980** | 42nd's review ban struck (Art 368(4)–(5)): **limited amending power** is basic |
+| *Waman Rao* · *I. R. Coelho* | 1981 · 2007 | The basic-structure test covers amendments from 24 April 1973. So Ninth Schedule laws added since then face court review (Coelho, 9 judges) |
+| *NJAC case* | 2015 | Struck down the 99th Amendment's National Judicial Appointments Commission (NJAC), because judicial independence is basic; 4:1 |
 
 </div>
 
-- **Basic features (no closed list):** supremacy of the Constitution, secularism, federalism, judicial review, free elections, independent judiciary. In Jan 2023 Vice-President **Jagdeep Dhankhar** called Kesavananda a bad precedent; the Chief Justice called it a "North Star".
+- **Basic features (no closed list):** constitutional supremacy, secularism, federalism, judicial review, free elections, independent judiciary. In Jan 2023 Vice-President **Jagdeep Dhankhar** called Kesavananda a bad precedent; the Chief Justice, a "North Star".
 
 ### 3. Key amendments · Prelims ×7, Mains ×4
 
 | No. | Year | What it did |
 |---|---|---|
-| ★ ◆ 1st | 1951 | After the Patna High Court struck down Bihar's land law (*Kameshwar Singh v. State of Bihar*, 1951): **Arts 31A, 31B, Ninth Schedule**, **Bihar Land Reforms Act = entry 1**; curbs on free speech |
-| ★ 42nd | 1976 | Preamble: **socialist, secular, integrity**; **ten Fundamental Duties** (Art 51A); DPSPs 39A, 43A, 48A; five subjects to the Concurrent List |
-| 44th | 1978 | **Right to property** out of Fundamental Rights (now Art 300A); "armed rebellion" replaces "internal disturbance" |
-| ★ 52nd · 91st | 1985 · 2003 | **Anti-defection, Tenth Schedule**; the 91st ended "splits" and **capped ministries at 15%** (at least 12 in a state) |
-| ★ 104th | 2019 | SC/ST seats extended to 2030; **Anglo-Indian nomination ended** |
+| ★ ◆ 1st | 1951 | Reply to the Patna High Court's ruling against Bihar's land law (*Kameshwar Singh v. State of Bihar*, 1951). Added **Arts 31A, 31B and the Ninth Schedule**; the **Bihar Land Reforms Act is entry 1**. Also added curbs on free speech |
+| ★ 42nd | 1976 | Added **socialist, secular, integrity** to the Preamble and **ten Fundamental Duties** (Art 51A). New DPSPs 39A, 43A, 48A. Moved five subjects to the Concurrent List |
+| 44th | 1978 | Moved the **right to property** out of Fundamental Rights (now Art 300A). Emergency ground: "armed rebellion" replaced "internal disturbance" |
+| ★ 52nd · 91st | 1985 · 2003 | 52nd: **anti-defection law, Tenth Schedule**. 91st: ended the "split" escape (a one-third breakaway) and **capped ministries at 15%** (at least 12 in a state) |
+| ★ 104th | 2019 | Scheduled Caste and Tribe seats to 2030; **Anglo-Indian nomination ended** |
 | ★ 106th | 2023 | **One-third of seats for women** (Lok Sabha, assemblies, Delhi) for 15 years, after the next delimitation |
 
-- **Others:** 7th (1956) states reorganised · 61st (1988) voting age 18 · 73rd/74th (1992) panchayats, towns · 86th (2002) Art 21A · 101st (2016) GST · 103rd (2019) EWS 10% · 105th (2021) OBC lists to states.
+- **Others:** 7th (1956) states reorganised; 61st (1988) voting age 18; 73rd, 74th (1992) panchayats, towns.
+- **Also:** 86th (2002) education, Art 21A; 101st (2016) GST; 103rd (2019) 10% for economically weaker sections (EWS); 105th (2021) backward-class lists to states.
 - **Latest (Nov 2026): the 106th.** The 131st Bill failed (17 Apr 2026); the 129th and 130th Bills sat with joint committees at last report ⚠️.
 
 ### 4. Secularism, the Indian way · Mains ×1
@@ -192,25 +193,25 @@ Every amendment passes Parliament; federal ones also pass the states; and the co
 |---|---|---|
 | State and religion | A wall between them | **"Principled distance"**: the state steps in for equality |
 | Attitude | Neutral, indifferent | **Equal respect for all faiths** |
-| Reform | Not the state's business | Allowed: Art 17, Art 25(2); community rights (Arts 25–30) |
+| Reform | Not the state's business | Allowed: ending untouchability (Art 17), social reform (Art 25(2)); communities keep rights (Arts 25–30) |
 
 </div>
 
 - The **word** came with the 42nd (1976), upheld in *Balram Singh* (2024). *"Dynamic secularism"*: the line is redrawn case by case.
-- ★ **S. R. Bommai** (1994, 9 judges): secularism is **basic structure**; a state government acting against it can be dismissed under Art 356, which is open to judicial review.
+- ★ **S. R. Bommai** (1994, 9 judges): secularism is **basic structure**; a state government defying it can be dismissed (Article 356, open to court review).
 
 ### 5. Constitutional morality · Mains ×1
 
-- ★ **Ambedkar, 4 November 1948**, after the historian **George Grote**: "paramount reverence for the forms of the constitution". Being weak, it made the Constitution spell out detail.
-- **Courts:** constitutional values beat popular morality: *Naz Foundation* (Delhi HC, 2009), *Navtej Singh Johar* (2018) on Section 377.
-- *Sabarimala* (2018, 4:1): women aged 10–50 allowed in; Justice Indu Malhotra dissented. A nine-judge bench reserved judgment on 14 May 2026 ⚠️. Critics: the idea is vague.
+- ★ **Ambedkar, 4 November 1948**, after the historian **George Grote**: "paramount reverence for the forms of the constitution". Indians had yet to learn it, so the Constitution spells out detail. Critics call the idea vague.
+- **Courts** ranked constitutional over popular morality on Section 377 (the gay-sex ban): *Naz Foundation* (Delhi High Court, 2009), *Navtej Singh Johar* (2018).
+- *Sabarimala* (2018, 4:1) let in women aged 10–50 (Justice Indu Malhotra dissented). A nine-judge bench reserved judgment on 14 May 2026 ⚠️.
 
 ## Traps and don't-confuse
 
-- Laws under **Arts 2–4 and 169** change the text but are **not Art 368 amendments**.
+- Laws under **Articles 2–4 and 169** amend the text, but **not under Article 368**.
 - Basic structure: **Kesavananda (1973, 7:6)**, not Golaknath (1967, 6:5).
-- 42nd: **ten** duties (the 86th added one) and DPSPs **39A, 43A, 48A** (Art 47 is original).
-- **Bill ≠ amendment number:** the failed "131st" was a bill. **Tenth Schedule** = 52nd; **15% cap** = 91st.
+- 42nd: **ten** duties (the 86th added the eleventh); DPSPs **39A, 43A, 48A**, not Article 47 (original).
+- **Bill number is not amendment number:** the failed "131st" was a bill. **Tenth Schedule**: 52nd; **15% cap**: 91st.
 
 ## Exam corner
 
@@ -302,14 +303,15 @@ Prelims: nine questions (69th, 70th, re-exam); five are below, repeats left out.
 
 | Topic | Remember |
 |---|---|
-| Three routes | Simple majority (Arts 2–4, 169) · ★ **special majority**: majority of total membership + 2/3 present and voting, each House · ★ + **half the states**: President's election, Lists, states' representation, courts, GST Council, Art 368 |
-| Procedure | Parliament only · no joint sitting · President must assent (24th, 1971) · states: no time limit |
-| The struggle | Shankari Prasad 1951 → Sajjan Singh 1965 → ★ **Golaknath 1967** (6:5) → 24th 1971 → ★ **Kesavananda, 24 Apr 1973** (13 judges, 7:6) → Raj Narain 1975 → 42nd 1976 → ★ **Minerva Mills 1980** → Waman Rao 1981 → Coelho 2007 → NJAC 2015 |
-| Amendments | ★ ◆ **1st 1951** (Ninth Schedule; Bihar's Act entry 1) · ★ **42nd 1976** · 44th 1978 · ★ **52nd** (Tenth Schedule) · 91st (15%) · 61st (18) · 86th (21A) · 101st (GST) · 103rd (EWS) · ★ **104th** (Anglo-Indians) · ★ **106th 2023** (women): the latest |
+| Three routes | Simple majority (Arts 2–4, 169) · ★ **special majority**: in each House, majority of total membership and 2/3 present and voting · ★ special majority and **half the states**: President's election, Lists, states' representation, courts, Goods and Services Tax (GST) Council, Art 368 |
+| Procedure | Bill in Parliament only, no joint sitting · President must assent (24th, 1971) · states: no time limit |
+| The struggle | Shankari Prasad 1951 → Sajjan Singh 1965 → ★ **Golaknath 1967** (6:5) → 24th 1971 → ★ **Kesavananda, 24 Apr 1973** (13 judges, 7:6) → Raj Narain 1975 → 42nd 1976 → ★ **Minerva Mills 1980** → Waman Rao 1981 → Coelho 2007 → National Judicial Appointments Commission (NJAC) case 2015 |
+| Landmark amendments | ★ ◆ **1st 1951**: Ninth Schedule, Bihar's Act entry 1 · ★ **42nd 1976**: mini-Constitution · 44th 1978: property out of Fundamental Rights |
+| Match the number | ★ **52nd** Tenth Schedule, 91st 15% cap · 61st age 18, 86th Art 21A, 101st GST · 103rd economically weaker sections, ★ **104th** Anglo-Indians, ★ **106th 2023** women (the latest) |
 | Secularism | Principled distance, equal respect · word added 1976 · ★ **S. R. Bommai 1994** |
-| Constitutional morality | ★ **Ambedkar, 4 Nov 1948**, from Grote · Naz 2009 · Navtej 2018 · Sabarimala 2018 |
+| Constitutional morality | ★ **Ambedkar, 4 Nov 1948**, from Grote · Section 377: Naz 2009, Navtej 2018 · Sabarimala 2018 |
 
-**Mnemonics:** half-the-states list = "**Please Elect Clean Leaders, Respect GST Amendments**": President's election, Executive power, Courts, Lists, Representation, GST Council, Article 368. · Case order = "**Some Smart Girls Keep India's Magna Carta Well Cared, Nicely**": Shankari, Sajjan, Golaknath, Kesavananda, Indira, Minerva, Waman Rao, Coelho, NJAC.
+**Mnemonic:** half-the-states list = "**Please Elect Clean Leaders, Respect GST Amendments**": President's election, Executive power, Courts, Lists, Representation, GST Council, Article 368.
 
 **Review:** ☐ next day · ☐ 1 week · ☐ 1 month
 
