@@ -26,17 +26,18 @@
 
 ## The story (read this first)
 
-In 1905, when Curzon partitioned Bengal, Bihar was still a corner of the Bengal Presidency, where Bengalis held most posts open to Indians. Bihar's educated men wanted not the partition undone but **a province of their own**. Sachchidananda Sinha and Mahesh Narayan argued for it in *The Bihar Times*, and in 1908 the first Bihar Provincial Conference, with **Ali Imam** in the chair, demanded separation. Hindus and Muslims campaigned together, with petitions and the press.
+In 1905, when Curzon partitioned Bengal, Bihar was a corner of the Bengal Presidency, where Bengalis held most posts open to Indians. Bihar's educated men wanted not a reversal but **a province of their own**. Sachchidananda Sinha and Mahesh Narayan argued for it in *The Bihar Times*. In 1908 the first Bihar Provincial Conference, with **Ali Imam** in the chair, demanded separation. Hindus and Muslims campaigned together, with petitions and the press.
 
-The Delhi Durbar of December 1911 gave them their wish. Bihar and Orissa was proclaimed a province on **22 March 1912**, now Bihar Diwas, and came into force on 1 April, with Patna as its capital and Charles Bayley as Lieutenant-Governor. The new province built its own institutions fast: the **Patna High Court** opened in 1916 and Patna University in 1917. In 1920 Lord S. P. Sinha became its Governor, the first Indian to govern a province.
+The Delhi Durbar of December 1911 gave them their wish. Bihar and Orissa was proclaimed a province on **22 March 1912**, now Bihar Diwas. It came into force on 1 April, with Patna as capital and Charles Bayley as Lieutenant-Governor. The new province built its own institutions fast: the **Patna High Court** opened in 1916 and Patna University in 1917. In 1920 Lord S. P. Sinha became its Governor, the first Indian to govern a province.
 
-Bihar then entered the national story at every turn. Gandhi began his Indian satyagraha at Champaran in 1917 with Rajendra Prasad, Braj Kishore Prasad and Anugrah Narayan Sinha beside him, and those lawyers became Bihar's Congress leaders. Bihar Vidyapith and the Sadaqat Ashram opened in 1921, the Congress met at Gaya in 1922, and in 1929 **Swami Sahajanand Saraswati** founded the Bihar Kisan Sabha at the Sonepur fair.
+Bihar then entered the national story at every turn. Gandhi began his first satyagraha in India at Champaran in 1917, with Rajendra Prasad, Braj Kishore Prasad and Anugrah Narayan Sinha beside him. Those lawyers became Bihar's Congress leaders. Bihar Vidyapith and the Sadaqat Ashram opened in 1921, and the Congress met at Gaya in 1922. In 1929 **Swami Sahajanand Saraswati** founded the Bihar Kisan Sabha at the Sonepur fair.
 
-Civil Disobedience reached the villages. With no sea for salt, they refused the chaukidari tax. At Bihpur, in Bhagalpur, the police seized the Congress ashram in 1930 and beat Rajendra Prasad with lathis. When the movement revived in 1932, crowds gathered at the police station at **Tarapur** in Munger to hoist the tricolour on it; on 15 February the police fired, and 34 people died.
+Civil Disobedience reached the villages. With no sea to make salt, villagers refused the chaukidari tax (paid for village watchmen). At Bihpur, in Bhagalpur, the police seized the Congress ashram in 1930 and beat Rajendra Prasad with lathis. When the movement revived in 1932, crowds gathered to hoist the tricolour on the police station at **Tarapur**, Munger. On 15 February the police fired, and 34 people died.
 
-The 1935 Act reshaped the province. Orissa was cut away on 1 April 1936, and James Sifton became the first Governor of Bihar alone. In July 1937 **Shri Krishna Sinha**, the "Bihar Kesari", formed Bihar's first Congress ministry, and the Kisan Sabha's Bakasht struggles soon tested it.
+The 1935 Act reshaped the province. Orissa was cut away on 1 April 1936, and James Sifton became the first Governor of Bihar alone. In July 1937 **Shri Krishna Sinha**, the "Bihar Kesari", formed Bihar's first Congress ministry. The Kisan Sabha's Bakasht struggles, for land zamindars took from tenants, soon tested it.
 
-Quit India in 1942 found Bihar ready. On 11 August seven students died at the Patna Secretariat. Across the districts crowds tore up railway lines, cut telegraph wires and marched on police stations to plant the flag, at Siwan, Minapur and Bikram among many others, often paying with their lives. The government answered with firing, collective fines and thousands of arrests. In November **Jayaprakash Narayan** escaped from Hazaribagh jail to lead the underground.
+Quit India in 1942 found Bihar ready. On 11 August seven students died at the Patna Secretariat. Across the districts crowds tore up railway lines, cut telegraph wires and marched on police stations to plant the flag. At Siwan, Minapur, Bikram and elsewhere, many paid with their lives.
+ The government answered with firing, collective fines and thousands of arrests. In November **Jayaprakash Narayan** (JP) escaped from Hazaribagh jail to lead the underground.
 
 When the Constituent Assembly met on 9 December 1946, Sachchidananda Sinha, who had campaigned for the province forty years earlier, took the chair. Two days later **Rajendra Prasad** was elected its president. Bihar had won itself a province, and then helped to make a nation.
 
@@ -84,32 +85,32 @@ When the Constituent Assembly met on 9 December 1946, Sachchidananda Sinha, who 
 
 ### 1. Making Bihar, 1905–1937 · Prelims ×6
 
-Bihar's leaders, hoping for a hearing from British officials, kept to constitutional methods and largely aloof from Swadeshi.
+Bihar's leaders kept to constitutional methods and largely stayed out of Swadeshi, because they hoped British officials would listen.
 
 | When | What | Remember |
 |---|---|---|
 | 1894 ⚠️ | *The Bihar Times* | **Mahesh Narayan** (editor), **Sachchidananda Sinha**; their 1906 pamphlet |
-| 1908 | First Bihar Provincial Conference | President **Ali Imam** ⚠️ (one source: Hasan Imam); Law Member, 1910 |
-| ★ 1912 | Bihar and Orissa | Durbar, 12 Dec 1911; **proclaimed 22 Mar** (Bihar Diwas), **in force 1 Apr 1912**; Lieutenant-Governor **Charles Bayley** |
-| ★ 1916 | **Patna High Court** | Stone laid 1 Dec 1913; opened 3 Feb, Letters Patent 9 Feb 1916; Chief Justice Chamier |
-| ★ 1917 | **Patna University** | **1 Oct 1917**; seventh-oldest in India; Bihar, Orissa, Nepal |
-| ★ 1920 | Governor's province | **Lord S. P. Sinha**, first Indian Governor of a province (to 1921) |
-| ★ 1936 | Orissa out, 1 Apr | **James Sifton** (Governor since 1932): first **Governor of Bihar** |
-| 1937 | Two houses | 1935 Act, s. 60 (BPSC's key: 1919 ⚠️); Council chairman **Rajiv Ranjan Sinha** |
+| 1908 | First Bihar Provincial Conference | President **Ali Imam** ⚠️ (one source: Hasan Imam); he became Law Member in 1910 |
+| ★ 1912 | Bihar and Orissa | Announced at the Durbar, 12 Dec 1911. **Proclaimed 22 Mar** (Bihar Diwas); **in force 1 Apr 1912**. Lieutenant-Governor: **Charles Bayley** |
+| ★ 1916 | **Patna High Court** | Foundation stone 1 Dec 1913. Opened 3 Feb 1916; Letters Patent (its royal charter) 9 Feb. Chief Justice: Chamier |
+| ★ 1917 | **Patna University** | Founded **1 Oct 1917**, India's seventh-oldest; it covered Bihar, Orissa and Nepal |
+| ★ 1920 | Becomes a Governor's province | **Lord S. P. Sinha** (to 1921): the first Indian to govern a province |
+| ★ 1936 | Orissa out, 1 Apr | **James Sifton**, Governor since 1932, becomes the first **Governor of Bihar** |
+| 1937 | Two-house legislature | Second house created by the 1935 Act (section 60) ⚠️. First elected Council chairman: **Rajiv Ranjan Sinha** |
 
 ### 2. Bihar's thread at a glance · Prelims ×10, Mains ×3
 
-| Year | Remember |
+| Year | What happened |
 |---|---|
-| 1908 | Muzaffarpur bomb (30 Apr): Khudiram Bose, Prafulla Chaki |
-| 1912 | Bankipur Congress, first in Bihar: R. N. Mudholkar |
-| 1917 | **Champaran**: Raj Kumar Shukla, tinkathia, Batak Mian; Agrarian Committee |
-| 1918 | Annie Besant tours Bihar for Home Rule; Hasan Imam presides, Bombay |
-| 1919–21 | Swami Vidyanand vs the Darbhanga Raj; Bihar Vidyapith, Sadaqat Ashram |
-| 1922–28 | Gaya Congress (C. R. Das); Yogendra Shukla, HSRA; Ali Imam, Nehru Committee |
-| 1929–34 | Kisan Sabha, Sonepur (Sahajanand); Nakhas Pind salt; CSP at Patna (JP) |
-| 1937–40 | Yunus, then S. K. Sinha; quit Feb 1938 over prisoners; Ramgarh (Azad) |
-| 1946 | Bihar riots (Oct–Nov); Constituent Assembly: Sinha 9 Dec, Prasad 11 Dec |
+| 1908 | Khudiram Bose and Prafulla Chaki throw the Muzaffarpur bomb (30 Apr) |
+| 1912 | Bankipur hosts Bihar's first Congress session; president R. N. Mudholkar |
+| 1917 | **Champaran**: Raj Kumar Shukla invites Gandhi against tinkathia (indigo forced on 3/20 of land). Cook Batak Mian is credited with refusing to poison Gandhi ⚠️. Result: the Agrarian Committee |
+| 1918 | Annie Besant tours Bihar for Home Rule. Hasan Imam presides over the Congress at Bombay |
+| 1919–⁠21 | Swami Vidyanand leads peasants against the Darbhanga Raj. Bihar Vidyapith and Sadaqat Ashram open |
+| 1922–⁠28 | Gaya Congress (C. R. Das). Yogendra Shukla joins the Hindustan Socialist Republican Association (HSRA). Ali Imam on the Nehru Committee |
+| 1929–⁠34 | Sahajanand founds the Kisan Sabha, Sonepur. Salt made at Nakhas Pind, Patna. The Congress Socialist Party (CSP) forms at Patna; JP secretary |
+| 1937–⁠40 | Yunus's short ministry, then S. K. Sinha's; it resigns in Feb 1938 over freeing prisoners. Azad presides at Ramgarh |
+| 1946 | Communal riots (Oct–Nov). Constituent Assembly: Sinha chairs, 9 Dec; Prasad elected president, 11 Dec |
 
 ### 3. Civil Disobedience in Bihar, 1930–1934 · Prelims ×2
 
@@ -117,49 +118,49 @@ Bihar's leaders, hoping for a hearing from British officials, kept to constituti
 
 | When | Where | What happened |
 |---|---|---|
-| Apr 1930 | Champaran, Saran | Token salt, then **no chaukidari tax** |
-| 1930 | The press | *Gharib Hindustan* banned; author **Mohd. Wali Hassan** (BPSC) |
-| 1930 | Women | Chandravati Devi (Muzaffarpur) tours for picketing |
-| May–Jun 1930 | **Bihpur** (Bhagalpur) | Swaraj Ashram seized; **Rajendra Prasad** lathi-charged |
-| ★ 1932 | **Tarapur** (Munger) | **15 Feb**: ~4,000 came to flag the thana; firing, **34 dead**; Shahid Diwas |
+| Apr 1930 | Champaran, Saran | Salt made as a token, then **chaukidari tax refused** |
+| 1930 | The press | *Gharib Hindustan* banned; its author, **Mohd. Wali Hassan** |
+| 1930 | Women | Chandravati Devi of Muzaffarpur tours to organise picketing |
+| May–⁠Jun 1930 | **Bihpur** (Bhagalpur) | Police seize the Swaraj Ashram and lathi-charge **Rajendra Prasad** |
+| ★ 1932 | **Tarapur** (Munger) | **15 Feb**: about 4,000 come to flag the thana (police station). Police fire; **34 dead**; Shahid Diwas |
 
 </div>
 
 ### 4. Quit India in Bihar, district by district · Prelims ×2, Mains ×2
 
-Bihar was the storm centre of 1942. Linlithgow: "by far the most serious rebellion since 1857".
+Bihar was the storm centre of 1942. Viceroy Linlithgow called it "by far the most serious rebellion since 1857".
 
 <div style="break-inside: avoid">
 
 | Where | What happened |
 |---|---|
-| ★ Bikram thana (Patna dist.) | **Rangnath Sharma** (alias Raghunath) killed hoisting the flag |
-| ★ Siwan (then Saran) | Husband shot on the march; **Tara Rani Srivastava** raised the flag |
-| Minapur (Muzaffarpur) | Thana stormed; officer-in-charge Waller killed |
-| Railways, wires | Lines torn up, stations burnt; north Bihar cut off for days ⚠️ |
-| ★ Hazaribagh (Jharkhand) | **JP** and five others over the jail wall, Diwali night, Nov 1942 ⚠️; **Azad Dasta** |
+| ★ Bikram thana (Patna dist.) | **Rangnath Sharma** (alias Raghunath) killed hoisting the flag |
+| ★ Siwan (then Saran) | **Tara Rani Srivastava** raised the flag after her husband was shot on the march |
+| Minapur (Muzaffarpur) | A crowd stormed the thana and killed its officer-in-charge, Waller |
+| Railways, wires | Lines torn up and stations burnt; north Bihar cut off for days ⚠️ |
+| ★ Hazaribagh (Jharkhand) | **JP** and five others climbed the jail wall on Diwali night, Nov 1942 ⚠️. He then trained the **Azad Dasta** (guerrilla squads) |
 
 </div>
 
-- **Repression:** firing, **collective fines**, arrests; aircraft fired on crowds five times, mostly on eastern railways ⚠️.
+- **Repression:** firing, **collective fines** and thousands of arrests. Aircraft fired on crowds five times, mostly along eastern railway lines ⚠️.
 
 ### 5. Bihar's leaders: who, what, the hook · Prelims ×8
 
 <div style="break-inside: avoid">
 
-| Leader | Known for → exam hook |
-|---|---|
-| ★ **Rajendra Prasad** | Champaran; Bihpur; Congress president 1934 → **Assembly president**, 11 Dec 1946 |
-| ★ **Sachchidananda Sinha** | Separation; *Searchlight* (1918) ⚠️ → **Chaired the Assembly's first sitting**, 9 Dec 1946 |
-| Mazharul Haque | Quit the Council over Rowlatt → **Sadaqat Ashram** (1921) |
-| Hasan, Ali Imam | Brothers; Hasan presided, Bombay 1918 → Ali: Nehru Committee |
-| Braj Kishore Prasad | Champaran, with Gandhi → Father of **Prabhavati Devi**, JP's wife |
-| Anugrah Narayan Sinha | Deputy Premier, Finance, 1937 → **"Bihar Vibhuti"** |
-| ★ **Shri Krishna Sinha** | Premier, 1937; first satyagrahi of 1940 ⚠️ → **"Bihar Kesari"** |
-| Sahajanand Saraswati | Kisan Sabha 1929; AIKS 1936 → *Lok Sangraha*, *Hunkar* |
-| Karyanand Sharma | Bakasht, 1936–39 → **Barahiya Tal** (Lakhisarai) |
-| Rahul Sankrityayan | Bakasht; jailed 1939 → **Amwari** (Saran ⚠️) |
-| Basawon Singh | HSRA, then Bihar CSP (1934) → Socialist, trade unionist |
+| Leader | Known for | Exam hook |
+|---|---|---|
+| ★ **Rajendra Prasad** | Champaran; Bihpur; Congress president 1934 | **Assembly president**, 11 Dec 1946 |
+| ★ **Sachchidananda Sinha** | Separation campaign; *Searchlight* (1918) ⚠️ | **Chaired its first sitting**, 9 Dec 1946 |
+| Mazharul Haque | Quit the Council over the Rowlatt Act | Founded **Sadaqat Ashram** (1921) |
+| Hasan, Ali Imam | Brothers; Hasan presided at Bombay, 1918 | Ali sat on the Nehru Committee |
+| Braj Kishore Prasad | With Gandhi at Champaran | Father of **Prabhavati Devi**, JP's wife |
+| Anugrah Narayan Sinha | Deputy Premier (Finance), 1937 | **"Bihar Vibhuti"** |
+| ★ **Shri Krishna Sinha** | Premier, 1937; Bihar's first satyagrahi, 1940 ⚠️ | **"Bihar Kesari"** |
+| Sahajanand Saraswati | Kisan Sabha, 1929; All India Kisan Sabha, 1936 | Papers *Lok Sangraha*, *Hunkar* |
+| Karyanand Sharma | Led the Bakasht struggle, 1936–39 | **Barahiya Tal** (Lakhisarai) |
+| Rahul Sankrityayan | Bakasht struggle; jailed 1939 | **Amwari** (Saran ⚠️) |
+| Basawon Singh | HSRA, then Bihar CSP (1934) | Socialist and trade unionist |
 
 </div>
 
@@ -167,11 +168,12 @@ Bihar was the storm centre of 1942. Linlithgow: "by far the most serious rebelli
 
 ## Traps and don't-confuse
 
-- Three "firsts": **Lieutenant-Governor**, Bayley (1912) · **Indian Governor**, Lord Sinha (1920) · **Governor of Bihar** alone, Sifton (1936).
-- Bihar was **proclaimed 22 March, in force 1 April 1912**; 1911 is only the Durbar, so "1906 / 1915 / 1911" → **None of the above**.
-- No "Chief Minister" in 1939: the post was **premier**, S. K. Sinha's since 1937.
-- Two *Hunkars*: **Dinkar**'s verse (1938, after *Renuka*, 1935) ≠ Sahajanand's paper (1940).
-- **Tarapur** (1932) ≠ **Patna Secretariat** (1942). **Bikram** ≠ "Bikrampur".
+- Three "firsts": first **Lieutenant-Governor**, Bayley (1912). First **Indian Governor**, Lord Sinha (1920). First **Governor of Bihar** alone, Sifton (1936).
+- Bihar was **proclaimed on 22 March and came into force on 1 April 1912**. 1911 is only the Durbar, so against 1906, 1915 and 1911, mark **None of the above**.
+- Bihar had no "Chief Minister" in 1939. The post was called **premier**, and S. K. Sinha held it from 1937.
+- Two *Hunkars*: **Dinkar**'s poems (1938, after *Renuka*, 1935) are not Sahajanand's newspaper (1940).
+- The **Tarapur** firing (1932) is not the **Patna Secretariat** firing (1942). The thana is **Bikram**, not "Bikrampur".
+- From BPSC's keys: two houses by the 1919 Act (in fact, 1935 ⚠️); *Gharib Hindustan* by Mohd. Wali Hassan.
 
 </div>
 
@@ -253,7 +255,7 @@ Mains: Champaran three times (69th, 70th), Bihar in Quit India (70th), JP and Qu
 
 **Model short note.** *Jay Prakash Narayan and Quit India Movement* (BPSC 71st Mains GS1, 6 marks)
 
-> *Background.* JP, general secretary of the Congress Socialist Party (Patna, 1934), was a prisoner in Hazaribagh jail when Quit India began. *Escape.* On Diwali night, November 1942, he and five comrades, among them Yogendra Shukla, climbed the jail wall. *Underground.* With Lohia he guided the leaderless movement from Nepal, training the **Azad Dasta**, guerrilla squads; when Nepal's police held the two, the Dasta freed them (May 1943). *End.* Arrested on a train near Amritsar in September 1943, he was held in the Lahore Fort. *Significance.* JP became the hero of the 1942 underground and the face of Bihar's revolt.
+> *Background.* JP, general secretary of the Congress Socialist Party (Patna, 1934), was a prisoner in Hazaribagh jail when Quit India began. *Escape.* On Diwali night, November 1942, he and five comrades, among them Yogendra Shukla, climbed the jail wall. *Underground.* With Lohia he guided the leaderless movement from Nepal, training the **Azad Dasta**, guerrilla squads. When Nepal's police held the two, the Dasta freed them (May 1943). *End.* Arrested on a train near Amritsar in September 1943, he was held in the Lahore Fort. *Significance.* JP became the hero of the 1942 underground and the face of Bihar's revolt.
 
 </div>
 
@@ -261,9 +263,9 @@ Mains: Champaran three times (69th, 70th), Bihar in Quit India (70th), JP and Qu
 
 **Long-answer skeleton.** *Assess Bihar's contribution to India's freedom struggle from the creation of the province in 1912 to independence.* (likely question, not yet asked; 38 marks; about 550 words)
 
-- *Intro (about 50 words, write it like this):* "In 1912 Bihar was a new province, won by a polite, constitutional campaign. By 1947 it had given the struggle the first Gandhian satyagraha in India, a strong peasant movement, the fiercest phase of Quit India, and the Constituent Assembly's first chairman and its president."
-- *Body (440 words):* province (60) · Champaran, Non-Cooperation (90) · Kisan Sabha, CSP, Bakasht (90) · chaukidari tax, Bihpur, Tarapur (70) · Quit India: Patna, thanas, JP (100) · the Assembly (30). *Critically:* Kisan Sabha vs ministry; 1946 riots.
-- *Conclusion (about 50 words, write it like this):* "Bihar's contribution was a ladder, not one event: a province won by petition, a method proved at Champaran, a mass base built by the Kisan Sabha, and a 1942 revolt the Viceroy called the gravest since 1857. Its limits, the land quarrel and the 1946 riots, were India's limits too."
+- *Intro (about 50 words, write it like this):* "In 1912 Bihar was a new province, won by a polite, constitutional campaign. By 1947 it had given the struggle India's first Gandhian satyagraha, a strong peasant movement and the fiercest phase of Quit India. It also gave the Constituent Assembly its first chairman and its president."
+- *Body (440 words):* the province (60); Champaran and Non-Cooperation (90); Kisan Sabha, CSP and Bakasht (90); chaukidari tax, Bihpur and Tarapur (70); Quit India in Patna, the thanas and JP (100); the Assembly (30). *Critically:* Kisan Sabha vs ministry; 1946 riots.
+- *Conclusion (about 50 words, write it like this):* "Bihar's contribution was a ladder, not one event. A province was won by petition, and a method proved at Champaran. The Kisan Sabha built a mass base, and the Viceroy called the 1942 revolt the gravest since 1857. Its limits, the land quarrel and the 1946 riots, were India's limits too."
 
 </div>
 
@@ -279,7 +281,7 @@ Mains: Champaran three times (69th, 70th), Bihar in Quit India (70th), JP and Qu
 6. Bihpur, 1930: what did the police do?
 7. Who was Tara Rani Srivastava?
 8. *Order:* Orissa out · Patna University · Tarapur · Lord Sinha Governor · first Bihar Provincial Conference.
-9. *Match:* (a) Bihar Kesari (b) Bihar Vibhuti (c) Barahiya Tal (d) Amwari → (1) Rahul Sankrityayan (2) Karyanand Sharma (3) Anugrah Narayan Sinha (4) Shri Krishna Sinha.
+9. *Match:* (a) Bihar Kesari (b) Bihar Vibhuti (c) Barahiya Tal (d) Amwari, with (1) Rahul Sankrityayan (2) Karyanand Sharma (3) Anugrah Narayan Sinha (4) Shri Krishna Sinha.
 10. The Assembly's first chairman, and its president?
 
 </div>
@@ -289,16 +291,16 @@ Mains: Champaran three times (69th, 70th), Bihar in Quit India (70th), JP and Qu
 | Phase | When | Remember |
 |---|---|---|
 | Campaign | 1894–1911 | *The Bihar Times*: **Mahesh Narayan, Sachchidananda Sinha** · 1908 conference: **Ali Imam** · Durbar, 12 Dec 1911 |
-| Province | 1912 | ★ **Proclaimed 22 Mar** (Bihar Diwas), **in force 1 Apr** · Patna · Lt-Governor **Bayley** |
+| Province | 1912 | ★ **Proclaimed 22 Mar** (Bihar Diwas), **in force 1 Apr** · capital Patna · Lieutenant-Governor **Bayley** |
 | Institutions | 1916–20 | ★ **High Court 1916** · ★ **University 1 Oct 1917** · ★ **Lord S. P. Sinha**, first Indian Governor, 1920 |
-| National links | 1917–29 | Champaran · Besant 1918 · Vidyapith, Sadaqat Ashram 1921 · Gaya 1922 · Kisan Sabha 1929 |
-| Civil Disobedience | 1930–32 | Chaukidari tax · *Gharib Hindustan* · **Bihpur** · ★ **Tarapur, 15 Feb 1932**, 34 dead |
-| Bihar alone | 1936–39 | ★ **Orissa out 1 Apr 1936**, **Sifton** · S. K. Sinha premier, 1937 · Barahiya Tal, Amwari |
-| Quit India | 1942–43 | Secretariat seven · ★ **Bikram: Rangnath Sharma** · ★ **Siwan: Tara Rani** · Minapur · ★ **JP**, Hazaribagh, Azad Dasta |
+| National links | 1917–29 | Champaran 1917 · Besant 1918 · then Vidyapith and Sadaqat Ashram (1921), Gaya (1922), Kisan Sabha (1929) |
+| Civil Disobedience | 1930–32 | Chaukidari tax refused, *Gharib Hindustan* banned · **Bihpur** lathi-charge · ★ **Tarapur, 15 Feb 1932**, 34 dead |
+| Bihar alone | 1936–39 | ★ **Orissa out 1 Apr 1936**, **Sifton** · S. K. Sinha premier, 1937 · Bakasht: Barahiya Tal, Amwari |
+| Quit India | 1942–43 | Secretariat seven, 11 Aug · thanas: ★ **Bikram (Rangnath Sharma)**, ★ **Siwan (Tara Rani)**, Minapur · ★ **Jayaprakash Narayan (JP)**: Hazaribagh escape, Azad Dasta |
 | Freedom | 1946 | ★ **Sinha chairs, 9 Dec** · ★ **Prasad president, 11 Dec** |
 | Titles | | ★ **Bihar Kesari: S. K. Sinha** · Bihar Vibhuti: A. N. Sinha · *Hunkar*: Dinkar 1938, Sahajanand 1940 |
 
-**Mnemonics:** "**12-16-17-36**": province, court, university, Orissa out. · Three firsts, "**B-S-S**": Bayley (Lt-Governor), Sinha (Indian), Sifton (Bihar alone). · Flag martyrs: "**Tarapur '32; Secretariat, Siwan, Bikram '42**".
+**Mnemonics:** "**12-16-17-36**": province, court, university, Orissa out. · Three firsts, "**B-S-S**": Bayley (Lieutenant-Governor), Sinha (Indian), Sifton (Bihar alone). · Flag martyrs: "**Tarapur '32; Secretariat, Siwan, Bikram '42**".
 
 **Review:** ☐ next day · ☐ 1 week · ☐ 1 month
 
