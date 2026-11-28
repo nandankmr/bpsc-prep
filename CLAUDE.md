@@ -137,5 +137,5 @@ Each of these caught a real error in this repo. They are not optional.
 
 ## Git
 - Commit after each meaningful change, with a clear message.
-- **Push only to the user's personal account** (`nandankmr`, remote `origin` = `nandankmr/bpsc-prep`, private). Never use the attend or dapt accounts. gh's active account is usually `nandan-attend`, so push with the `nandankmr` token passed through the environment (don't switch the active account or write tokens to disk). Repo author: `Nandan Kumar <nandankmrjha@gmail.com>` (set in the repo config).
+- **Push only to the user's personal account** (`nandankmr`, remote `origin` = `nandankmr/bpsc-prep`, private). Never push with any other gh account; if another account is active, push with the `nandankmr` token passed through the environment (don't switch the active account or write tokens to disk). The exact push command is in Claude's local memory. Repo author: `Nandan Kumar <nandankmrjha@gmail.com>` (set in the repo config).
 - Large binaries: papers are fine (all under 25 MB). Don't commit scratch files or temporary images.
