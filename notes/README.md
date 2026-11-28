@@ -40,7 +40,7 @@ Self-contained study notes for the BPSC Combined Competitive Exam (Prelims and M
 
 | Doc | Week | Topic | English | Hindi |
 |---|---|---|---|---|
-| 18 | 10 | Polity 1: Making of the Constitution, Sources, Preamble and Schedules | [PDF](P1-constitution-basics/18-making-preamble-schedules.pdf) | — |
+| 18 | 10 | Polity 1: Making of the Constitution, Sources, Preamble and Schedules | [PDF](P1-constitution-basics/18-making-preamble-schedules.pdf) | [PDF](P1-constitution-basics/18-making-preamble-schedules.hi.pdf) |
 | 19 | 10 | Polity 2: Amending the Constitution, the Basic Structure, Secularism and Constitutional Morality | [PDF](P1-constitution-basics/19-amendments-basic-structure.pdf) | — |
 | 20 | 11 | Polity 3: Fundamental Rights and the Writs | [PDF](P2-rights-dpsp-duties/20-fundamental-rights.pdf) | — |
 | 21 | 11 | Polity 4: Directive Principles, Fundamental Duties, Rights versus Principles | [PDF](P2-rights-dpsp-duties/21-dpsp-and-duties.pdf) | [PDF](P2-rights-dpsp-duties/21-dpsp-and-duties.hi.pdf) |
