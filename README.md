@@ -1,8 +1,14 @@
 # BPSC CCE preparation
 
-A personal prep workspace for the Bihar Public Service Commission Combined Competitive Exam, targeting the 73rd cycle.
+Preparation material for the Bihar Public Service Commission (BPSC) Combined Competitive Exam, built for the 73rd cycle.
 
-| Start here | What it is |
+## 📘 Study notes: start here
+
+**[Open the study notes →](notes/README.md)**: self-contained PDFs, one topic each, in reading order and grouped by subject (science and IT, mental ability, modern history, polity, Bihar geography and economy), with Hindi editions and monthly current-affairs digests.
+
+## Everything else
+
+| File | What it is |
 |---|---|
 | [00-start-here.md](00-start-here.md) | Entry guide: exam pattern, eligibility, marking rules, cutoff trend, salary, roadmap |
 | [STUDY-PLAN.md](STUDY-PLAN.md) | Dated week-by-week plan (Nov 2026 → prelims) |
