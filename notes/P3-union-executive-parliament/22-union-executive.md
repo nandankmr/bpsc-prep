@@ -19,26 +19,26 @@
 1. Who was the Constituent Assembly's permanent president?
 2. Which country gave the method of electing the President?
 3. What majority amends the President's election rules?
-4. Art 359: who suspends rights, and which two never?
+4. Article 359: who suspends rights, and which two never?
 5. What does Art 37 say about Directive Principles?
 
 </div>
 
 ## The story (read this first)
 
-The Constituent Assembly had to choose between two kinds of executive. The American gives an elected president a fixed term; the British keeps ministers in office only while the elected house trusts them. On 4 November 1948 Ambedkar told the Assembly that the draft preferred more responsibility to more stability. So India got two executives: a **nominal** head, the President, in whose name everything is done, and a **real** one, the Prime Minister and the Council of Ministers, collectively responsible to the Lok Sabha.
+The Constituent Assembly had to choose between two kinds of executive. The American gives an elected president a fixed term; the British keeps ministers in office only while the elected house trusts them. On 4 November 1948 Ambedkar told the Assembly that the draft preferred more responsibility to more stability. So India got two executives. The **nominal** head is the President, in whose name everything is done. The **real** one is the Prime Minister and the Council of Ministers, collectively responsible to the Lok Sabha.
 
-A head who only signs must not carry a rival mandate, so the people do not elect the President directly. An **electoral college** does: the elected members of both Houses and of the state assemblies, with Delhi and Puducherry added in 1992. Each MLA's vote is weighted by the state's 1971 population, and the MPs' votes together equal all the MLAs', so the Union and the states count equally. A candidate must be a citizen aged at least 35. Removal is by **impeachment** for "violation of the Constitution", which needs two-thirds of the total membership of each House.
+A head who only signs must not carry a rival mandate, so the people do not elect the President directly. An **electoral college** does: the elected members of both Houses (MPs) and of the state assemblies (MLAs), with Delhi and Puducherry added in 1992. Each MLA's vote is weighted by the state's 1971 population. The MPs' votes together equal all the MLAs', so the Union and the states count equally. A candidate must be a citizen aged at least 35. Removal is by **impeachment** for "violation of the Constitution", which needs two-thirds of the total membership of each House.
 
-Must the President follow advice? Rajendra Prasad of Bihar, the first President and the only one elected twice (1952, 1957), claimed in a 1951 note to Nehru, over the Hindu Code Bill, a right to his own judgement. The text settled it later. The **42nd Amendment (1976)** said the President "shall" act on the ministers' advice; the **44th (1978)** let him send advice back once, after which he must comply. K. R. Narayanan used that return in 1998, when the Vajpayee government advised President's Rule in Bihar; the Cabinet dropped the plan.
+Must the President follow advice? Rajendra Prasad of Bihar was the first President and the only one elected twice (1952, 1957). In a 1951 note to Nehru over the Hindu Code Bill, he claimed a right to his own judgement. The text settled it later. The **42nd Amendment (1976)** said the President "shall" act on the ministers' advice. The **44th (1978)** let him send advice back once, after which he must comply. K. R. Narayanan used that return in 1998, when the Vajpayee government advised President's Rule in Bihar; the Cabinet dropped the plan.
 
-Small discretions remain. On an ordinary bill the President has **three vetoes**: absolute (withhold assent), suspensive (return it once) and pocket (simply sit on it, as Zail Singh did in 1986). There is no veto on a money bill, and a constitutional amendment must be signed. When Parliament is not sitting, the government can make law by **ordinance** (Article 123); it lapses six weeks after Parliament reassembles. Bihar showed the danger: its Governors re-issued 256 ordinances between 1967 and 1981, and the Supreme Court called such re-promulgation a fraud on the Constitution. The President's pardon (Article 72) reaches death sentences and courts-martial; a Governor's (Article 161) does not.
+Small discretions remain. On an ordinary bill the President has **three vetoes**. Absolute withholds assent, suspensive returns the bill once, pocket sits on it (Zail Singh, 1986). There is no veto on a money bill, and a constitutional amendment must be signed. When Parliament is not sitting, the government makes law by **ordinance** (Article 123). It lapses six weeks after Parliament reassembles. Bihar showed the danger. Its Governors re-issued 256 ordinances between 1967 and 1981. The Supreme Court called such re-promulgation (re-issuing) a fraud on the Constitution. The President's pardon (Article 72) reaches death sentences and courts-martial; a Governor's (Article 161) does not.
 
-Inside the real executive, the Prime Minister leads. Coalition-era "jumbo" ministries ended with the **91st Amendment (2003)**: ministers may number at most 15% of the Lok Sabha. The **Attorney General** (Article 76), qualified to be a Supreme Court judge, is the government's chief lawyer; he may speak in Parliament but not vote.
+Inside the real executive, the Prime Minister leads. Coalition-era "jumbo" ministries ended with the **91st Amendment (2003)**: ministers number at most 15% of the Lok Sabha. The **Attorney General** (Article 76), the government's lawyer, must be qualified as a Supreme Court judge. He speaks in Parliament, without a vote.
 
-The Vice-President, elected by all MPs, chairs the Rajya Sabha and acts as President when that office is vacant. Jagdeep Dhankhar resigned on 21 July 2025, citing health; **C. P. Radhakrishnan** won the election of 9 September 2025.
+The Vice-President, elected by all MPs, chairs the Rajya Sabha and acts as President when that office is vacant. Jagdeep Dhankhar resigned on 21 July 2025, citing health. **C. P. Radhakrishnan** won the election of 9 September 2025.
 
-> **Close the page and write five lines:** why two executives, how the President is chosen and removed, advice and the 42nd/44th, vetoes, ordinances and pardons, the 15% cap and the Vice-President.
+> **Close the page and write five lines:** why two executives; election and removal; the 42nd and 44th; vetoes, ordinances, pardons; the 15% cap; the Vice-President.
 
 <div style="break-inside: avoid">
 
@@ -99,7 +99,7 @@ The Vice-President, elected by all MPs, chairs the Rajya Sabha and acts as Presi
 <text x="273" y="62">may return</text><text x="273" y="75">advice once</text>
 <text x="349" y="62">Zail Singh,</text><text x="349" y="75">Post Office Bill</text>
 <text x="425" y="62">returns Bihar</text><text x="425" y="75">advice</text>
-<text x="501" y="62">ministers</text><text x="501" y="75">≤ 15%</text>
+<text x="501" y="62">ministers</text><text x="501" y="75">at most 15%</text>
 <text x="577" y="62">15th President,</text><text x="577" y="75">first tribal</text>
 <text x="653" y="62">Radhakrishnan</text><text x="653" y="75">elected, Sep</text>
 </g>
@@ -116,11 +116,11 @@ The Vice-President, elected by all MPs, chairs the Rajya Sabha and acts as Presi
 
 | Article | Rule |
 |---|---|
-| ★ 54, 55 | **Elected MPs + elected MLAs** (states, Delhi, Puducherry: **70th, 1992**); not nominated members, not Legislative Councils. Single transferable vote, secret ballot |
-| 55 | **MLA's vote** = state's 1971 population ÷ (elected MLAs × 1,000) (◆ Bihar: **173**) · **MP's vote** = all MLAs' votes ÷ elected MPs (**700** in 2022) |
-| ★ 56–60 | **Citizen, 35 years**, qualified for the Lok Sabha · **5 years**, re-eligible · resigns to the Vice-President · oath before the **Chief Justice** |
-| ★ 61 | **Impeachment** for **"violation of the Constitution"**: 14 days' notice, signed by ¼ of a House, passed by **⅔ of its total membership**; the other House investigates and must also pass it by ⅔ |
-| 62, 65, 71 | Vacancy filled **within six months**; meanwhile the Vice-President acts, else the Chief Justice (1969: M. Hidayatullah) · election disputes: Supreme Court |
+| ★ 54, 55 | **Elected MPs and elected MLAs** of states, Delhi and Puducherry (added by the **70th Amendment, 1992**); not nominated members or Legislative Councils. Single transferable vote (ranked choices), secret ballot |
+| 55 | **MLA's vote value** = state's 1971 population ÷ (elected MLAs × 1,000); ◆ Bihar: **173**. **MP's vote value** = all MLAs' votes ÷ elected MPs; **700** in 2022 |
+| ★ 56–60 | **Citizen, 35 years**, qualified for the Lok Sabha. Term **5 years**, re-eligible. Resigns to the Vice-President; takes the oath before the **Chief Justice** |
+| ★ 61 | **Impeachment** for **"violation of the Constitution"**: 14 days' notice, signed by a quarter of a House, passed by **⅔ of its total membership**. The other House investigates and must also pass it by ⅔ |
+| 62, 65, 71 | Vacancy filled **within six months**. Meanwhile the Vice-President acts, else the Chief Justice (M. Hidayatullah, 1969). Election disputes: Supreme Court |
 
 </div>
 
@@ -128,21 +128,21 @@ The Vice-President, elected by all MPs, chairs the Rajya Sabha and acts as Presi
 
 | Power | What it covers |
 |---|---|
-| Executive · military | Appoints PM, ministers, Governors, judges, CAG · **supreme command** (Art 53(2)) · treaties, envoys |
-| Legislative · financial | Summons Parliament, dissolves the Lok Sabha, nominates 12 · money bills need his recommendation |
-| ★ Veto (Art 111) | **Absolute** (withhold) · **suspensive** (return once; if passed again, must sign) · **pocket** (no time limit; Zail Singh, 1986). **None on money bills**; amendment bills must be signed (24th, 1971) |
-| ★ Ordinance (Art 123) | When **either House is not in session**; force of law; **lapses six weeks after Parliament reassembles** |
-| ★ Pardon (Art 72) | Pardon, commutation, remission, respite, reprieve · **death sentences and courts-martial**: the President only. Courts may review on narrow grounds (*Kehar Singh*, 1989; *Epuru Sudhakar*, 2006) |
-| Emergency (outline) | Art 352 national · 356 President's Rule in a state · 360 financial (never used) |
+| Executive and military | Appoints the Prime Minister (PM), ministers, Governors, judges, Comptroller and Auditor General. **Supreme command** of the forces (Art 53(2)); treaties, envoys |
+| Legislative and financial | Summons Parliament, dissolves the Lok Sabha, nominates 12 to the Rajya Sabha. Money bills need his recommendation |
+| ★ Veto (Art 111) | **Absolute**: withholds assent. **Suspensive**: returns it once; must sign if repassed. **Pocket**: sits on it, no time limit (Zail Singh, 1986). **None on money bills**; amendment bills must be signed (24th Amendment, 1971) |
+| ★ Ordinance (Art 123) | Issued when **either House is not in session**. Has the force of law. **Lapses six weeks after Parliament reassembles** |
+| ★ Pardon (Art 72) | Pardon, commutation (lighter punishment), remission (shorter term), respite (lighter, special reasons), reprieve (temporary stay). Only the President pardons **death sentences and courts-martial**. Narrow court review (*Kehar Singh*, 1989; *Epuru Sudhakar*, 2006) |
+| Emergency (outline) | National (Art 352) · President's Rule in a state (356) · financial (360, never used) |
 
-- ★ **Art 74(1):** **42nd (1976)**: advice **binding** · **44th (1978)**: may **return it once**. Art 74(2): courts cannot ask what advice was given.
-- **Judgement survives in:** a hung House; returning advice (Narayanan: UP 1997, ◆ Bihar 1998); Art 143 references. On one (20 Nov 2025) the court advised: **no court-set timelines** for assent.
+- ★ **Ministers' advice (Art 74(1)):** the **42nd Amendment (1976)** made it **binding**; the **44th (1978)** lets him **return it once**. Courts cannot probe the advice (74(2)).
+- **His own judgement survives** in a hung House (no majority party), returned advice (Narayanan: Uttar Pradesh 1997, ◆ Bihar 1998) and Art 143 references (Supreme Court opinions). 20 Nov 2025: courts **cannot set timelines** for assent.
 
 ### 3. The Vice-President · no PYQ yet
 
-- ★ **Elected by all MPs, nominated ones included** (Art 66; **11th, 1961**). Citizen, **35**, qualified for the **Rajya Sabha**. **Ex officio Chairman of the Rajya Sabha** (Art 64); acts as President **up to six months**.
-- **Removal, Art 67(b):** Rajya Sabha resolution (majority of all members), agreed by the Lok Sabha. The first notice (Dec 2024) was rejected by ◆ **Harivansh**, Deputy Chairman, from Bihar.
-- **2025:** Dhankhar resigned **21 Jul** (Art 67(a)), citing health. **C. P. Radhakrishnan** won on **9 Sep** (452 to B. Sudershan Reddy's 300); oath **12 Sep**, the **15th** VP.
+- ★ **Elected by all MPs, nominated ones included** (Art 66; **11th Amendment, 1961**). Citizen, **35**, qualified for the **Rajya Sabha**. **Ex officio** (by virtue of office) **Chairman of the Rajya Sabha** (Art 64); acts as President **up to six months**.
+- **Removal (Art 67(b)):** Rajya Sabha resolution (majority of all members), agreed to by the Lok Sabha. Dec 2024 notice rejected by Deputy Chairman ◆ **Harivansh**.
+- **2025:** Dhankhar resigned **21 Jul** (Art 67(a)). **C. P. Radhakrishnan** won **9 Sep** (452 to B. Sudershan Reddy's 300); sworn in **12 Sep**, the **15th** Vice-President.
 
 ### 4. Prime Minister and Council of Ministers · Prelims ×3
 
@@ -151,18 +151,18 @@ The Vice-President, elected by all MPs, chairs the Rajya Sabha and acts as Presi
 | Article | Rule |
 |---|---|
 | 75(1) | President appoints the **PM**, and other ministers **on the PM's advice** |
-| ★&nbsp;75(1A) | **91st (2003):** ministers incl. PM **≤ 15% of Lok Sabha**; states (Art 164(1A)): **at least 12** |
-| ★&nbsp;75(3) | **Collectively responsible to the Lok Sabha** · 75(5): non-member for **six months** |
-| 77(3),&nbsp;78 | Business Rules: **portfolios allocated by the President on the PM's advice** · PM informs the President |
+| ★&nbsp;75(1A) | **91st Amendment (2003):** ministers **at most 15% of the Lok Sabha**, PM included; states (164(1A)): **at least 12** |
+| ★&nbsp;75(3) | **Collectively responsible to the Lok Sabha**. A non-member can serve **six months** (75(5)) |
+| 77(3),&nbsp;78 | Business Rules: **President allocates portfolios (ministries) on the PM's advice**; PM informs him (78) |
 
 </div>
 
-- **Ranks:** Cabinet · Ministers of State · Deputy Ministers. "Cabinet" appears once in the text (Art 352, 44th).
-- **Cabinet committees:** extra-constitutional; **eight** since 3 Jul 2024 (Security, Appointments…). **Kitchen cabinet:** the PM's informal inner circle.
+- **Ranks:** Cabinet ministers, Ministers of State, Deputy Ministers. "Cabinet" appears in the Constitution once (Art 352, 44th Amendment).
+- **Cabinet committees:** extra-constitutional (outside the text); **eight** since 3 Jul 2024, e.g. Security, Appointments. **Kitchen cabinet:** the PM's informal inner circle.
 
 ### 5. The Attorney General, Article 76 · Prelims ×1
 
-- ★ **Qualified to be a Supreme Court judge**; serves **at the President's pleasure**; **advises the Government** on legal matters; **audience in all courts**; may **speak in Parliament but not vote** (Art 88). Not a full-time government servant.
+- ★ **Qualified as a Supreme Court judge**; serves **at the President's pleasure** (removable any time). **Advises the Government**; **right of audience in all courts**. **Speaks in Parliament, cannot vote** (Art 88). Not a full-time government servant.
 - **Holder:** **R. Venkataramani** (16th) since 1 Oct 2022, extended to **30 Sep 2027**.
 
 ### 6. Holders and ◆ Bihar · Prelims ×2
@@ -172,21 +172,20 @@ The Vice-President, elected by all MPs, chairs the Rajya Sabha and acts as Presi
 | Person | Link | Exam fact |
 |---|---|---|
 | ★ ◆ **Rajendra Prasad** | Born in Ziradei (Siwan) | **First President, 1950–62; only one elected twice** (1952, 1957) |
-| ◆ **Zakir Husain** | **Governor of Bihar, 1957–62** | VP 1962–67 → President 1967; **first to die in office** (1969) |
+| ◆ **Zakir Husain** | **Governor of Bihar, 1957–62** | Vice-President 1962–67, President 1967; **first to die in office** (1969) |
 | ◆ **Ram Nath Kovind** | **Governor of Bihar, 2015–17** | 14th President, 2017–22 |
 
 </div>
 
-- **Also asked:** N. Sanjiva Reddy, ex-**Speaker**, President 1977, the only one unopposed · K. R. Narayanan, ex-envoy, JNU VC, first Dalit President (1997).
-
-- **As of Nov 2026:** President **Droupadi Murmu** (15th, since 25 Jul 2022, first tribal; term to Jul 2027) · VP **C. P. Radhakrishnan** · PM **Narendra Modi** (since 2014).
+- **Also asked:** N. Sanjiva Reddy: ex-**Speaker**, President 1977, the only one unopposed. K. R. Narayanan: former envoy, Jawaharlal Nehru University vice-chancellor, first Dalit President (1997).
+- **As of Nov 2026:** President **Droupadi Murmu** (15th, first tribal; 25 Jul 2022 to Jul 2027) · Vice-President **C. P. Radhakrishnan** · PM **Narendra Modi** (since 2014).
 
 ## Traps and don't-confuse
 
-- **President's college:** *elected* MPs and MLAs. **Vice-President's:** *all* MPs, no MLAs. Impeachment: both Houses, nominated MPs too.
-- **Art 72 vs 161:** a Governor can commute or suspend a death sentence but **cannot pardon it**, and has no court-martial power.
-- **Ordinance:** needs only **one House** out of session; lapses six weeks after *reassembly* (maximum life: six months and six weeks).
-- **Removal:** President by *impeachment* (⅔, both Houses); Vice-President by a *resolution* begun only in the Rajya Sabha; no grounds.
+- **Who votes:** *elected* MPs and MLAs choose the President; *all* MPs, no MLAs, the Vice-President. Nominated MPs vote in impeachment.
+- **Pardon (Art 72 vs 161):** a Governor can commute or suspend a death sentence but **cannot pardon it**; court-martial sentences are the President's alone.
+- **Ordinance:** **one House** out of session is enough. Six weeks run from *reassembly*; longest life: six months (most allowed between sessions) plus six weeks.
+- **Removal:** President by *impeachment* (⅔, both Houses). Vice-President by a Rajya Sabha *resolution*, no grounds needed.
 
 ## Exam corner
 
@@ -288,17 +287,17 @@ Prelims: eight questions (70th, 71st); seven are below, the eighth (15% cap) is 
 
 | Topic | Remember |
 |---|---|
-| The idea | Parliamentary system: **nominal** President, **real** PM + Council · Ambedkar: responsibility over stability |
-| Election | ★ **Elected MPs + elected MLAs** (Delhi, Puducherry: 70th, 1992) · single transferable vote · MLA value from 1971 population (◆ Bihar 173) · MP 700 (2022) |
-| Office | ★ **Age 35** · 5 years · re-eligible · oath: CJI · vacancy filled in 6 months · disputes: Supreme Court |
+| The idea | Parliamentary system: **nominal** President, **real** Prime Minister (PM) and Council · Ambedkar: responsibility over stability |
+| Election | ★ **Elected MPs and MLAs** (members of Parliament and state assemblies); Delhi, Puducherry added by the 70th (1992) · single transferable vote · vote values: MLA from 1971 population (◆ Bihar 173), MP 700 (2022) |
+| Office | ★ **Age 35**; 5-year term, re-eligible · oath before the Chief Justice · vacancy filled in 6 months; disputes go to the Supreme Court |
 | Removal | ★ **Art 61 impeachment**: "violation of the Constitution", ⅔ of total membership, both Houses |
 | Advice | ★ **Art 74**: binding by the **42nd (1976)**; one return by the **44th (1978)** · Narayanan returned Bihar advice (1998) |
-| Powers | ★ **Vetoes**: absolute, suspensive, pocket (1986) · ★ **Art 123 ordinances**: lapse 6 weeks after reassembly · ★ **Art 72** vs 161 · emergency 352, 356, 360 |
-| Vice-President | ★ **All MPs elect** · **Chairman, Rajya Sabha** · Art 67(b) removal · Dhankhar resigned 21 Jul 2025 → Radhakrishnan, 9 Sep 2025 |
-| Ministers | ★ **75(3) collective responsibility** · ★ **91st (2003): 15%** (states, min 12) · portfolios: President on PM's advice · 8 cabinet committees |
-| Attorney General | ★ **Art 76**: SC-judge qualification, advises, audience in all courts, speaks in Parliament, no vote · Venkataramani to Sep 2027 |
-| ◆ Bihar | ★ **Prasad: first, only twice-elected** · Zakir Husain, Kovind: Bihar Governors → President · Wadhwa 1987, Krishna Kumar Singh 2017 |
-| As of Nov 2026 | President **Murmu** · VP **Radhakrishnan** · PM **Modi** · AG **Venkataramani** |
+| Powers | ★ **Vetoes**: absolute, suspensive, pocket (1986) · ★ **Ordinances (Art 123)** lapse 6 weeks after reassembly · ★ **Pardons (Art 72)** reach further than a Governor's (161). Emergencies: Arts 352, 356, 360 |
+| Vice-President | ★ **Elected by all MPs**; **Chairman of the Rajya Sabha** · removed under Art 67(b) · Dhankhar resigned 21 Jul 2025 → Radhakrishnan elected 9 Sep 2025 |
+| Ministers | ★ **Collective responsibility (75(3))** · ★ **91st (2003): at most 15%** (states: at least 12) · portfolios: President, on the PM's advice. Eight cabinet committees |
+| Attorney General | ★ **Art 76**: qualified as a Supreme Court judge; advises the Government · heard in all courts; speaks in Parliament but does not vote · Venkataramani, to Sep 2027 |
+| ◆ Bihar | ★ **Prasad: first, only twice-elected** · Zakir Husain, Kovind: Bihar Governors → President · ordinance cases: Wadhwa 1987, Krishna Kumar Singh 2017 |
+| As of Nov 2026 | President **Murmu** · Vice-President **Radhakrishnan** · PM **Modi**; Attorney General **Venkataramani** |
 
 **Mnemonics:** five forms of mercy = "**Please Can Ram Rest Rightly**": Pardon, Commutation, Remission, Respite, Reprieve. · Ages = "**25 → 30 → 35**": Lok Sabha → Rajya Sabha → President and Vice-President.
 
@@ -319,6 +318,6 @@ Constitution of India, as on date (legislative.gov.in): Arts 52–78, 88, 111, 1
 
 **PYQs (official keys):** 1. C (MLAs elect the President but play no part in impeachment; Councils do neither) · 2. D · 3. D (he had been Lok Sabha Speaker; President 1977–82) · 4. A (K. R. Narayanan) · 5. B (Ministries are created under the Business Rules the President makes, Art 77(3)) · 6. B (Art 164(1A)) · 7. B (he has audience in all courts and may speak in Parliament; he is not a full-time counsel).
 
-**Self-test:** 1. Elected MPs and elected MLAs (incl. Delhi, Puducherry); not nominated members or Legislative Councils. 2. Two-thirds of total membership, in both Houses. 3. 42nd (1976); 44th (1978). 4. Absolute, suspensive, pocket; money bill. 5. Pardoning a death sentence, or any court-martial sentence. 6. All MPs of both Houses; Rajya Sabha resolution by a majority of all members, agreed by the Lok Sabha. 7. Prasad → Zakir Husain → Narayanan → Kovind. 8. a-3, b-4, c-1, d-2. 
+**Self-test:** 1. Elected MPs and elected MLAs (including Delhi, Puducherry); not nominated members or Legislative Councils. 2. Two-thirds of total membership, in both Houses. 3. 42nd (1976); 44th (1978). 4. Absolute, suspensive, pocket; money bill. 5. Pardoning a death sentence, or any court-martial sentence. 6. All MPs of both Houses; Rajya Sabha resolution by a majority of all members, agreed by the Lok Sabha. 7. Prasad → Zakir Husain → Narayanan → Kovind. 8. a-3, b-4, c-1, d-2. 
 
 </div>

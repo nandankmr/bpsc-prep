@@ -26,17 +26,17 @@
 
 ## The story (read this first)
 
-The draft Constitution offered an elected or an appointed Governor. On 31 May 1949 the Constituent Assembly chose one **appointed by the President**: an elected Governor, Ambedkar argued, would carry his own mandate and rival the Chief Minister. So the Governor is the state's constitutional head: a citizen of at least 35, appointed for five years but holding office **"during the pleasure of the President"** (Article 156).
+The draft Constitution offered an elected or an appointed Governor. On 31 May 1949 the Constituent Assembly chose one **appointed by the President**. An elected Governor, Ambedkar argued, would carry his own mandate and rival the Chief Minister (CM). So the Governor is the state's constitutional head. He is a citizen of at least 35, appointed for five years but holding office **"during the pleasure of the President"** (Article 156).
 
-That clause made Governors easy to change: in July 2004 a new government at the Centre removed four. In **B. P. Singhal v. Union of India (2010)** five judges held that pleasure is not a licence for whim. A Governor is not the Centre's employee and cannot be removed merely because power in Delhi changed hands; an arbitrary removal can be challenged in court. Commissions sought more: Sarkaria (1988) eminent outsiders, Punchhi (2010) a fixed term.
+That clause made Governors easy to change: in July 2004 a new government at the Centre removed four. In **B. P. Singhal v. Union of India (2010)** five judges held that pleasure is not a licence for whim. A Governor is not the Centre's employee and cannot be removed merely because power in Delhi changed hands. An arbitrary removal can be challenged in court. Commissions sought more: Sarkaria (1988) wanted eminent outsiders, Punchhi (2010) a fixed term.
 
-Normally the Governor acts on the ministers' advice (Article 163). Conflict arises where he has discretion: choosing a Chief Minister when no party has a majority, or reporting that the state's government has broken down (Article 356). After a hung election in 2005, Governor **Buta Singh** alleged horse-trading, and Bihar's Assembly was dissolved on 23 May before it had ever met. In *Rameshwar Prasad* (2006) the Supreme Court held, 3:2, that the dissolution was **unconstitutional**. Bihar has been under President's Rule eight times, from 1968 to 2005.
+Normally the Governor acts on the ministers' advice (Article 163). Conflict arises where he has discretion. One case is choosing a Chief Minister when no party has a majority; another is reporting that the state's government has broken down (Article 356). After a hung election in 2005, Governor **Buta Singh** alleged horse-trading (buying legislators' support). Bihar's Assembly was dissolved on 23 May, before it had ever met. In *Rameshwar Prasad* (2006) the Supreme Court held, 3:2, that the dissolution was **unconstitutional**. Bihar has been under President's Rule eight times, from 1968 to 2005.
 
-The newest fight is over bills. Under Article 200 the Governor may assent, withhold assent and return the bill, or reserve it for the President. Some Governors simply sat on bills. In April 2025, in *State of Tamil Nadu v. Governor*, two judges set deadlines and declared ten bills assented. Asked by the President for its opinion, five judges advised on **20 November 2025** that courts cannot fix timelines or "deem" assent, but nor may a Governor sit on a bill forever; after a long, unexplained delay a court may order him to decide. When the legislature is not in session he can make **ordinances** (Article 213), which lapse six weeks after it reassembles.
+The newest fight is over bills. Under Article 200 the Governor may assent, withhold assent and return the bill, or reserve it for the President. Some Governors simply sat on bills. In April 2025, in *State of Tamil Nadu v. Governor*, two judges set deadlines and declared ten bills assented. The President then asked the Court for its opinion. On **20 November 2025** five judges advised that courts cannot fix timelines or "deem" assent. Nor may a Governor sit on a bill forever: after a long, unexplained delay, a court can order him to decide. When the legislature is not in session he can make **ordinances** (Article 213), which lapse six weeks after it reassembles.
 
-Real power lies with the Chief Minister and the Council of Ministers, **collectively responsible to the Assembly** (Article 164), and capped by the 91st Amendment (2003) at 15% of its strength, with a minimum of 12.
+Real power lies with the Chief Minister and the Council of Ministers, **collectively responsible to the Assembly** (Article 164). The 91st Amendment (2003) capped the Council of Ministers at 15% of the Assembly's strength, with a minimum of 12.
 
-Six states, Bihar among them, also have a **Legislative Council**, which Parliament creates or abolishes at the Assembly's request (Article 169). About a third of its members are elected by MLAs, a third by local bodies, a twelfth each by graduates and teachers; the Governor nominates the rest, a sixth. The Council can only delay: a money bill by 14 days, others by up to four months. Business is in the state's official language, Hindi or English (Article 210); judges' conduct cannot be debated, and courts cannot question proceedings. On a member's disqualification the **Governor decides on the Election Commission's opinion**; on defection, the Speaker.
+Six states, Bihar among them, also have a **Legislative Council**, which Parliament creates or abolishes at the Assembly's request (Article 169). Assembly members (MLAs) elect about a third of its members, and local bodies another third. Graduates and teachers elect a twelfth each. The Governor nominates the rest, a sixth. The Council can only delay: a money bill by 14 days, others by up to four months. Business is in the state's official language, Hindi or English (Article 210). Judges' conduct cannot be debated, and courts cannot question proceedings. On a member's disqualification the **Governor decides on the Election Commission's opinion**; on defection, the Speaker.
 
 Bihar's **Assembly has 243 seats** and its Council 75. As of November 2026, the Governor is Syed Ata Hasnain, the Chief Minister Samrat Choudhary and the Speaker Prem Kumar.
 
@@ -106,7 +106,7 @@ Bihar's **Assembly has 243 seats** and its Council 75. As of November 2026, the 
 <rect x="450" y="234" width="244" height="26" rx="5" fill="#eef5f8" stroke="#1f6f8b"/>
 <text x="572" y="251" text-anchor="middle" font-size="8.8">Money bill: cannot be returned to the House</text>
 <rect x="6" y="270" width="688" height="26" rx="5" fill="#f2f4f6" stroke="#5b6573"/>
-<text x="350" y="287" text-anchor="middle"><tspan font-weight="bold">WHERE DISCRETION LIVES:</tspan> reserving a bill · reporting under Art 356 · choosing a CM in a hung House · Art 163(2): his word on it is final</text>
+<text x="350" y="287" text-anchor="middle"><tspan font-weight="bold">WHERE DISCRETION LIVES:</tspan> reserving a bill · reporting under Art 356 · choosing a CM in a hung House · he alone decides what is discretionary (163(2))</text>
 </svg>
 </div>
 
@@ -120,29 +120,29 @@ Bihar's **Assembly has 243 seats** and its Council 75. As of November 2026, the 
 
 | Article | Rule |
 |---|---|
-| ★ 153–157 | **Appointed by the President** · **5 years, at his pleasure** · **citizen, 35** · may serve two states (**7th, 1956**) |
+| ★ 153–157 | **Appointed by the President** for **5 years, at his pleasure** · a **citizen, at least 35** · can serve two states (**7th Amendment, 1956**) |
 | 158, 159 | No seat in a legislature, no office of profit · oath before the **High Court's Chief Justice** |
-| ★ Removal | No grounds or procedure in the text. ***B. P. Singhal* (2010)**: not arbitrary, not for a change at the Centre or a policy difference; courts may review |
+| ★ Removal | The Constitution gives no grounds or procedure. ***B. P. Singhal* (2010)**: removal must not be arbitrary, or merely for a change at the Centre or a policy difference. Courts can review it |
 
 </div>
 
-- **Sarkaria (1988):** **eminent outsider**, **CM consulted** · **Punchhi (2010):** a fixed term.
+- **Sarkaria (1988):** **eminent outsider**, **CM consulted** · **Punchhi (2010):** fixed term.
 
 ### 2. The Governor's powers and discretion · Prelims ×1, Mains ×1
-
-- **Discretion:** **163(2): his word on it is final** · *Shamsher Singh* (1974): advice binds · *Bommai* (1994): **floor test**.
-- ★ **2025:** *Tamil Nadu v. Governor* (**8 Apr**): **1–3 month deadlines**, ten bills deemed assented · **20 Nov** opinion (five judges): **both withdrawn**, no pocket veto.
 
 <div style="break-inside: avoid">
 
 | Power | What it covers |
 |---|---|
-| Executive | Appoints CM, ministers, Advocate General · **dissolves the Assembly** · **nominates ⅙** of Council |
-| ★ Bills (200, 201) | **Assent · withhold and return (once) · reserve for the President** · must reserve one that cuts High Court powers · money bill: no return |
-| ★ Ordinance (213) | When the Assembly is **not in session** (two Houses: when either is not); **lapses six weeks after reassembly** · ◆ *D. C. Wadhwa* (1987): Bihar re-issued **256**, 1967–81 |
-| Pardon (161) | **State-law** offences · **no court-martial power**; a death sentence may be commuted, not pardoned |
+| Executive | Appoints the CM, ministers, Advocate General · **dissolves the Assembly** · **nominates ⅙** of Council |
+| ★ Bills (200, 201) | Three options: **assent, withhold and return (once), or reserve for the President**. He must reserve a bill that cuts High Court powers. A money bill cannot be returned |
+| ★ Ordinance (213) | Made when the Assembly is **not in session** (with two Houses, when either is not); it **lapses six weeks after reassembly**. ◆ *D. C. Wadhwa* (1987): Bihar re-issued **256** ordinances, 1967–81 |
+| Pardon (161) | Covers offences against **state laws**. He has **no power over courts-martial**, and can commute a death sentence but not pardon it |
 
 </div>
+
+- **Discretion:** he alone decides what is discretionary (**Article 163(2)**). Otherwise advice binds (*Shamsher Singh*, 1974); *Bommai* (1994): **floor test**.
+- ★ **2025:** *Tamil Nadu v. Governor* (**8 Apr**): **1–3 month deadlines**, ten bills deemed assented. **20 Nov** opinion (five judges): **both ruled out**; no pocket veto either.
 
 ### 3. Chief Minister, Council of Ministers, Advocate General · Prelims ×2
 
@@ -150,9 +150,9 @@ Bihar's **Assembly has 243 seats** and its Council 75. As of November 2026, the 
 
 | Article | Rule |
 |---|---|
-| 163, 164(1) | Council headed by the CM aids and advises · **Governor appoints the CM**, others on the CM's advice · tribal welfare minister in Chhattisgarh, Jharkhand, MP, Odisha (◆ the **94th, 2006**, dropped Bihar) |
-| ★ 164 | **(2) collectively responsible to the Legislative Assembly** · **(1A) 91st (2003): ≤ 15% of the Assembly, at least 12** · (1B) a defector cannot be minister · (4) non-member: six months |
-| 165, 177 | **Advocate General:** **qualified to be a High Court judge**; at the Governor's pleasure · may **speak in either House, not vote** |
+| 163, 164(1) | The Council of Ministers, headed by the CM, aids and advises. **The Governor appoints the CM**; other ministers on the CM's advice. Tribal welfare minister required in Chhattisgarh, Jharkhand, Madhya Pradesh, Odisha (◆ **94th Amendment, 2006**, dropped Bihar) |
+| ★ 164 | **(2) collectively responsible to the Legislative Assembly** · **(1A) at most 15% of the Assembly, at least 12** (91st Amendment, 2003) · (1B) defectors cannot be ministers; (4) non-member: six months |
+| 165, 177 | The **Advocate General** (the state's chief lawyer) must be **qualified to be a High Court judge**, and serves at the Governor's pleasure. He can **speak in either House but not vote** |
 
 </div>
 
@@ -162,10 +162,10 @@ Bihar's **Assembly has 243 seats** and its Council 75. As of November 2026, the 
 
 | Article | Rule |
 |---|---|
-| ★ 169 | **Parliament creates or abolishes a Council** by law, if the **Assembly** asks by a **majority of total membership and ⅔ of those present and voting**; not an Art 368 amendment |
+| ★ 169 | **Parliament creates or abolishes a Council** by law, when the **Assembly** asks by a **majority of total membership and ⅔ of those present and voting**. This law is not an amendment under Art 368 |
 | 170–173 | **Assembly:** 60–500 elected, five years, age **25** · **Council:** permanent, ⅓ retire every two years, age **30** |
-| ★ 171 | **Council:** at most **⅓ of the Assembly, at least 40** · about **⅓ MLAs · ⅓ local bodies · 1/12 graduates · 1/12 teachers · 1/6 nominated** |
-| 178–189 | **Speaker**, **Chairman**: elected by members; removed by a majority of all members · **casting vote only** |
+| ★ 171 | Size: at most **⅓ of the Assembly, at least 40**. Make-up, roughly: **⅓ elected by MLAs, ⅓ by local bodies, 1/12 by graduates, 1/12 by teachers; 1/6 nominated** |
+| 178–189 | **Speaker**, **Chairman**: elected by members, removed by a majority of all members · **casting vote only** |
 
 </div>
 
@@ -177,9 +177,9 @@ Bihar's **Assembly has 243 seats** and its Council 75. As of November 2026, the 
 
 | Article | Rule |
 |---|---|
-| ★ 197, 198 | **Council can only delay**: ordinary bill **3 months, then 1 month** on return; **money bill 14 days** · **no joint sitting**: the Assembly prevails |
-| ★ 191, 192 | **Disqualification** (office of profit, unsound mind, insolvency, non-citizen, a law of Parliament): **Governor decides, acting on the Election Commission's opinion** · **defection** (Tenth Schedule): **Speaker** |
-| ★ 210–212 | Business in the **state's official language, Hindi or English** · **no discussion of a judge's conduct** (211) · **courts cannot question proceedings for irregularity** (212) |
+| ★ 197, 198 | The **Council can only delay**: an ordinary bill **3 months, then 1 month** when it comes back; a **money bill 14 days**. There is **no joint sitting**, so the Assembly prevails |
+| ★ 191, 192 | **Disqualification** (office of profit, unsound mind, insolvency, non-citizenship, a law of Parliament): the **Governor decides on the Election Commission's opinion** · **defection** (Tenth Schedule): the **Speaker** |
+| ★ 210–212 | Business in the **state's official language, Hindi or English** (210) · **no discussion of a judge's conduct** (211) · **courts cannot question proceedings for irregularity** (212) |
 
 </div>
 
@@ -190,18 +190,18 @@ Bihar's **Assembly has 243 seats** and its Council 75. As of November 2026, the 
 | Item | Exam fact |
 |---|---|
 | ★ Assembly | **243 seats** since the Bihar Reorganisation Act, 2000 (324 elected before; 81 went to Jharkhand) |
-| Council | **75**: 27 by MLAs, 24 local bodies, 6 graduates, 6 teachers, **12 nominated**; 96 before 2000 · two Houses since 1937; first chairman: **Rajiv Ranjan Sinha** |
-| President's Rule | **Eight times**: 1968, 1969, 1972, 1977, 1980, 1995, 1999, 2005 (7 Mar; Assembly **dissolved 23 May**) |
+| Council | **75** members: 27 elected by MLAs, 24 by local bodies, 6 by graduates, 6 by teachers; **12 nominated**. It had 96 before 2000. Two Houses since 1937; first chairman **Rajiv Ranjan Sinha** |
+| President's Rule | **Eight times**: 1968, 1969, 1972, 1977, 1980, 1995, 1999, 2005 (imposed 7 Mar; Assembly **dissolved 23 May**) |
 
 </div>
 
-- **As of Nov 2026:** Governor **Syed Ata Hasnain** (since **14 Mar 2026**) · CM **Samrat Choudhary** (since **15 Apr 2026**, first BJP CM); Deputy CMs Vijay Kumar Chaudhary, Bijendra Prasad Yadav · Speaker **Prem Kumar**.
+- **As of Nov 2026:** Governor **Syed Ata Hasnain** (since **14 Mar 2026**) · CM **Samrat Choudhary** (since **15 Apr 2026**, first Bharatiya Janata Party CM); Deputy CMs Vijay Kumar Chaudhary, Bijendra Prasad Yadav · Speaker **Prem Kumar**.
 
 ## Traps and don't-confuse
 
-- **Art 161 vs 72:** no court-martial power; may commute a death sentence, not pardon it (the textbook answer; a 2021 Supreme Court ruling read Art 161 more widely ⚠️).
-- **Disqualification:** Art 191(1) → **Governor, on the EC's opinion**; defection → **Speaker**.
-- **Council created by Parliament (169)**, not by the state or a 368 amendment.
+- **Pardon (Article 161 vs 72):** unlike the President, the Governor has no power over courts-martial. Textbook answer: he can commute a death sentence, not pardon it (a 2021 Supreme Court ruling read Article 161 more widely ⚠️).
+- **Disqualification:** under Article 191(1) the **Governor** decides, on the Election Commission's opinion. For defection, the **Speaker** decides.
+- **A Council is created by Parliament** by ordinary law (Article 169), not by the state or by an amendment under Article 368.
 - **Collective responsibility:** to the **Assembly**, not the Governor or the Council.
 
 ## Exam corner
@@ -237,7 +237,7 @@ Prelims: seven questions (68th–71st); five are below.
 
 **Model short note.** *Explain the Governor's options on a bill passed by the state legislature. What did the Supreme Court's 2025 rulings decide?* (likely question, 8 marks; not yet asked by BPSC)
 
-> *Text.* Under **Article 200** the Governor may assent, withhold assent and return a non-money bill once, or reserve it for the President (Art 201); a re-passed bill must be assented to. *Problem.* "As soon as possible" let some Governors sit on bills for years. *April 2025.* *State of Tamil Nadu v. Governor*: deadlines of one to three months; ten bills deemed assented under Art 142. *November 2025.* A five-judge **Art 143 opinion**: courts cannot fix timelines or deem assent; the Governor has discretion and only three options, so no pocket veto; for prolonged, unexplained delay a court may order a decision. *Verdict.* Restraint is now a constitutional duty, not a court deadline.
+> *Text.* Under **Article 200** the Governor may assent, withhold assent and return a non-money bill once, or reserve it for the President (Article 201); a re-passed bill must be assented to. *Problem.* "As soon as possible" let some Governors sit on bills for years. *April 2025.* *State of Tamil Nadu v. Governor*: deadlines of one to three months; ten bills deemed assented under Article 142. *November 2025.* A five-judge **Article 143 opinion**: courts cannot fix timelines or deem assent; the Governor has discretion and only three options, so no pocket veto; for prolonged, unexplained delay a court may order a decision. *Verdict.* Restraint is now a constitutional duty, not a court deadline.
 
 </div>
 
@@ -270,16 +270,16 @@ Prelims: seven questions (68th–71st); five are below.
 
 | Topic | Remember |
 |---|---|
-| The idea | Two hats: **constitutional head** on advice (163) + the Union's **link** · appointed, not elected (1949): no rival mandate |
-| Office | ★ **155–157**: President appoints · **5 years at pleasure** · **35** · oath before HC Chief Justice · 7th (1956): one for two states |
-| Removal | ★ ***B. P. Singhal* (2010)**: pleasure ≠ whim; not for a change at the Centre · Sarkaria (1988) · Punchhi (2010): fixed term |
-| Bills | ★ **200**: assent · withhold and return · reserve · **201**: President · ★ **2025**: Apr deadlines → **20 Nov opinion: no deadlines, no deemed assent, no pocket veto** |
-| Other powers | ★ **213 ordinance**: lapses 6 weeks after reassembly · 161 pardon (no court-martial) · discretion final: 163(2) |
-| Ministers | ★ **164: collectively responsible to the Assembly · 91st (2003): ≤ 15%, at least 12** · 165 Advocate General (speaks, no vote: 177) |
-| Legislature | ★ **169**: Parliament creates/abolishes a Council on the Assembly's special-majority resolution · ★ **171**: ⅓ · ⅓ · 1/12 · 1/12 · 1/6 · ages 25/30 |
-| Law-making | ★ **197–198: Council delays 3 + 1 months, money 14 days, no joint sitting** · ★ **191–192: Governor on EC opinion** · Speaker for defection · ★ **210–212** |
-| ◆ Bihar | ★ **243 + 75** · one of 6 Councils · 2005 dissolution, *Rameshwar Prasad* (2006) · President's Rule ×8 · 256 ordinances (*Wadhwa*) |
-| As of Nov 2026 | Governor **Hasnain** · CM **Samrat Choudhary** · Speaker **Prem Kumar** |
+| The idea | Two hats: **constitutional head** acting on advice (163), and the Union's **link** · appointed, not elected (1949), so no rival mandate |
+| Office | ★ **155–157**: appointed by the President for **5 years, at his pleasure**; minimum age **35** · oath before the High Court Chief Justice · one Governor for two states (7th Amendment, 1956) |
+| Removal | ★ ***B. P. Singhal* (2010)**: pleasure is not whim, so no removal just for a change at the Centre · reform: Sarkaria (1988); Punchhi (2010), a fixed term |
+| Bills | ★ **200**: assent, withhold and return, or reserve; **201**: the President decides · ★ **2025**: April deadlines → **20 Nov opinion: no deadlines, no deemed assent, no pocket veto** |
+| Other powers | ★ **213 ordinance**: lapses 6 weeks after reassembly · 161 pardon (no court-martial) · he alone decides what is discretionary (163(2)) |
+| Ministers | ★ **164: collectively responsible to the Assembly**; **at most 15%, at least 12** (91st, 2003) · Advocate General (165) speaks but cannot vote (177) |
+| Legislature | ★ **169**: Parliament creates or abolishes a Council on the Assembly's special-majority resolution · ★ **171**: ⅓, ⅓, 1/12, 1/12, 1/6 · minimum ages 25 and 30 |
+| Law-making | ★ **197–198: Council delays 3 + 1 months, a money bill 14 days; no joint sitting** · ★ **191–192: Governor decides on the Election Commission's opinion**; Speaker for defection · ★ **210–212**: language, judges, irregularity |
+| ◆ Bihar | ★ **243 + 75** seats; one of 6 Councils · 2005 dissolution, *Rameshwar Prasad* (2006) · President's Rule 8 times; 256 ordinances (*Wadhwa*) |
+| As of Nov 2026 | Governor **Hasnain** · Chief Minister **Samrat Choudhary** · Speaker **Prem Kumar** |
 
 **Mnemonics:** Council make-up = "**3-3-12-12-6**": thirds for MLAs and local bodies, twelfths for graduates and teachers, a sixth nominated. · Governor's bill exits = "**A-W-R**": Assent, Withhold-and-return, Reserve.
 

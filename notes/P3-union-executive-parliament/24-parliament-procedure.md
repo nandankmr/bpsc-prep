@@ -28,17 +28,17 @@
 
 Parliament makes laws, grants money and keeps the government answerable. Its procedure decides who wins when the two Houses disagree.
 
-The Constitution answers with one principle: **money follows the elected House**. A money bill, dealing only with taxes, borrowing and the government's funds (Article 110), starts only in the Lok Sabha, on the President's recommendation. The Rajya Sabha must return it **within 14 days** and can only recommend changes, which the Lok Sabha may ignore. The Speaker decides, finally, what counts as a money bill. In 2016 the Aadhaar Bill was so certified and escaped a Rajya Sabha where the government lacked a majority. In 2018 the Supreme Court upheld it 4:1; the dissent called it "a fraud on the Constitution". A larger bench has yet to rule.
+The Constitution answers with one principle: **money follows the elected House**. A money bill deals only with taxes, borrowing and the government's funds (Article 110). It starts only in the Lok Sabha, on the President's recommendation. The Rajya Sabha must return it **within 14 days** and can only recommend changes, which the Lok Sabha may ignore. The Speaker's word on what counts as a money bill is final. In 2016 this certificate let the Aadhaar Bill bypass a Rajya Sabha where the government lacked a majority. In 2018 the Supreme Court upheld it 4:1. The dissent called it "a fraud on the Constitution". A larger bench has yet to rule.
 
-For ordinary bills the Houses are equals. If one rejects a bill or sits on it for six months, the President may call a **joint sitting** (Article 108), where the Lok Sabha's numbers usually win. It has happened only three times: dowry (1961), banking (1978) and anti-terror law (2002). A joint sitting is barred for money bills, which need none, and for constitutional amendments, which must pass each House separately.
+For ordinary bills the Houses are equals. One House may reject a bill or sit on it for six months. The President then calls a **joint sitting** (Article 108), where the Lok Sabha's larger numbers usually win. It has happened only three times: dowry (1961), banking (1978) and anti-terror law (2002). Money bills never need one. Constitutional amendments cannot have one, because each House must pass them separately.
 
-All revenue goes into the Consolidated Fund of India (Article 266), and nothing comes out without an Act of Parliament. So each year the government lays the "Annual Financial Statement", the budget, before both Houses (Article 112). Only the Lok Sabha votes the demands for grants, and the opposition uses **cut motions**: cutting a demand to one rupee rejects a policy; cutting it by a set amount demands economy; a ₹100 token cut airs a grievance. When time runs out, the **guillotine** falls: every remaining demand is voted without debate. The Appropriation Bill releases the money; the Finance Bill sets taxes. If the year ends first, a vote on account keeps the government running; emergencies draw on the Contingency Fund (Article 267).
+All revenue goes into the Consolidated Fund of India (Article 266). Nothing comes out without an Act of Parliament. So each year the government lays the "Annual Financial Statement", the budget, before both Houses (Article 112). Only the Lok Sabha votes the demands for grants (each ministry's spending request). Opposition **cut motions** reduce a demand: to one rupee to reject a policy, by a set amount for economy, by ₹100 for a grievance. When time runs out, the **guillotine** falls: every remaining demand is voted without debate. The Appropriation Bill releases the money, and the Finance Bill sets taxes. If the year ends first, a vote on account (advance spending for part of the year) keeps the government running. Emergencies draw on the Contingency Fund (Article 267).
 
-Question Hour opens each sitting; at noon comes Zero Hour, an Indian invention found in no rulebook. An adjournment motion sets business aside for an urgent matter. The final weapon, the no-confidence motion, needs 50 backers and no reason; if passed, the whole ministry resigns. A censure motion must state its charges and topples no one.
+Question Hour opens each sitting. At noon comes Zero Hour, an Indian invention found in no rulebook. An adjournment motion sets business aside for an urgent matter. The final weapon, the no-confidence motion, needs 50 backers and no reason. If it passes, the whole ministry resigns. A censure motion must state its charges and topples no one.
 
-Detail goes to committees, since a House of 543 cannot study every grant. The **Public Accounts Committee**, older than the Constitution (1921), checks the auditor's reports; since 1967 an opposition member has chaired it. The Estimates Committee, 30 Lok Sabha members, seeks economies; 24 standing committees shadow the ministries.
+Detail goes to committees, since a House of 543 cannot study every grant. The **Public Accounts Committee** (1921) checks the reports of the Comptroller and Auditor General (CAG). Since 1967 an opposition member has chaired it. The Estimates Committee (30 Lok Sabha members) looks for savings, and 24 standing committees shadow the ministries.
 
-Yet the machinery idles: the 17th Lok Sabha sat 274 days, the fewest of any full term, and sent 16% of bills to committees; in the 2026 Monsoon session it worked 15% of its scheduled time.
+Yet the machinery idles. The 17th Lok Sabha sat 274 days, the fewest of any full term, and sent 16% of bills to committees. In the 2026 Monsoon session the House worked 15% of its scheduled time.
 
 > **Close the page and write five lines:** money bills and the Speaker, the joint sitting, the budget's path with cut motions, no-confidence against censure, committees and the decline.
 
@@ -46,7 +46,7 @@ Yet the machinery idles: the 17th Lok Sabha sat 274 days, the fewest of any full
 
 ## The picture: three roads through Parliament
 
-Money shrinks the Rajya Sabha's power; the Constitution enlarges it.
+On money bills the Rajya Sabha only advises. On amendments it holds a veto.
 
 <div style="width:80%">
 <svg viewBox="0 0 700 248" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="10">
@@ -162,16 +162,16 @@ Money shrinks the Rajya Sabha's power; the Constitution enlarges it.
 
 </div>
 
-- ★ **Money bill:** **only** taxes, borrowing, the Consolidated or Contingency Fund, spending from it, audit (110(1)); fines and fees alone do not make one. **The Speaker's decision is final** (110(3)), and the Speaker's certificate goes with it (110(4)).
-- **Private member's bill** (any non-minister MP): only **14** became law, the last in **1970**.
+- ★ **Money bill:** deals **only** with taxes, borrowing, the Consolidated or Contingency Fund, spending from it and audit (110(1)). Fines and fees alone do not make one. **The Speaker's decision is final** (110(3)); the Speaker's certificate goes with the bill (110(4)).
+- **Private member's bill** (moved by an MP who is not a minister): only **14** became law, the last in **1970**.
 
 ### 2. The journey, the joint sitting, the assent · not yet asked directly
 
-- **Three readings:** introduction · debate, committee, clause by clause · passage.
-- ★ **Joint sitting (Art 108):** called by the **President** if the other House rejects a bill, disagrees on amendments or holds it **over six months**; the **Speaker presides** (118(4)); majority present and voting; **not** for money or amendment bills.
+- **Three readings:** introduction; debate, perhaps in committee, then clause by clause; passage.
+- ★ **Joint sitting (Article 108):** the **President** calls it when the other House rejects a bill, disagrees on amendments or holds it **over six months**. The **Speaker presides** (118(4)) and a majority of those present and voting decides. **Not** for money or amendment bills.
 - ★ Held **three times**: **Dowry Prohibition (1961)**, **Banking Service Commission (Repeal) (1978)**, **POTA (2002)**.
-- **Assent (Art 111):** assent, withhold, or **return a non-money bill** once; if re-passed, must assent.
-- ◆ **Bihar** (one of **six states with a Council**): no joint sitting; its Council can only delay, money bills **14 days** (198), others **3 + 1 months** (197).
+- **Assent (Article 111):** the President assents, withholds, or **returns a non-money bill** once. If Parliament re-passes it, the President must assent.
+- ◆ **Bihar** is one of **six states with a Legislative Council**. There is no joint sitting: the Council can only delay. It holds money bills for **14 days** (198), and other bills for **3 months**, then **1 month** more (197).
 
 ### 3. The budget and the three funds · Prelims ×2
 
@@ -179,9 +179,9 @@ Money shrinks the Rajya Sabha's power; the Constitution enlarges it.
 
 | Fund | Art | What it is | To spend |
 |---|---|---|---|
-| ★ **Consolidated** | **266(1)** | All revenue, loans raised, repayments | Appropriation law |
+| ★ **Consolidated** | **266(1)** | All revenue, loans raised, repayments | Appropriation Act |
 | **Public Account** | **266(2)** | Trust money: provident funds, savings | Executive order |
-| ★ **Contingency** | **267** | ₹30,000 crore (2021), **President's** disposal | Approved later |
+| ★ **Contingency** | **267** | ₹30,000 crore (2021); **President's** disposal | Advance; Parliament approves later |
 
 </div>
 
@@ -189,15 +189,15 @@ Money shrinks the Rajya Sabha's power; the Constitution enlarges it.
 
 | Article | Step |
 |---|---|
-| ★ **112** | **Annual Financial Statement**; **charged** spending (President, judges, CAG, debt) **not voted** |
-| 113 · 114 | Demands for grants, **Lok Sabha only** · **Appropriation Bill** (no amendments to grants) |
+| ★ **112** | **Annual Financial Statement** (the budget). **Charged** spending is **not voted**: President, judges, CAG, debt |
+| 113 · 114 | Demands for grants, voted by the **Lok Sabha only** · the **Appropriation Bill**, which cannot amend a grant |
 | 115 · 116 | Supplementary, additional, excess grants · **vote on account**, vote of credit, exceptional grant |
-| 265 | No tax without law: the **Finance Bill** (duty changes lapse in **75 days** if not enacted) |
+| 265 | No tax without a law, hence the **Finance Bill**. Its interim duty changes lapse after **75 days** if not enacted |
 
 </div>
 
-- ★ **Cut motions** (Lok Sabha only): **policy**, reduce to **₹1** (rejects the policy) · **economy**, by a **stated amount** · **token**, by **₹100** (a grievance).
-- **Guillotine:** on the last allotted day, all remaining demands are voted **without discussion**. Since **2017**: budget on **1 February**, railway budget merged.
+- ★ **Cut motions** (Lok Sabha only): **policy**, to **₹1** (rejects the policy); **economy**, by a **stated amount**; **token**, by **₹100** (airs a grievance).
+- **Guillotine:** on the last allotted day, all remaining demands are voted **without discussion**. Since **2017** the budget comes on **1 February**, railway budget included.
 
 ### 4. Tools of accountability · Prelims ×1 (deleted)
 
@@ -205,10 +205,10 @@ Money shrinks the Rajya Sabha's power; the Constitution enlarges it.
 
 | Device | What it does |
 |---|---|
-| Question Hour | First hour: **starred** (oral, follow-ups), **unstarred** (written), short-notice |
-| ★ **Zero Hour** | From **noon**; **not in the rules**; an Indian innovation of the early 1960s |
-| Adjournment motion | Urgent matter; **50 members**; Lok Sabha only |
-| Calling attention · short discussion | Minister's statement (also Indian) · debate with no vote |
+| Question Hour | First hour: **starred** (oral answer), **unstarred** (written answer), short-notice |
+| ★ **Zero Hour** | Starts at **noon**. **Not in the rules**: an Indian innovation of the early 1960s |
+| Adjournment motion | Sets business aside for an urgent matter. Needs **50 members**; Lok Sabha only |
+| Calling attention · short discussion | A minister makes a statement (also an Indian innovation) · a debate with no vote |
 
 </div>
 
@@ -218,7 +218,7 @@ Money shrinks the Rajya Sabha's power; the Constitution enlarges it.
 |---|---|---|
 | Reasons | **Need not be stated** | **Must be stated** |
 | Against | Whole Council of Ministers | A minister, a group, or all |
-| Moving | Lok Sabha; **50 members** rise in support (Rule 198) | No leave of the House (BPSC's key) |
+| Moving | Lok Sabha; **50 members** rise in support (Rule 198) | No leave of the House needed |
 | If passed | **Ministry resigns** (Art 75(3)) | **No resignation** |
 
 </div>
@@ -229,23 +229,24 @@ Money shrinks the Rajya Sabha's power; the Constitution enlarges it.
 
 | Committee | Members | Job |
 |---|---|---|
-| ★ **Public Accounts** | **22** (15 + 7) | **CAG reports**; 1921; **opposition chair since 1967** |
-| ★ **Estimates** | **30, Lok Sabha only** | Economies in the estimates; 1950 |
-| Public Undertakings | 22 (15 + 7) | Public sector companies; 1964 |
-| Standing | **24** × 31 (21 + 10) | Grants, bills; 24 since 2004 |
+| ★ **Public Accounts** | **22** (15 + 7) | Checks **CAG reports** (1921); **opposition chair since 1967** |
+| ★ **Estimates** | **30, Lok Sabha only** | Suggests savings in the estimates (1950) |
+| Public Undertakings | 22 (15 + 7) | Public sector companies (1964) |
+| Standing | **24** × 31 (21 + 10) | Ministries' grants and bills; 24 since 2004 |
 | Business Advisory | 15, Speaker chairs | Allots time to business |
-| Select · Joint | Ad hoc | e.g. JPC on One Nation, One Election (Aug 2026 ⚠️) |
+| Select · Joint | Ad hoc (one task) | e.g. the joint committee on One Nation, One Election (Aug 2026 ⚠️) |
 
 </div>
 
-- **Record:** 17th Lok Sabha **274** sittings, **16%** of bills to committees · no-confidence lost 126–325 (2018), by voice vote (2023) · Speaker Om Birla's removal motion lost, 11 Mar 2026 · money-bill reference pending since 2019 ⚠️
+- **Record:** 17th Lok Sabha: **274** sittings, **16%** of bills to committees. No-confidence motions failed in 2018 (126–325) and 2023 (voice vote).
+- **Recent cases:** the motion to remove Speaker Om Birla failed on 11 Mar 2026. The money-bill reference to a larger bench is pending since 2019 ⚠️.
 
 ## Traps and don't-confuse
 
-- **No-confidence ≠ censure ≠ removing the Speaker** (Art 94(c) resolution).
-- **Joint sitting:** the President calls it, the Speaker chairs it; never money or amendment bills.
-- **112** budget · **113** demands · **114** Appropriation · **116** vote on account · **266** Consolidated Fund, Public Account · **267** Contingency Fund.
-- **Lapse:** pending in a dissolved Lok Sabha, a bill dies; pending in the Rajya Sabha (not yet passed by the Lok Sabha), it survives.
+- **No-confidence, censure and removing the Speaker** (a resolution, Article 94(c)) are three different things.
+- **Joint sitting:** the President calls it, the Speaker chairs it; never for money or amendment bills.
+- **Article numbers:** **112** budget, **113** demands, **114** Appropriation. **116** vote on account. **266** Consolidated Fund and Public Account; **267** Contingency Fund.
+- **Lapse:** when the Lok Sabha is dissolved, a bill pending there dies. A bill pending in the Rajya Sabha, not yet passed by the Lok Sabha, survives.
 
 ## Exam corner
 
@@ -294,15 +295,15 @@ Only these three past questions exist on this topic; item 4 is a practice questi
 
 **Model short note.** *What is a Money Bill? Discuss the role of the Speaker and the Rajya Sabha in its passage.* (Likely question, not yet asked; 8 marks)
 
-> *Meaning.* Under **Article 110**, a money bill deals only with taxes, borrowing, the Consolidated or Contingency Fund, spending from it, or audit. *Speaker.* The **Speaker** decides, finally (110(3)), and certifies it. *Rajya Sabha.* The bill starts only in the Lok Sabha, on the President's recommendation; the Rajya Sabha must return it within **14 days**, and the Lok Sabha may reject its recommendations. No joint sitting arises. *Debate.* The Aadhaar Act (2016) bypassed the Upper House this way; *Puttaswamy* (2018) upheld it 4:1, and a larger bench is yet to rule. *Conclusion.* The elected House should control money, but certification needs restraint.
+> *Meaning.* Under **Article 110**, a money bill deals only with taxes, borrowing, the Consolidated or Contingency Fund, spending from it, or audit. *Speaker.* The **Speaker**'s decision is final (110(3)), and the Speaker certifies it. *Rajya Sabha.* The bill starts only in the Lok Sabha, on the President's recommendation. The Rajya Sabha must return it within **14 days**, and the Lok Sabha may reject its recommendations. No joint sitting arises. *Debate.* The Aadhaar Act (2016) bypassed the Upper House this way. *Puttaswamy* (2018) upheld it 4:1; a larger bench is yet to rule. *Conclusion.* The elected House should control money, but certification needs restraint.
 
 </div>
 
 **Long-answer skeleton.** *Parliamentary committees are "mini-Parliaments". Examine their role in executive accountability amid declining deliberation.* (Likely question, not yet asked; 38 marks; about 550 words)
 
 - *Intro (about 50 words, write it like this):* "A House of 543 meeting about 55 days a year cannot study every bill and grant. Committees do it in detail, away from cameras and across party lines: Parliament's tool of continuous scrutiny."
-- *Body (450 words):* PAC, Estimates, Public Undertakings (120) · 24 standing committees, the budget (80) · JPCs, select committees (60) · decline: 274 sittings, 16% referred, 2026 Monsoon 15% (100) · reforms: compulsory referral, sitting days, research staff (90).
-- *Conclusion (about 50 words, write it like this):* "Committees turn Parliament from a stage into a workshop. Referring bills by rule, fixing minimum sitting days and funding research staff would revive them; a Parliament that scrutinises less holds the government to account less."
+- *Body (450 words):* Public Accounts, Estimates, Public Undertakings (120); 24 standing committees and the budget (80); joint and select committees (60); the decline: 274 sittings, 16% referred, 2026 Monsoon 15% (100); reforms: compulsory referral, sitting days, research staff (90).
+- *Conclusion (about 50 words, write it like this):* "Committees turn Parliament from a stage into a workshop. Referring bills by rule, fixing minimum sitting days and funding research staff would revive them. A Parliament that scrutinises less holds the government to account less."
 
 ### Self-test
 
@@ -313,7 +314,7 @@ Only these three past questions exist on this topic; item 4 is a practice questi
 3. What can the President do with a money bill?
 4. Name the three cut motions and what each cuts.
 5. *Order the budget:* Finance Bill · general discussion · Annual Financial Statement · voting on demands · Appropriation Bill.
-6. *Match:* (a) Art 266(1) (b) Art 267 (c) Art 116 (d) Art 110(3) → (1) vote on account (2) Speaker's final word (3) Consolidated Fund (4) Contingency Fund.
+6. *Match:* (a) Art 266(1) (b) Art 267 (c) Art 116 (d) Art 110(3) with (1) vote on account (2) Speaker's final word (3) Consolidated Fund (4) Contingency Fund.
 7. Three differences between no-confidence and censure.
 8. Which committee has 30 Lok Sabha members only? Which has an opposition chair?
 
@@ -323,15 +324,15 @@ Only these three past questions exist on this topic; item 4 is a practice questi
 
 | Topic | Remember |
 |---|---|
-| Money bill | ★ **Art 110**: only taxes, borrowing, funds · **Speaker's decision final** · Lok Sabha only · ★ **Rajya Sabha: 14 days, recommends** · President cannot return it |
+| Money bill | ★ **Art 110**: only taxes, borrowing, funds. **Speaker's decision final**; starts in the Lok Sabha only. ★ **Rajya Sabha: 14 days, recommends**. President cannot return it |
 | Other bills | Financial (117): I Lok Sabha only, II either House · amendment: each House separately, no joint sitting |
-| Joint sitting | ★ **Art 108**: President calls, Speaker presides; rejection, disagreement, 6 months · not money or amendment bills · ★ **1961, 1978, 2002** |
+| Joint sitting | ★ **Art 108**: President calls, Speaker presides. Called on rejection, disagreement or 6 months' delay; not for money or amendment bills. Held ★ **1961, 1978, 2002** |
 | Funds | ★ **266(1) Consolidated** (law to spend) · **266(2) Public Account** (trust) · **267 Contingency** (₹30,000 crore) |
-| Budget | ★ **112 Annual Financial Statement** → discussion → committees → demands (113) → Appropriation (114) → Finance Bill · **vote on account (116)** |
-| Cut motions | ★ **Policy ₹1 · economy, an amount · token ₹100** · **guillotine** |
-| Accountability | ★ **Zero Hour: noon, not in the rules** · adjournment (50) · ★ **no-confidence: 50 members, no reasons, resign** · ★ **censure: reasons, no resignation** |
-| Committees | ★ **PAC 22 (15 + 7), CAG reports, opposition chair** · ★ **Estimates 30, Lok Sabha only** · Undertakings 22 · 24 standing × 31 |
-| ◆ Bihar · record | Council delays only: 14 days (198), 3 + 1 months (197) · 17th Lok Sabha 274 sittings; 2026 Monsoon session 15% |
+| Budget | ★ **112 Annual Financial Statement** → discussion → committees → demands (113) → Appropriation (114) → Finance Bill. **Vote on account (116)** |
+| Cut motions | ★ **Policy to ₹1 · economy by an amount · token by ₹100**. **Guillotine**: leftover demands voted without debate |
+| Accountability | ★ **Zero Hour: noon, not in the rules**. Adjournment: 50 members. ★ **No-confidence: 50 members, no reasons, ministry resigns**. ★ **Censure: reasons, no resignation** |
+| Committees | ★ **Public Accounts 22 (15 + 7): auditor's (CAG) reports, opposition chair**. ★ **Estimates 30, Lok Sabha only**. Undertakings 22; 24 standing committees of 31 |
+| ◆ Bihar · record | Council delays only: 14 days (198), 3 + 1 months (197). 17th Lok Sabha: 274 sittings. 2026 Monsoon session: 15% of time |
 
 **Mnemonics:** cut motions, "**P-E-T: Policy to one, Economy by some, Token a hundred**". · Budget order, "**A Good Committee Votes And Finishes**": Annual statement, General discussion, Committees, Votes on demands, Appropriation, Finance Bill.
 
