@@ -10,6 +10,7 @@ Preparation material for the Bihar Public Service Commission (BPSC) Combined Com
 
 | File | What it is |
 |---|---|
+| [notes/](notes/README.md) | **Study notes**: the PDFs, in reading order and grouped by subject |
 | [00-start-here.md](00-start-here.md) | Entry guide: exam pattern, eligibility, marking rules, cutoff trend, salary, roadmap |
 | [STUDY-PLAN.md](STUDY-PLAN.md) | Dated week-by-week plan (Nov 2026 → prelims) |
 | [papers/](papers/README.md) | Official 68th–71st papers, answer keys and results, plus a searchable catalog of 1,055 tagged questions |
