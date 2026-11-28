@@ -1,6 +1,6 @@
 # Readability pass: make one doc easier to read (English + Hindi)
 
-From the 28 Nov 2026 readability review. The stories mostly read well; the hard parts are core tables, summaries and traps. **Same facts, same numbers.** Clarity wins over page count (user rule, 28 Nov 2026): if a gloss or a full sentence needs another page, take it. Still prefer rewriting to padding.
+From the 28 Nov 2026 readability review. The stories mostly read well; the hard parts are core tables, summaries and traps. **Same facts, same numbers.** Clarity wins over page count (user rule, 28 Nov 2026): if a gloss or a full sentence needs another page, take it, but keep a balance: at most one page more than before, and prefer rewriting to padding.
 
 ## Rules (English)
 1. **Short chains.** At most three " · " items per bullet or cell. Turn the rest into "thing: fact" or a short sentence with a verb.
@@ -29,6 +29,6 @@ PYQ wording and options (BPSC's own text, both languages), figures, dates, names
 Story openings of Docs 01 and 06; Doc 15's stated reasons; Doc 31's first-sentence definitions; Doc 32's "cause before term"; Hindi Doc 27.
 
 ## Checks
-- Rebuild both PDFs with `tools/pdf.sh`. Extra pages are fine when clarity needs them; avoid near-empty pages.
+- Rebuild both PDFs with `tools/pdf.sh`. At most one extra page, only when clarity needs it; avoid near-empty pages.
 - Markdown table count = `<table` count. Look at every page: no orphan headings, blank pages, split short tables, clipped Devanagari.
 - Never add `body { line-height: … }` to a Hindi doc (it clips vowel marks across page breaks).

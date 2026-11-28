@@ -46,7 +46,7 @@ The goal is easy to understand, intuitive, and exam-focused. Write in Markdown, 
 
 **Rules:**
 - **Length and density:** **at most 8 pages** (the one-page summary and the sources-and-answers page are two fixed pages; raised from 5–7 on 2026-11-24 at the user's choice) and **2,200–2,600 words** for history (skills and science docs can trade story words for worked examples). No bullet longer than three lines. Every ★ fact must appear in the story or the picture.
-- **Readability beats the page limit** (user, 2026-11-28): if making a doc easier to read needs more room (a gloss, a full sentence instead of shorthand), take the extra page. Never cut clarity to save space.
+- **Readability beats the page limit** (user, 2026-11-28): if making a doc easier to read needs more room (a gloss, a full sentence instead of shorthand), take it, but keep a balance: at most one page more than the limit, and only for real clarity gains, not padding.
 - **Bold** marks the answer phrase only.
 - **Layout:** A4, read on laptop or in print. Prose is capped at about 72 characters per line; tables run full width. Never split a table shorter than half a page, and never signal anything by colour alone.
 - **Images:** maps and diagrams first; a photo only if a question could be asked about what it shows.
