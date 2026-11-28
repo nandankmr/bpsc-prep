@@ -32,15 +32,15 @@ th, td { padding: 3pt 4.5pt; }
 
 ## The story
 
-For a family farming a rented plot, a change in who collects rent does not settle who owns the plot. The **Bihar Land Reforms Act, 1950** let the state take over notified estates and tenures from intermediaries such as zamindars. A **land ceiling** had a different purpose. It limited how much one holder could keep, so that surplus land could be acquired and distributed, and the ceiling law of 1961 addressed that. A tenant who paid a share of the harvest, a bataidar, could still face insecure access to land. Abolition changed who collected the rent, not who tilled the field. Land records and the ability to enforce rights decided the results.
+For a family farming a rented plot, a change in who collects rent does not settle who owns the plot. The **Bihar Land Reforms Act, 1950** let the state take over notified estates and tenures from intermediaries such as zamindars. A **land ceiling** had a different purpose. It capped how much one holder could keep, so the surplus could be taken and distributed. The ceiling law of 1961 did that. A bataidar, a tenant paying a share of the harvest, usually had no written proof that he tilled the plot. So the owner could still evict him. Abolition changed who collected the rent, not who tilled the field. In the end, land records and their enforcement decided who gained.
 
-In undivided Bihar, crops and factories sat in different places. The Gangetic plain supported farming and processing such as rice milling and sugar. Farther south, the Chota Nagpur plateau offered coal, iron ore and a base for heavy industry. The **Industrial Policy Resolution of 1956** gave the public sector the lead in steel, and Bokaro grew from the 1960s. Freight equalisation reduced the cost advantage of locating near minerals. The World Bank recorded no growth in undivided Bihar from 1991–92 to 1995–96 and pointed to gaps in infrastructure among the barriers to investment.
+In undivided Bihar, crops and factories sat in different places. The Gangetic plain supported farming and processing such as rice milling and sugar. Farther south, the Chota Nagpur plateau offered coal, iron ore and a base for heavy industry. The **Industrial Policy Resolution of 1956** gave the public sector the lead in steel, and Bokaro grew from the 1960s. Under freight equalisation, coal and steel cost the same everywhere in India. A factory beside the mines paid no less than one far away, so sitting near minerals gave no edge. The World Bank found no growth in undivided Bihar from 1991–92 to 1995–96. It named poor infrastructure as one barrier to investment.
 
 On **15 November 2000**, Jharkhand became a separate state, taking Jamshedpur, Bokaro and the Jharia coalfield. Bihar kept the fertile plain, a large rural workforce and a few industrial centres, such as limestone in Rohtas and the refinery at Barauni. The plants in the south kept working, but their output was now counted in Jharkhand, so Bihar’s measured industrial share fell.
 
-Growth picked up from the mid-2000s. The Bihar Economic Survey 2015–16 reported **10.5% a year** from 2005–06 to 2014–15. Growth from a low base looks fast in percentage terms, but it still adds little per person. Better roads and power lowered the cost of reaching markets. From 2006, **JEEViKA** helped rural women form self-help groups, pool savings and reach bank credit. The structure of output shifted too: by 2023–24 farming and other primary activities made up about a fifth of state output, while services made up almost three-fifths. Farming still supports many households, so output and jobs tell different stories.
+Growth picked up from the mid-2000s. The Bihar Economic Survey 2015–16 reported **10.5% a year** from 2005–06 to 2014–15. A high rate on a low base still adds few rupees per person. Better roads and power lowered the cost of reaching markets. From 2006, **JEEViKA** helped rural women form self-help groups, pool savings and reach bank credit. The structure of output shifted too. By 2023–24, farming and other primary activities made up about a fifth of state output, and services almost three-fifths. Farming still supports far more households than that fifth suggests, so output shares and job shares differ.
 
-Growth figures answer different questions. **Gross State Domestic Product (GSDP)** values everything produced within the state. Subtract depreciation, the wear on machines and buildings, and you get net product (NSDP), the income measure. A figure at current prices includes inflation; at constant, base-year prices it shows **real growth**. Bihar’s GSDP was about ₹8.5 lakh crore in 2023–24, yet its income per person was the lowest of any state in 2022–23, because it started from a low base and its population is large. A new factory may bring work to one district while a nearby village still relies on seasonal farming and migration.
+Growth figures answer different questions. **Gross State Domestic Product (GSDP)** values everything produced within the state. Subtract depreciation, the wear on machines and buildings, and you get Net State Domestic Product (NSDP), the income measure. A figure at current prices includes inflation. At constant, base-year prices it shows **real growth**. Bihar’s GSDP was about ₹8.5 lakh crore in 2023–24. Yet in 2022–23 its income per person was the lowest of any state, because it started from a low base and its population is large. A new factory brings work to one district, while a nearby village still lives on seasonal farming and migration.
 
 > **Close the page and write five lines** on abolition, ceilings, the 2000 split, the shift to services and one unfinished economic task.
 
@@ -55,7 +55,7 @@ Growth figures answer different questions. **Gross State Domestic Product (GSDP)
 
 Redraw the boxes. Under the last, write one **output** measure and one **living-standard** measure.
 
-**Worked example (illustrative).** A state produces 100 units, 30 from industry. Departing districts produce 30 units, 20 industrial. Industry’s share falls from **30/100 = 30%** to **10/70 ≈ 14%** with no factory closing.
+**Worked example (illustrative).** A state produces 100 units, 30 from industry. The districts that leave produce 30 units, 20 of them industrial. Industry’s share falls from **30/100 = 30%** to **10/70 ≈ 14%** with no factory closing.
 
 ## The core
 
@@ -67,8 +67,8 @@ Redraw the boxes. Under the last, write one **output** measure and one **living-
 
 | Reform | What changed |
 |---|---|
-| ★ ◆ Abolition of intermediaries | **Bihar Land Reforms Act, 1950**: notified estates and tenures vested in the state (Sections 3 and 4). |
-| ★ ◆ Ceilings and surplus | **Bihar Land Reforms (Fixation of Ceiling Area and Acquisition of Surplus Land) Act, 1961** (Bihar Act XII of 1962): caps holdings; surplus is acquired and redistributed. |
+| ★ ◆ Abolition of intermediaries | **Bihar Land Reforms Act, 1950**: notified estates and tenures vested in (passed to) the state (Sections 3 and 4). |
+| ★ ◆ Ceilings and surplus | **Land Ceiling Act, 1961** (Bihar Act XII of 1962) caps holdings. The surplus is acquired and redistributed. |
 | Tenant security | A **bataidar** farms another’s land for a crop share; proof of cultivation is the weak point. |
 | Consolidation | Joins scattered plots into fewer blocks. It tackles fragmentation; a ceiling tackles size. |
 
@@ -96,14 +96,16 @@ Redraw the boxes. Under the last, write one **output** measure and one **living-
 
 | Measure | Figure and source |
 |---|---|
-| ★ ◆ Size, 2023–24 | GSDP **₹8,54,429 crore**, per capita GSDP **₹66,828**, both at current prices (Bihar Economic Survey 2024–25, ch. 1). ⟳ 2024–25: ₹9,91,997 crore (Survey 2025–26). |
-| ★ ◆ Lowest per person | Per capita NSDP **₹54,111** in 2022–23 at current prices, the **lowest of any state** (MoSPI, Rajya Sabha reply, December 2023). |
-| ★ ◆ Structure | Shares of GSVA at constant prices, 2023–24: services **58.6%**, industry 21.5%, primary **19.9%** (Survey 2024–25). In 2011–12 primary was about 25% and services about 54% ⚠️ (Survey 2016–17, as reported by PTI). ⟳ 2024–25 (Survey 2025–26, revised series): services 54.8%, industry 26.8%, primary 18.3%. |
-| ◆ Poverty | Multidimensionally poor: **51.89%** (2015–16) → **33.76%** (2019–21): still the highest of any state, but the steepest fall (NITI Aayog, MPI 2023). |
-| Growth phases | Undivided: 4.9% a year 1981–82 to 1990–91, **0.0%** 1991–92 to 1995–96 (World Bank 2005, Table 2.1). **10.5%** a year 2005–06 to 2014–15 (Survey 2015–16). **2.5%** real, 2020–21 (Survey 2021–22). |
-| ★ Output versus income | **GSDP − depreciation = NSDP**; NSDP ÷ population = per capita income. Current prices include inflation; **constant (2011–12) prices** show real growth. |
+| ★ ◆ Size, 2023–24 | GSDP **₹8,54,429 crore** and per capita GSDP **₹66,828**, both at current prices (Bihar Economic Survey 2024–25, ch. 1). |
+| ★ ◆ Lowest per person | Per capita NSDP was **₹54,111** in 2022–23 at current prices, the **lowest of any state** (Statistics Ministry, Rajya Sabha reply, December 2023). |
+| ★ ◆ Structure | Shares of Gross State Value Added (GSVA) at constant prices, 2023–24: services **58.6%**, industry 21.5%, primary **19.9%** (Survey 2024–25). |
+| ◆ Poverty | Multidimensionally poor fell from **51.89%** (2015–16) to **33.76%** (2019–21). Still the highest of any state, but the steepest fall (NITI Aayog, Multidimensional Poverty Index 2023). |
+| Growth phases | Undivided Bihar: 4.9% a year in 1981–82 to 1990–91, then **0.0%** in 1991–92 to 1995–96 (World Bank 2005). Bihar: **10.5%** a year in 2005–06 to 2014–15 (Survey 2015–16); **2.5%** real in 2020–21 (Survey 2021–22). |
+| ★ Output versus income | **GSDP − depreciation = NSDP.** NSDP divided by population is per capita income. Current prices include inflation; **constant (2011–12) prices** show real growth. |
 
 </div>
+
+*Other years.* Structure in 2011–12: primary about 25%, services about 54% ⚠️ (Survey 2016–17, as reported by the PTI news agency). ⟳ Survey 2025–26, for 2024–25: GSDP ₹9,91,997 crore; on a revised series, services 54.8%, industry 26.8%, primary 18.3%.
 
 ### 5. Jobs, infrastructure and inclusion · Prelims ×2 · Mains ×1
 
@@ -114,7 +116,7 @@ Redraw the boxes. Under the last, write one **output** measure and one **living-
 ## Traps and don’t-confuse
 
 - Abolition, ceilings and consolidation solve different problems.
-- Per capita GSDP (₹66,828, 2023–24) ≠ per capita NSDP (₹54,111, 2022–23): different measure, different year.
+- Per capita GSDP (₹66,828, 2023–24) is not per capita NSDP (₹54,111, 2022–23): different measure, different year.
 - An output share and an employment share have different denominators.
 - For any survey figure, give the edition, data year and price basis; compare growth only on the same boundaries.
 
@@ -254,7 +256,7 @@ Boundaries: geoBoundaries.
 | ◆ Undivided Bihar | Plains: cereals, cane, mills. **Plateau**: coal, steel (**1956** policy). |
 | ◆ Bifurcation | **15 November 2000**. Jharia, Bokaro, Jamshedpur → Jharkhand. Plains and Barauni stay. |
 | ◆ Growth phases | 0.0% in 1991–96 (undivided). **10.5%** a year, 2005–15. |
-| ◆ Size and structure | 2023–24: GSDP **₹8,54,429 crore**; per capita **₹66,828**. GSVA (constant): services **58.6%** · industry 21.5% · primary **19.9%**. Lowest per capita NSDP of any state. **GSDP − depreciation = NSDP.** |
+| ◆ Size and structure | 2023–24: GSDP **₹8,54,429 crore**; per capita **₹66,828**. Gross State Value Added (GSVA, constant prices): services **58.6%** · industry 21.5% · primary **19.9%**. Lowest per capita NSDP of any state. **GSDP − depreciation = NSDP.** |
 | ◆ Poverty | Multidimensional poverty **51.89% → 33.76%** (2015–16 → 2019–21): highest share, steepest fall. |
 | ◆ Livelihoods | **JEEViKA** (2 Oct 2006): women’s savings groups. |
 | ◆ Sketch for Mains | **Vaishali** wood · **West Champaran** sugar · **Rohtas** cement. |
@@ -269,7 +271,7 @@ Boundaries: geoBoundaries.
 
 ## Sources
 
-- India Code: [Bihar Land Reforms Act, 1950](https://www.indiacode.nic.in/bitstream/123456789/12213/1/30-1950_revenue.pdf); [Bihar Reorganisation Act, 2000](https://www.indiacode.nic.in/indiacode/handle/123456789/2001?view_type=browse). Bihar DLRS, [Land Ceiling Act and Manual](https://dlrs.bihar.gov.in/attachments/Training/90.pdf).
+- India Code: [Bihar Land Reforms Act, 1950](https://www.indiacode.nic.in/bitstream/123456789/12213/1/30-1950_revenue.pdf); [Bihar Reorganisation Act, 2000](https://www.indiacode.nic.in/indiacode/handle/123456789/2001?view_type=browse). Bihar DLRS, [Bihar Land Reforms (Fixation of Ceiling Area and Acquisition of Surplus Land) Act, 1961, with manual](https://dlrs.bihar.gov.in/attachments/Training/90.pdf).
 - Planning Commission, [Second Five Year Plan](https://digitallibrary.niti.gov.in/items/58ad23b7-d0b0-49ed-8f6d-c453dff5b462). World Bank, [*Bihar: Towards a Development Strategy*](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/624671468035374716) (2005), Table 2.1. Firth and Liu, [*Manufacturing Underdevelopment*](https://barrett.dyson.cornell.edu/NEUDC/paper_316.pdf).
 - Bihar Finance Department, Economic Surveys: [2019–20](https://static.investindia.gov.in/s3fs-public/2020-03/Bihar%20Economic-Survey-2020.pdf) (Table A 1.6), [2021–22 highlights](https://state.bihar.gov.in/finance/cache/12/01-Mar-22/SHOW_DOCS/Press%20Release%20%28English%29.pdf), [2024–25](https://betastate.bihar.gov.in/file_2/FileUpload/2025/Mar/07-Mar-2025/5/LatestNews/133858127802937824.pdf#page=58) (ch. 1, p. 1), 2025–26 (Government of Bihar, [economy page](https://betastate.bihar.gov.in/economy)). PIB, [Survey 2015–16 growth](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=149646). PTI on Survey 2016–17, [Business Standard, 23 Feb 2017](https://www.business-standard.com/article/pti-stories/bihar-clocks-better-medium-term-growth-than-natl-growth-rate-117022300952_1.html).
 - MoSPI, [Rajya Sabha Unstarred Q. 1749](https://sansad.in/getFile/annex/262/AU1749.pdf?source=pqars) (December 2023). NITI Aayog, [*National Multidimensional Poverty Index: A Progress Review 2023*](https://www.niti.gov.in/sites/default/files/2023-08/India-National-Multidimentional-Poverty-Index-2023.pdf).
@@ -281,6 +283,6 @@ Boundaries: geoBoundaries.
 
 **Before you read.** 1. Removing intermediaries did not settle a tenant’s possession or terms. 2. Factories in the separated districts were now counted in Jharkhand. 3. A low base and a large population.
 
-**Prelims.** 1. **A** 1956. 2. **D** 4–1–2–3 (Madhepura makes electric locomotives). 3. **A** 1982. 4. **A** Cereal-based (rice mills). 5. **C** 2.5% real GSDP growth. 6. **A** Sheohar (2019–20 Survey, Table A 1.6, data for 2011–12). 7. **B** ₹54,111 (state figures reported to MoSPI, as on 1 August 2023), the lowest of any state. 8. **D**: Bihar Economic Survey 2024–25, ch. 1, supports all three.
+**Prelims.** 1. **A** 1956. 2. **D** 4–1–2–3 (Madhepura makes electric locomotives). 3. **A** 1982. 4. **A** Cereal-based (rice mills). 5. **C** 2.5% real GSDP growth. 6. **A** Sheohar (2019–20 Survey, Table A 1.6, data for 2011–12). 7. **B** ₹54,111 (state figures reported to the Statistics Ministry, as on 1 August 2023), the lowest of any state. 8. **D**: Bihar Economic Survey 2024–25, ch. 1, supports all three.
 
 **Self-test.** 1. Notified estates and tenures. 2. Abolition removed the intermediaries but did not touch how much land a holder kept, so a separate law was needed to cap holdings and take over the surplus. 3. Abolition, ceiling law, reorganisation, JEEViKA. 4. Rohtas–cement, West Champaran–sugar, Jharia–coal, Vaishali–plywood. 5. The boundary changed the totals. 6. Depreciation. 7. Constant prices. 8. Services, about 59% (58.6%).
