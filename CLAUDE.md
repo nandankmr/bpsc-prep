@@ -1,6 +1,6 @@
 # BPSC prep: how we work here
 
-This repo is the user's BPSC CCE (73rd cycle) preparation. **Claude is the main learning source.** Claude does the research and fact-finding, writes the study docs (as PDFs), and helps with learning: explaining, quizzing and evaluating answers. Everything gets recorded here so it stays organised and versioned. The user's brother and some friends are also preparing; how to share with them is undecided, so don't build anything for it until asked.
+This repo is the user's BPSC CCE (73rd cycle) preparation. **Claude is the main learning source.** Claude does the research and fact-finding, writes the study docs (as PDFs), and helps with learning: explaining, quizzing and evaluating answers. Everything gets recorded here so it stays organised and versioned. The user's brother and some friends are also preparing; the repo was made public on 28 Nov 2026 so they can read the docs (start at `notes/README.md`).
 
 The user: a working engineer (MCA) studying about 20 h/week, in English medium. Plain language, no jargon without explanation. They value accuracy over speed.
 
@@ -137,5 +137,5 @@ Each of these caught a real error in this repo. They are not optional.
 
 ## Git
 - Commit after each meaningful change, with a clear message.
-- **Push only to the user's personal account** (`nandankmr`, remote `origin` = `nandankmr/bpsc-prep`, private). Never push with any other gh account; if another account is active, push with the `nandankmr` token passed through the environment (don't switch the active account or write tokens to disk). The exact push command is in Claude's local memory. Repo author: `Nandan Kumar <nandankmrjha@gmail.com>` (set in the repo config).
+- **Push only to the user's personal account** (`nandankmr`, remote `origin` = `nandankmr/bpsc-prep`, **public since 28 Nov 2026**: everything pushed is visible to anyone). Never push with any other gh account; if another account is active, push with the `nandankmr` token passed through the environment (don't switch the active account or write tokens to disk). The exact push command is in Claude's local memory. Repo author: `Nandan Kumar <nandankmrjha@gmail.com>` (set in the repo config).
 - Large binaries: papers are fine (all under 25 MB). Don't commit scratch files or temporary images.
