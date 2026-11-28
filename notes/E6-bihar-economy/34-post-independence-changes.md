@@ -98,7 +98,7 @@ Redraw the boxes. Under the last, write one **output** measure and one **living-
 |---|---|
 | ★ ◆ Size, 2023–24 | GSDP **₹8,54,429 crore**, per capita GSDP **₹66,828**, both at current prices (Bihar Economic Survey 2024–25, ch. 1). ⟳ 2024–25: ₹9,91,997 crore (Survey 2025–26). |
 | ★ ◆ Lowest per person | Per capita NSDP **₹54,111** in 2022–23 at current prices, the **lowest of any state** (MoSPI, Rajya Sabha reply, December 2023). |
-| ★ ◆ Structure | Shares of GSVA at constant prices, 2023–24: services **58.6%**, industry 21.5%, primary **19.9%** (Survey 2024–25). In 2011–12 primary was about 25% and services about 54% ⚠️ (Survey 2016–17, as reported by PTI). |
+| ★ ◆ Structure | Shares of GSVA at constant prices, 2023–24: services **58.6%**, industry 21.5%, primary **19.9%** (Survey 2024–25). In 2011–12 primary was about 25% and services about 54% ⚠️ (Survey 2016–17, as reported by PTI). ⟳ 2024–25 (Survey 2025–26, revised series): services 54.8%, industry 26.8%, primary 18.3%. |
 | ◆ Poverty | Multidimensionally poor: **51.89%** (2015–16) → **33.76%** (2019–21): still the highest of any state, but the steepest fall (NITI Aayog, MPI 2023). |
 | Growth phases | Undivided: 4.9% a year 1981–82 to 1990–91, **0.0%** 1991–92 to 1995–96 (World Bank 2005, Table 2.1). **10.5%** a year 2005–06 to 2014–15 (Survey 2015–16). **2.5%** real, 2020–21 (Survey 2021–22). |
 | ★ Output versus income | **GSDP − depreciation = NSDP**; NSDP ÷ population = per capita income. Current prices include inflation; **constant (2011–12) prices** show real growth. |
