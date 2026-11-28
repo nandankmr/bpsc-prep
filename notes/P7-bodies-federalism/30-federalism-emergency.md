@@ -30,17 +30,17 @@
 
 ## The story (read this first)
 
-In 1947 the Constituent Assembly feared two things at once: Partition had shown what breaking apart looked like, and the princely states had only just joined. So Article 1 calls India **"a Union of States"**. Ambedkar explained the word: the Union is not the result of an agreement among states, and no state may leave it. Parliament can even redraw a state's borders (Article 3). K. C. Wheare called the result **quasi-federal**: a unitary state with federal features, not the reverse.
+In 1947 the Constituent Assembly feared two things at once. Partition had shown what breaking apart looked like, and the princely states had only just joined. So Article 1 calls India **"a Union of States"**. Ambedkar explained the word: the Union is not the result of an agreement among states, and no state may leave it. Parliament can even redraw a state's borders (Article 3). K. C. Wheare called the result **quasi-federal**: a unitary state with federal features, not the reverse.
 
-Law-making is divided in the Seventh Schedule: a Union List (defence, banking), a State List (police, agriculture) and a Concurrent List (criminal law, marriage), where a Union law wins any clash. The **residuary power** over anything unlisted belongs to Parliament (Article 248), as in Canada. In 1976 the 42nd Amendment moved five subjects, education and forests among them, to the Concurrent List. Parliament can also enter the State List: on a Rajya Sabha resolution (Article 249), in a national emergency (250), when two or more states ask (252), and to carry out a treaty, with **no state's consent** (253).
+The Seventh Schedule divides law-making into three lists. The Union List covers defence and banking; the State List, police and agriculture. The Concurrent List covers criminal law and marriage, and there a Union law wins any clash. The **residuary power** over anything unlisted belongs to Parliament (Article 248), as in Canada. In 1976 the 42nd Amendment moved five subjects, education and forests among them, to the Concurrent List. Parliament can also enter the State List in four ways. These are a Rajya Sabha resolution (Article 249), a national emergency (250), a request from two or more states (252) and a treaty (253). A treaty law needs **no state's consent**.
 
-Union laws bind state governments (Article 256), and all-India services such as the IAS serve both levels. For dialogue there is an Inter-State Council (Article 263), set up only in 1990, and zonal councils created by a 1956 law and chaired by the Union Home Minister; Bihar sits in the **Eastern Zonal Council** with Jharkhand, Odisha and West Bengal. Since 2017 the GST Council (Article 279A), chaired by the **Union Finance Minister**, with the Centre holding a third of the votes, has set one tax on goods and services.
+Union laws bind state governments (Article 256), and all-India services such as the Indian Administrative Service (IAS) serve both levels. For dialogue there is an Inter-State Council (Article 263), set up only in 1990. Zonal councils, created by a 1956 law, are chaired by the Union Home Minister. Bihar sits in the **Eastern Zonal Council** with Jharkhand, Odisha and West Bengal. Since 2017 the Goods and Services Tax (GST) Council (Article 279A) has set one tax on goods and services. The **Union Finance Minister** chairs it, and the Centre holds a third of the votes.
 
-The sharpest tools are the emergencies. A national emergency (Article 352) was proclaimed in 1962, in 1971 and, for "internal disturbance", in 1975. That abuse produced the **44th Amendment (1978)**: "armed rebellion" replaced internal disturbance, the cabinet's advice must be in writing, and Articles 20 and 21 can never be suspended. A financial emergency (Article 360) has never been declared. President's Rule (Article 356), which Ambedkar hoped would stay a "dead letter", has been used more than a hundred times, often against opposition governments; Bihar has had it eight times. Sarkaria (1988) called it a last resort, and in **S. R. Bommai (1994)** nine judges made federalism part of the basic structure, ordered majorities tested on the floor of the House and opened proclamations to judicial review.
+The sharpest tools are the emergencies. A national emergency (Article 352) was proclaimed in 1962, in 1971 and, for "internal disturbance", in 1975. That abuse produced the **44th Amendment (1978)**. "Armed rebellion" replaced internal disturbance, and the cabinet's advice must now be in writing. Articles 20 and 21 can never be suspended. A financial emergency (Article 360) has never been declared. Ambedkar hoped President's Rule (Article 356) would stay a "dead letter". It has been used more than a hundred times, often against opposition governments; Bihar has had it eight times. The Sarkaria Commission (1988) called it a last resort. In **S. R. Bommai (1994)** nine judges made federalism part of the basic structure. They ordered majorities tested on the floor of the House and opened proclamations to judicial review.
 
-Article 370 gave Jammu and Kashmir its own constitution. It was made inoperative on **5 August 2019**, the state became two Union Territories, and the Supreme Court upheld the move on 11 December 2023; statehood has not returned as of November 2026. Articles 371 to 371J give other states safeguards, and Sikkim, an "associate state" from 1974, became the 22nd state by the 36th Amendment (1975).
+Article 370 gave Jammu and Kashmir its own constitution. It was made inoperative on **5 August 2019**, and the state became two Union Territories. The Supreme Court upheld the move on 11 December 2023. Statehood has not returned as of November 2026. Articles 371 to 371J give other states safeguards, and Sikkim, an "associate state" from 1974, became the 22nd state by the 36th Amendment (1975).
 
-Coalitions from 1989 made regional parties partners in Delhi, and after *Bommai* President's Rule grew rare. Bihar's own claim is about money: it has long sought **special category status**, pressed since Jharkhand and its minerals were separated in 2000. In July 2024 the Centre said no case was made out, and offered budget projects instead.
+Coalitions from 1989 made regional parties partners in Delhi, and after *Bommai* President's Rule grew rare, because courts could now review it. Bihar's own claim is about money: it has long sought **special category status**, pressed since Jharkhand and its minerals were separated in 2000. In July 2024 the Centre said no case was made out, and offered budget projects instead.
 
 > **Close the page and write five lines:** why a "Union", the Lists and the doors into the State List, councils and GST, the three emergencies and *Bommai*, Article 370 and Bihar's demand.
 
@@ -182,12 +182,12 @@ Coalitions from 1989 made regional parties partners in Delhi, and after *Bommai*
 
 | Feature | Exam fact |
 |---|---|
-| ★ Article 1 | **"India, that is Bharat, shall be a Union of States"** · **no right to secede** (Ambedkar) · holding-together · **K. C. Wheare: "quasi-federal"** |
+| ★ Article 1 | **"India, that is Bharat, shall be a Union of States"**. Ambedkar: **no right to secede**; a holding-together federation (built to keep one country united). K. C. Wheare: **"quasi-federal"** |
 | Commissions | **Sarkaria** (1983–88): Art 356 only as a last resort; a permanent Inter-State Council · **Punchhi** (2007–10): "localised emergency" for a district |
 
 </div>
 
-- **Unitary tilt:** Art 3, one citizenship, appointed Governor, emergencies · **coalitions** (1989–2014; since 2024) gave regional parties Union power.
+- **Unitary tilt:** Art 3, one citizenship, appointed Governor, emergencies. **Coalitions** (1989–2014; since 2024) gave regional parties Union power.
 
 ### 2. Legislative relations (Arts 245–255) · Prelims ×2
 
@@ -195,9 +195,9 @@ Coalitions from 1989 made regional parties partners in Delhi, and after *Bommai*
 
 | Article | Rule |
 |---|---|
-| ★ 246, 248 | **Seventh Schedule:** **Union** (defence, foreign affairs, banking) · **State** (police, public health, agriculture) · **Concurrent** (criminal law, marriage, education, forests) · **residuary power: Parliament** (248), as in Canada |
-| ★ 42nd (1976) | Five subjects State → Concurrent: **education, forests, protection of wild animals and birds, weights and measures, administration of justice** |
-| 249 · 250 · 252 | **Rajya Sabha resolution, ⅔ present and voting** (one year, renewable) · a national emergency · **two or more states ask** (Wild Life Protection Act 1972) |
+| ★ 246, 248 | **Seventh Schedule**, three lists. **Union:** defence, foreign affairs, banking. **State:** police, public health, agriculture. **Concurrent:** criminal law, marriage, education, forests. Residuary power (subjects in no list) lies with **Parliament** (248), as in Canada |
+| ★ 42nd (1976) | Moved five subjects from the State to the Concurrent List: **education, forests, protection of wild animals and birds, weights and measures, administration of justice** |
+| 249 · 250 · 252 | 249: a **Rajya Sabha resolution by ⅔ of members present and voting**, valid one year and renewable. 250: a national emergency. 252: **two or more states ask** (e.g. the Wild Life Protection Act, 1972) |
 | ★ 253 | Laws to implement a treaty: **no state's consent needed** |
 
 </div>
@@ -208,12 +208,13 @@ Coalitions from 1989 made regional parties partners in Delhi, and after *Bommai*
 
 | Article / body | Rule |
 |---|---|
-| 263: Inter-State Council | **Set up 1990** by presidential order, on Sarkaria's advice · **PM chairs**; all CMs, six Union ministers · advisory; last full meeting 2016 |
-| ★ Zonal Councils | **Statutory: States Reorganisation Act, 1956** · five zones · **Union Home Minister chairs** · advisory · ◆ **Eastern: Bihar, Jharkhand, Odisha, West Bengal** (27th meeting, Ranchi, Jul 2025) |
+| 263: Inter-State Council | **Set up 1990** by presidential order, on Sarkaria's advice. Members: the **Prime Minister (chair)**, all Chief Ministers and six Union ministers. Advisory only; last full meeting 2016 |
+| ★ Zonal Councils | **Statutory** (set up by a law, not the Constitution): **States Reorganisation Act, 1956**. Five zones; the **Union Home Minister chairs**; advisory only. ◆ **Eastern: Bihar, Jharkhand, Odisha, West Bengal** (27th meeting, Ranchi, Jul 2025) |
 
 </div>
 
-- **256, 365:** states must obey Union laws and directions; defiance is a ground for Art 356 · **312:** all-India services on a **Rajya Sabha ⅔ resolution**.
+- States must obey Union laws and directions (256). Defying them is a ground for President's Rule (365).
+- All-India services are created on a **Rajya Sabha ⅔ resolution** (312).
 
 ### 4. Financial relations · Prelims ×1
 
@@ -221,9 +222,9 @@ Coalitions from 1989 made regional parties partners in Delhi, and after *Bommai*
 
 | Article | Rule |
 |---|---|
-| ★ 246A, 279A | **101st (2016):** Union and states both levy GST (from 1 Jul 2017) · **GST Council: Union Finance Minister chairs**; state finance ministers · **¾ of weighted votes; Centre ⅓** · *Mohit Minerals* (2022): not binding · main slabs 5%, 18% from 22 Sep 2025 |
-| 275 · 282 | **Statutory grants** to needy states (Finance Commission) · **discretionary grants** for any public purpose |
-| ◆ ★ Special category | **Not in the Constitution** (a National Development Council category, 1969) · Bihar's demand: cabinet resolution, Nov 2023 · **22 Jul 2024: Centre, "no case made out"** · budgets instead: roads ₹26,000 crore, Pirpainti power plant (2024–25) |
+| ★ 246A, 279A | **101st Amendment (2016):** the Union and the states both levy GST, from 1 Jul 2017. **GST Council:** the **Union Finance Minister chairs**; state finance ministers are members. Decisions need **¾ of weighted votes; the Centre holds ⅓**. Its advice is not binding (*Mohit Minerals*, 2022). Main tax rates since 22 Sep 2025: 5% and 18% |
+| 275 · 282 | 275: **statutory grants** to needy states, on the Finance Commission's advice. 282: **discretionary grants** for any public purpose |
+| ◆ ★ Special category | **Not in the Constitution**: a category made by the National Development Council in 1969. Bihar's cabinet demanded it in a resolution, Nov 2023. On **22 Jul 2024 the Centre said "no case made out"**. The 2024–25 budget gave projects instead: roads worth ₹26,000 crore and the Pirpainti power plant |
 
 </div>
 
@@ -236,13 +237,13 @@ Coalitions from 1989 made regional parties partners in Delhi, and after *Bommai*
 | Ground | War, external aggression, **armed rebellion** | State cannot be run "in accordance with the Constitution" | Threat to financial stability or credit |
 | Approval | **One month**, special majority | **Two months**, simple majority | Two months, simple majority |
 | Life | Six months at a time, no limit | Six-month spells, **three years at most** | Until revoked |
-| ★ Used | **1962, 1971, 1975** | More than 130 times; ◆ Bihar ×8 | **Never** |
+| ★ Used | **1962, 1971, 1975** | More than 130 times; ◆ Bihar 8 times | **Never** |
 
 </div>
 
-- ★ **44th (1978):** **armed rebellion** · **cabinet's written advice** · one month, special majority · Lok Sabha may revoke · **Arts 20, 21 never suspended** (359).
-- ★ ***S. R. Bommai* (1994, nine judges):** federalism is basic structure · **judicial review** · **floor test** · no dissolution before Parliament approves · dismissed government can be restored.
-- ◆ **Bihar:** eight spells, 1968–2005 · 2005 dissolution: ***Rameshwar Prasad* (2006), unconstitutional**.
+- ★ **44th Amendment (1978):** **"armed rebellion"** for "internal disturbance"; **cabinet's written advice**; approval within one month by special majority. The Lok Sabha can revoke. **Articles 20 and 21 are never suspended** (359).
+- ★ ***S. R. Bommai* (1994, nine judges):** federalism is basic structure. Proclamations face **judicial review**; majority is proved by a **floor test** (a House vote). No dissolution before Parliament approves; a dismissed government can be restored.
+- ◆ **Bihar:** eight spells of President's Rule, 1968–2005. Its 2005 Assembly dissolution was **unconstitutional** (***Rameshwar Prasad*, 2006**).
 
 ### 6. Special provisions: 370, 371, Sikkim · Prelims ×1, Mains ×1
 
@@ -250,24 +251,24 @@ Coalitions from 1989 made regional parties partners in Delhi, and after *Bommai*
 
 | Provision | Exam fact |
 |---|---|
-| ★ Art 370 | **Inoperative from 5–6 Aug 2019** · **two UTs from 31 Oct 2019** · ***In Re Article 370* (11 Dec 2023, five judges): upheld**; polls by Sep 2024 · J&K still a UT (Nov 2026) ⚠️ |
-| 371–371J | 371 Maharashtra, Gujarat · **371A Nagaland** (13th, 1962) · 371C Manipur · **371J Karnataka** (98th, 2012) |
-| ★ Sikkim | **35th (1974): "associate state"** · **36th (1975): 22nd state**, Art 371F; in force 26 Apr 1975 |
+| ★ Art 370 | **Inoperative from 5–6 Aug 2019**; **two Union Territories (UTs) from 31 Oct 2019**. ***In Re Article 370* (11 Dec 2023, five judges) upheld it** and set polls by Sep 2024. J&K is still a UT (Nov 2026) ⚠️ |
+| 371–371J | Maharashtra and Gujarat (371); **Nagaland (371A**, 13th, 1962); Manipur (371C); **Karnataka (371J**, 98th, 2012) |
+| ★ Sikkim | **35th (1974): "associate state"**. **36th (1975): 22nd state**, with Art 371F; in force 26 Apr 1975 |
 
 </div>
 
 ## Traps and don't-confuse
 
 - **Residuary power** is with **Parliament** (248), as in Canada; in the USA it is with the states.
-- **Art 253 needs no state's consent;** Art 252 needs two or more states to ask.
+- **Article 253 needs no state's consent;** 252 needs two or more states to ask.
 - **Agricultural income tax and electricity tax are State List**, not Concurrent; wildlife and price control are Concurrent.
-- **Financial emergency:** state money bills **are reserved** for the President, not freed; it has no maximum period.
+- In a **financial emergency**, state money bills **are reserved** for the President, not freed from it. The emergency has no maximum period.
 
 ## Exam corner
 
 ### Why this matters
 Mains: a 38-mark federalism question in every exam, 68th to 71st.
-Prelims: six questions (69th–71st); five below (the sixth asked for Art 352).
+Prelims: six questions (69th–71st); five below (the sixth asked about Article 352).
 
 ### PYQs as real MCQs (answers on the last page)
 
@@ -317,7 +318,7 @@ Prelims: six questions (69th–71st); five below (the sixth asked for Art 352).
 
 **Model short note.** *Zonal Councils: composition and role.* (likely 7-mark question; the 68th Mains GS2 asked it as a 38-mark question)
 
-> *What.* Zonal Councils are **statutory** bodies created by the States Reorganisation Act, 1956, to ease the bitterness of linguistic reorganisation; there are five. *Composition.* The Union Home Minister chairs; member Chief Ministers are vice-chairman by yearly rotation, each with two ministers. *Role.* Advisory: borders, river waters, linguistic minorities, security, development. ◆ Bihar sits in the Eastern Council with Jharkhand, Odisha and West Bengal; its 27th meeting (Ranchi, July 2025) took up the Indrapuri reservoir and Masanjore dam issues. *Verdict.* Weak in law, useful in practice: forums of cooperative federalism.
+> *What.* Zonal Councils are **statutory** bodies created by the States Reorganisation Act, 1956, to ease the bitterness of linguistic reorganisation. There are five. *Composition.* The Union Home Minister chairs; member Chief Ministers are vice-chairman by yearly rotation, each with two ministers. *Role.* Advisory: borders, river waters, linguistic minorities, security, development. ◆ Bihar sits in the Eastern Council with Jharkhand, Odisha and West Bengal. Its 27th meeting (Ranchi, July 2025) took up the Indrapuri reservoir and Masanjore dam issues. *Verdict.* Weak in law, useful in practice: forums of cooperative federalism.
 
 </div>
 
@@ -327,7 +328,7 @@ Prelims: six questions (69th–71st); five below (the sixth asked for Art 352).
 
 **Long-answer skeleton.** *Discuss the Constitutional provisions governing President's Rule in India, giving reasons for the imposition of President's Rule in Manipur recently and also evaluate its effectiveness in the present times.* (BPSC 70th Mains GS1 Q5(b), 38 marks; about 550 words)
 
-- *Intro (about 50 words, write it like this):* "Article 356 lets the President take over a state whose government cannot be carried on in accordance with the Constitution. Ambedkar hoped it would stay a dead letter; it has been used more than 130 times, most recently in Manipur (2025)."
+- *Intro (about 50 words, write it like this):* "Article 356 lets the President take over a state whose government cannot be carried on in accordance with the Constitution. Ambedkar hoped it would stay a dead letter. It has been used more than 130 times, most recently in Manipur (2025)."
 - *Body (450 words):* provisions: Arts 356, 357, 365; approval, spells, three-year cap (110) · safeguards: 44th, Sarkaria, *Bommai* (100) · ◆ Bihar ×8; *Rameshwar Prasad* (60) · Manipur: ethnic violence from May 2023, CM resigns, President's Rule 13 Feb 2025, Assembly suspended, revoked 4 Feb 2026 (110) · effectiveness: order vs accountability; Punchhi's "localised emergency" (70).
 - *Conclusion (about 50 words, write it like this):* "In Manipur, President's Rule bought time, not reconciliation. Used as *Bommai* demands, as a last resort tested on the floor and in court, Article 356 protects the constitutional order; used as a party weapon, it erodes federalism."
 
@@ -356,12 +357,12 @@ Prelims: six questions (69th–71st); five below (the sixth asked for Art 352).
 
 | Topic | Remember |
 |---|---|
-| The idea | ★ **Art 1: "Union of States"**, no right to secede · **Wheare: quasi-federal** · ***Bommai*: federalism basic** |
-| Lists | ★ **Seventh Schedule**: Union · State · Concurrent · **248 residuary: Parliament** · 254 Union law wins · ★ **42nd: five to Concurrent** |
-| Doors | 249 Rajya Sabha ⅔, one year · 250 emergency · 252 two or more states ask · ★ **253 treaty, no consent** |
-| Councils | 263 Inter-State Council (1990, PM) · ★ **Zonal Councils (1956 Act, Home Minister)**; ◆ **Eastern** · 312 all-India services |
-| Money | ★ **279A GST Council: FM chairs; ¾ vote, Centre ⅓** · 275 statutory, 282 discretionary grants · ◆ ★ **special category refused, 2024** |
-| Emergencies | ★ **352: 1962, 1971, 1975 · 360: never** · ★ **44th: armed rebellion, written advice, 20–21 safe** · 356: 2 months, 3 years |
+| The idea | ★ **Art 1: "Union of States"**, no right to secede · **Wheare: quasi-federal** · ***Bommai*: federalism is basic structure** |
+| Lists | ★ **Seventh Schedule**: Union, State, Concurrent · **residuary: Parliament (248)**; Union law wins clashes (254) · ★ **42nd: five to Concurrent** |
+| Doors | 249 Rajya Sabha ⅔ (one year), 250 emergency, 252 two or more states ask · ★ **253 treaty: no consent** |
+| Councils | 263 Inter-State Council (1990, Prime Minister chairs) · ★ **Zonal Councils (1956 Act, Home Minister chairs)**; ◆ **Eastern** · 312 all-India services |
+| Money | ★ **279A GST Council: Finance Minister chairs; ¾ of votes, Centre ⅓** · 275 statutory, 282 discretionary grants · ◆ ★ **special category refused, 2024** |
+| Emergencies | ★ **352: 1962, 1971, 1975; 360: never** · ★ **44th: armed rebellion, written advice, Arts 20–21 safe** · 356: approval in 2 months, 3 years at most |
 | Courts | ★ ***Bommai* (1994): review, floor test** · ◆ *Rameshwar Prasad* (2006) |
 | Special | ★ **370 inoperative 5 Aug 2019; upheld 11 Dec 2023** · ★ **Sikkim: 36th, 1975** |
 
