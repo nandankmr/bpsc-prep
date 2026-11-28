@@ -10,7 +10,7 @@ The user: a working engineer (MCA) studying about 20 h/week, in English medium. 
 | `00-start-here.md` | Entry guide: exam, eligibility, marking, cutoffs, roadmap |
 | `STUDY-PLAN.md` | Dated week-by-week plan. Block/week numbers (W1 = 30 Nov 2026) are the shared calendar. |
 | `papers/` | Official papers, answer keys and results, plus the question **catalog** (`papers/catalog/questions.jsonl`, schema in `tools/TAGGING.md`) |
-| `notes/<CODE>-<slug>/` | **Study docs**, one folder per syllabus bucket. CODE is the `subtopic` code from TAGGING.md (e.g. `notes/H7-bihar-freedom-movement/`). Each doc is `NN-topic.md` plus its built `NN-topic.pdf`. |
+| `notes/<CODE>-<slug>/` | **Study docs**, one folder per syllabus bucket. CODE is the `subtopic` code from TAGGING.md (e.g. `notes/H7-bihar-freedom-movement/`). Each doc is `NN-topic.md` plus its built `NN-topic.pdf`, where **NN is the doc number** from `notes/README.md` (so a forwarded PDF shows its place in the reading order). |
 | `research/` | One-off fact-finding write-ups (notifications, cutoffs, policy changes), each dated and with sources |
 | `practice/` | The user's mock scores, written answers and evaluations |
 | `tools/` | Scripts (OCR, catalog build, answer keys, priority ranking, `pdf.sh`) |
@@ -63,7 +63,7 @@ The goal is easy to understand, intuitive, and exam-focused. Write in Markdown, 
 - **English in brackets, sparingly (user rule, 2026-11-24):** add the English at first appearance **only where it helps**: technical or less familiar terms (e.g. धन-निष्कासन (Drain of Wealth), अध्यादेश (Ordinance)) and transliterated English names. **No brackets on everyday Hindi terms** (उदारवादी, राष्ट्रीय आंदोलन). Don't overdo it. Use one spelling per word in body text, build mnemonics in Hindi or drop them, and write model answers in Hindi.
 - **Transliterated English** (titles, papers, organisations, acts, British names written in Devanagari) always gets the **original English** in brackets at first use, e.g. न्यू लैम्पस फॉर द ओल्ड (New Lamps for Old), द इंडियन मिरर (The Indian Mirror), इल्बर्ट बिल (Ilbert Bill), लिटन (Lytton). Indian names and terms don't need it.
 - **Font:** `tools/pdf.sh` automatically applies `tools/doc-hi.css` to `*.hi.md`. It uses **Noto Serif Devanagari**, an open-licence (OFL) traditional book face with real bold, from `tools/fonts/` (the OFL text is alongside). SVG text in Hindi docs uses `font-family="'Noto Serif Devanagari', serif"`.
-- **Template:** Doc 06's Hindi pilot, `notes/H6-national-movement/01a-the-awakening-1858-1905.hi.md`.
+- **Template:** Doc 06's Hindi pilot, `notes/H6-national-movement/06-the-awakening-1858-1905.hi.md`.
 
 **Reference images** (both languages), only where a picture truly adds understanding (a historic photo, a portrait, a map):
 - Only **public-domain or openly licensed** images, mostly from Wikimedia Commons. **Check the licence on the file's Commons page before downloading**, and download at 800 px wide or less. Never take images from coaching material or other copyrighted sources.

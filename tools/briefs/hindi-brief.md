@@ -8,7 +8,7 @@ Your `.hi.md` and `.hi.pdf`, plus your scratch folder `a scratch folder outside 
 ## Read first
 1. `CLAUDE.md`: "Study docs: the standard", **"Hindi versions"** (the rules below summarise it; CLAUDE.md wins), "Checks learned from past mistakes" (run every one, especially "Hindi read from images still slips").
 2. Your English doc (`.md`), and its PDF for layout.
-3. The old Hindi pilot `notes/H6-national-movement/01a-the-awakening-1858-1905.hi.md` and its PDF: the approved Hindi **style** (headings in Hindi, header line `*पाठ NN · सप्ताह N · …*`, the term table, English-in-brackets use). Its *content* follows an older English version: don't copy content from it.
+3. The old Hindi pilot `notes/H6-national-movement/06-the-awakening-1858-1905.hi.md` and its PDF: the approved Hindi **style** (headings in Hindi, header line `*पाठ NN · सप्ताह N · …*`, the term table, English-in-brackets use). Its *content* follows an older English version: don't copy content from it.
 
 ## Rules (from CLAUDE.md)
 - **Not a word-for-word translation.** Natural exam Hindi; same shape, same facts, same PYQs, same page budget.

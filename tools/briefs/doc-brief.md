@@ -10,7 +10,7 @@ Repo: `/Users/mac/bpsc prep` (BPSC CCE prep; the learner is an English-medium wo
 ## The standard: read it first
 1. `CLAUDE.md` in full: "Study docs: the standard" (shape, rules) and "Checks learned from past mistakes" (run every one). **CLAUDE.md wins** over everything else.
 2. `notes/STUDY-DOC-REVIEW.md`: the review that produced the standard, with mock-ups for exactly these history docs (§5).
-3. For layout feel (not content): `notes/S1-physics/01-physics.md` (story-first, PDF built) and `notes/T2-it-ai-cyber/01-it-ai-cyber.md` (Mains model note and skeleton).
+3. For layout feel (not content): `notes/S1-physics/01-physics.md` (story-first, PDF built) and `notes/T2-it-ai-cyber/05-it-ai-cyber.md` (Mains model note and skeleton).
 
 Shape, in order:
 - Title; header `*Doc NN · Week N · National Movement <part>: <title> (<years>) · <sittings>*`; "how to read this" box with the ★ / ◆ legend; **Before you read** (3 questions).
