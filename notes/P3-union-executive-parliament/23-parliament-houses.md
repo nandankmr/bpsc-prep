@@ -2,7 +2,7 @@
 
 *Doc 23 · Week 12 · Polity 6: Parliament: the Two Houses, their Officers and Members · two sittings of about 1 hour each · facts checked as of Nov 2026*
 
-> **How to read this:** one idea runs through it: **two Houses, two kinds of representation**: the people by numbers, the states by a fixed share. Read **the story** first, then **the core**; keep the **exam corner** for another session. Answers are on the last page.
+> **How to read this:** one idea runs through it: **two Houses, two kinds of representation**, the people by numbers and the states by a fixed share. Read **the story** first, then **the core**; keep the **exam corner** for another session. Answers are on the last page.
 >
 > **Legend:** ★ = must-know (asked before, or very likely). ◆ = Bihar link. ⚠️ = unconfirmed or may change. Everything else is good to know.
 
@@ -26,13 +26,13 @@
 
 ## The story (read this first)
 
-Whom does a parliament speak for? The framers gave two answers, one in each House. The **Lok Sabha**, the House of the People, speaks for citizens. Its members are elected directly, and seats follow population, so every vote weighs about the same. The **Rajya Sabha**, the Council of States, speaks for the states. Each state's MLAs elect its members by a single transferable vote, in shares fixed by the Fourth Schedule; unlike the American Senate's, they are unequal (Uttar Pradesh 31, Bihar 16). The President nominates twelve more for their knowledge of literature, science, art or social service. With the President, the two Houses make up Parliament (Article 79).
+Whom does a parliament speak for? The framers gave two answers, one in each House. The **Lok Sabha**, the House of the People, speaks for citizens. Its members are elected directly, and seats follow population, so every vote weighs about the same. The **Rajya Sabha**, the Council of States, speaks for the states. Each state's MLAs (members of the Legislative Assembly) elect its members by single transferable vote (ranked choices, proportional result). The Fourth Schedule fixes each state's share. Unlike in the American Senate, the shares are unequal (Uttar Pradesh 31, Bihar 16). The President nominates twelve more for their knowledge of literature, science, art or social service. With the President, the two Houses make up Parliament (Article 79).
 
-Some framers called a second chamber an expensive brake. N. Gopalaswami Ayyangar replied that, at most, it would hold calm, dignified debate and delay laws made in the heat of the moment. So the Rajya Sabha was made **permanent**: it is never dissolved, and one-third of its members retire every second year. Only the Lok Sabha can be dissolved, by the President, who also summons both Houses and prorogues them (Article 85). The Rajya Sabha got two federal powers of its own: by a two-thirds vote it can let Parliament make laws on a State List subject (Article 249) or create a new all-India service (Article 312).
+Some framers called a second chamber an expensive brake. N. Gopalaswami Ayyangar replied that, at most, it would hold calm, dignified debate and delay laws made in the heat of the moment. For continuity, the Rajya Sabha was made **permanent**: it is never dissolved, and one-third of its members retire every second year. Only the Lok Sabha can be dissolved. The President dissolves it, and also summons and prorogues (ends the session of) both Houses (Article 85). The Rajya Sabha got two federal powers of its own. By a two-thirds vote it can let Parliament make laws on a State List subject (Article 249). By the same vote it can let Parliament create a new all-India service (Article 312).
 
-Seats by population raised a new problem. States that slowed their population growth, mostly in the south, would lose seats. So the 42nd Amendment (1976) froze each state's share on the 1971 census, and the 84th (2001) extended the **freeze** until the first census after 2026. In April 2026 a bill to lift the freeze and enlarge the House to 850 won 298 votes to 230 and still failed: an amendment needs two-thirds of those voting. Delimitation now waits for Census 2027, and with it the women's one-third of seats (106th Amendment, 2023). The House has 543 elected seats; the 104th Amendment ended the two Anglo-Indian nominations in 2020.
+Seats by population raised a new problem. States that slowed their population growth, mostly in the south, would lose seats. So the 42nd Amendment (1976) froze each state's share on the 1971 census. The 84th (2001) extended the **freeze** until the first census after 2026. In April 2026 a bill to lift the freeze and enlarge the House to 850 won 298 votes to 230. It still failed, because an amendment needs two-thirds of those present and voting. Delimitation (redrawing constituencies) now waits for Census 2027, and with it the women's one-third of seats (106th Amendment, 2023). The House has 543 elected seats. The 104th Amendment ended its two Anglo-Indian nominated seats in 2020.
 
-A House that watches the government must be independent of it: a member holding an office of profit under a government loses the seat (Article 102), and each House has its own secretariat (Article 98). It also needs an umpire: Britain's **Speaker**: elected by the House, expected to be neutral, voting only to break a tie. The Speaker certifies money bills, decides defection cases (open to court review since 1992) and may let a member speak in his mother tongue (Article 120). The Rajya Sabha's chair is the Vice-President, who is not even a member. In March 2026 a resolution to remove Speaker Om Birla failed; with no Deputy Speaker since 2019, a senior member presided.
+A House that watches the government must be independent of it. So a member who holds an office of profit (a post that can bring gain) under a government loses the seat (Article 102). Each House also has its own secretariat (Article 98). The House also needs a neutral umpire, borrowed from Britain: the **Speaker**, elected by the House and voting only to break a tie. The Speaker certifies money bills and decides defection cases, open to court review since 1992. The Speaker may also let a member speak in the mother tongue (Article 120). The Rajya Sabha's chair is the Vice-President, who is not even a member. In March 2026 a resolution to remove Speaker Om Birla failed. With no Deputy Speaker since 2019, a senior member presided.
 
 Bihar has filled both chairs. In 2009 **Meira Kumar**, member for Sasaram, became the first woman Speaker. In April 2026 Harivansh, a Bihar member until then, began a third term as Deputy Chairman, the first nominated member in the post.
 
@@ -114,16 +114,16 @@ The Lok Sabha counts heads; the Rajya Sabha counts states.
 
 | Point | Lok Sabha (Art 81) | Rajya Sabha (Art 80) |
 |---|---|---|
-| ★ Maximum | **550**: 530 states + 20 UTs | **250**: 238 states and UTs + **12 nominated** |
+| ★ Maximum | **550**: 530 states + 20 Union Territories | **250**: 238 states and Union Territories + **12 nominated** |
 | Now (Nov 2026) | **543**, all elected | **245**: 233 elected + 12 nominated |
 | How chosen | Direct election | **By elected MLAs**, **single transferable vote** (80(4)) |
-| ★ Seat shares | By population, **frozen on the 1971 census till the first census after 2026** (42nd, 84th); ◆ Bihar **40** | **Fourth Schedule**, unequal (UP 31, ◆ Bihar **16**) |
-| ★ Nominated | **None**: the **104th** (2019, in force 2020) ended the two Anglo-Indian seats | 12: **literature, science, art, social service** |
+| ★ Seat shares | By population, **frozen on the 1971 census till the first census after 2026** (42nd, 84th). ◆ Bihar **40** | **Fourth Schedule**, unequal: Uttar Pradesh 31, ◆ Bihar **16** |
+| ★ Nominated | **None**: the **104th** (2019, in force 2020) ended the two Anglo-Indian seats | 12, for **literature, science, art, social service** |
 
 </div>
 
-- SC and ST seats (Art 330) run to 2030; women's one-third (106th) waits for delimitation after Census 2027 ⚠️.
-- ⚠️ **Nov 2026:** the April 2026 bill to enlarge the Lok Sabha (131st Amendment) failed to get two-thirds. A new **132nd Amendment Bill** (Cabinet, 27 Nov 2026) proposes a uniform **50% rise** for every state (ceiling 850), keeping state shares on the **1971 census until 2051**.
+- Seats reserved for Scheduled Castes and Scheduled Tribes (Art 330) run to 2030. Women's one-third (106th) waits for delimitation after Census 2027 ⚠️.
+- ⚠️ **Nov 2026:** the April 2026 bill to enlarge the Lok Sabha (131st Amendment) failed to get two-thirds. A new **132nd Amendment Bill** (Cabinet, 27 Nov 2026) proposes a uniform **50% rise** for every state (ceiling 850). State shares stay on the **1971 census until 2051**.
 
 ### 2. Members: who may sit, who loses the seat · Prelims ×2
 
@@ -131,15 +131,15 @@ The Lok Sabha counts heads; the Rajya Sabha counts states.
 
 | Article | Rule |
 |---|---|
-| ★ **84** | Citizen · oath (Third Schedule) · age **25 Lok Sabha, 30 Rajya Sabha** · elector in any constituency (RPA 1951) |
-| ★ **102(1)** | Disqualified for (a) **office of profit** under the Union or a state, unless Parliament exempts it · (b) unsound mind · (c) undischarged insolvent · (d) not a citizen · (e) any law of Parliament |
-| 102(2) | Defection: **Tenth Schedule** (52nd, 1985), decided by the presiding officer |
-| **103** | 102(1) disputes: the **President**, **bound by the Election Commission's opinion** |
-| 101 | No seat in both Houses, or in Parliament and a state; **60 days'** absence lets the House vacate the seat |
+| ★ **84** | A citizen who takes the oath (Third Schedule). Minimum age: **25 Lok Sabha, 30 Rajya Sabha**. Must be a voter in some constituency (Representation of the People Act, RPA, 1951) |
+| ★ **102(1)** | Disqualified for: (a) **office of profit** under the Union or a state, unless Parliament exempts it; (b) unsound mind; (c) undischarged insolvent (bankruptcy not yet cleared); (d) not a citizen; (e) any law of Parliament |
+| 102(2) | Defection: **Tenth Schedule** (52nd Amendment, 1985), decided by the presiding officer |
+| **103** | The **President** decides 102(1) disputes, **bound by the Election Commission's opinion** |
+| 101 | No one sits in both Houses, or in Parliament and a state legislature. After **60 days'** absence the House may vacate the seat |
 
 </div>
 
-- A post that *can* yield gain is an office of profit (*Jaya Bachchan*, 2006). A sentence of two years or more unseats at once (*Lily Thomas*, 2013).
+- A post that *can* yield gain is an office of profit (*Jaya Bachchan*, 2006). A prison sentence of two years or more unseats a member at once (*Lily Thomas*, 2013).
 
 ### 3. Life of a House · Prelims ×1
 
@@ -148,13 +148,13 @@ The Lok Sabha counts heads; the Rajya Sabha counts states.
 | Act | By | Effect |
 |---|---|---|
 | **Summoning** (Art 85(1)) | **President** | Calls a House; **at most six months** between sessions |
-| Adjournment | Presiding officer | Pauses sittings; *sine die* = no date fixed |
+| Adjournment | Presiding officer | Pauses sittings; *sine die* means no date fixed for the next |
 | ★ **Prorogation** (85(2)) | **President** | **Ends a session** |
 | **Dissolution** (85(2)) | **President** | **Ends the Lok Sabha**; never the Rajya Sabha |
 
 </div>
 
-- ★ **Term (Art 83):** Lok Sabha **five years** (an Emergency law may extend it a year at a time); Rajya Sabha **permanent**, **one-third retiring every second year** (six-year terms, RPA 1951).
+- ★ **Term (Art 83):** Lok Sabha **five years**; during an Emergency, Parliament can extend it by law, a year at a time. Rajya Sabha **permanent**, **one-third retiring every second year** (six-year terms, RPA 1951).
 - **Quorum:** **one-tenth** of the House (100(3)).
 
 ### 4. Presiding officers, the Secretariat, language · Prelims ×3
@@ -163,9 +163,9 @@ The Lok Sabha counts heads; the Rajya Sabha counts states.
 
 | Office | Article | Key facts |
 |---|---|---|
-| **Speaker** | **93–96** | Elected by the House; removed by **a majority of all members**, **14 days' notice** (94(c)); stays on after dissolution until the new House meets. Now **Om Birla** (re-elected 2024). ◆ Bali Ram Bhagat (Arrah, 1976–77); **Meira Kumar** (Sasaram, 2009–14), **first woman** |
-| Deputy Speaker · pro tem | 93, 95(1) | Deputy: **vacant since 2019** ⚠️. Pro tem: named by the President to swear in members and hold the Speaker's election |
-| ★ **Chairman, Rajya Sabha** | **89** | The **Vice-President**, **not a member** (now C. P. Radhakrishnan, since Sep 2025). Deputy Chairman: a member; ◆ **Harivansh** since 2018 |
+| **Speaker** | **93–96** | The House elects the Speaker. Removal needs **a majority of all members** and **14 days' notice** (94(c)). Stays in office after dissolution until the new House meets. Now **Om Birla** (re-elected 2024). ◆ From Bihar: Bali Ram Bhagat (Arrah, 1976–77) and **Meira Kumar** (Sasaram, 2009–14), the **first woman** Speaker |
+| Deputy Speaker; Speaker pro tem | 93, 95(1) | Deputy Speaker: **vacant since 2019** ⚠️. Speaker pro tem (temporary Speaker): named by the President to swear in members and hold the Speaker's election |
+| ★ **Chairman, Rajya Sabha** | **89** | The **Vice-President**, who is **not a member** (now C. P. Radhakrishnan, since Sep 2025). The Deputy Chairman is a member: ◆ **Harivansh** since 2018 |
 
 </div>
 
@@ -173,10 +173,10 @@ The Lok Sabha counts heads; the Rajya Sabha counts states.
 
 | Rule | Article | What it says |
 |---|---|---|
-| ★ **Casting vote** | **100(1)** | The chair votes **only to break a tie**. Facing removal: Speaker may vote first, not cast (96(2)); Chairman, not at all (92(2)) |
-| Speaker's powers | 110(3), 118(4) | **Money bill** decision final · presides over **joint sittings** · decides **defection** (*Kihoto Hollohan*, 1992: open to judicial review) |
-| ★ **Secretariat** | **98** | Separate staff per House; until Parliament legislates, **President's rules after consulting the Speaker** or Chairman |
-| ★ **Language** | **120** | **Hindi or English**; the chair **may allow the mother tongue** (120(1)) |
+| ★ **Casting vote** | **100(1)** | The chair votes **only to break a tie**. During a resolution for the Speaker's removal, the Speaker votes like any member but has no casting vote (96(2)). The Chairman, facing removal, does not vote at all (92(2)) |
+| Speaker's powers | 110(3), 118(4) | Decides finally whether a bill is a **money bill**. Presides over **joint sittings**. Decides **defection** cases, open to judicial review (*Kihoto Hollohan*, 1992) |
+| ★ **Secretariat** | **98** | Each House has its own staff. Until Parliament makes a law, the **President makes the staff rules after consulting the Speaker** or Chairman |
+| ★ **Language** | **120** | Business is in **Hindi or English**. The chair **may let a member speak in the mother tongue** (120(1)) |
 
 </div>
 
@@ -188,9 +188,9 @@ The Lok Sabha counts heads; the Rajya Sabha counts states.
 
 | Rajya Sabha | Where |
 |---|---|
-| ★ **Special powers** | **Art 249**: by **two-thirds present and voting**, Parliament may legislate on a **State List** matter (one year, renewable) · **Art 312**: a **new all-India service** · 67(b): Vice-President's removal starts here · keeps an Emergency alive while the Lok Sabha is dissolved |
+| ★ **Special powers** | **Art 249**: by **two-thirds present and voting**, it lets Parliament legislate on a **State List** matter (one year, renewable). **Art 312**: the same majority allows a **new all-India service**. Art 67(b): the Vice-President's removal starts here. It keeps an Emergency alive while the Lok Sabha is dissolved |
 | Equal | Amendments (Art 368) · ordinary bills · President's election and impeachment |
-| Weaker | **Money bills**: 14 days, recommends only · ministers answer to the **Lok Sabha alone** (Art 75(3)) |
+| Weaker | **Money bills**: it only recommends, within 14 days. Ministers answer to the **Lok Sabha alone** (Art 75(3)) |
 
 </div>
 
@@ -198,8 +198,9 @@ The Lok Sabha counts heads; the Rajya Sabha counts states.
 
 - **The President** prorogues (ends a session) and dissolves (ends the Lok Sabha); **the chair** adjourns.
 - **Permanent House, temporary members:** six-year terms, one-third retiring every two years.
-- **Office of profit = 102(1)(a)**, decided by the President on the Election Commission's opinion; **defection** = Tenth Schedule, decided by the chair.
-- **Anglo-Indians:** ended by the **104th**; the **106th** is women's reservation.
+- **Office of profit** falls under 102(1)(a): the President decides, on the Election Commission's opinion. **Defection** falls under the Tenth Schedule: the chair decides.
+- **Anglo-Indian seats** were ended by the **104th**; the **106th** is women's reservation.
+- **The chair facing removal:** the Speaker votes like a member, without a casting vote; the Chairman does not vote at all.
 
 ## Exam corner
 
@@ -298,14 +299,14 @@ Only seven past MCQs exist on these topics; all are below.
 | Topic | Remember |
 |---|---|
 | Parliament | **Art 79**: President + Rajya Sabha + Lok Sabha |
-| Lok Sabha | ★ Max **550** (530 + 20), **543** now · ★ **frozen on 1971 census till first census after 2026** · ★ **104th**: no Anglo-Indians · 131st Bill (850) failed, Apr 2026 |
-| Rajya Sabha | ★ Max **250** (238 + **12 nominated**), 245 now · ★ MLAs, STV, Fourth Schedule · ★ **permanent, ⅓ retire every 2 years** |
-| Members | ★ **84**: 25 / 30 · ★ **102(1)(a)** office of profit · 102(2) Tenth Schedule · ★ **103**: President, on EC opinion |
-| Sessions | ★ **Art 85**: President summons, prorogues, dissolves; 6-month gap · chair adjourns · quorum **1/10** |
-| Officers | ★ **Speaker 93–96**: removal by majority of all, 14 days · ★ **casting vote only (100)** · money bill, joint sitting, defection · ★ Chairman = Vice-President, not a member |
-| Staff, language | ★ **98**: President's rules after consulting Speaker · ★ **120**: Hindi or English; mother tongue with leave |
-| Rajya Sabha powers | ★ **249, 312** (⅔ present and voting) · 67(b) · weaker on money bills, 75(3) |
-| ◆ Bihar | **40 + 16** · **Meira Kumar** (Sasaram), first woman Speaker, 2009 · Bali Ram Bhagat 1976–77 · Harivansh |
+| Lok Sabha | ★ Max **550** (530 + 20), **543** now · ★ shares **frozen on the 1971 census till the first census after 2026** · ★ **104th** ended Anglo-Indian seats; the 131st Bill (850 seats) failed, Apr 2026 |
+| Rajya Sabha | ★ Max **250** (238 + **12 nominated**), 245 now · ★ state legislators elect by single transferable vote; shares in the Fourth Schedule · ★ **permanent, ⅓ retire every 2 years** |
+| Members | ★ **Art 84**: age 25 Lok Sabha, 30 Rajya Sabha · ★ **102(1)(a)** office of profit: **President decides on the Election Commission's opinion (103)** · 102(2): defection, Tenth Schedule |
+| Sessions | ★ **Art 85**: President summons, prorogues, dissolves; at most 6 months between sessions · the chair adjourns · quorum **1/10** |
+| Officers | ★ **Speaker (93–96)**: removal by a majority of all members, 14 days' notice · ★ **casting vote only (100)**; money bills, joint sittings, defection · ★ Chairman = Vice-President, not a member |
+| Staff, language | ★ **98**: President's rules after consulting the Speaker · ★ **120**: Hindi or English; mother tongue with the chair's leave |
+| Rajya Sabha powers | ★ **249, 312** (⅔ present and voting) · 67(b): Vice-President's removal starts here · weaker on money bills and on ministers' responsibility (75(3)) |
+| ◆ Bihar | Seats: **40** Lok Sabha, **16** Rajya Sabha · Speakers: **Meira Kumar** (Sasaram), first woman, 2009; Bali Ram Bhagat, 1976–77 · Harivansh, Deputy Chairman |
 
 **Mnemonics:** "**25 for the People, 30 for the States**". · Article 102(1) = "**P**arliament **U**nseats **I**nsolvent **F**oreign **L**awbreakers": Profit, Unsound mind, Insolvent, Foreign citizen, Law of Parliament. · Art 85 = "**S**ummon, **P**rorogue, **D**issolve": the President's verbs; the chair only adjourns.
 
@@ -322,7 +323,7 @@ Constitution of India, as on date: Arts 79–105, 120–122, 249, 312; Fourth an
 
 **Before you read:** 1. No: it is permanent (Art 83(1)). 2. The Vice-President (Art 89); not a member. 3. No: only a casting vote in a tie (Art 100(1)).
 
-**From earlier docs:** 1. Sachchidananda Sinha (provisional chairman); Rajendra Prasad. 2. It needed two-thirds of those present and voting (352 of 528). 3. Article 226, "for any other purpose" too. 4. Article 47. 5. The elected members of both Houses and of the state assemblies (incl. Delhi, Puducherry); the President appoints the PM (Art 75(1)).
+**From earlier docs:** 1. Sachchidananda Sinha (provisional chairman); Rajendra Prasad. 2. It needed two-thirds of those present and voting (352 of 528). 3. Article 226, "for any other purpose" too. 4. Article 47. 5. The elected members of both Houses and of the state assemblies (including Delhi, Puducherry); the President appoints the PM (Art 75(1)).
 
 **PYQs (official keys):** 1. D (B and C) · 2. B · 3. C · 4. D (the President prorogues, Art 85(2)) · 5. D (Art 100(1); only on a resolution for the Speaker's own removal may the Speaker vote first, 96(2)) · 6. D (Art 98(3)) · 7. C (proviso to 120(1)).
 
