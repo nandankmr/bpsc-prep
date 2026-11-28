@@ -59,8 +59,8 @@ Self-contained study notes for the BPSC Combined Competitive Exam (Prelims and M
 
 | Doc | Week | Topic | English | Hindi |
 |---|---|---|---|---|
-| 32 | 18 | Bihar Geography 1: Relief, Rivers, Climate and Soils | [PDF](G5-bihar-geography/01-physical-geography.pdf) | — |
-| 33 | 19 | Bihar Geography 2: Crops, Minerals and Population | [PDF](G5-bihar-geography/02-crops-minerals-population.pdf) | — |
+| 32 | 18 | Bihar Geography 1: Relief, Rivers, Climate and Soils | [PDF](G5-bihar-geography/32-physical-geography.pdf) | — |
+| 33 | 19 | Bihar Geography 2: Crops, Minerals and Population | [PDF](G5-bihar-geography/33-crops-minerals-population.pdf) | — |
 
 ## Bihar economy
 
