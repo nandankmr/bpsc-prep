@@ -183,7 +183,7 @@ Bihar went further than the Constitution required. The **Bihar Panchayat Raj Act
 |---|---|
 | ★ 243Q | **Nagar Panchayat** (area in transition), **Municipal Council** (smaller urban area), **Municipal Corporation** (larger urban area) · Governor decides by population, density, revenue · an **industrial township** may have none |
 | 243S, 243W | **Wards Committees** at **3 lakh+** people · powers the legislature **may** give: **Twelfth Schedule, 18 subjects** (urban planning, water, fire services, slums) |
-| 243ZD · 243ZE | **District Planning Committee**, **at least 4/5 elected**, in the rural-urban ratio · **Metropolitan Planning Committee** for **10 lakh+**, **⅔ elected** |
+| 243ZD · 243ZE | **District Planning Committee**, **at least 4/5 elected**, in the rural-urban ratio · **Metropolitan Planning Committee** for **10 lakh+**, **at least ⅔ elected** |
 
 </div>
 
@@ -253,7 +253,7 @@ Prelims: seven questions (68th–71st) plus one current-affairs; all eight below
 
 **Model short note.** *In the light of 73rd and 74th Amendment in the Constitution of India, discuss the role of Local Self Government in empowering the women at the grassroot level in Bihar.* (BPSC 70th Mains GS2 Q1(e), 7 marks)
 
-> *Frame.* The 73rd and 74th Amendments (1992) reserve at least one-third of seats and chairs in panchayats (Art 243D) and municipalities (Art 243T) for women. *Bihar's step.* The **Bihar Panchayat Raj Act, 2006** raised this to half, the first state to do so; city bodies followed. *Role.* Women now lead gram panchayats as mukhiyas and cities as directly elected mayors (since 2022), sit as sarpanches and panches in Gram Kachaharis, and shape spending on water, schools and roads. *Limits.* Proxy "mukhiya patis", little training, and few funds or staff. *Way ahead.* Training, penalties for proxies (a central panel's 2025 advice) and real devolution of funds, functions and functionaries.
+> *Frame.* The 73rd and 74th Amendments (1992) reserve at least one-third of seats for women in panchayats (Art 243D, chairs too) and municipalities (Art 243T, where chairs are left to state law). *Bihar's step.* The **Bihar Panchayat Raj Act, 2006** raised this to half, the first state to do so; city bodies followed. *Role.* Women now lead gram panchayats as mukhiyas and cities as directly elected mayors (since 2022), sit as sarpanches and panches in Gram Kachaharis, and shape spending on water, schools and roads. *Limits.* Proxy "mukhiya patis", little training, and few funds or staff. *Way ahead.* Training, penalties for proxies (a central panel's 2025 advice) and real devolution of funds, functions and functionaries.
 
 </div>
 

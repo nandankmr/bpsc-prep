@@ -165,7 +165,7 @@ Planning from below got its legal basis earlier. The 73rd and 74th Amendments (1
 |---|---|---|
 | Panchayat plans | **Art 243G** · 73rd (1992) | Plans for "**economic development and social justice**"; **29** subjects (**Eleventh Schedule**); towns: Art 243W, 18 subjects |
 | ★ **District Planning Committee** | **Art 243ZD** · 74th | **At least four-fifths** elected by and from district panchayat and municipal members; **merges rural and urban plans** into a draft district plan |
-| Metropolitan Planning Cttee | Art 243ZE · 74th | Cities of 10 lakh+; two-thirds elected |
+| Metropolitan Planning Cttee | Art 243ZE · 74th | Cities of 10 lakh+; at least two-thirds elected |
 
 </div>
 

@@ -193,7 +193,7 @@ The CAG audits after money is spent and reports to the President or Governor; th
 </div>
 
 - Lee Commission (1924) → PSC, **1 Oct 1926** → UPSC, 1950 · chair **Ajay Kumar**
-- ★ ◆ **BPSC:** **1 April 1949**, split from the commission shared with Orissa and Madhya Pradesh · first at **Ranchi**, **Patna from 1 March 1951** · chairman **Parmar Ravi Manubhai**.
+- ★ ◆ **BPSC:** **1 April 1949**, split from the commission shared with Orissa and Madhya Pradesh · first at **Ranchi**, **Patna from 1 March 1951** · chairman **Harjot Kaur Bamhra** from **29 Nov 2026** (after Parmar Ravi Manubhai) ⟳.
 
 ### 5. Other bodies at a glance · no direct PYQ yet
 
@@ -218,7 +218,7 @@ The CAG audits after money is spent and reports to the President or Governor; th
 
 | Date | What happened |
 |---|---|
-| 24 Jun–1 Aug 2025 | **Special Intensive Revision (SIR)** ordered (Art 324; s. 21(3), RP Act 1950; base: **2003 roll**) → draft: **65 lakh out** (about 22 lakh dead, 36 lakh shifted, 7 lakh duplicates) |
+| 24 Jun–1 Aug 2025 | **Special Intensive Revision (SIR)** ordered (Art 324; s. 21(3), RP Act 1950; base: **2003 roll**) → draft: **65 lakh out** (about 22 lakh dead, 36 lakh shifted or not found, 7 lakh duplicates) |
 | ★ 30 Sep 2025 | Final roll: **7.42 crore** electors, down from 7.89 crore (**−47 lakh**) |
 | 6, 11 Nov 2025 | Two phases; **NDA 202 of 243** (BJP 89, JD(U) 85); turnout about 67%, **highest since 1951** |
 | 27 May 2026 | *ADR v. ECI* (CJI Surya Kant, Justice Joymalya Bagchi): **SIR upheld** |
@@ -307,7 +307,7 @@ Prelims (68th–71st): only two BPSC questions on these bodies; both are below.
 <div style="break-before: page"></div>
 
 ## Sources
-Constitution of India, as on date (legislative.gov.in): Arts 76, 148–151, 243K, 275, 280–281, 315–329, 338–338B · M. Laxmikanth, *Indian Polity* · Constituent Assembly Debates (June 1949) · CEC and Other ECs Act, 2023 (Act 49 of 2023); Finance Commission (Miscellaneous Provisions) Act, 1951 (India Code) · Supreme Court: *T. N. Seshan* (1995), *Anoop Baranwal* (2023), electoral bonds (15 Feb 2024), VVPAT (26 Apr 2024), Bihar SIR (27 May 2026) (sci.gov.in); Supreme Court Observer · ECI, PIB: Bihar final roll (30 Sep 2025), 2025 results; ECI, *Legal History of EVMs and VVPATs* · 15th and 16th Finance Commission reports (fincomindia.nic.in, indiabudget.gov.in); PRS summaries · cag.gov.in · PIB (UPSC) · bpsc.bihar.gov.in · ThePrint (Bihar 1995 poll) · BPSC 70th (re-exam), 71st Prelims and keys; 68th, 71st Mains GS2.
+Constitution of India, as on date (legislative.gov.in): Arts 76, 148–151, 243K, 275, 280–281, 315–329, 338–338B · M. Laxmikanth, *Indian Polity* · Constituent Assembly Debates (June 1949) · CEC and Other ECs Act, 2023 (Act 49 of 2023); Finance Commission (Miscellaneous Provisions) Act, 1951 (India Code) · Supreme Court: *T. N. Seshan* (1995), *Anoop Baranwal* (2023), electoral bonds (15 Feb 2024), VVPAT (26 Apr 2024), Bihar SIR (27 May 2026) (sci.gov.in); Supreme Court Observer · ECI, PIB: Bihar final roll (30 Sep 2025), 2025 results; ECI, *Legal History of EVMs and VVPATs* · 15th and 16th Finance Commission reports (fincomindia.nic.in, indiabudget.gov.in); PRS summaries · cag.gov.in · PIB (UPSC) · bpsc.bihar.gov.in · ThePrint (Bihar 1995 poll) · BPSC 70th (re-exam), 71st Prelims and keys; 68th, 71st Mains GS2 · BPSC chairperson: Bihar GAD notification, reported by News4Nation and Prabhat Khabar (25 Nov 2026).
 
 ## Answers
 

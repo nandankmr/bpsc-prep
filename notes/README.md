@@ -48,10 +48,10 @@ Self-contained study notes for the BPSC Combined Competitive Exam (Prelims and M
 | 23 | 12 | Polity 6: Parliament: the Two Houses, their Officers and Members | [PDF](P3-union-executive-parliament/23-parliament-houses.pdf) | [PDF](P3-union-executive-parliament/23-parliament-houses.hi.pdf) |
 | 24 | 13 | Polity 7: How Parliament Works: Bills, the Budget, Motions and Committees | [PDF](P3-union-executive-parliament/24-parliament-procedure.pdf) | [PDF](P3-union-executive-parliament/24-parliament-procedure.hi.pdf) |
 | 25 | 14 | Polity 8: The States: Governor, Chief Minister and State Legislature | [PDF](P4-states-judiciary/25-state-executive-legislature.pdf) | [PDF](P4-states-judiciary/25-state-executive-legislature.hi.pdf) |
-| 26 | 14 | Polity 9: The Judiciary: Supreme Court, High Courts, Judicial Review and the Collegium | [PDF](P4-states-judiciary/26-judiciary.pdf) | — |
-| 27 | 15 | Polity 10: Panchayati Raj and Urban Local Bodies | [PDF](P6-local-government/27-panchayati-raj.pdf) | — |
-| 28 | 15 | Polity 11: Community Development and Planning in India and Bihar | [PDF](P6-local-government/28-community-development-planning.pdf) | — |
-| 29 | 16 | Polity 12: Election Commission, Finance Commission, CAG and the Public Service Commissions | [PDF](P7-bodies-federalism/29-constitutional-bodies.pdf) | — |
+| 26 | 14 | Polity 9: The Judiciary: Supreme Court, High Courts, Judicial Review and the Collegium | [PDF](P4-states-judiciary/26-judiciary.pdf) | [PDF](P4-states-judiciary/26-judiciary.hi.pdf) |
+| 27 | 15 | Polity 10: Panchayati Raj and Urban Local Bodies | [PDF](P6-local-government/27-panchayati-raj.pdf) | [PDF](P6-local-government/27-panchayati-raj.hi.pdf) |
+| 28 | 15 | Polity 11: Community Development and Planning in India and Bihar | [PDF](P6-local-government/28-community-development-planning.pdf) | [PDF](P6-local-government/28-community-development-planning.hi.pdf) |
+| 29 | 16 | Polity 12: Election Commission, Finance Commission, CAG and the Public Service Commissions | [PDF](P7-bodies-federalism/29-constitutional-bodies.pdf) | [PDF](P7-bodies-federalism/29-constitutional-bodies.hi.pdf) |
 | 30 | 16 | Polity 13: Federalism, Centre–State Relations and Emergency Provisions | [PDF](P7-bodies-federalism/30-federalism-emergency.pdf) | — |
 | 31 | 17 | Polity 14: Politics and Governance in India and Bihar | [PDF](P8-politics-governance/31-politics-and-governance.pdf) | — |
 

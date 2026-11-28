@@ -97,7 +97,7 @@ Who has the last word on choosing judges? Each swing answered the one before.
 | Jurisdiction | Article | What it covers |
 |---|---|---|
 | ★ **Original** (exclusive) | **131** | **Centre v. state(s)**, state v. state; no private party; not pre-1950 treaties |
-| Appellate | 132–134 · 136 | Appeals on certificate · **special leave** from any court (136) |
+| Appellate | 132–134 · 136 | Appeals on certificate · **special leave** from any court except armed-forces tribunals (136) |
 | ★ **Advisory** | **143** | President's reference; the Court **may decline**; **not binding** |
 | Review · curative | 137 · court-made | Its own judgments · curative petition after review (*Rupa Ashok Hurra*, 2002) |
 | Court of record · law | 129 · 141 · 142 | **Contempt** (High Courts: 215) · law **binds all courts** · "complete justice" |
@@ -136,7 +136,7 @@ Who has the last word on choosing judges? Each swing answered the one before.
 
 - **NJAC:** CJI, two senior judges, the Law Minister, two eminent persons; **any two could veto**.
 - **Government:** may return a name once; a **reiterated** name is appointed. The **Memorandum of Procedure** (1999) awaits revision since 2015 ⚠️.
-- **Criticism:** no published criteria or reasons; "judges appointing judges"; thin diversity; stalled files.
+- **Criticism:** no published reasons (the process and appointment data have been online only since May 2025); "judges appointing judges"; thin diversity; stalled files.
 
 ### 5. Judicial review, activism and PIL · Mains ×4
 
@@ -258,7 +258,7 @@ Fewer than eight past questions exist on this topic; five are printed here.
 <div style="break-before: page"></div>
 
 ## Sources
-Constitution of India, as on date: Arts 13, 124–147, 214–237, 323A, 323B (legislative.gov.in) · M. Laxmikanth, *Indian Polity* · Supreme Court judgments (sci.gov.in): *S. P. Gupta* (1981), *SC Advocates-on-Record Assn* (1993, 2015), *Special Reference 1 of 1998*, *Hussainara Khatoon* (1979), *Rupa Ashok Hurra* (2002), *Ambedkar Vichar Manch v. State of Bihar* (2024), Presidential Reference (20 Nov 2025) · Supreme Court (Number of Judges) Amendment Act, 2026 (legislative.gov.in; PRS) · Patna High Court, *Annual Report 2024–25* · SCC Online, LiveLaw, Bar & Bench, Supreme Court Observer (2025–26 reports) · BPSC 68th–70th Prelims papers and final keys; 68th Mains GS1, 70th Mains GS2 (bpsc.bihar.gov.in).
+Constitution of India, as on date: Arts 13, 124–147, 214–237, 323A, 323B (legislative.gov.in) · M. Laxmikanth, *Indian Polity* · Supreme Court judgments (sci.gov.in): *S. P. Gupta* (1981), *SC Advocates-on-Record Assn* (1993, 2015), *Special Reference 1 of 1998*, *Hussainara Khatoon* (1979), *Rupa Ashok Hurra* (2002), *Ambedkar Vichar Manch v. State of Bihar* (2024), Presidential Reference (20 Nov 2025) · Supreme Court (Number of Judges) Amendment Act, 2026 (legislative.gov.in; PRS) · Patna High Court, *Annual Report 2024–25* · SCC Online, LiveLaw, Bar & Bench, Supreme Court Observer (2025–26 reports) · BPSC 68th–70th Prelims papers and final keys; 68th Mains GS1, 70th Mains GS2 (bpsc.bihar.gov.in) · Supreme Court of India, appointment process and data published on its website (May 2025).
 
 ## Answers
 
