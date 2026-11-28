@@ -191,13 +191,13 @@ On money bills the Rajya Sabha only advises. On amendments it holds a veto.
 |---|---|
 | ★ **112** | **Annual Financial Statement** (the budget). **Charged** spending is **not voted**: President, judges, CAG, debt |
 | 113 · 114 | Demands for grants, voted by the **Lok Sabha only** · the **Appropriation Bill**, which cannot amend a grant |
-| 115 · 116 | Supplementary, additional, excess grants · **vote on account**, vote of credit, exceptional grant |
+| 115 · 116 | Supplementary, additional, excess grants · **vote on account**, vote of credit (a blank cheque for unclear needs), exceptional grant |
 | 265 | No tax without a law, hence the **Finance Bill**. Its interim duty changes lapse after **75 days** if not enacted |
 
 </div>
 
 - ★ **Cut motions** (Lok Sabha only): **policy**, to **₹1** (rejects the policy); **economy**, by a **stated amount**; **token**, by **₹100** (airs a grievance).
-- **Guillotine:** on the last allotted day, all remaining demands are voted **without discussion**. Since **2017** the budget comes on **1 February**, railway budget included.
+- **Guillotine:** on the last allotted day, all remaining demands are voted **without discussion**. Since **2017**: budget on **1 February**, railway budget included.
 
 ### 4. Tools of accountability · Prelims ×1 (deleted)
 
@@ -243,7 +243,7 @@ On money bills the Rajya Sabha only advises. On amendments it holds a veto.
 
 ## Traps and don't-confuse
 
-- **No-confidence, censure and removing the Speaker** (a resolution, Article 94(c)) are three different things.
+- **No-confidence, censure and removing the Speaker** (a resolution, Article 94(c)) are three different things. **Censure** must state reasons but topples no one; no-confidence needs none and topples the ministry.
 - **Joint sitting:** the President calls it, the Speaker chairs it; never for money or amendment bills.
 - **Article numbers:** **112** budget, **113** demands, **114** Appropriation. **116** vote on account. **266** Consolidated Fund and Public Account; **267** Contingency Fund.
 - **Lapse:** when the Lok Sabha is dissolved, a bill pending there dies. A bill pending in the Rajya Sabha, not yet passed by the Lok Sabha, survives.
@@ -255,7 +255,7 @@ Prelims (68th–71st): the cut motion, Article 112, the censure motion (deleted)
 
 ### PYQs as real MCQs (answers on the last page)
 
-Only these three past questions exist on this topic; item 4 is a practice question, **not a past question**.
+Only these three past questions exist; item 4 is **a practice question**.
 
 <div style="columns: 2; column-gap: 22pt; font-size: 9.5pt">
 

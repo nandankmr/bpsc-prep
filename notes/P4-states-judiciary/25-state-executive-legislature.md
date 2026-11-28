@@ -26,7 +26,7 @@
 
 ## The story (read this first)
 
-The draft Constitution offered an elected or an appointed Governor. On 31 May 1949 the Constituent Assembly chose one **appointed by the President**. An elected Governor, Ambedkar argued, would carry his own mandate and rival the Chief Minister (CM). So the Governor is the state's constitutional head. He is a citizen of at least 35, appointed for five years but holding office **"during the pleasure of the President"** (Article 156).
+The draft Constitution offered an elected or an appointed Governor. On 31 May 1949 the Constituent Assembly chose one **appointed by the President**. Nehru feared an elected Governor would rival the Chief Minister (CM). Ambedkar saw no point in a costly election for so nominal an office. So the Governor is the state's constitutional head. He is a citizen of at least 35, appointed for five years but holding office **"during the pleasure of the President"** (Article 156).
 
 That clause made Governors easy to change: in July 2004 a new government at the Centre removed four. In **B. P. Singhal v. Union of India (2010)** five judges held that pleasure is not a licence for whim. A Governor is not the Centre's employee and cannot be removed merely because power in Delhi changed hands. An arbitrary removal can be challenged in court. Commissions sought more: Sarkaria (1988) wanted eminent outsiders, Punchhi (2010) a fixed term.
 
@@ -165,7 +165,7 @@ Bihar's **Assembly has 243 seats** and its Council 75. As of November 2026, the 
 | ★ 169 | **Parliament creates or abolishes a Council** by law, when the **Assembly** asks by a **majority of total membership and ⅔ of those present and voting**. This law is not an amendment under Art 368 |
 | 170–173 | **Assembly:** 60–500 elected, five years, age **25** · **Council:** permanent, ⅓ retire every two years, age **30** |
 | ★ 171 | Size: at most **⅓ of the Assembly, at least 40**. Make-up, roughly: **⅓ elected by MLAs, ⅓ by local bodies, 1/12 by graduates, 1/12 by teachers; 1/6 nominated** |
-| 178–189 | **Speaker**, **Chairman**: elected by members, removed by a majority of all members · **casting vote only** |
+| 178–189 | **Speaker**, **Chairman**: elected by members, removed by a majority of all members · **casting vote only** (to break a tie) |
 
 </div>
 
