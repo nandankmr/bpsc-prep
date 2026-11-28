@@ -26,19 +26,19 @@
 
 ## The story (read this first)
 
-A constitution that limits power needs a referee. The framers gave that job to **one integrated judiciary**: the Supreme Court at the top (Article 124), a High Court for each state below it, and district courts below those, all applying the same laws. The Supreme Court first sat on 28 January 1950.
+A constitution that limits power needs a referee. The framers gave that job to **one integrated judiciary**, applying the same laws everywhere. The Supreme Court sits at the top (Article 124), a High Court in each state below it, and district courts below those. The Supreme Court first sat on 28 January 1950.
 
-A referee must be safe from the players. So judges serve until 65 (62 in the High Courts), their pay cannot be cut (save in a financial emergency), and they can be removed only by a special majority in both Houses for **proved misbehaviour or incapacity**. In 76 years no judge has been removed.
+A referee must be safe from the players. So judges serve until 65 (62 in the High Courts), and their pay cannot be cut except in a financial emergency. They are removed only by a special majority in both Houses, for **proved misbehaviour or incapacity**. In 76 years no judge has been removed.
 
-"Judicial review" appears nowhere, yet the power is built in. Article 13 voids any law that breaks a Fundamental Right; Article 32 lets citizens seek writs from the Supreme Court, and Article 226 from the High Courts, "for any other purpose" too. The Supreme Court alone settles disputes between the Centre and the states (Article 131) and gives the President its opinion when asked (Article 143). Parliament fixes the Supreme Court's size, 34 judges from 2019 and **38 from 2026**; the President fixes each High Court's.
+"Judicial review" appears nowhere, yet the power is built in. Article 13 voids any law that breaks a Fundamental Right. Article 32 lets citizens seek writs from the Supreme Court. Article 226 lets them seek writs from the High Courts, "for any other purpose" too. The Supreme Court alone settles disputes between the Centre and the states (Article 131) and gives the President its opinion when asked (Article 143). Parliament fixes the Supreme Court's size, 34 judges from 2019 and **38 from 2026**; the President fixes each High Court's.
 
-Power to strike down laws invited a fight. From *Golaknath* (1967) to *Kesavananda Bharati* (1973), Parliament and the Court fought over amending the Constitution; the Court's answer was the basic structure. The government struck back through appointments: in April 1973 A. N. Ray became Chief Justice over three senior judges who had ruled against it; in 1977 H. R. Khanna, the lone dissenter of the Emergency's habeas corpus case, was passed over too. The lesson: appointments shape the court.
+Power to strike down laws invited a fight. From *Golaknath* (1967) to *Kesavananda Bharati* (1973), Parliament and the Court fought over amending the Constitution; the Court's answer was the basic structure. The government struck back through appointments. In April 1973 A. N. Ray became Chief Justice over three senior judges who had ruled against it. In 1977 H. R. Khanna was passed over too; he was the lone dissenter in the Emergency's habeas corpus case. The lesson: appointments shape the court.
 
 The judges then rewrote the rules. In the **First Judges case (1981)**, "consultation" with the Chief Justice did not mean his agreement: the government had the last word. In the **Second (1993)** it did: the Chief Justice, with two senior colleagues, would recommend, and the **collegium** was born. The Third (1998) made it five. In 2014 the 99th Amendment replaced it with a National Judicial Appointments Commission: three judges, a minister and two "eminent persons". On 16 October 2015 the Court struck it down, 4:1, as a threat to judicial independence. The collegium survives, criticised as opaque; its rulebook still awaits revision.
 
-The courts also opened their doors. In 1979 an advocate, Kapila Hingorani, acted on newspaper reports of undertrials held in Bihar's jails longer than any sentence they could have received. In **Hussainara Khatoon** the Court read a right to speedy trial into Article 21, and public interest litigation followed: anyone could petition for those who could not, even by letter. Admirers call it activism; critics, overreach.
+The courts also opened their doors. In 1979 an advocate, Kapila Hingorani, acted on newspaper reports of undertrials held in Bihar's jails longer than any sentence they could have received. In **Hussainara Khatoon** the Court read a right to speedy trial into Article 21. Public interest litigation (PIL) followed: anyone could petition for those who could not, even by letter. Admirers call it activism; critics, overreach.
 
-As of November 2026 the Chief Justice of India is Surya Kant; the Patna High Court (1916; 53 judges sanctioned) is led by V. Kameswar Rao.
+As of November 2026 the Chief Justice of India is Surya Kant. The Patna High Court (1916; 53 judges sanctioned) is led by V. Kameswar Rao.
 
 > **Close the page and write five lines:** the judges' protections, where judicial review comes from, the supersessions, the Judges cases, PIL.
 
@@ -81,14 +81,16 @@ Who has the last word on choosing judges? Each swing answered the one before.
 
 | Point | Article | Rule |
 |---|---|---|
-| ★ **Strength** | **124(1)** | Fixed by **Parliament by law**: 8 (1950) → 34 (2019) → **38** (2026) |
+| ★ **Strength** | **124(1)** | Fixed by **Parliament by law**: 8 (1950), 34 (2019), **38** (2026) |
 | Qualifications | 124(3) | Citizen, and **5 years** a High Court judge, or **10 years** a High Court advocate, or a **distinguished jurist** |
-| Tenure · pay | 124(2) · 125 | Till **65** · pay charged on the Consolidated Fund; not cut, save in a financial emergency |
-| ★ **Removal** | **124(4), (5)** | Address by **each House**: majority of total membership and **two-thirds present and voting**; **proved misbehaviour or incapacity**; Judges (Inquiry) Act 1968 |
+| Tenure, pay | 124(2), 125 | Serves till **65**. Pay, charged on the Consolidated Fund, is cut only in a financial emergency |
+| ★ **Removal** | **124(4), (5)** | An address passed by **each House**: a majority of total membership and **two-thirds present and voting**. Grounds: **proved misbehaviour or incapacity**. Law: Judges (Inquiry) Act 1968 |
 
 </div>
 
-- **Removal:** notice by **100** Lok Sabha or **50** Rajya Sabha members → inquiry → vote. **None removed:** Ramaswami (1993), Soumitra Sen (2011), Yashwant Varma (resigned April 2026) · **Now:** CJI **Surya Kant**, the 53rd, since 24 Nov 2025.
+- **Removal steps:** a notice signed by **100** Lok Sabha or **50** Rajya Sabha members, then an inquiry, then the vote.
+- **None removed:** Ramaswami (1993), Soumitra Sen (2011), Yashwant Varma (resigned April 2026).
+- **Now:** the Chief Justice of India (CJI) is **Surya Kant**, the 53rd, since 24 Nov 2025.
 
 ### 2. What the Supreme Court hears · Prelims ×3
 
@@ -96,15 +98,16 @@ Who has the last word on choosing judges? Each swing answered the one before.
 
 | Jurisdiction | Article | What it covers |
 |---|---|---|
-| ★ **Original** (exclusive) | **131** | **Centre v. state(s)**, state v. state; no private party; not pre-1950 treaties |
-| Appellate | 132–134 · 136 | Appeals on certificate · **special leave** from any court except armed-forces tribunals (136) |
-| ★ **Advisory** | **143** | President's reference; the Court **may decline**; **not binding** |
-| Review · curative | 137 · court-made | Its own judgments · curative petition after review (*Rupa Ashok Hurra*, 2002) |
-| Court of record · law | 129 · 141 · 142 | **Contempt** (High Courts: 215) · law **binds all courts** · "complete justice" |
+| ★ **Original** (only it hears these) | **131** | Disputes between the **Centre and state(s)**, or between states. No private party; pre-1950 treaties excluded |
+| Appellate | 132–134, 136 | Appeals with a High Court's certificate (132–134). **Special leave** (permission to appeal) from any court except armed-forces tribunals (136) |
+| ★ **Advisory** | **143** | The President refers a question. The Court **may decline**, and its opinion is **not binding** |
+| Review, curative | 137; court-made | Review: it re-hears its own judgments (137). Curative petition: a last plea after review (*Rupa Ashok Hurra*, 2002) |
+| Court of record, law | 129, 141, 142 | Punishes **contempt** (129; High Courts: 215). Its law **binds all courts** (141). It orders "complete justice" (142) |
 
 </div>
 
-- **Also:** writs under Art 32 (Fundamental Rights). **Advisory in practice:** on Governors' assent (20 Nov 2025), **no court-fixed timelines, no "deemed assent"**.
+- **Writs:** under Article 32, for Fundamental Rights.
+- **Advisory opinion in use:** on Governors' assent to bills (20 Nov 2025), courts cannot fix timelines, and there is **no "deemed assent"**.
 
 ### 3. High Courts and the courts below · Prelims ×1
 
@@ -112,14 +115,16 @@ Who has the last word on choosing judges? Each swing answered the one before.
 
 | Point | Article | Rule |
 |---|---|---|
-| ★ **Strength** | **216** | CJ + judges **as the President decides** (not by law, unlike the Supreme Court) |
-| Appointment | 217 | President, after consulting the **CJI, the Governor** and the High Court CJ; till **62**; 10 years in judicial office or as an advocate (**no "jurist" route**) |
-| Oath · transfer | 219 · 222 | Before the **Governor** · by the President after consulting the CJI |
-| ★ **Writs** | **226** | Fundamental Rights **and "any other purpose"**: **wider than Art 32** |
+| ★ **Strength** | **216** | Chief Justice and judges, **as the President decides** (not by law, unlike the Supreme Court) |
+| Appointment | 217 | By the President, after consulting the **CJI, the Governor** and the High Court's Chief Justice. Serves till **62**. Needs 10 years in judicial office or as an advocate (**no "jurist" route**) |
+| Oath, transfer | 219, 222 | Oath before the **Governor**. Transfer by the President, after consulting the CJI |
+| ★ **Writs** | **226** | For Fundamental Rights **and "any other purpose"**, so **wider than Art 32** |
 
 </div>
 
-- **25 High Courts** (214; one may serve two states, 231). **Courts below:** district judges appointed by the **Governor with the High Court** (233), which **controls** them (235). **Tribunals:** 323A, 323B (42nd Amendment).
+- **25 High Courts** (214). One High Court may serve two states (231).
+- **Courts below:** the **Governor appoints district judges with the High Court** (233), which **controls** them (235).
+- **Tribunals:** Articles 323A and 323B, added by the 42nd Amendment.
 
 ### 4. Who appoints judges: the Judges cases and the collegium · Prelims ×1, Mains ×1
 
@@ -127,36 +132,37 @@ Who has the last word on choosing judges? Each swing answered the one before.
 
 | Case | Year | Held |
 |---|---|---|
-| ★ **First Judges** (*S. P. Gupta*) | **1981** | "Consultation" is **not concurrence**: **executive primacy** |
-| ★ **Second Judges** (*SC Advocates-on-Record Assn*) | **1993** | Consultation means **concurrence**: CJI + 2 seniors → **the collegium** |
-| ★ **Third Judges** (*Special Reference*, Art 143) | **1998** | Supreme Court collegium = **CJI + 4**; High Court appointments CJI + 2 |
-| ★ **Fourth Judges** (*NJAC case*) | **16 Oct 2015** | **99th Amendment (2014)** and NJAC Act **struck down 4:1**; Chelameswar dissented |
+| ★ **First Judges** (*S. P. Gupta*) | **1981** | "Consultation" is **not concurrence** (agreement): the **executive has the last word** |
+| ★ **Second Judges** (*SC Advocates-on-Record Assn*) | **1993** | Consultation means **concurrence**. The CJI and 2 senior judges recommend: **the collegium** |
+| ★ **Third Judges** (*Special Reference*, Art 143) | **1998** | The Supreme Court collegium is the **CJI and 4** senior judges; for High Courts, the CJI and 2 |
+| ★ **Fourth Judges** (*NJAC case*) | **16 Oct 2015** | The **99th Amendment (2014)** and the NJAC Act **struck down 4:1**. Chelameswar dissented |
 
 </div>
 
-- **NJAC:** CJI, two senior judges, the Law Minister, two eminent persons; **any two could veto**.
-- **Government:** may return a name once; a **reiterated** name is appointed. The **Memorandum of Procedure** (1999) awaits revision since 2015 ⚠️.
-- **Criticism:** no published reasons (the process and appointment data have been online only since May 2025); "judges appointing judges"; thin diversity; stalled files.
+- **National Judicial Appointments Commission (NJAC):** the CJI, two senior judges, the Law Minister and two eminent persons. **Any two could veto** a name.
+- **Government:** it may return a name once. If the collegium **reiterates** it, the judge is appointed.
+- **Rulebook:** the **Memorandum of Procedure (MoP)**, 1999, has awaited revision since 2015 ⚠️.
+- **Criticism:** no published reasons, "judges appointing judges", thin diversity and stalled files. The process and appointment data went online only in May 2025.
 
 ### 5. Judicial review, activism and PIL · Mains ×4
 
-- ★ **Basis:** **Art 13** (laws breaking Fundamental Rights are **void**), 32 and 226 (writs), 131 and 245–254 (federal powers), 141–142.
-- **Three targets:** **amendments** (1973) · **laws** (electoral bonds, 2024) · **executive action** (*Bommai*, 1994). Review itself is basic structure.
-- **Limits:** "procedure established by law", not US "due process" (though *Maneka Gandhi*, 1978, widened it) · legality, not policy wisdom · Parliament's proceedings shielded (122).
-- ★ **PIL and activism:** ◆ ***Hussainara Khatoon* (1979)**, Bihar undertrials, **speedy trial** under Art 21; *S. P. Gupta* (1981) relaxed standing; *Vishaka* (1997) laid down guidelines where law was silent; critics cite separation of powers.
-- **Parliament v. judiciary:** the **Constitution** is supreme. Parliament amends, but not the basic structure; courts strike laws, but Parliament may re-enact them with the defect cured.
+- ★ **Basis:** **Article 13** makes laws that break Fundamental Rights **void**. Writs come from Articles 32 and 226, federal powers from 131 and 245–254; 141–142 also count.
+- **Three targets:** **amendments** (1973), **laws** (electoral bonds, 2024) and **executive action** (*Bommai*, 1994). Review itself is part of the basic structure.
+- **Limits:** India follows "procedure established by law", not the US "due process" (*Maneka Gandhi*, 1978, widened it). Courts judge legality, not policy wisdom. Parliament's proceedings are shielded (122).
+- ★ **PIL and activism:** ◆ ***Hussainara Khatoon* (1979)**, on Bihar's undertrials, gave a right to **speedy trial** under Article 21. *S. P. Gupta* (1981) relaxed standing (who may sue). *Vishaka* (1997) laid down guidelines where law was silent. Critics cite separation of powers.
+- **Parliament v. judiciary:** the **Constitution** is supreme. Parliament amends it, but not its basic structure. Courts strike down laws, but Parliament may re-enact them with the defect cured.
 
 ### 6. ◆ Bihar and the courts · Prelims ×1
 
-- ◆ **Patna High Court:** **Letters Patent 9 Feb 1916**; sanctioned strength **53**; CJ **V. Kameswar Rao**, oath **13 Sep 2026**.
+- ◆ **Patna High Court:** founded by **Letters Patent** (a royal charter), **9 Feb 1916**; sanctioned strength **53**; Chief Justice **V. Kameswar Rao**, sworn in **13 Sep 2026**.
 - ◆ **1951:** it struck down Bihar's zamindari abolition law, prompting the **First Amendment**.
-- ◆ **2024:** it struck down raising quotas to **65%** (20 June); the Supreme Court refused a stay; appeal pending ⚠️.
+- ◆ **2024:** it struck down the rise in reservation to **65%** (20 June). The Supreme Court refused a stay; the appeal is pending ⚠️.
 
 ## Traps and don't-confuse
 
 - **Strength:** Supreme Court, **Parliament by law** (124(1)); High Court, **the President** (216).
 - **The collegium came from the Second Judges case (1993)**, not the First (1981); it is in no Article and no Act.
-- **Art 131 ≠ Art 32:** 131 is for governments only; citizens use 32.
+- **Article 131 is not Article 32:** 131 is for governments only; citizens use 32.
 - **High Court judge:** oath before the **Governor**, but appointed by the **President**; retires at **62**, not 65.
 
 ## Exam corner
@@ -242,16 +248,17 @@ Fewer than eight past questions exist on this topic; five are printed here.
 
 | Topic | Remember |
 |---|---|
-| Supreme Court | ★ **Parliament fixes strength: 38 (2026)**, 34 (2019) · till **65** · CJI **Surya Kant** |
-| Removal | ★ **124(4)**: each House, special majority · **proved misbehaviour or incapacity** · Judges (Inquiry) Act 1968 · **none removed** |
-| Jurisdictions | ★ **131 original** (Centre–state) · 32 writ · 132–136 appeal, **136 special leave** · ★ **143 advisory** · 137 review · curative (2002) · 129 court of record |
-| High Courts | **25** · ★ **216: President fixes strength** · 217 till **62** · ★ **226 wider than 32** · 233 district judges |
-| Appointments | ★ **1981** executive primacy · ★ **1993** collegium · ★ **1998** CJI + 4 · ★ **NJAC (99th) struck down 16 Oct 2015, 4:1** · MoP (1999) unrevised |
+| Supreme Court | ★ **Parliament fixes strength: 38 (2026)**, up from 34 (2019). Judges retire at **65**. Chief Justice of India (CJI): **Surya Kant** |
+| Removal | ★ **124(4)**: special majority in each House, for **proved misbehaviour or incapacity** (Judges (Inquiry) Act 1968). **None removed** |
+| Jurisdictions | ★ **131 original** (Centre–state) · 132–136 appeal, **136 special leave** · ★ **143 advisory** |
+| Other powers | 32 writs · 137 review, then curative petition (2002) · 129 court of record |
+| High Courts | **25** courts. ★ **216: the President fixes strength.** Judges retire at **62** (217). ★ **226 is wider than 32.** District judges: 233 |
+| Appointments | ★ **1981** government's word → ★ **1993** collegium → ★ **1998** CJI + 4 → ★ **National Judicial Appointments Commission (NJAC, 99th Amendment) struck down 16 Oct 2015, 4:1**. Memorandum of Procedure (1999) still unrevised |
 | Judicial review | ★ **Art 13**, 32, 226 · basic structure (1973) · limits: procedure established by law, no policy review |
-| PIL | ★ ◆ **Hussainara Khatoon 1979**: speedy trial · *S. P. Gupta* 1981 standing · letters as petitions |
-| ◆ Bihar | **Patna HC 1916** · **53** judges · CJ **V. Kameswar Rao** (13 Sep 2026) · 2024: 65% quota, Tanti-Tantwa |
+| Public interest litigation (PIL) | ★ ◆ **Hussainara Khatoon 1979**: speedy trial · *S. P. Gupta* 1981 standing · letters as petitions |
+| ◆ Bihar | **Patna High Court 1916** · **53** judges · Chief Justice **V. Kameswar Rao** (13 Sep 2026). 2024: 65% quota struck down; Tanti-Tantwa out of the Scheduled Caste list |
 
-**Mnemonics:** the Judges cases, "**Government, Judges, Five, Fall**": 1981 the Government decides, 1993 the Judges decide, 1998 Five judges, 2015 the NJAC falls. · The Supreme Court's work, "**One Writ Appeals to Advise and Review**": Original 131, Writ 32, Appeals 132–136, Advisory 143, Review 137.
+**Mnemonics:** the Judges cases, "**Government, Judges, Five, Fall**": 1981 the Government decides, 1993 the Judges decide, 1998 Five judges, 2015 the NJAC falls.
 
 **Review:** ☐ next day · ☐ 1 week · ☐ 1 month
 
