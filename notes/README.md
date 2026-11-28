@@ -66,7 +66,7 @@ Self-contained study notes for the BPSC Combined Competitive Exam (Prelims and M
 
 | Doc | Week | Topic | English | Hindi |
 |---|---|---|---|---|
-| 34 | 20 | Bihar Economy 1: Bihar’s Economy Since Independence | [PDF](E6-bihar-economy/01-post-independence-changes.pdf) | — |
+| 34 | 20 | Bihar Economy 1: Bihar’s Economy Since Independence | [PDF](E6-bihar-economy/34-post-independence-changes.pdf) | — |
 
 ## Current affairs (monthly digests)
 

@@ -1,6 +1,6 @@
 # Bihar’s Economy Since Independence
 
-*Doc 34 · Week 20 · Bihar Economy 1 · two one-hour sittings · November 2026*
+*Doc 34 · Week 20 · Bihar Economy 1: Bihar’s Economy Since Independence · two one-hour sittings*
 
 <style>
 body { line-height: 1.35; }
@@ -20,7 +20,7 @@ th, td { padding: 3pt 4.5pt; }
 .exam-sketch ol { font-size: 9pt; margin: 0; padding-left: 15pt; }
 </style>
 
-> **How to read this.** Follow each turning point through three questions. What changed? How did it affect livelihoods? What constraint remained?
+> **How to read this.** For each turning point ask: what changed, how did it affect livelihoods, and what constraint remained?
 >
 > **Legend.** ★ = must-know. ◆ = Bihar place or example to use in an answer.
 
@@ -32,51 +32,45 @@ th, td { padding: 3pt 4.5pt; }
 
 ## The story
 
-For a family farming a rented plot, a change in who collects rent does not settle who owns the plot. The **Bihar Land Reforms Act, 1950** enabled the state to take over notified estates and tenures from intermediaries such as zamindars. The abolition of this layer changed the relationship between the state and cultivators. A **land ceiling** had a different purpose. It limited holdings so that surplus land could be acquired and distributed. The ceiling law of 1961 addressed that problem. A tenant who paid a share of the harvest, commonly called a bataidar, could still face insecure access to land. Land records, the identification of surplus and the ability to enforce rights affected the results.
+For a family farming a rented plot, a change in who collects rent does not settle who owns the plot. The **Bihar Land Reforms Act, 1950** let the state take over notified estates and tenures from intermediaries such as zamindars. A **land ceiling** had a different purpose. It limited how much one holder could keep, so that surplus land could be acquired and distributed, and the ceiling law of 1961 addressed that. A tenant who paid a share of the harvest, a bataidar, could still face insecure access to land. Abolition changed who collected the rent, not who tilled the field. Land records and the ability to enforce rights decided the results.
 
-In undivided Bihar, crops and factories were concentrated in different places. The Gangetic plain supported farming and local processing such as rice milling and sugar manufacture. Farther south, the Chota Nagpur plateau offered coal, iron ore and a base for heavy industry. The **Industrial Policy Resolution of 1956** gave the public sector a leading role in steel. Bokaro developed as a major steel centre from the 1960s. Railway links and the supply of power mattered alongside proximity to raw materials. Freight equalisation reduced the transport cost advantage of locating near certain inputs. The World Bank recorded weak growth in undivided Bihar from 1991–92 to 1995–96 and identified barriers to investment, including gaps in infrastructure.
+In undivided Bihar, crops and factories sat in different places. The Gangetic plain supported farming and processing such as rice milling and sugar. Farther south, the Chota Nagpur plateau offered coal, iron ore and a base for heavy industry. The **Industrial Policy Resolution of 1956** gave the public sector the lead in steel, and Bokaro grew from the 1960s. Freight equalisation reduced the cost advantage of locating near minerals. The World Bank recorded no growth in undivided Bihar from 1991–92 to 1995–96 and pointed to gaps in infrastructure among the barriers to investment.
 
-On **15 November 2000**, Jharkhand became a separate state. Jamshedpur, Bokaro and the Jharia coalfield lay in Jharkhand. This changed the mix of activity recorded within Bihar’s boundaries. Bihar retained its fertile plain, a substantial rural workforce and some mineral and industrial centres, including limestone in Rohtas and the refinery at Barauni. The reorganisation changed which plants were counted in each state’s output. As a result, Bihar’s measured industrial share could fall while those plants kept operating.
+On **15 November 2000**, Jharkhand became a separate state, taking Jamshedpur, Bokaro and the Jharia coalfield. Bihar kept the fertile plain, a large rural workforce and a few industrial centres, such as limestone in Rohtas and the refinery at Barauni. The plants in the south kept working, but their output was now counted in Jharkhand, so Bihar’s measured industrial share fell.
 
-<div style="break-before: page"></div>
+Growth picked up from the mid-2000s. The Bihar Economic Survey 2015–16 reported **10.5% a year** from 2005–06 to 2014–15. Growth from a low base looks fast in percentage terms, but it still adds little per person. Better roads and power lowered the cost of reaching markets. From 2006, **JEEViKA** helped rural women form self-help groups, pool savings and reach bank credit. The structure of output shifted too: by 2023–24 farming and other primary activities made up about a fifth of state output, while services made up almost three-fifths. Farming still supports many households, so output and jobs tell different stories.
 
-Bihar’s economy grew faster in the decade from 2005–06 to 2014–15. The Bihar Economic Survey 2015–16 reported **10.5% annual growth** for that period. Improving roads and access to electricity can lower the cost of reaching markets and running businesses. From 2007, **JEEViKA** helped women in rural areas organise in self-help groups, pool savings and access credit. The contribution of services to output can rise even when farming still supports many households. Where agro-processing expands, local growers gain another buyer and nearby towns can gain work in storage, transport and packaging.
+Growth figures answer different questions. **Gross State Domestic Product (GSDP)** values everything produced within the state. Subtract depreciation, the wear on machines and buildings, and you get net product (NSDP), the income measure. A figure at current prices includes inflation; at constant, base-year prices it shows **real growth**. Bihar’s GSDP was about ₹8.5 lakh crore in 2023–24, yet its income per person was the lowest of any state in 2022–23, because it started from a low base and its population is large. A new factory may bring work to one district while a nearby village still relies on seasonal farming and migration.
 
-Growth figures answer different questions. **Real growth** measures changes in output with prices held constant. Income per person also depends on the size of the population and the starting level of income. A high growth rate from a low base can therefore coexist with low income per person. The effects differ by place, too. A new factory may create industrial work in one district while a nearby rural area still depends on seasonal farming and migration. Bihar’s post-independence story is best read through these changes in land rights, boundaries, output and employment together.
-
-> **Close the page and write five lines** on abolition, ceilings, the 2000 split, the growth pickup and one unfinished economic task.
+> **Close the page and write five lines** on abolition, ceilings, the 2000 split, the shift to services and one unfinished economic task.
 
 ## The picture
 
 <div class="timeline" aria-label="Four stages in Bihar’s post-independence economy">
 <div><strong>1950s–1960s →</strong>Intermediary estates vest in the state. Ceiling law targets surplus land.</div>
-<div><strong>Undivided Bihar →</strong>Farming and crop mills on the plains. Coal and steel centres on the southern plateau.</div>
+<div><strong>Undivided Bihar →</strong>Farms and mills on the plains; coal and steel on the plateau.</div>
 <div><strong>15 November 2000 →</strong>Jharkhand is formed. Jharia, Bokaro and Jamshedpur fall within it.</div>
-<div><strong>From the mid-2000s</strong>Growth picks up. Roads, services and rural livelihoods are routes to wider gains.</div>
+<div><strong>From the mid-2000s</strong>Growth picks up. By 2023–24 services are about 59% of output, primary about 20%.</div>
 </div>
 
-Redraw the four boxes. Under the last box, write one measure of **output** and one measure of **living standards**. Under the third, write “compare the same boundaries”.
+Redraw the boxes. Under the last, write one **output** measure and one **living-standard** measure.
 
-**Worked example.** Suppose an undivided state produces 100 units of output, including 30 from industry. Districts leaving the state account for 30 units of total output and 20 of industrial output. The industry share goes from **30/100 = 30%** to **10/70 ≈ 14.3%** even if every factory keeps producing the same amount. These numbers illustrate the calculation.
-
-**Practise the syllabus wording.** Outline an answer on the major changes in Bihar’s economy since Independence. Explain how land reform changed who held rights, how bifurcation changed the state’s industrial base, and why faster growth can coexist with dependence on farm work. Give one dated example for each change.
-
-<div style="break-before: page"></div>
+**Worked example (illustrative).** A state produces 100 units, 30 from industry. Departing districts produce 30 units, 20 industrial. Industry’s share falls from **30/100 = 30%** to **10/70 ≈ 14%** with no factory closing.
 
 ## The core
 
-*Counts are for the directly relevant questions used here from the 68th–71st Bihar Public Service Commission (BPSC) papers.*
+*PYQ counts: BPSC 68th–71st papers.*
 
-### 1. Land reforms and their limits
+### 1. Land reforms and their limits · Prelims ×1
 
 <div style="break-inside: avoid">
 
-| Reform | What changed and what to ask next |
+| Reform | What changed |
 |---|---|
-| ★ ◆ Abolition of intermediaries | Under the **Bihar Land Reforms Act, 1950**, notified estates and tenures vested in the state. Sections 3 and 4 cover notification and its consequences. |
-| ★ ◆ Ceilings and surplus | The **Bihar Land Reforms (Fixation of Ceiling Area and Acquisition of Surplus Land) Act, 1961** limited holdings and provided for acquiring and disposing of surplus. Its short title gives 1961. It is Bihar Act XII of 1962. |
-| Tenant security | A **bataidar** cultivates another person’s land in return for a share of the crop. The key issues are proof of cultivation, the terms of the arrangement and access to credit or support. |
-| Consolidation | Brings scattered plots into fewer blocks so they are easier to cultivate or irrigate. It addresses fragmentation. A ceiling addresses the area held. |
+| ★ ◆ Abolition of intermediaries | **Bihar Land Reforms Act, 1950**: notified estates and tenures vested in the state (Sections 3 and 4). |
+| ★ ◆ Ceilings and surplus | **Bihar Land Reforms (Fixation of Ceiling Area and Acquisition of Surplus Land) Act, 1961** (Bihar Act XII of 1962): caps holdings; surplus is acquired and redistributed. |
+| Tenant security | A **bataidar** farms another’s land for a crop share; proof of cultivation is the weak point. |
+| Consolidation | Joins scattered plots into fewer blocks. It tackles fragmentation; a ceiling tackles size. |
 
 </div>
 
@@ -86,95 +80,91 @@ Redraw the four boxes. Under the last box, write one measure of **output** and o
 
 | Input or location | Example and link |
 |---|---|
-| ★ ◆ Plains and plateau | **Rice mills and sugar mills** draw on crops from the plains. In undivided Bihar, coal and iron ore on the southern plateau supported heavy industry. The Union’s **Industrial Policy Resolution, 1956** gave the public sector a leading role in core industries such as steel. |
-| ◆ Wood and minerals | Bihar’s forest department lists **veneer and plywood units in Vaishali**. The *Indian Minerals Yearbook 2024* lists a cement plant at **Banjari, Rohtas**, where limestone is a local input. |
-| ◆ Industry and infrastructure | **Bhagalpur** is associated with silk textiles. **Madhepura** makes electric locomotives. The **Bihar State Hydroelectric Power Corporation** dates to **1982**. |
+| ★ ◆ Plains and plateau | **Rice and sugar mills** on the plains; plateau coal and iron ore fed heavy industry. **Industrial Policy Resolution, 1956**: public sector leads in steel. |
+| ◆ Wood and minerals | **Veneer and plywood units in Vaishali** (forest department list). Cement at **Banjari, Rohtas**, on local limestone (*Indian Minerals Yearbook 2024*). |
+| ◆ Industry and infrastructure | **Bhagalpur** silk; **Madhepura** electric locomotives; **Bihar State Hydroelectric Power Corporation**, **1982**. |
 
 </div>
 
-### 3. The 2000 reorganisation
+### 3. The 2000 reorganisation · no PYQ yet
 
-**★ ◆ What is counted in Jharkhand’s output.** Under the **Bihar Reorganisation Act, 2000**, Jharkhand was formed on **15 November 2000**. Jharia’s coal industry and the Bokaro and Jamshedpur steel centres are examples. State totals, shares and tax bases changed with the boundary.
+**★ ◆ Who counts what.** The **Bihar Reorganisation Act, 2000** created Jharkhand on **15 November 2000**. Jharia coal and the Bokaro and Jamshedpur steel plants moved into Jharkhand’s totals, shares and tax base. Bihar kept the floodplains, agro-processing and the **Barauni refinery** (Begusarai). Compare growth across 2000 only for the same territory.
 
-**What Bihar retained.** Fertile floodplains, processing industries and the Barauni refinery in Begusarai stayed in Bihar. Use a series for the same territory when estimating pre- and post-2000 growth. The split altered Bihar’s starting position for industrial policy.
-
-<div style="break-before: page"></div>
-
-### 4. Growth phases and how to compare them · Prelims ×4
+### 4. Size, structure and growth · Prelims ×7
 
 <div style="break-inside: avoid">
 
-| Period or measure | What it tells you |
+| Measure | Figure and source |
 |---|---|
-| Before 2000 | The World Bank’s 2005 Bihar report, Table 2.1, gives **4.9%** average annual output growth for **1981–82 to 1990–91** and **0.0%** for **1991–92 to 1995–96**, both for **undivided Bihar**. |
-| ★ ◆ Growth pickup | The **Bihar Economic Survey 2015–16**, as reported by the Union government, put annual growth at **10.5%** from **2005–06 to 2014–15**. The 2021–22 survey reported **2.5% real GSDP growth** in **2020–21** on the 2011–12 base. These are separate estimates for different periods. |
-| ★ Output versus income | **Gross State Domestic Product (GSDP)** measures the value of final production in a state. **Net State Domestic Product (NSDP)** deducts depreciation. Divide NSDP by population for the per capita measure. Keep **current prices** (prices of the year) separate from **constant prices** (base-year prices). |
-| Sector versus total | **Gross State Value Added (GSVA)** measures sector output less intermediate inputs. Compare a sector’s GSVA share with the same price basis and year. A service-sector **share of output** and its **share of jobs** measure different things. |
+| ★ ◆ Size, 2023–24 | GSDP **₹8,54,429 crore**, per capita GSDP **₹66,828**, both at current prices (Bihar Economic Survey 2024–25, ch. 1). ⟳ 2024–25: ₹9,91,997 crore (Survey 2025–26). |
+| ★ ◆ Lowest per person | Per capita NSDP **₹54,111** in 2022–23 at current prices, the **lowest of any state** (MoSPI, Rajya Sabha reply, December 2023). |
+| ★ ◆ Structure | Shares of GSVA at constant prices, 2023–24: services **58.6%**, industry 21.5%, primary **19.9%** (Survey 2024–25). In 2011–12 primary was about 25% and services about 54% ⚠️ (Survey 2016–17, as reported by PTI). |
+| ◆ Poverty | Multidimensionally poor: **51.89%** (2015–16) → **33.76%** (2019–21): still the highest of any state, but the steepest fall (NITI Aayog, MPI 2023). |
+| Growth phases | Undivided: 4.9% a year 1981–82 to 1990–91, **0.0%** 1991–92 to 1995–96 (World Bank 2005, Table 2.1). **10.5%** a year 2005–06 to 2014–15 (Survey 2015–16). **2.5%** real, 2020–21 (Survey 2021–22). |
+| ★ Output versus income | **GSDP − depreciation = NSDP**; NSDP ÷ population = per capita income. Current prices include inflation; **constant (2011–12) prices** show real growth. |
 
 </div>
 
-**Read district data as district data.** The 2019–20 Economic Survey, Table A 1.6, ranks **Sheohar** lowest in its **2011–12** district estimates of per capita Gross District Domestic Product at constant (2004–05) prices. The report edition and data year differ.
+### 5. Jobs, infrastructure and inclusion · Prelims ×2 · Mains ×1
 
-### 5. Jobs, infrastructure and inclusion · Mains ×1
+**★ ◆ JEEViKA.** Launched on **2 October 2006**; the first self-help group was formed in Damdaha block, Purnia, in December 2006. The World Bank’s Bihar Rural Livelihoods Project followed in 2007. Groups save together and link to bank credit.
 
-**★ ◆ Rural credit and livelihoods.** The Bihar Rural Livelihoods Project, known as **JEEViKA**, started in **2007**. Women’s self-help groups save together and build links to formal credit. Better roads, storage and value addition can help households sell crops and find local work.
-
-**South Bihar examples.** The **Ganga Water Supply Scheme** uses Ganga water collected during the monsoon for drinking water in places including **Gaya, Bodh Gaya, Rajgir and Nawada**. The **Gaya Integrated Manufacturing Cluster** was approved in **2024**. When using a project as an example, distinguish implementation from employment or environmental outcomes.
+**South Bihar.** **Ganga Water Supply Scheme** (monsoon water to Gaya, Rajgir, Nawada); **Gaya manufacturing cluster** (approved 2024).
 
 ## Traps and don’t-confuse
 
-- Intermediary abolition, ceiling redistribution and consolidation address different problems.
-- Compare growth series on common boundaries and price bases. The earlier rates above describe their own periods and series.
-- An output share, an employment share and a growth rate have different denominators or time periods.
-- For a survey figure, write the edition, data year and price basis where relevant.
+- Abolition, ceilings and consolidation solve different problems.
+- Per capita GSDP (₹66,828, 2023–24) ≠ per capita NSDP (₹54,111, 2022–23): different measure, different year.
+- An output share and an employment share have different denominators.
+- For any survey figure, give the edition, data year and price basis; compare growth only on the same boundaries.
 
 <div style="break-before: page"></div>
 
 ## Exam corner
 
-**Why this matters.** The syllabus names Bihar’s major post-independence economic changes. In an answer, connect each date to a mechanism and an outcome.
+**Why this matters.** The syllabus names Bihar’s post-independence economic changes. Link each date to a mechanism and an outcome.
 
 ### Prelims past questions
 
 <div class="questions past-questions">
 
-**1.** In which year was the Industrial Policy Resolution adopted? *(69th BPSC Prelims, Series A, Q116)*<br>(A) 1956 · (B) 1954 · (C) 1952 · (D) 1950
+**1.** In which year was the Industrial Policy Resolution adopted? *(BPSC 69th Prelims)*<br>(A) 1956 · (B) 1954 · (C) 1952 · (D) 1950
 
-**2.** Match List-I with List-II. *(70th BPSC Prelims, 13 December 2024, Set E, Q51)*<br>List-I: a. Vaishali, b. Bhagalpur, c. Jamui, d. Madhepura.<br>List-II: 1. Silk Textile, 2. Gold, 3. Rail coach factory, 4. Floriculture.<br>Select the correct answer using the codes given below (a b c d).<br>(A) 3 4 1 2 · (B) 2 3 4 1 · (C) 1 2 3 4 · (D) 4 1 2 3
+**2.** Match List-I with List-II. *(BPSC 70th Prelims)*<br>List-I: a. Vaishali, b. Bhagalpur, c. Jamui, d. Madhepura.<br>List-II: 1. Silk Textile, 2. Gold, 3. Rail coach factory, 4. Floriculture.<br>Codes (a b c d):<br>(A) 3 4 1 2 · (B) 2 3 4 1 · (C) 1 2 3 4 · (D) 4 1 2 3
 
-**3.** In which of the following years the Bihar state Hydroelectric power corporation was established? *(70th BPSC Prelims, 13 December 2024, Set E, Q103)*<br>(A) 1982 · (B) 1992 · (C) 1990 · (D) 1998
+**3.** In which of the following years the Bihar state Hydroelectric power corporation was established? *(BPSC 70th Prelims)*<br>(A) 1982 · (B) 1992 · (C) 1990 · (D) 1998
 
-**4.** Which food industry dominates among the agro-based industries in Bihar? *(68th BPSC Prelims, Series A, Q110)*<br>(A) Cereal-based industry · (B) Pulses industry · (C) Sugarcane industry · (D) More than one of the above · (E) None of the above
+**4.** Which food industry dominates among the agro-based industries in Bihar? *(BPSC 68th Prelims)*<br>(A) Cereal-based industry · (B) Pulses industry · (C) Sugarcane industry · (D) More than one of the above · (E) None of the above
 
-**5.** According to the Bihar Economic Survey (2021–2022), what was the rate of growth of Gross State Domestic Product (GSDP) of Bihar in 2020–2021? *(68th BPSC Prelims, Series A, Q24)*<br>(A) 3% · (B) 2% · (C) 2.5% · (D) More than one of the above · (E) None of the above
+**5.** According to the Bihar Economic Survey (2021–2022), what was the rate of growth of Gross State Domestic Product (GSDP) of Bihar in 2020–2021? *(BPSC 68th Prelims)*<br>(A) 3% · (B) 2% · (C) 2.5% · (D) More than one of the above · (E) None of the above
 
-**6.** According to the Economic Survey for the year 2019–2020, which district has lowest per capita income? *(68th BPSC Prelims, Series A, Q82)*<br>(A) Sheohar · (B) Araria · (C) Sitamarhi · (D) More than one of the above · (E) None of the above
+**6.** According to the Economic Survey for the year 2019–2020, which district has lowest per capita income? *(BPSC 68th Prelims)*<br>(A) Sheohar · (B) Araria · (C) Sitamarhi · (D) More than one of the above · (E) None of the above
 
-**7.** What was the Per Capita Net State Domestic Product at Current Prices for Bihar for the fiscal year 2022–23, based on the base year 2011–12? *(70th BPSC Prelims, 13 December 2024, Set E, Q127)*<br>(A) ₹ 42,083 · (B) ₹ 54,111 · (C) ₹ 47,498 · (D) ₹ 61,434
+**7.** What was the Per Capita Net State Domestic Product at Current Prices for Bihar for the fiscal year 2022–23, based on the base year 2011–12? *(BPSC 70th Prelims)*<br>(A) ₹ 42,083 · (B) ₹ 54,111 · (C) ₹ 47,498 · (D) ₹ 61,434
 
-**8.** Which of the following statement/s is/are correct about Bihar’s economic performance in 2023–24? *(71st BPSC Prelims, Set E, Q53)*<br>(A) Bihar’s per capita GSDP at current prices increased by 12.8% in 2023–24 over the previous year.<br>(B) The estimated share of the tertiary sector in Bihar’s GSVA (constant prices) in 2023–24 was 58.6%.<br>(C) The Gross Fixed Capital Formation (GFCF) formed 4.6% of GSDP at current prices in 2023–24.<br>(D) More than one of the above.
+**8.** Which of the following statement/s is/are correct about Bihar’s economic performance in 2023–24? *(BPSC 71st Prelims)*<br>(A) Bihar’s per capita GSDP at current prices increased by 12.8% in 2023–24 over the previous year.<br>(B) The estimated share of the tertiary sector in Bihar’s GSVA (constant prices) in 2023–24 was 58.6%.<br>(C) The Gross Fixed Capital Formation (GFCF) formed 4.6% of GSDP at current prices in 2023–24.<br>(D) More than one of the above.
 
 </div>
 
 ### Mains model short note · 7 marks
 
-*“Describe the initiatives taken by government to enhance inclusive and sustainable development of South Bihar in last 10 years.”* *(71st BPSC Mains, General Studies Paper II, Q4(e), 7 marks)*
+*“Describe the initiatives taken by government to enhance inclusive and sustainable development of South Bihar in last 10 years.”* *(BPSC 71st Mains, GS2)*
 
-The Ganga Water Supply Scheme stores and treats monsoon water to supply Gaya, Bodh Gaya, Rajgir and Nawada. It diversifies their water sources and can ease pressure on groundwater. The Integrated Manufacturing Cluster approved for Gaya in 2024 aims to provide industrial land with roads and utilities. Local employment will depend on firms opening and workers acquiring relevant skills. Under its expansion from 2016, JEEViKA has helped rural women, including in South Bihar, form savings groups and access bank credit. Assess these initiatives through drinking-water reliability, local employment, women’s access to credit and safeguards for water use and waste.
+In the last decade, South Bihar’s development has targeted water, industry and women’s livelihoods. The Ganga Water Supply Scheme collects Ganga water during the monsoon, treats it and supplies Gaya, Bodh Gaya, Rajgir and Nawada. This diversifies their water sources and can ease pressure on groundwater. The Integrated Manufacturing Cluster approved for Gaya in 2024 aims to provide industrial land with roads and utilities, though local jobs depend on firms arriving and workers gaining skills. JEEViKA, expanded from 2016, has helped rural women, including in South Bihar, form savings groups and borrow from banks. Success should be judged by reliable drinking water, local employment, women’s credit and safeguards for water and waste.
 
 <div style="break-before: page"></div>
 
-### Mains answer outline · 38 marks
+### Mains answer outline · 38 marks · about 650 words
 
-*“On the basis of raw materials, divide Bihar into forest-based industries, agro-based industries and mineral-based industries. Substantiate your answer with neat sketches depicting the location of those industries.”* *(68th BPSC Mains, General Studies Paper II, Q6(b), 12 + 14 + 12 = 38 marks)*
+*“On the basis of raw materials, divide Bihar into forest-based industries, agro-based industries and mineral-based industries. Substantiate your answer with neat sketches depicting the location of those industries.”* *(BPSC 68th Mains, GS2, 12 + 14 + 12 marks)*
 
-**Introduction · target 35 words.** Bihar’s industries can be grouped by the raw materials they process. Wood products, food processing and cement illustrate three distinct links between inputs, location and employment. Transport, markets and power also influence where factories locate.
+**Introduction · 60 words.** Bihar’s industries can be grouped by the raw material they process: wood, farm produce and minerals. Transport, markets and power also shape where factories stand.
 
-**Forest-based · target 90 words.** Explain the use of wood in veneer and plywood. Mark **Vaishali** using the forest department’s listing of wood-processing units. Discuss timber from farm forestry and managed sources, and the importance of legal supply.
+**Forest-based · 170 words.** Veneer and plywood in **Vaishali** (forest department list). Farm-forestry timber; legal supply.
 
-**Agro-based · target 105 words.** Mark **West Champaran** for sugar mills. Cane is bulky and loses quality after harvest, which favours nearby crushing. Rice milling takes raw paddy and supplies local and more distant markets. Mention by-products, storage and seasonal work.
+**Agro-based · 190 words.** Sugar mills in **West Champaran**: cane is bulky and spoils, so it is crushed nearby. Rice mills; by-products, storage, seasonal work.
 
-**Mineral-based · target 90 words.** Mark **Rohtas** for limestone-based cement. Distinguish a mineral occurrence, its extraction and a factory’s output. Discuss freight and the limestone input, along with quarry rehabilitation and dust control.
+**Mineral-based · 170 words.** Limestone-based cement in **Rohtas**. Freight, quarry rehabilitation, dust control.
 
 <div class="exam-sketch">
 <svg role="img" aria-label="Bihar district map. One marks Vaishali wood processing, two marks West Champaran sugar mills, and three marks Rohtas cement." viewBox="0 0 640 469" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="8.5" text-anchor="middle">
@@ -230,13 +220,13 @@ The Ganga Water Supply Scheme stores and treats monsoon water to supply Gaya, Bo
 2. **West Champaran** · cane → sugar.
 3. **Rohtas** · limestone → cement.
 
-**Sketch.** Draw one Bihar outline and mark each input with its industry. Boundaries from geoBoundaries.
+Boundaries: geoBoundaries.
 
 </div>
 
 </div>
 
-**Conclusion · target 35 words.** Local raw materials can support industrial jobs when processing, transport and markets are connected. Bihar can retain more value through better storage and processing, legally sourced timber, and cleaner production near established centres.
+**Conclusion · 60 words.** Local raw materials create jobs only when processing, transport and markets connect. Better storage, legal timber and cleaner production near existing centres would let Bihar keep more of the value of what it grows and mines.
 
 ### Self-test
 
@@ -244,15 +234,13 @@ The Ganga Water Supply Scheme stores and treats monsoon water to supply Gaya, Bo
 
 1. What did the 1950 Act vest in the state?
 2. Why did Bihar need a separate ceiling law?
-3. Order the ceiling law, reorganisation, abolition law and Bihar Rural Livelihoods Project.
-4. Match Rohtas, West Champaran, Jharia and Vaishali with cement, sugar, coal and plywood.
+3. Order the ceiling law, reorganisation, abolition law and JEEViKA.
+4. Match Rohtas, West Champaran, Jharia, Vaishali with cement, sugar, coal, plywood.
 5. Why can a state’s industry share change at bifurcation without a plant closing?
 
 6. What is deducted from GSDP to obtain NSDP?
 7. Which price basis is used to measure real growth?
-8. Why can fast growth coexist with low income per person?
-9. Give one way a self-help group can improve access to livelihood finance.
-10. Give a three-stage answer outline for the economy since Independence.
+8. Which sector led Bihar’s GSVA in 2023–24, with what share?
 
 </div>
 
@@ -262,17 +250,18 @@ The Ganga Water Supply Scheme stores and treats monsoon water to supply Gaya, Bo
 
 | Turning point or concept | Recall from memory |
 |---|---|
-| ◆ Land rights | **1950** abolition of intermediaries → notified estates vest in the state. **1961** ceiling law → surplus acquisition and disposal. A bataidar pays with a share of the harvest. |
-| ◆ Undivided Bihar | **Alluvial plains** supplied cereals and cane. The **southern plateau** supported coal and steel. Public sector steel expanded in the 1956 industrial policy era. |
-| ◆ Bifurcation | **15 November 2000**. Jharia, Bokaro and Jamshedpur went into Jharkhand’s accounts. The plains and Barauni refinery remained in Bihar. Compare data for like territory. |
-| ◆ Growth phases | Weak in the early 1990s on the World Bank’s historical series. Growth picked up from the mid-2000s. The 2015–16 survey reported **10.5%** annually for 2005–06 to 2014–15. |
-| State income | **GSDP − depreciation = NSDP**. **NSDP ÷ population = per capita NSDP**. A current-price amount and a real growth rate answer different questions. |
-| ◆ Livelihoods | **JEEViKA** links rural women’s groups to savings and credit. Rising service output can coexist with dependence on agriculture for work. |
-| ◆ Sketch for Mains | **Vaishali** wood processing · **West Champaran** sugar · **Rohtas** cement. Match each location to its raw material. |
+| ◆ Land rights | **1950** abolition: estates vest in the state. **1961** ceiling law: surplus redistributed. Bataidar = crop-share tenant. |
+| ◆ Undivided Bihar | Plains: cereals, cane, mills. **Plateau**: coal, steel (**1956** policy). |
+| ◆ Bifurcation | **15 November 2000**. Jharia, Bokaro, Jamshedpur → Jharkhand. Plains and Barauni stay. |
+| ◆ Growth phases | 0.0% in 1991–96 (undivided). **10.5%** a year, 2005–15. |
+| ◆ Size and structure | 2023–24: GSDP **₹8,54,429 crore**; per capita **₹66,828**. GSVA (constant): services **58.6%** · industry 21.5% · primary **19.9%**. Lowest per capita NSDP of any state. **GSDP − depreciation = NSDP.** |
+| ◆ Poverty | Multidimensional poverty **51.89% → 33.76%** (2015–16 → 2019–21): highest share, steepest fall. |
+| ◆ Livelihoods | **JEEViKA** (2 Oct 2006): women’s savings groups. |
+| ◆ Sketch for Mains | **Vaishali** wood · **West Champaran** sugar · **Rohtas** cement. |
 
 </div>
 
-**Recall cue.** **Land, boundaries, output, livelihoods.** Use one fact and one consequence for each in a long answer.
+**Recall cue.** **Land, boundaries, output, livelihoods**: one fact and one consequence each.
 
 **Review strip.** ☐ next day · ☐ 1 week · ☐ 1 month
 
@@ -280,18 +269,18 @@ The Ganga Water Supply Scheme stores and treats monsoon water to supply Gaya, Bo
 
 ## Sources
 
-- India Code, [Bihar Land Reforms Act, 1950](https://www.indiacode.nic.in/bitstream/123456789/12213/1/30-1950_revenue.pdf) and [Bihar Reorganisation Act, 2000](https://www.indiacode.nic.in/indiacode/handle/123456789/2001?view_type=browse). Bihar Directorate of Land Records and Survey, [Bihar Land Ceiling Act and Manual](https://dlrs.bihar.gov.in/attachments/Training/90.pdf).
-- Planning Commission, [Second Five Year Plan, 1956](https://digitallibrary.niti.gov.in/items/58ad23b7-d0b0-49ed-8f6d-c453dff5b462). World Bank, [*Bihar: Towards a Development Strategy*, 2005](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/624671468035374716), ch. 2. Firth and Liu, [*Manufacturing Underdevelopment*](https://barrett.dyson.cornell.edu/NEUDC/paper_316.pdf), freight equalisation.
-- Bihar Finance Department, [Economic Survey 2019–20](https://static.investindia.gov.in/s3fs-public/2020-03/Bihar%20Economic-Survey-2020.pdf), [2021–22 highlights](https://state.bihar.gov.in/finance/cache/12/01-Mar-22/SHOW_DOCS/Press%20Release%20%28English%29.pdf) and [Economic Survey 2024–25, ch. 1](https://betastate.bihar.gov.in/file_2/FileUpload/2025/Mar/07-Mar-2025/5/LatestNews/133858127802937824.pdf#page=58). Press Information Bureau, [Economic Survey 2015–16 growth series, 2016](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=149646). NITI Aayog, [*Macro and Fiscal Landscape of the State of Bihar*, 2025](https://www.niti.gov.in/sites/default/files/2025-03/Macro-and-Fiscal-Landscape-of-the-State-of-Bihar-1.pdf).
-- Bihar Forest Department, [wood-processing units](https://forestonline.bihar.gov.in/emandi/PanstingUnitList.aspx). Bihar Sugarcane Industries Department, [sugar mill projects](https://betastate.bihar.gov.in/Sugarcane/DyPageView?PageTitleID=10204). Indian Bureau of Mines, [*Indian Minerals Yearbook 2024*, Bihar, pp. 152–154](https://www.ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf#page=167). Indian Railways, [Madhepura electric locomotive factory](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=130380). Comptroller and Auditor General, [Bihar public sector undertakings audit, 2017](https://cag.gov.in/uploads/download_audit_report/2017/Overview_Report_No_3_of_2017_Bihar_PSUs.pdf).
-- World Bank, [Bihar Rural Livelihoods Project, 2007](https://documents1.worldbank.org/curated/en/664271468049764618/pdf/402300IN.pdf) and [JEEViKA expansion from 2016](https://www.worldbank.org/en/results/2020/10/16/unleashing-the-power-of-women-collectives-for-rural-development-in-the-indian-state-of-bihar). Bihar Legislative Assembly, [Water Resources Department evidence on the Ganga Water Supply Scheme](https://vidhansabha.bihar.gov.in/pdf/Committe%20Reports/Pratyayukt%20Vidhan%20Samiti/Pratyayukt%20Vidhan%20Samiti%2013.07.2023%20water%20resource.pdf). Press Information Bureau, [Gaya manufacturing cluster, 2024](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2072787&lang=2&reg=48).
-- Ministry of Statistics and Programme Implementation, [per capita NSDP at current prices, Rajya Sabha reply, 2023](https://sansad.in/getFile/annex/262/AU1749.pdf?source=pqars).
-- BPSC Prelims papers and final keys for 12 February 2023, 30 September 2023, 13 December 2024 and 13 September 2025. BPSC 68th and 71st Mains General Studies Paper II. District boundaries: [geoBoundaries](https://www.geoboundaries.org/) (ODbL).
+- India Code: [Bihar Land Reforms Act, 1950](https://www.indiacode.nic.in/bitstream/123456789/12213/1/30-1950_revenue.pdf); [Bihar Reorganisation Act, 2000](https://www.indiacode.nic.in/indiacode/handle/123456789/2001?view_type=browse). Bihar DLRS, [Land Ceiling Act and Manual](https://dlrs.bihar.gov.in/attachments/Training/90.pdf).
+- Planning Commission, [Second Five Year Plan](https://digitallibrary.niti.gov.in/items/58ad23b7-d0b0-49ed-8f6d-c453dff5b462). World Bank, [*Bihar: Towards a Development Strategy*](https://documents.worldbank.org/en/publication/documents-reports/documentdetail/624671468035374716) (2005), Table 2.1. Firth and Liu, [*Manufacturing Underdevelopment*](https://barrett.dyson.cornell.edu/NEUDC/paper_316.pdf).
+- Bihar Finance Department, Economic Surveys: [2019–20](https://static.investindia.gov.in/s3fs-public/2020-03/Bihar%20Economic-Survey-2020.pdf) (Table A 1.6), [2021–22 highlights](https://state.bihar.gov.in/finance/cache/12/01-Mar-22/SHOW_DOCS/Press%20Release%20%28English%29.pdf), [2024–25](https://betastate.bihar.gov.in/file_2/FileUpload/2025/Mar/07-Mar-2025/5/LatestNews/133858127802937824.pdf#page=58) (ch. 1, p. 1), 2025–26 (Government of Bihar, [economy page](https://betastate.bihar.gov.in/economy)). PIB, [Survey 2015–16 growth](https://www.pib.gov.in/newsite/erelcontent.aspx?lang=2&reg=48&relid=149646). PTI on Survey 2016–17, [Business Standard, 23 Feb 2017](https://www.business-standard.com/article/pti-stories/bihar-clocks-better-medium-term-growth-than-natl-growth-rate-117022300952_1.html).
+- MoSPI, [Rajya Sabha Unstarred Q. 1749](https://sansad.in/getFile/annex/262/AU1749.pdf?source=pqars) (December 2023). NITI Aayog, [*National Multidimensional Poverty Index: A Progress Review 2023*](https://www.niti.gov.in/sites/default/files/2023-08/India-National-Multidimentional-Poverty-Index-2023.pdf).
+- Bihar Forest Dept, [wood units](https://forestonline.bihar.gov.in/emandi/PanstingUnitList.aspx). Sugarcane Dept, [sugar mills](https://betastate.bihar.gov.in/Sugarcane/DyPageView?PageTitleID=10204). Indian Bureau of Mines, [*Indian Minerals Yearbook 2024*](https://www.ibm.gov.in/writereaddata/files/177426215469c1178a48453IMYB_2024_EBookFinal.pdf#page=167), Bihar. PIB, [Madhepura locomotive factory](https://www.pib.gov.in/newsite/PrintRelease.aspx?lang=2&reg=48&relid=130380). CAG, [Bihar PSUs audit, 2017](https://cag.gov.in/uploads/download_audit_report/2017/Overview_Report_No_3_of_2017_Bihar_PSUs.pdf).
+- Government of Bihar, [JEEViKA](https://betastate.bihar.gov.in/jeewika). World Bank, [Bihar Rural Livelihoods Project](https://documents1.worldbank.org/curated/en/664271468049764618/pdf/402300IN.pdf) (2007); [results brief](https://www.worldbank.org/en/results/2020/10/16/unleashing-the-power-of-women-collectives-for-rural-development-in-the-indian-state-of-bihar) (2020). Bihar Legislative Assembly committee, [Ganga Water Supply Scheme](https://vidhansabha.bihar.gov.in/pdf/Committe%20Reports/Pratyayukt%20Vidhan%20Samiti/Pratyayukt%20Vidhan%20Samiti%2013.07.2023%20water%20resource.pdf) (2023). PIB, [Gaya manufacturing cluster](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2072787&lang=2&reg=48) (2024).
+- BPSC 68th–71st Prelims and final keys; 68th and 71st Mains GS2. Boundaries: [geoBoundaries](https://www.geoboundaries.org/) (ODbL).
 
 ## Answers
 
-**Before you read.** 1. Ending the intermediary interest did not settle a tenant’s possession or terms. 2. Factories in the separated districts were counted in Jharkhand after the split. 3. A low starting level and population growth can limit the level reached per person.
+**Before you read.** 1. Removing intermediaries did not settle a tenant’s possession or terms. 2. Factories in the separated districts were now counted in Jharkhand. 3. A low base and a large population.
 
-**Prelims.** 1. **A** 1956. 2. **D** 4–1–2–3. The Madhepura plant makes electric locomotives. 3. **A** 1982. 4. **A** Cereal-based industry. The final key names rice mills. 5. **C** 2.5% real GSDP growth. 6. **A** Sheohar (2011–12 estimates). 7. **B** ₹54,111 in the cited series. 8. **D**. The Bihar Economic Survey 2024–25, chapter 1, supports all three statements. A is current-price growth per person, B is a constant-price share of GSVA, and C is a current-price share of GSDP.
+**Prelims.** 1. **A** 1956. 2. **D** 4–1–2–3 (Madhepura makes electric locomotives). 3. **A** 1982. 4. **A** Cereal-based (rice mills). 5. **C** 2.5% real GSDP growth. 6. **A** Sheohar (2019–20 Survey, Table A 1.6, data for 2011–12). 7. **B** ₹54,111 (state figures reported to MoSPI, as on 1 August 2023), the lowest of any state. 8. **D**: Bihar Economic Survey 2024–25, ch. 1, supports all three.
 
-**Self-test.** 1. Notified estates and tenures. 2. It set limits on holdings and provided for acquiring surplus. 3. Abolition, ceiling law, reorganisation, livelihoods project. 4. Rohtas–cement, West Champaran–sugar, Jharia–coal, Vaishali–plywood. 5. The state boundary and the totals being compared changed. 6. Depreciation. 7. Constant prices. 8. A low starting level and a growing population. 9. For example, pooled savings can help establish a borrowing record. 10. From land reforms and the undivided economy, through bifurcation, to the growth pickup and its effects on livelihoods.
+**Self-test.** 1. Notified estates and tenures. 2. Abolition removed the intermediaries but did not touch how much land a holder kept, so a separate law was needed to cap holdings and take over the surplus. 3. Abolition, ceiling law, reorganisation, JEEViKA. 4. Rohtas–cement, West Champaran–sugar, Jharia–coal, Vaishali–plywood. 5. The boundary changed the totals. 6. Depreciation. 7. Constant prices. 8. Services, about 59% (58.6%).
