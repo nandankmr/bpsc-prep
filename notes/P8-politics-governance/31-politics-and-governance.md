@@ -45,15 +45,15 @@ th, td { padding: 3pt 4.5pt; }
 
 ## The story
 
-After independence, the Indian National Congress won majorities by bringing many social groups and regional interests into one party. As the opposition gained ground in the states, more of those interests found parties of their own. After the **1989 Lok Sabha election**, V. P. Singh’s National Front formed a minority government with outside support from the Bharatiya Janata Party (BJP) and the Left. The **United Front in 1996** also relied on outside support. Regional parties gained more say in who governed at the Centre.
+After independence, the Indian National Congress won majorities by bringing many social groups and regional interests into one party. As the opposition gained ground in the states, more of those interests found parties of their own. After the **1989 Lok Sabha election**, V. P. Singh’s National Front formed a minority government. The Bharatiya Janata Party (BJP) and the Left gave it outside support. The **United Front in 1996** also relied on outside support. Regional parties gained more say in who governed at the Centre.
 
 Lalu Prasad became Bihar’s Chief Minister in 1990 as backward-class mobilisation reshaped state politics. That year the Union government moved to implement the **Mandal Commission** recommendation of 27 per cent reservation for Other Backward Classes in central government jobs. Greater political voice for excluded groups changed who could claim a party ticket or demand public resources. Voters could also judge parties on roads, schools and law and order. Nitish Kumar’s government, formed in November 2005, put public services alongside social representation in its appeal to voters.
 
-Those two ideas met in the **Bihar caste survey**. In October 2023 it put Extremely Backward Classes (EBCs) at 36.0 per cent and Backward Classes (BCs) at 27.1 per cent, about 63 per cent together. The figures offered evidence for representation and welfare policy. The Patna High Court upheld the survey in August 2023 and struck down Bihar’s **65 per cent reservation amendments** in June 2024. Population share alone cannot establish inadequate representation. Census 2027, held under the Census Act, 1948, will collect caste data in Phase II, the population count; in Bihar that runs from 25 January to 28 February 2027.
+Those two ideas met in the **Bihar caste survey**. In October 2023 it put Extremely Backward Classes (EBCs) at 36.0 per cent and Backward Classes (BCs) at 27.1 per cent, about 63 per cent together. The figures offered evidence for representation and welfare policy. The Patna High Court upheld the survey in August 2023 and struck down Bihar’s **65 per cent reservation amendments** in June 2024. Population share alone cannot establish inadequate representation. Census 2027 runs under the Census Act, 1948. It will collect caste data in Phase II, the population count. In Bihar that phase runs from 25 January to 28 February 2027.
 
 An alliance can bring more groups and states into decision-making. In 2024, the BJP won **240 Lok Sabha seats**, below the 272 needed for a majority of the full House. The National Democratic Alliance (NDA) formed the government with partners including Bihar’s Janata Dal (United), or JD(U).
 
-The Prime Minister kept the same constitutional powers. Keeping allies’ support required negotiation. Because the ministry answers to the Lok Sabha as a whole, a small ally can matter when the majority is narrow. In Bihar’s 2025 Assembly election, the NDA won **202 of 243 seats**: BJP 89 and JD(U) 85, with the RJD on 25. Nitish Kumar was sworn in again on 20 November 2025. Elected to the Rajya Sabha in March 2026, he resigned in April, and the BJP’s Samrat Choudhary became Bihar’s first BJP Chief Minister.
+The Prime Minister kept the same constitutional powers. Keeping allies’ support required negotiation. Because the ministry answers to the Lok Sabha as a whole, a small ally can matter when the majority is narrow. In Bihar’s 2025 Assembly election, the NDA won **202 of 243 seats**: BJP 89 and JD(U) 85. The Rashtriya Janata Dal (RJD) won 25. Nitish Kumar was sworn in again on 20 November 2025. Elected to the Rajya Sabha in March 2026, he resigned in April, and the BJP’s Samrat Choudhary became Bihar’s first BJP Chief Minister.
 
 Elections tell us who won. Affidavits tell us what candidates declared. Bihar Election Watch and the Association for Democratic Reforms (ADR) found that **130 of the 243 winners** in 2025 declared criminal cases, 102 of them serious. The Representation of the People Act, 1951 covers disclosure under Section 33A and disqualification on conviction under Section 8. Slow trials, costly campaigns and reliance on local intermediaries can keep this cycle going. Public disclosure and timely trials tackle different parts of the problem. The **Bihar Right to Public Services Act, 2011** (RTPS Act) makes notified services time-bound and allows an appeal after a refusal or missed deadline. That can make it easier to obtain routine services without relying on political intermediaries.
 
@@ -91,24 +91,22 @@ Elections tell us who won. Affidavits tell us what candidates declared. Bihar El
 
 </div>
 
+<div style="break-inside: avoid">
+
 ## The core
 
 *Counts are questions in the 68th–71st BPSC papers.*
 
 ### 1. Caste, the census and reservation · Prelims ×2 · Mains ×4
 
-<div style="break-inside: avoid">
-
 | Issue | What to remember |
 |---|---|
-| ★ The national census | **Union List Entry 69** and the **Census Act, 1948**. Phase II includes caste. ◆ Bihar’s count runs **25 January–28 February 2027**; reference date **1 March 2027**. |
-| ★ ◆ Bihar caste survey | The Patna High Court upheld the survey on **1 August 2023**. Figures of **2 October 2023** put EBCs at **36.0%**, BCs at **27.1%**, Scheduled Castes (SCs) at 19.7%, Scheduled Tribes (STs) at 1.7% and the general category at 15.5%. |
+| ★ The national census | The census is a Union subject (**Union List Entry 69**), run under the **Census Act, 1948**. Phase II includes caste. ◆ Bihar’s count runs **25 January–28 February 2027**. The reference date (the count’s “as of” date) is **1 March 2027**. |
+| ★ ◆ Bihar caste survey | The Patna High Court upheld the survey on **1 August 2023**. Figures of **2 October 2023** put Extremely Backward Classes (EBCs) at **36.0%**, Backward Classes (BCs) at **27.1%**, Scheduled Castes (SCs) at 19.7%, Scheduled Tribes (STs) at 1.7% and the general category at 15.5%. |
 | ★ ◆ Bihar’s reservation amendments | Two 2023 laws raised reservation in state jobs and admissions from 50% to **65%**. The Patna High Court struck them down on **20 June 2024**. On **29 July 2024** the Supreme Court admitted the appeal but gave no interim relief. ⚠️ Check for later orders. |
-| SC and ST lists | **Articles 341 and 342.** The President first notifies each list; only **Parliament by law** can change it. ◆ In 2024 the Supreme Court struck down Bihar’s move to treat Tanti-Tantwa as a Scheduled Caste. |
+| SC and ST lists | The President first notifies each list (**Articles 341 and 342**). Only **Parliament by law** can change it. ◆ In 2024 the Supreme Court struck down Bihar’s move to treat the Tanti-Tantwa community as a Scheduled Caste. |
 
 </div>
-
-<div style="break-before: page"></div>
 
 ### 2. Coalition politics in India · Prelims ×1 · Mains ×5
 
@@ -122,8 +120,8 @@ A **coalition government** puts two or more parties in the ministry. A **minorit
 | 1977 | The Janata Party, a merger of opposition parties, won after the Emergency. |
 | ★ 1989 and 1996 | National Front (1989) and United Front (1996): regional parties and outside support decide who governs. |
 | 1999 and 2004 | The BJP-led **NDA** formed a government that ran almost its full term (1999–2004). The Congress-led **United Progressive Alliance (UPA)** took office in 2004. |
-| 2014 and 2019 | BJP won majorities on its own and governed with NDA allies. |
-| ★ 2024 | BJP won **240 of 543** Lok Sabha seats. Allies gave the NDA a majority in the full House. |
+| 2014 and 2019 | The BJP won majorities on its own and governed with NDA allies. |
+| ★ 2024 | The BJP won **240 of 543** Lok Sabha seats. Allies gave the NDA a majority in the full House. |
 
 </div>
 
@@ -138,11 +136,9 @@ A **coalition government** puts two or more parties in the ministry. A **minorit
 | 1990 | Lalu Prasad took office on a wave of backward-class mobilisation. |
 | 2005 | Nitish Kumar took office in November. Service delivery joined identity as a theme. |
 | 2015–2024 | JD(U) switched sides: Grand Alliance 2015, NDA 2017, Grand Alliance 2022, NDA again in January 2024. |
-| ★ 2025–2026 | The NDA won **202 of 243** seats in November 2025. The BJP won **89**, JD(U) **85** and the Rashtriya Janata Dal (RJD) **25**. Nitish Kumar was sworn in on **20 November 2025**. **Samrat Choudhary** succeeded him on **15 April 2026**. ⚠️ The officeholder can change. |
+| ★ 2025–2026 | The NDA won **202 of 243** seats in November 2025. The BJP won **89**, JD(U) **85** and the RJD **25**. Nitish Kumar was sworn in on **20 November 2025**. **Samrat Choudhary** succeeded him on **15 April 2026**. ⚠️ The officeholder can change. |
 
 </div>
-
-<div style="break-before: page"></div>
 
 ### 4. Criminalisation of politics · Mains ×1
 
@@ -152,9 +148,9 @@ A **coalition government** puts two or more parties in the ministry. A **minorit
 
 | Stage | Rule or evidence |
 |---|---|
-| ★ Nomination | **Section 33A** of the Representation of the People Act, 1951 and the **Form 26 affidavit** provide for disclosure of cases, assets and education. |
-| ★ Conviction | **Section 8** disqualifies on conviction for specified offences. Under **Section 8(3)**, the general rule for other offences is a sentence of **at least two years**, with disqualification from conviction until six years after release. |
-| Sitting member | ***Lily Thomas* (2013)** struck down Section 8(4), which had shielded sitting MPs and MLAs while they appealed. Only a stay of the conviction halts disqualification. |
+| ★ Nomination | **Section 33A** of the Representation of the People Act, 1951 and the **Form 26 affidavit** (sworn statement) provide for disclosure of cases, assets and education. |
+| ★ Conviction | **Section 8** disqualifies on conviction for specified offences. For other offences, **Section 8(3)** sets the general rule: a sentence of **at least two years**. Disqualification runs from conviction until six years after release. |
+| Sitting member | ***Lily Thomas* (2013)** struck down Section 8(4), which had shielded sitting MPs and MLAs while they appealed. Only a stay of the conviction (a court order suspending it) halts disqualification. |
 | Party duties | ***Rambabu Singh Thakur* (2020)** requires parties to publish case details and reasons for selection. ***Brajesh Singh* (2021)** set the deadline at **48 hours of selection**. |
 | ★ ◆ Bihar evidence | Of 243 winners in 2025, ADR found **130 (53%)** declared criminal cases, including **102 (42%)** serious. These are affidavit disclosures. |
 
@@ -162,7 +158,7 @@ A **coalition government** puts two or more parties in the ministry. A **minorit
 
 ### 5. ◆ Bihar’s right to public services · Mains ×1
 
-★ The **RTPS Act** gives a right to **notified** services within set time limits; a refusal needs written reasons. Under Section 6, the applicant ordinarily has **30 days** to appeal a refusal or delay to the Appellate Authority, and **60 days** for a **second appeal** to the Reviewing Authority.
+★ The **RTPS Act** gives a right to **notified** services (listed by government order) within set time limits. A refusal needs written reasons. Under Section 6, the applicant ordinarily has **30 days** to appeal a refusal or delay to the Appellate Authority. A **second appeal** goes to the Reviewing Authority within **60 days**.
 
 ## Traps and don’t-confuse
 
@@ -222,9 +218,9 @@ Bihar’s 2023 caste survey made the size of different social groups visible. Ex
 
 **Introduction · about 35 words.** India moved from Congress dominance to power shared between national and regional parties. The Prime Minister must now negotiate more, but the office’s constitutional position is unchanged.
 
-**Evolution · about 130 words.** Congress dominance and the 1967 state losses; Janata 1977; National Front 1989 and United Front 1996 on outside support; NDA 1999–2004 and UPA from 2004; BJP majorities in 2014 and 2019; 240 seats and dependence on allies in 2024.
+**Evolution · about 130 words.** Congress dominated the first elections and lost several states in 1967. The Janata Party won in 1977. The National Front (1989) and United Front (1996) relied on outside support. The NDA governed in 1999–2004 and the UPA from 2004. The BJP won majorities in 2014 and 2019, then 240 seats in 2024, leaving it dependent on allies.
 
-**Authority · about 155 words.** Article 75(3): the PM leads a ministry answerable to the Lok Sabha. A narrow majority means bargaining over portfolios and priorities, but also wider consultation with states. Examples: the 1999 NDA’s near-full term and JD(U)’s role in the 2024 NDA. Leverage depends on the majority’s size and cohesion.
+**Authority · about 155 words.** The Prime Minister leads a ministry answerable to the Lok Sabha (Article 75(3)). A narrow majority means bargaining over portfolios and priorities, but also wider consultation with states. Examples: the 1999 NDA’s near-full term and JD(U)’s role in the 2024 NDA. Leverage depends on the majority’s size and cohesion.
 
 **Conclusion · about 30 words.** Coalitions change how a Prime Minister uses authority, not the authority itself. A shared programme and a dependable majority keep leadership effective while giving regions a voice.
 
@@ -252,14 +248,14 @@ Bihar’s 2023 caste survey made the size of different social groups visible. Ex
 | Theme | Recall from memory |
 |---|---|
 | Who counts? | **Union List Entry 69**, **Census Act, 1948**. Census 2027: caste in **Phase II**. |
-| ◆ Bihar caste survey | **October 2023**. EBC **36.0%**, BC **27.1%**. Group size is not proof of underrepresentation. |
-| ◆ Reservation and lists | Bihar’s **65% reservation amendments struck down in June 2024**. ⚠️ Check the appeal. **341 = SC**, **342 = ST**. Parliament changes the lists by law. |
-| National coalitions | **1977 Janata → 1989 National Front → 1996 United Front → 1999 NDA → 2004 UPA**. BJP 240 seats in 2024; NDA government. |
+| ◆ Bihar caste survey | **October 2023**. Extremely Backward Classes **36.0%**, Backward Classes **27.1%**. Group size is not proof of underrepresentation. |
+| ◆ Reservation and lists | Bihar’s **65% reservation amendments struck down in June 2024**. ⚠️ Check the appeal. **341 = Scheduled Castes**, **342 = Scheduled Tribes**. Parliament changes the lists by law. |
+| National coalitions | **1977 Janata → 1989 National Front → 1996 United Front → 1999 NDA → 2004 UPA**. In 2024 the Bharatiya Janata Party (BJP) won 240 seats; the National Democratic Alliance (NDA) formed the government. UPA: United Progressive Alliance. |
 | Confidence in the House | **75(3) → Lok Sabha**, **164(2) → State Assembly**. Outside support can sustain a ministry without joining it. |
-| ◆ Bihar coalitions | **1990** Lalu Prasad, **2005** Nitish Kumar. NDA **202 of 243** in 2025. Samrat Choudhary CM from **15 April 2026**. |
+| ◆ Bihar coalitions | **1990** Lalu Prasad, **2005** Nitish Kumar. NDA **202 of 243** in 2025. Samrat Choudhary Chief Minister from **15 April 2026**. |
 | Candidate accountability | **Section 33A, Form 26**: disclosure. **Section 8**: disqualification on conviction. Parties publish within **48 hours**. |
-| ◆ Bihar evidence | 2025 winners: **130 of 243** declared cases, **102 of 243** declared serious cases under ADR’s criteria. |
-| ◆ RTPS | **2011 Act.** Notified service → deadline → first appeal (30 days) → second appeal (60 days). |
+| ◆ Bihar evidence | 2025 winners: **130 of 243** declared cases, **102 of 243** declared serious cases under the criteria of the Association for Democratic Reforms (ADR). |
+| ◆ Right to Public Services (RTPS) | **2011 Act.** Notified service → deadline → first appeal (30 days) → second appeal (60 days). |
 
 </div>
 
