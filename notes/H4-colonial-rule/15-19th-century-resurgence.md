@@ -16,23 +16,23 @@
 
 1. Which battle of 1764 was fought on Bihar's soil, and which treaty followed it?
 2. Who introduced the Permanent Settlement, and in which year?
-3. Which Principal of the MAO College, Aligarh, encouraged Muslim separatism?
+3. Which Principal of the Muhammadan Anglo-Oriental (MAO) College, Aligarh, encouraged Muslim separatism?
 4. When was Patna College founded?
 5. Name the early Hindi paper of 1872 that moved its press to Patna in 1874.
 
 ## The story (read this first)
 
-Around 1814 a Bengali scholar settled in Calcutta. As a boy, Ram Mohan Roy had learned Arabic at Patna and Sanskrit at Banaras, and he had read the Upanishads, the Quran and the Bible. In all three he found one formless God. Idol worship, caste and the burning of widows, he argued, were later corruptions, not true Hinduism. He gathered friends in the **Atmiya Sabha** and in 1828 founded the **Brahmo Sabha**, soon called the Brahmo Samaj: worship of one God, with no images and no priests.
+Around 1814 a Bengali scholar settled in Calcutta. As a boy, Ram Mohan Roy had learned Arabic at Patna and Sanskrit at Banaras. He had also read the Upanishads, the Quran and the Bible. In all three he found one formless God. Idol worship, caste and the burning of widows, he argued, were later corruptions, not true Hinduism. He gathered friends in the **Atmiya Sabha** and in 1828 founded the **Brahmo Sabha**, soon called the Brahmo Samaj: worship of one God, with no images and no priests.
 
-Why then? Company rule had brought printing presses, English schools and Christian missionaries who held up Indian customs as proof that Indians were backward. Ram Mohan chose to clean house, with two tools the century would keep using: **reason**, because a custom must make sense, and **scripture read afresh**, because the oldest texts never demanded it. His campaign helped Governor-General Bentinck ban sati in 1829.
+Why then? Company rule had brought printing presses, English schools and Christian missionaries who held up Indian customs as proof that Indians were backward. Ram Mohan chose to clean house, with two tools the century would keep using. One was **reason**, because a custom must make sense. The other was **scripture read afresh**, because the oldest texts never demanded it. His campaign helped Governor-General Bentinck ban sati in 1829.
 
 After his death in 1833 the Brahmo Samaj grew bolder and kept splitting. Debendranath Tagore's Tattvabodhini Sabha (1839) gave it discipline. The fiery Keshab Chandra Sen pushed for inter-caste marriage and broke away in 1866. When Keshab married his under-age daughter to a prince in 1878, his own followers left him. Meanwhile Ishwar Chandra Vidyasagar, a Sanskrit scholar, used the shastras themselves to win the **Widow Remarriage Act of 1856**.
 
 The ideas travelled. In Bombay the Prarthana Samaj (1867) worked through schools, widows' homes and petitions. In Poona, Jyotiba Phule went further: the trouble was not a few bad customs but Brahmin domination itself. His **Satyashodhak Samaj** (1873) and his book **Gulamgiri** spoke for the lower castes.
 
-A second current looked back rather than out. Dayananda Saraswati, who toured Bihar in 1872, founded the **Arya Samaj** in 1875 with the cry "Back to the Vedas". His *Satyarth Prakash* attacked idols and caste by birth, but claimed that everything good, science included, was already in the Vedas. The Theosophists (New York, also 1875) praised ancient Hindu wisdom too. Ramakrishna, a priest at Dakshineswar, taught that all religions lead to one God; his disciple Vivekananda carried that message to Chicago in 1893 and in 1897 founded the **Ramakrishna Mission**, where serving the poor was worship.
+A second current looked back rather than out. Dayananda Saraswati, who toured Bihar in 1872, founded the **Arya Samaj** in 1875 with the cry "Back to the Vedas". His *Satyarth Prakash* attacked idols and caste by birth, but claimed that everything good, science included, was already in the Vedas. The Theosophists (New York, also 1875) praised ancient Hindu wisdom too. Ramakrishna, a priest at Dakshineswar, taught that all religions lead to one God. His disciple Vivekananda carried that message to Chicago in 1893 and in 1897 founded the **Ramakrishna Mission**, where serving the poor was worship.
 
-Muslims, hit hardest after 1857, split the same way. The Wahabis, whose Indian headquarters was **Patna**, wanted Islam purified and the British gone, and were crushed in trials at Ambala and Patna in 1864–65. The seminary at Deoband (1866) kept classical learning alive. Sayyid Ahmad Khan took the other road: Western science, and in 1875 the **MAO College at Aligarh**.
+Muslims, hit hardest after 1857, split the same way. The Wahabis, whose Indian headquarters was **Patna**, wanted Islam purified and the British gone. They were crushed in trials at Ambala and Patna in 1864–65. The seminary at Deoband (1866) kept classical learning alive. Sayyid Ahmad Khan took the other road: Western science, and in 1875 the **MAO College at Aligarh**.
 
 What did it add up to? The reformers were few, urban, upper-caste and male, and leaned on the colonial state for laws. Revival sometimes hardened Hindu and Muslim identities into rivals. Yet the century gave educated Indians **self-respect**: India's own past held reason, and Indians could reform themselves. That self-respect became the ground on which **nationalism** grew.
 
@@ -92,7 +92,7 @@ One pressure, three answers: reason, revival, and an attack on caste from below.
 <g stroke="#1d232b" stroke-width="1.2"><line x1="30" y1="34" x2="30" y2="50"/><line x1="154" y1="34" x2="154" y2="50"/><line x1="278" y1="34" x2="278" y2="50"/><line x1="402" y1="34" x2="402" y2="50"/><line x1="526" y1="34" x2="526" y2="50"/><line x1="650" y1="34" x2="650" y2="50"/><line x1="92" y1="50" x2="92" y2="66"/><line x1="216" y1="50" x2="216" y2="66"/><line x1="340" y1="50" x2="340" y2="66"/><line x1="464" y1="50" x2="464" y2="66"/><line x1="588" y1="50" x2="588" y2="66"/></g>
 <g font-weight="bold"><text x="30" y="14">1814</text><text x="154" y="14">1829</text><text x="278" y="14">1856</text><text x="402" y="14">1873</text><text x="526" y="14">1891</text><text x="650" y="14">1905</text><text x="92" y="80">1828</text><text x="216" y="80">1839</text><text x="340" y="80">1867</text><text x="464" y="80">1875</text><text x="588" y="80">1897</text></g>
 <text x="36" y="27">Atmiya Sabha</text><text x="154" y="27">Sati banned</text><text x="278" y="27">Widow Act</text><text x="402" y="27">Satyashodhak</text><text x="526" y="27">Age of Consent</text><text x="638" y="27">Servants of India</text>
-<text x="92" y="93">Brahmo Sabha</text><text x="216" y="93">Tattvabodhini</text><text x="340" y="93">Prarthana Samaj</text><text x="464" y="93">Arya · Theosophy · Aligarh</text><text x="588" y="93">RK Mission</text>
+<text x="92" y="93">Brahmo Sabha</text><text x="216" y="93">Tattvabodhini</text><text x="340" y="93">Prarthana Samaj</text><text x="464" y="93">Arya · Theosophy · Aligarh</text><text x="588" y="93">Ramakrishna Mission</text>
 </svg>
 </div>
 
@@ -104,45 +104,45 @@ One pressure, three answers: reason, revival, and an attack on caste from below.
 
 | Year | What | Who | Remember |
 |---|---|---|---|
-| 1814 → 1828 | ★ **Atmiya Sabha** → **Brahmo Sabha** (later Samaj) | **Ram Mohan Roy** | One formless God; no idols or priests. Atmiya: 1815 in some sources ⚠️ |
+| 1814, 1828 | ★ **Atmiya Sabha**, then **Brahmo Sabha** (later Samaj) | **Ram Mohan Roy** | One formless God; no idols or priests. Atmiya: 1815 in some sources ⚠️ |
 | 1829 | ★ **Sati banned** (Regulation XVII, 4 Dec) | **Bentinck** | Pushed by Ram Mohan |
 | 1839 | ★ **Tattvabodhini Sabha** | **Debendranath Tagore** | Joined the Brahmos in 1842–43 ⚠️ |
-| 1866 | First split | Keshab Chandra Sen | Keshab: Brahmo Samaj of India; the rest: **Adi** Brahmo Samaj |
-| 1878 | Second split: **Sadharan Brahmo Samaj** | Ananda Mohan Bose and others | Keshab's under-age daughter married the Maharaja of Cooch Behar |
+| 1866 | First split | Keshab Chandra Sen | Keshab formed the Brahmo Samaj of India; the rest became the **Adi** Brahmo Samaj |
+| 1878 | Second split: **Sadharan Brahmo Samaj** | Ananda Mohan Bose and others | Cause: Keshab married his under-age daughter to the Maharaja of Cooch Behar |
 
 </div>
 
 - **Young Bengal**: the radical students of **Henry Vivian Derozio** (1809–1831), Hindu College, Calcutta.
-- ★ **Vidyasagar**, Principal of Sanskrit College, quoted the shastras for widow remarriage: the Hindu Widows' Remarriage Act (Act XV), **26 July 1856**, drafted under Dalhousie, passed under Canning.
+- ★ **Vidyasagar**, Principal of Sanskrit College, quoted the shastras to argue for widow remarriage. The result was the Hindu Widows' Remarriage Act (Act XV) of **26 July 1856**, drafted under Dalhousie and passed under Canning.
 
 ### 2. Western and southern India: reform and caste · Prelims ×4
 
-- **Prarthana Samaj**, Bombay, **1867**: **Atmaram Pandurang**; Ranade and Bhandarkar joined about 1870.
+- **Prarthana Samaj**: founded by **Atmaram Pandurang**, Bombay, **1867**; Ranade and Bhandarkar joined about 1870.
 - ★ **Vishnu Shastri Pandit**: a widow-remarriage society, Bombay, 1865 (or 1866 ⚠️); BPSC calls it the **Vidhwa Vivah Samaj**.
 - ★ **Jyotiba Phule**, Poona: **Satyashodhak Samaj** ("truth-seekers"), **1873**, against Brahmin domination; book ***Gulamgiri*** ("Slavery").
-- **Sree Narayana Guru**, Kerala: a Shiva idol at **Aruvippuram** (1888), defying Brahmin monopoly; **SNDP Yogam** (1903) for the Ezhavas.
+- **Sree Narayana Guru**, Kerala: a Shiva idol at **Aruvippuram** (1888), defying Brahmin monopoly. **SNDP Yogam** (Sree Narayana Dharma Paripalana, 1903) for the Ezhavas.
 - ★ **Servants of India Society**: **Gokhale**, Poona, **12 June 1905**.
 
 ### 3. Revival and the spiritual turn · Prelims ×3
 
-- ★ **Arya Samaj**: **Dayananda Saraswati**, Bombay, 10 April **1875**. "**Back to the Vedas**"; against idols, caste by birth and child marriage. Book ***Satyarth Prakash***; *shuddhi* (reconversion); DAV schools.
-- **Theosophical Society**: **Blavatsky** and **Olcott**, New York, **1875**; ancient Hindu and Buddhist wisdom. HQ **Adyar**, Madras, 1882; later led by Annie Besant.
+- ★ **Arya Samaj**: **Dayananda Saraswati**, Bombay, 10 April **1875**. "**Back to the Vedas**"; against idols, caste by birth and child marriage. Book: ***Satyarth Prakash***. Also *shuddhi* (reconversion) and the Dayanand Anglo-Vedic (DAV) schools.
+- **Theosophical Society**: **Blavatsky** and **Olcott**, New York, **1875**: ancient Hindu and Buddhist wisdom. Headquarters: **Adyar**, Madras (1882); later led by Annie Besant.
 - ★ **Ramakrishna Mission**: **Vivekananda**, Calcutta, 1 May **1897**, after his Chicago speech (11 Sept **1893**). All religions lead to one God; service to the poor is worship.
 
 ### 4. Muslim, Sikh and Parsi reform · Prelims ×2
 
-- ★ **Farazi movement**, eastern Bengal: **Haji Shariatullah**, to purify Islam; his son **Dudu Mian** turned it against zamindars and indigo planters.
-- **Deoband** (**1866**): classical Islamic learning; Muhammad Qasim Nanautavi; anti-British.
-- **Aligarh**: **Sayyid Ahmad Khan**; **MAO school 1875**, college 1877, AMU 1920; loyal to the British.
-- **Sikh**: **Singh Sabha**, Amritsar, **1873**; the Akali movement won the **Gurdwaras Act 1925** (SGPC).
-- **Parsi**: **Rahnumai Mazdayasnan Sabha** (1851), with **Dadabhai Naoroji** among its founders.
+- ★ **Farazi movement**, eastern Bengal: founded by **Haji Shariatullah** to purify Islam. His son **Dudu Mian** turned it against zamindars and indigo planters.
+- **Deoband** seminary (**1866**), led by Muhammad Qasim Nanautavi: classical Islamic learning; anti-British.
+- **Aligarh**: **Sayyid Ahmad Khan**, loyal to the British: **MAO school 1875**, college 1877, Aligarh Muslim University 1920.
+- **Sikh**: **Singh Sabha**, Amritsar, **1873**. The Akalis won the **Gurdwaras Act 1925**, handing gurdwaras to the Shiromani Gurdwara Parbandhak Committee (SGPC).
+- **Parsi**: **Rahnumai Mazdayasnan Sabha** (1851), co-founded by **Dadabhai Naoroji**.
 
 ### 5. Bihar in this period · no PYQ yet
 
 - ◆ **Ram Mohan Roy** learned **Arabic at Patna** as a boy.
-- ◆ ★ **Patna was the Wahabis' Indian centre**: chosen by Sayyid Ahmad Barelvi about 1822; crushed in the **Ambala (1864)** and **Patna (1865)** trials (Ambala: 1863 in one source ⚠️).
+- ◆ ★ **Patna was the Wahabis' Indian centre**: chosen by Sayyid Ahmad Barelvi about 1822. The **Ambala (1864)** and **Patna (1865)** trials crushed it (Ambala: 1863 in one source ⚠️).
 - ◆ **Dayananda toured Bihar in 1872** (Dumraon, Arrah, Patna, Munger, Bhagalpur); the **Brahmo Samaj** also took root in Bihar after 1850.
-- ◆ **Bihar Scientific Society**, Muzaffarpur, **1868** (the name from 1872 ⚠️): **Syed Imdad Ali**; Western science **in Urdu**, schools, *Akhbar-ul-Akhyar*.
+- ◆ **Bihar Scientific Society**, Muzaffarpur, **1868** (the name from 1872 ⚠️), founded by **Syed Imdad Ali**: Western science **in Urdu**, via schools and *Akhbar-ul-Akhyar*.
 - ◆ **Vidyasagar** spent his last 18 years among the Santhals at **Karmatanr** (now Jamtara, Jharkhand).
 
 ### 6. Nature and character of the resurgence · named in the syllabus
@@ -153,7 +153,7 @@ One pressure, three answers: reason, revival, and an attack on caste from below.
 |---|---|---|---|
 | 1829 | Sati Regulation (Bentinck) | Sati made a crime | Ram Mohan Roy |
 | 1856 | Hindu Widows' Remarriage Act | Widow remarriage legal | Vidyasagar |
-| 1891 | Age of Consent Act | Girls' age of consent **10 → 12** | Behramji Malabari; after 11-year-old Phulmoni's death (1889) |
+| 1891 | Age of Consent Act | Girls' age of consent raised from **10 to 12** | Behramji Malabari; after 11-year-old Phulmoni's death (1889) |
 | 1929 | Child Marriage Restraint (**Sarda**) Act | Marriage age: girls **14**, boys **18** (from 1 April 1930) | Har Bilas Sarda |
 
 </div>
@@ -165,8 +165,8 @@ One pressure, three answers: reason, revival, and an attack on caste from below.
 
 ## Traps and don't-confuse
 
-- **Atmiya** (Ram Mohan, 1814) ≠ **Tattvabodhini** (Debendranath, 1839) ≠ **Brahmo Samaj of India** (Keshab, 1866).
-- **Sayyid Ahmad Khan** (Aligarh) ≠ **Sayyid Ahmad Barelvi** (Wahabis, Patna): the Farazi question used "Sayyid Ahmad" as a decoy.
+- **Atmiya** (Ram Mohan, 1814), **Tattvabodhini** (Debendranath, 1839) and **Brahmo Samaj of India** (Keshab, 1866) are three different bodies.
+- **Sayyid Ahmad Khan** (Aligarh) is not **Sayyid Ahmad Barelvi** (Wahabis, Patna). The Farazi question used "Sayyid Ahmad" as a decoy.
 - **Vivekananda founded the Mission in 1897**; Ramakrishna had died in 1886.
 - ***Gulamgiri*** is Phule's. **Hicky**'s paper was the *Bengal Gazette* (1780), not the *Calcutta Chronicle*.
 
@@ -205,15 +205,15 @@ BPSC set only these six reform questions from the 68th to the 71st. Mark each *s
 
 ### Mains
 
-**Model short note.** *Raja Ram Mohan Roy and social reform* (a likely question, 8 marks; not yet asked)
+**Model short note.** *Raja Ram Mohan Roy and social reform* (likely, 8 marks)
 
 > *Who.* Ram Mohan Roy (1772–1833), educated at Patna and Banaras, is called the father of the Indian renaissance. *Ideas.* He judged customs by reason and the oldest scriptures, finding one formless God in the Upanishads. *Work.* He founded the Atmiya Sabha (1814) and the Brahmo Sabha (1828), rejecting idols, priests and caste. His campaign helped Bentinck ban sati in 1829, and he backed English and scientific education. *Limits.* His following was small, urban and upper-caste. *Verdict.* He set the century's method: reform from within, by reason, with pride in India's own past.
 
-**Long-answer skeleton.** *Examine the nature and character of the socio-religious reform movements of the 19th century. How far did they prepare the ground for Indian nationalism?* (a likely question, 38 marks; the syllabus names it.) About 400 words:
+**Long-answer skeleton.** *Examine the nature and character of the socio-religious reform movements of the 19th century. How far did they prepare the ground for Indian nationalism?* (likely, 38 marks; the syllabus names it.) About 400 words:
 
 *Intro (about 45 words, write it like this):* "The 19th-century resurgence was India's answer to the colonial and missionary charge of backwardness. From the Brahmo Samaj (1828) to the Arya Samaj, Aligarh and Phule's Satyashodhak Samaj, reformers used reason and a reread past to remake society."
 
-- *Nature (90):* rationalism, universalism; reformist vs revivalist, with a Muslim example.
+- *Nature (90):* rationalism, universalism; reformist vs revivalist; a Muslim example.
 - *Character (90):* four methods; laws 1829–1929; ◆ Wahabi Patna, Bihar Scientific Society.
 - *Limits (70):* narrow base, colonial laws, communal identities. Draw the picture.
 - *Nationalism (70):* self-respect, public opinion, Ranade and Gokhale.
@@ -276,6 +276,6 @@ Spectrum, *A Brief History of Modern India* (reform movements; reformist and rev
 
 **PYQs (official keys):** 1. A (Keshab is the decoy) · 2. C (a-iii, b-ii, c-iv, d-i) · 3. C · 4. A (Hicky ran the *Bengal Gazette*, 1780; BPSC accepted C because Periyar led the Justice Party from 1938, though it was founded in 1916) · 5. B · 6. A.
 
-**Self-test:** 1. Reason, and scripture read afresh. 2. 1866: Keshab's Brahmo Samaj of India (radical reform, inter-caste marriage); the rest became the Adi Brahmo Samaj. 1878: the Sadharan Brahmo Samaj, after the Cooch Behar marriage. 3. From the shastras; the Hindu Widows' Remarriage Act, 1856. 4. Phule attacked caste and Brahmin domination itself, for the lower castes; the Brahmos reformed upper-caste custom. 5. Arya Samaj (Bombay), Theosophical Society (New York), MAO school (Aligarh). 6. Vivekananda, 1897; service to the poor is worship. 7. Patna; Ambala (1864) and Patna (1865). 8. Any two: narrow upper-caste urban base; reliance on colonial laws; little for peasants; sharper communal identities. 9. Sati banned (1829) → Tattvabodhini (1839) → Widow Act (1856) → Arya Samaj (1875) → RK Mission (1897). 10. a-3, b-4, c-1, d-2.
+**Self-test:** 1. Reason, and scripture read afresh. 2. 1866: Keshab's Brahmo Samaj of India (radical reform, inter-caste marriage); the rest became the Adi Brahmo Samaj. 1878: the Sadharan Brahmo Samaj, after the Cooch Behar marriage. 3. From the shastras; the Hindu Widows' Remarriage Act, 1856. 4. Phule attacked caste and Brahmin domination itself, for the lower castes; the Brahmos reformed upper-caste custom. 5. Arya Samaj (Bombay), Theosophical Society (New York), MAO school (Aligarh). 6. Vivekananda, 1897; service to the poor is worship. 7. Patna; Ambala (1864) and Patna (1865). 8. Any two: narrow upper-caste urban base; reliance on colonial laws; little for peasants; sharper communal identities. 9. Sati banned (1829) → Tattvabodhini (1839) → Widow Act (1856) → Arya Samaj (1875) → Ramakrishna Mission (1897). 10. a-3, b-4, c-1, d-2.
 
 </div>
