@@ -34,7 +34,7 @@ Jailed in 1895, Birsa came out to plan the **Ulgulan**, the "great tumult". At C
 
 ## The picture: three risings, two landscapes
 
-Two risings came from the forest hills of today's Jharkhand, against outsiders who took tribal land; the third ran along the Ganga plain, soldiers and a zamindar against the Company.
+Two risings came from the forest hills of today's Jharkhand, against outsiders who took tribal land. The third ran along the Ganga plain: soldiers and a zamindar against the Company.
 
 <div style="width:84%">
 <svg viewBox="0 0 680 445" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="12">
@@ -133,15 +133,15 @@ Two risings came from the forest hills of today's Jharkhand, against outsiders w
 
 | Point | Remember |
 |---|---|
-| ★ Where, when | **Bhognadih** (Sahibganj district, now Jharkhand), **30 June 1855**; crushed by early 1856, so BPSC dates it **1855–56** (70th re-exam) |
-| ★ Leaders | **Sidhu and Kanhu Murmu**, with Chand and Bhairav; sisters Phulo and Jhano |
-| Causes | Settled in the **Damin-i-Koh** (1832, Rajmahal hills), then squeezed by **dikus**: rents, usury, land grabs, bonded labour, police on their side |
-| Course | About 10,000 at the start ⚠️; martial law, Nov 1855; 10,000 to 15,000+ killed ⚠️; Sidhu and Kanhu hanged (dates vary ⚠️) |
-| ★ Result | **Santhal Parganas** district, cut from Bhagalpur and Birbhum (Act XXXVII of 1855); headquarters Dumka |
+| ★ Where, when | Began at **Bhognadih** (Sahibganj district, now Jharkhand) on **30 June 1855**. It was crushed by early 1856, so the Hul is dated **1855–56** |
+| ★ Leaders | **Sidhu and Kanhu Murmu**, with their brothers Chand and Bhairav; sisters Phulo and Jhano |
+| Causes | The British settled the Santhals in the **Damin-i-Koh** (Rajmahal hills, 1832). Then **dikus** (outsiders) squeezed them: high rents, moneylending, land grabs. Debt led to bonded labour, and the police sided with the dikus |
+| Course | About 10,000 rose at the start ⚠️. Martial law came in Nov 1855. Between 10,000 and 15,000+ were killed ⚠️. Sidhu and Kanhu were hanged (dates vary ⚠️) |
+| ★ Result | A new **Santhal Parganas** district, cut from Bhagalpur and Birbhum by Act XXXVII of 1855; headquarters Dumka |
 
 </div>
 
-- Later: the Santhal Parganas Tenancy Act, **1949** (official code; many books cite an 1876 law ⚠️). **Hul Diwas**: 30 June.
+- Later law: the Santhal Parganas Tenancy Act, **1949**, as listed in the official India Code. Many books cite an 1876 law instead ⚠️. **Hul Diwas** is 30 June.
 
 ### 2. 1857: the all-India frame · Prelims ×4, Mains ×1
 
@@ -150,36 +150,40 @@ Two risings came from the forest hills of today's Jharkhand, against outsiders w
 | Point | Remember |
 |---|---|
 | Spark | Meerut, **10 May 1857**: greased cartridges of the Enfield rifle |
-| Political cause | Dalhousie's **Doctrine of Lapse**: Satara 1848, Jaitpur and Sambalpur 1849, Jhansi 1853, Nagpur 1854, **never Jaipur** (70th re-exam). Awadh (1856): "misgovernment", not lapse |
-| Other causes | Heavy revenue, ruined zamindars and artisans; fear of conversion; General Service Enlistment Act 1856 (service overseas) |
-| ★ Leaders | Delhi: Bahadur Shah II · Kanpur: Nana Saheb · Jhansi: Rani Lakshmibai · **Lucknow: Begum Hazrat Mahal** · **Bareilly: Khan Bahadur Khan** · **Faizabad: Maulvi Ahmadullah** · **Jagdishpur: Kunwar Singh** (70th re-exam) |
-| ★ Why it failed | **British military superiority**, no **unified programme or ideology**, and many sections aloof: princes, big zamindars, merchants, the educated (69th: all three) |
-| ★ The label | **V. D. Savarkar**, *The Indian War of Independence, 1857* (1909), first called it a war of independence (70th re-exam). R. C. Majumdar disagreed: "neither First, nor National, nor a War of Independence" |
+| Political cause | Dalhousie's **Doctrine of Lapse** (no natural heir, state annexed) took Satara 1848, Jaitpur and Sambalpur 1849, Jhansi 1853 and Nagpur 1854. **Jaipur was never annexed.** Awadh (1856) was taken for "misgovernment", not by lapse |
+| Other causes | Economic: heavy revenue; ruined zamindars and artisans. Social: fear of conversion. Military: the General Service Enlistment Act, 1856 (service overseas) |
+| Leaders, big centres | Bahadur Shah II at Delhi, Nana Saheb at Kanpur, Rani Lakshmibai at Jhansi |
+| ★ Leaders, other centres | **Begum Hazrat Mahal** at **Lucknow**, **Khan Bahadur Khan** at **Bareilly**, **Maulvi Ahmadullah** at **Faizabad**, **Kunwar Singh** at **Jagdishpur** |
+| ★ Why it failed | **British military superiority** and no **unified programme or ideology**. Many sections also stayed aloof: princes, big zamindars, merchants, the educated |
+| ★ The label | **V. D. Savarkar** first called it a war of independence, in *The Indian War of Independence, 1857* (1909). R. C. Majumdar disagreed: "neither First, nor National, nor a War of Independence" |
 
 </div>
 
 ### 3. 1857 in Bihar · Prelims ×1, Mains ×1
 
+Bihar's 1857 came in three parts: risings in the towns (Patna, Tirhut), the Danapur mutiny and the siege of Arrah, then Kunwar Singh's long war.
+
 <div style="break-inside: avoid">
 
 | When | Where, what |
 |---|---|
-| 12 Jun 1857 | Rohini (Deoghar, now Jharkhand): cavalry kill their officer, an early outbreak |
-| ★ 3–7 Jul | ◆ **Patna**: bookbinder **Peer Ali** leads a rising; hanged **7 Jul** by Commissioner **William Tayler** |
-| Jul | ◆ Tirhut (Muzaffarpur): **Waris Ali** hanged for links with the rebels ⚠️ (dates vary) |
-| ★ 25 Jul | ◆ **Danapur**: the 7th, 8th and 40th Native Infantry mutiny, cross the Son to Arrah |
-| 27 Jul–3 Aug | ◆ **Siege of Arrah**: ~18 civilians, 50 Sikh police in Boyle's house; first relief ambushed; **Vincent Eyre** relieves it, 3 Aug |
-| Jul–Aug | Hazaribagh and Ranchi (Doranda), now Jharkhand: Vishwanath Shahdeo, Pandey Ganpat Rai (hanged Apr 1858). Tayler removed (Aug) |
+| 12 Jun 1857 | Rohini (Deoghar, now Jharkhand): cavalry troopers killed their officer. It was an early outbreak |
+| ★ 3–7 Jul | ◆ **Patna**: the bookbinder **Peer Ali** led a rising. Commissioner **William Tayler** hanged him on **7 Jul** |
+| Jul | ◆ Tirhut (Muzaffarpur): **Waris Ali** was hanged for links with the rebels ⚠️ (dates vary) |
+| ★ 25 Jul | ◆ **Danapur**: three sepoy regiments mutinied, the 7th, 8th and 40th Native Infantry. They crossed the Son to Arrah |
+| 27 Jul–3 Aug | ◆ **Siege of Arrah**: about 18 civilians and 50 Sikh police held out in Boyle's house. The first relief force was ambushed. **Vincent Eyre** relieved them on 3 Aug |
+| Jul–Aug | Hazaribagh and Ranchi (Doranda), now Jharkhand: Vishwanath Shahdeo and Pandey Ganpat Rai (hanged Apr 1858) led the rising |
+| Aug | Commissioner Tayler was removed from office |
 
 </div>
 
 <div style="break-inside: avoid">
 
-★ **Kunwar Singh** (Jagdishpur, ◆ Bhojpur district, then Shahabad):
+★ **Kunwar Singh** of Jagdishpur (◆ now Bhojpur district, then Shahabad):
 
-- Born 1777 ⚠️ (or 1782), so about **80** in 1857; a zamindar deep in debt.
-- Guerrilla war in Rewa, Banda (Dec 1857), Azamgarh (Mar 1858); cut off his wounded arm crossing the Ganga ⚠️ (accounts differ).
-- Beat Captain Le Grand at Jagdishpur, **23 April 1858** (Bihar's **Vijayotsav**); died **26 April**. Brother **Amar Singh** fought on.
+- He was born in 1777 ⚠️ (or 1782), so he was about **80** in 1857. He was a zamindar deep in debt.
+- He fought a guerrilla war through Rewa, Banda (Dec 1857) and Azamgarh (Mar 1858). Crossing the Ganga home, he cut off his wounded arm ⚠️ (accounts differ).
+- He beat Captain Le Grand at Jagdishpur on **23 April 1858**, the day Bihar marks as **Vijayotsav** (victory festival). He died on **26 April**; his brother **Amar Singh** fought on.
 
 </div>
 
@@ -189,13 +193,13 @@ Two risings came from the forest hills of today's Jharkhand, against outsiders w
 
 | Point | Remember |
 |---|---|
-| ★ Who, where | Born **15 Nov 1875, Ulihatu** (now Khunti, Jharkhand); revolt centred on **Ranchi** (70th re-exam) |
-| Grievance | **Khuntkatti** (joint land of the founding lineage) broken by dikus: landlords, moneylenders, traders; forced labour (*beth begari*); missions and the Raj seen as one order |
-| Faith | Left the missions; **Birsait** faith: one god, no liquor, no witchcraft. **Dharti Aba**, "father of the earth" |
-| First arrest | Aug 1895, two years' jail; out in 1897 ⚠️ (or Jan 1898) |
-| ★ Ulgulan | "Great tumult": attacks from **Christmas Eve 1899**; troops fire on Mundas at **Dombari hill** (Sail Rakab) near Khunti, **9 Jan 1900**. Slogan: *Abua raj*, "our rule" |
-| End | Arrested 3 Feb 1900, Jamkopai forest; died in **Ranchi jail, 9 June 1900**, officially of cholera |
-| ★ Result | **Chotanagpur Tenancy Act, 1908**: limits transfer of tribal land to outsiders, recognises khuntkatti rights, bans beth begari |
+| ★ Who, where | Born **15 Nov 1875** at **Ulihatu** (now Khunti, Jharkhand). His revolt centred on **Ranchi** |
+| Grievance | Dikus (landlords, moneylenders, traders) broke up **khuntkatti**, land held jointly by the founding lineage. Forced unpaid labour (*beth begari*) added to the burden. Mundas saw the missions and the Raj as one order |
+| Faith | Birsa left the missions and preached the **Birsait** faith: one god, no liquor, no witchcraft. He was called **Dharti Aba**, "father of the earth" |
+| First arrest | Jailed for two years in Aug 1895; released in 1897 ⚠️ (or Jan 1898) |
+| ★ Ulgulan | The "great tumult": attacks began on **Christmas Eve 1899**. On **9 Jan 1900** troops fired on Mundas at **Dombari hill** (Sail Rakab) near Khunti. The slogan was *Abua raj*, "our rule" |
+| End | Arrested on 3 Feb 1900 in Jamkopai forest. Died in **Ranchi jail on 9 June 1900**, officially of cholera |
+| ★ Result | **Chotanagpur Tenancy (CNT) Act, 1908**: limits transfer of tribal land to outsiders, recognises khuntkatti rights, bans beth begari |
 
 </div>
 
@@ -206,10 +210,10 @@ Two risings came from the forest hills of today's Jharkhand, against outsiders w
 ## Traps and don't-confuse
 
 - The Hul is **1855–56**, not 1857 (the 70th re-exam's decoys: 1854, 1857–58, 1858–59).
-- **Hul** (Santhal, 1855) ≠ **Ulgulan** (Munda, 1899–1900) ≠ Tana Bhagat (Oraon, 1914).
-- Birsa's revolt was at **Ranchi**; Champaran is Gandhi (1917) and Ballia is Quit India (1942).
-- **Jaitpur** was annexed by lapse; **Jaipur** never was.
-- Peer Ali (Patna, 1857) was a decoy in the 69th's Bakasht question (1937–38: Sahajanand Saraswati).
+- Three different risings: the **Hul** was Santhal (1855), the **Ulgulan** Munda (1899–1900), and Tana Bhagat Oraon (1914).
+- Birsa's revolt was at **Ranchi**. Champaran is Gandhi (1917) and Ballia is Quit India (1942).
+- **Jaitpur** was annexed by lapse; **Jaipur** never was (the 70th re-exam's trap).
+- Peer Ali (Patna, 1857) has nothing to do with the Bakasht movement (1937–38, led by Sahajanand Saraswati). The 69th used him as a decoy.
 
 </div>
 
@@ -218,6 +222,8 @@ Two risings came from the forest hills of today's Jharkhand, against outsiders w
 ### Why this matters
 Mains: a short note on the Hul or Birsa in all four GS1 papers so far (68th, 69th, 70th, 71st), and a 38-marker on 1857 and Bihar (71st).
 Prelims: 7 questions in five papers (68th–71st, the 70th held twice), six of them in the 70th re-exam.
+
+<div style="break-inside: avoid">
 
 ### PYQs as real MCQs (answers on the last page)
 
@@ -260,6 +266,8 @@ Only these seven exist so far; all are here.
 
 </div>
 
+</div>
+
 ### Mains
 
 <div style="break-inside: avoid">
@@ -275,7 +283,11 @@ Only these seven exist so far; all are here.
 **Long-answer skeleton.** *Analyse the political, economic and social factors behind the Revolt of 1857, and assess Bihar's contribution to the uprising in a critical manner.* (BPSC 71st Mains GS1, 38 marks; about 550 words)
 
 - *Intro (about 60 words, write it like this):* "In May 1857 the sepoys of Meerut rose, and within weeks the revolt had spread across north India. The greased cartridge was only the spark; a century of Company rule had stacked up political, economic and social grievances. Bihar gave the revolt one of its ablest generals, Kunwar Singh, but its contribution, like the revolt itself, had clear limits."
-- *Body (430 words):* political (90): lapse, Awadh, the emperor slighted · economic (90): revenue, ruined zamindars, artisans · social and military (80): conversion fears, the 1856 Enlistment Act, cartridges · Bihar (170): Patna, Tirhut, Danapur → Arrah, Kunwar Singh, Amar Singh, Chotanagpur. *Critically:* scattered, Patna crushed in days, most gentry loyal, no plan beyond the local.
+- *Body (430 words):*
+  - Political (90): lapse, Awadh, the emperor slighted.
+  - Economic (90): revenue, ruined zamindars and artisans.
+  - Social and military (80): conversion fears, the 1856 Enlistment Act, cartridges.
+  - Bihar (170): Patna, Tirhut, Danapur to Arrah, Kunwar Singh, Amar Singh, Chotanagpur. *Critically:* the rising was scattered and Patna was crushed in days. Most gentry stayed loyal, and there was no plan beyond the local.
 - *Conclusion (about 60 words, write it like this):* "1857 failed because its grievances were shared but its leadership and aims were not. Bihar's part was real but uneven: brave, scattered and quickly suppressed in the towns, long-lived only where Kunwar Singh led. Yet the revolt ended Company rule, and its memory fed the national movement that followed."
 
 </div>
@@ -292,7 +304,7 @@ Only these seven exist so far; all are here.
 6. Who relieved the siege of Arrah, and when?
 7. What is khuntkatti, and which Act recognised it?
 8. *Order:* Birsa's death · Danapur mutiny · CNT Act · Hul begins · Kunwar Singh's death.
-9. *Match:* (a) Hul Diwas (b) Kunwar Singh Vijayotsav (c) Janjatiya Gaurav Divas (d) Peer Ali hanged → (1) 15 Nov (2) 7 Jul (3) 30 Jun (4) 23 Apr.
+9. *Match:* (a) Hul Diwas (b) Kunwar Singh Vijayotsav (c) Janjatiya Gaurav Divas (d) Peer Ali hanged; dates: (1) 15 Nov (2) 7 Jul (3) 30 Jun (4) 23 Apr.
 10. Why did R. C. Majumdar reject the "First War of Independence" label?
 
 </div>
@@ -306,9 +318,9 @@ Only these seven exist so far; all are here.
 | 1857, India | May 1857 | Meerut, 10 May · lapse: Satara, Jaitpur, Jhansi, Nagpur (not Jaipur) · ★ failed: arms, no plan, many aloof |
 | | label | ★ **Savarkar** (1909): "First War of Independence" |
 | 1857, Bihar | Jul 1857 | ★ ◆ **Patna, Peer Ali**, hanged 7 Jul by **Tayler** · ◆ Waris Ali, Tirhut · ★ ◆ **Danapur, 25 Jul** → Arrah siege (Eyre, 3 Aug) |
-| | 1857–58 | ★ ◆ **Kunwar Singh, Jagdishpur**, ~80 · guerrilla war · won 23 Apr, died **26 Apr 1858** · Amar Singh |
-| Ulgulan | 1895–1900 | ★ Birsa, **Ulihatu, 15 Nov 1875** · **Ranchi** · khuntkatti · Dharti Aba · jailed 1895 |
-| | 1899–1900 | ★ **Christmas 1899; Dombari hill, 9 Jan 1900** · died **Ranchi jail, 9 June 1900** · ★ **CNT Act 1908** |
+| | 1857–58 | ★ ◆ **Kunwar Singh, Jagdishpur**, ~80 · guerrilla war; won 23 Apr, died **26 Apr 1858** · then Amar Singh |
+| Ulgulan | 1895–1900 | ★ Birsa (Dharti Aba), **Ulihatu, 15 Nov 1875** · centre **Ranchi**; khuntkatti lost · jailed 1895 |
+| | 1899–1900 | ★ **Christmas 1899; Dombari hill, 9 Jan 1900** · died **Ranchi jail, 9 June 1900** · ★ **Chotanagpur Tenancy (CNT) Act 1908** |
 
 **Mnemonics:** "**55, 57, 99**": the Hul (1855), the Mutiny (1857), the Ulgulan (1899). · The Hul's brothers, "**Sidhu Kanhu Chand Bhairav, SKCB**": "Santhals Kept Company Busy". · Three dates, three heroes: **30 June** Hul · **23 April** Kunwar Singh · **15 November** Birsa.
 
@@ -325,7 +337,7 @@ NCERT Class 8, *Our Pasts III*, ch. 4, and Class 12, *Themes in Indian History I
 
 **Before you read:** 1. Outsiders: zamindars, moneylenders, traders, and the police who backed them. 2. Jagdishpur (Bhojpur district, Bihar). 3. 15 November, Birsa Munda's birthday.
 
-**PYQs (official keys):** 1. A · 2. A · 3. A · 4. B · 5. A · 6. C · 7. C (Jaitpur, not Jaipur, was annexed).
+**PYQs (official keys):** 1. A · 2. A · 3. A · 4. B · 5. A · 6. C (all three reasons) · 7. C (Jaitpur, not Jaipur, was annexed).
 
 **Self-test:** 1. Land below the Rajmahal hills marked out for Santhals (1832); rent drew zamindars and moneylenders. 2. Sidhu, Kanhu, Chand, Bhairav; Bhognadih. 3. Santhal Parganas; Bhagalpur and Birbhum. 4. A Patna bookbinder who led the July 1857 rising; William Tayler. 5. 7th, 8th, 40th Native Infantry; to Arrah. 6. Vincent Eyre, 3 August 1857. 7. Joint land of the lineage that first cleared it; CNT Act, 1908. 8. Hul → Danapur → Kunwar Singh's death → Birsa's death → CNT Act. 9. a-3, b-4, c-1, d-2. 10. Not the first, not national, not a war of independence.
 
