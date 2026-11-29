@@ -33,11 +33,11 @@ Follow the **Ganga from west to east** across Bihar, a landlocked state of about
 
 The Ganga is a good reference line for the drainage. Face downstream, roughly east, and the **northern bank is on your left**. The Gandak, called Narayani in Nepal, enters near Valmikinagar, feeds the Triveni Canal and meets the Ganga near Hajipur. The Kosi comes from a Himalayan catchment shared across borders and joins the Ganga at Kursela. Between them, the Burhi Gandak is a separate river with a source in West Champaran. Looking south instead, the Son comes from **Amarkantak in the Maikal Range** and joins the Ganga near Maner. Farther west, the Karmanasa rises in the Kaimur hills and meets the Ganga near Chausa. East of Patna the Punpun joins at Fatuha, and the Mohana and Lilajan meet near Bodh Gaya to form the Phalgu.
 
-When a mountain river reaches a flat plain, its current slows and drops sediment. Over time, deposits can build up the riverbed and the river can find another path. The Kosi has spread a broad alluvial fan this way, sloping from about 54 m ⚠️ near Birpur to 25 m at Kursela, and its repeated floods earned it the name **‘Sorrow of Bihar’**. On 18 August 2008 an embankment failed at Kusaha in Nepal and the river broke onto an older course. The event shows why a flood plan has to include the upstream catchment, where rain and river levels can affect villages many kilometres away. The state counts about 73% of its area as flood-prone. Embankments reduce routine spilling, while drainage, warnings and safe routes address risks that embankments alone cannot remove.
+When a mountain river reaches a flat plain, its current slows and drops sediment. Over time, the deposits raise the riverbed, so the river shifts to a lower path. The Kosi has spread a broad alluvial fan this way, sloping from about 54 m ⚠️ near Birpur to 25 m at Kursela. Its repeated floods earned it the name **‘Sorrow of Bihar’**. On 18 August 2008 an embankment failed at Kusaha in Nepal and the river broke onto an older course. The event shows why a flood plan has to include the upstream catchment, where rain and river levels can affect villages many kilometres away. The state counts about 73% of its area as flood-prone. Embankments reduce routine spilling, while drainage, warnings and safe routes address risks that embankments alone cannot remove.
 
-Bihar has a **subtropical monsoon** climate. The India Meteorological Department (IMD) 1971–2020 normal gives it about 1,165 mm a year, but the total tells only part of the story: about **85%** falls in June–September. The North-East Alluvial Plain generally receives more rain than the other agro-climatic zones. Heat ahead of the monsoon can dry fields, a late onset can delay rice planting, and heavy rain can drown seedlings. When the rains retreat, a field that drains in time can support winter wheat or lentils. Summer crops such as moong may need irrigation after the winter harvest.
+Bihar has a **subtropical monsoon** climate. The India Meteorological Department (IMD) 1971–2020 normal gives it about 1,165 mm a year. The timing matters as much as the total, because about **85%** falls in June–September. The North-East Alluvial Plain generally receives more rain than the other agro-climatic zones. Heat ahead of the monsoon can dry fields, a late onset can delay rice planting, and heavy rain can drown seedlings. When the rains retreat, a field that drains in time can support winter wheat or lentils. Summer crops such as moong may need irrigation after the winter harvest.
 
-The soil underfoot helps explain these differences. **Khadar** is newer alluvium on active floodplains, where fresh river deposits can renew the soil. **Bhangar** is older alluvium on higher surfaces. Sandy deposits near a river may dry quickly once floodwater falls, while a low clayey depression, a chaur, can hold water well into the next season. When you explain Bihar’s agricultural geography, start with how water arrives, where it collects and when the soil becomes workable again.
+The soil underfoot helps explain these differences. **Khadar** is newer alluvium on active floodplains, where fresh river deposits can renew the soil. **Bhangar** is older alluvium on higher surfaces. Sandy deposits near a river dry quickly once floodwater falls. A chaur, a low clayey depression, can hold water well into the next season. When you explain Bihar’s agricultural geography, start with how water arrives, where it collects and when the soil becomes workable again.
 
 > **Close the page and write five lines** on relief, left- and right-bank rivers, Kosi flooding, the monsoon and floodplain soils.
 
@@ -68,7 +68,7 @@ Blue lines are approximate river courses. To redraw: **Nepal north**, Uttar Prad
 
 ### 1. Area, borders and forests · Prelims ×1
 
-Bihar covers **94,163 km²**. Uttar Pradesh and Jharkhand each touch **eight** districts, so the 68th Prelims keyed “more than one”.
+Bihar covers **94,163 km²**. Uttar Pradesh and Jharkhand each border **eight** of its districts.
 
 <div style="break-inside: avoid">
 
@@ -89,14 +89,14 @@ Bihar covers **94,163 km²**. Uttar Pradesh and Jharkhand each touch **eight** d
 
 | Landform | Where it is and why it matters |
 |---|---|
-| ◆ Himalayan foothills | **Someshwar hills and the Dun valley** in the far north-west of West Champaran. Coarse foothill deposits give way to the wetter Terai. |
-| ★ North Bihar Plain | The **Middle Ganga Plain** north of the river is low and river-built. The Kosi plain is an alluvial fan, a broad spread of sediment where the river leaves its steep valley. It falls from about **54 m** near Birpur ⚠️ to about **25 m** at Kursela, some 25 cm per km, so BPSC keys its average height as **30 m**. |
+| ◆ Himalayan foothills | The **Someshwar hills and the Dun valley** lie in the far north-west of West Champaran. Southwards, coarse foothill deposits give way to the wetter Terai (marshy belt below the hills). |
+| ★ North Bihar Plain | The **Middle Ganga Plain** here is low and river-built. The Kosi plain is an alluvial fan: sediment spread where the river leaves its steep valley. It falls from about **54 m** near Birpur ⚠️ to about **25 m** at Kursela, some 25 cm per km. |
 | South Bihar Plain | An alluvial belt south of the Ganga that rises gently towards the southern hills. |
 | ★ ◆ Southern hills | **Kaimur–Rohtas** has Vindhyan sedimentary rocks. **Munger’s hills** are in the southern hilly region. Ancient crystalline rocks are exposed in parts of the southern uplands. |
 
 </div>
 
-**Rock clues.** Vindhyan → sandstone, shale, limestone (south-west). Quaternary → plains alluvium. The 69th Prelims matched **Dharwar** with the ancient basement and **Tertiary** with West Champaran’s foothills.
+**Rock clues.** South-western Vindhyan rocks include sandstone, shale and limestone. The plains are Quaternary alluvium (youngest deposits). **Dharwar** rocks form the ancient basement; West Champaran’s foothills are **Tertiary**.
 
 ### 3. The Ganga and its tributaries · Prelims ×6
 
@@ -104,25 +104,25 @@ Bihar covers **94,163 km²**. Uttar Pradesh and Jharkhand each touch **eight** d
 
 | Bank (facing east) | River and location |
 |---|---|
-| N · west | **Ghaghara** (Ghagra in one BPSC paper) comes from Uttar Pradesh and joins the Ganga near Chhapra. |
-| ★ N · west | **Gandak = Narayani**. Barrage at Valmikinagar, the **Triveni Canal**, joins the Ganga near Hajipur. |
-| N · centre | **Burhi Gandak** rises near Chautarwa in West Champaran and joins the Ganga near Khagaria. The **Bagmati** and **Kamla Balan** come from Nepal, meet near Badlaghat and flow into the Kosi. |
-| ★ N · east | **Kosi**. **Kosi Barrage near Birpur** on the Nepal border; joins the Ganga at **Kursela** in Katihar. |
-| Far N-east | The **Mahananda** drains the north-east and reaches the Ganga system in Bangladesh. |
-| ★ S · west | **Karmanasa** rises in Kaimur, meets the Ganga near Chausa. **Son** rises at **Amarkantak (Maikal Range)**, passes Indrapuri Barrage (Rohtas), joins near Maner. |
-| ★ S · centre | **Punpun** joins the Ganga at Fatuha. **Mohana + Lilajan = Phalgu** near Bodh Gaya. The Phalgu and Punpun are distinct rivers. |
+| North · west | The **Ghaghara** comes from Uttar Pradesh and joins the Ganga near Chhapra. |
+| ★ North · west | The **Gandak** is called **Narayani** in Nepal. It has a barrage at Valmikinagar, feeds the **Triveni Canal** and joins the Ganga near Hajipur. |
+| North · centre | The **Burhi Gandak** rises near Chautarwa in West Champaran and joins the Ganga near Khagaria. The **Bagmati** and **Kamla Balan** come from Nepal, meet near Badlaghat and flow into the Kosi. |
+| ★ North · east | The **Kosi** has the **Kosi Barrage near Birpur** (Nepal border) and joins the Ganga at **Kursela**, Katihar. |
+| Far north-east | The **Mahananda** drains the north-east and reaches the Ganga system in Bangladesh. |
+| ★ South · west | The **Karmanasa** rises in Kaimur and meets the Ganga near Chausa. The **Son** rises at **Amarkantak (Maikal Range)**, passes Indrapuri Barrage in Rohtas and joins near Maner. |
+| ★ South · centre | The **Punpun** joins the Ganga at Fatuha. The **Mohana and Lilajan** meet near Bodh Gaya to form the **Phalgu**. The Phalgu and Punpun are separate rivers. |
 
 </div>
 
 ### 4. Floods, drainage and irrigation · Prelims ×1
 
-**Why floods recur.** Monsoon discharge arrives from upstream, channels slow and drop sediment on the plain, and shallow gradients and backed-up tributaries slow drainage. Channels spill or shift, and low fields stay waterlogged after the river falls.
+**Why floods recur.** Monsoon water arrives from upstream catchments. On the plain, channels slow down and drop sediment, and gentle slopes and backed-up tributaries slow drainage. Channels spill or shift, and low fields stay waterlogged after the river falls.
 
 ★ ◆ **Kosi case.** The breach at **Kusaha, Nepal, on 18 August 2008** sent water down an older channel. The Bihar government estimates about **68.8 lakh hectares** are flood-prone, roughly **73%** of state area. This is an estimate of exposure.
 
 **Match the measure to the problem.** Embankment repair for breaches, drains and wetland storage for waterlogging, upstream data and warnings for fast rises, floodplain zoning for new exposure.
 
-**Irrigation example.** In March 2025 the Union Cabinet put the **Kosi–Mechi link** under the Pradhan Mantri Krishi Sinchai Yojana’s Accelerated Irrigation Benefits Programme, to extend kharif irrigation in **Araria, Purnea, Kishanganj and Katihar**.
+**Irrigation example.** In March 2025 the Union Cabinet put the **Kosi–Mechi link** under the Centre’s Accelerated Irrigation Benefits Programme. It aims to extend kharif (monsoon-crop) irrigation in **Araria, Purnea, Kishanganj and Katihar**.
 
 ### 5. Monsoon, seasons and crops · Prelims ×1 · Mains ×1
 
@@ -157,12 +157,15 @@ The Bihar Economic Survey uses **three broad seasons** (summer, rainy, winter); 
 
 </div>
 
-★ **Khadar** is newer alluvium and **bhangar** is older alluvium. **Diara** refers to riverine land such as bars and floodplain strips. A **chaur** is a low depression that can store floodwater, while **tal** land in the south includes low, poorly drained basins.
+★ **Khadar** is newer alluvium and **bhangar** is older alluvium. **Diara** refers to riverine land such as bars and floodplain strips. A **chaur** is a low depression that stores floodwater, while **tal** land in the south includes low, poorly drained basins.
 
 ## Traps and don’t-confuse
 
 - The **Gandak** is the Narayani. The **Burhi Gandak** is a separate river.
-- The **Ganga system** is the wider drainage network. The **Ghaghara** is the Bihar-draining option in the 70th Prelims question.
+- The **Ganga system** is the wider drainage network. The **Ghaghara** is the Bihar-draining option in the 70th Prelims question. One BPSC paper spells it Ghagra.
+- **Uttar Pradesh and Jharkhand tie** at eight border districts each, so the 68th Prelims keyed “more than one”.
+- The Kosi plain slopes from about 54 m ⚠️ to 25 m, but BPSC keys its average height as **30 m** (69th Prelims).
+- Don’t swap the ages: **Dharwar** rocks are the ancient basement, while West Champaran’s foothill rocks are the much younger **Tertiary** (69th Prelims match).
 - **Three agro-climatic zones**, **four weather seasons** in the detailed calendar and **three crop seasons** answer three different questions.
 
 ## Exam corner
@@ -248,7 +251,7 @@ India has six major physiographic divisions: the Himalayan Mountains, Northern P
 
 | Theme | Recall from memory |
 |---|---|
-| Area and borders | **94,163 km²**. Nepal north (7 districts), **UP west (8)**, **Jharkhand south (8)**, West Bengal east (3). Forest cover **8.0%** (ISFR 2023). |
+| Area and borders | **94,163 km²**. Nepal north (7 districts), **Uttar Pradesh west (8)**, **Jharkhand south (8)**, West Bengal east (3). Forest cover **8.0%** (India State of Forest Report 2023). |
 | Relief | **Middle Ganga Plain** dominates. West Champaran has Himalayan foothills. **Kaimur–Rohtas and Munger** give southern upland examples. |
 | North of the Ganga | **Ghaghara, Gandak, Burhi Gandak, Bagmati–Kamla Balan, Kosi and Mahananda basins**. Trace which reach the Ganga within Bihar and which do so farther downstream. |
 | Three river pairs | **Gandak–Narayani** and Triveni Canal. **Kosi–Kursela**. **Son–Amarkantak (Maikal Range)** and Indrapuri Barrage. |
@@ -276,7 +279,7 @@ India has six major physiographic divisions: the Himalayan Mountains, Northern P
 - [Bihar Foundation river profiles](https://biharfoundation.bihar.gov.in/know-your-bihar/natural-resources/water-and-bodies), [Valmiki Sanctuary profile](https://betastate.bihar.gov.in/forest/DyPageView?PageTitleID=10215) and [Indrapuri Barrage profile](https://tourism.bihar.gov.in/en/destinations/rohtas/indrapuri-dam). [1959 Gandak agreement](https://www.mea.gov.in/Portal/LegalTreatiesDoc/NP59B1380.pdf). Phalgu: [Central Ground Water Board, Gaya aquifer report](https://www.cgwb.gov.in/old_website/AQM/NAQUIM_REPORT/Bihar/Gaya%20Final.pdf) and [Census 2011, Gaya district handbook](https://censusindia.gov.in/nada/index.php/catalog/266/download/714/DH_2011_1034_PART_A_DCHB_GAYA.pdf).
 - India Meteorological Department [Bihar rainfall series and normal](https://imdpune.gov.in/cmpg/subdivrainfall/bihar.html). Bihar Agriculture Department [soils, climate and crops](https://betastate.bihar.gov.in/krishi/introduction), [weather seasons](https://dbtagriculture.bihar.gov.in/krishimis/WebPortal/AboutUs.aspx) and [agro-climatic zones](https://betastate.bihar.gov.in/krishi/DyPageView?PageTitleID=10197). [Bihar Economic Survey 2019–20, Chapter 13](https://state.bihar.gov.in/finance/cache/12/Reports/Economic-Survey-2020-EN.pdf).
 - Area: Government of Bihar, [state profile](https://betastate.bihar.gov.in/planning/stateprofile.aspx) and [forests at a glance](https://betastate.bihar.gov.in/naturalresources.aspx). Forest Survey of India, *India State of Forest Report 2023*, Bihar table. Nepal border districts: All India Radio, [7 border districts, 11 September 2025](https://www.newsonair.gov.in/bihar-tightens-security-along-seven-border-districts-amid-nepal-turmoil). Uttar Pradesh and Jharkhand districts and the Kosi plain heights: BPSC final answer-key notes (68th Prelims Q104, 69th Prelims Q97).
-- Press Information Bureau, [Kosi–Mechi project approval, 28 March 2025](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2116177&lang=2&reg=48).
+- Press Information Bureau, [Kosi–Mechi project approval, 28 March 2025](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=2116177&lang=2&reg=48), under the Pradhan Mantri Krishi Sinchai Yojana’s Accelerated Irrigation Benefits Programme.
 - BPSC 68th–71st Prelims papers and final answer keys, including the 70th re-exam, and 69th Mains GS II. District boundaries: [geoBoundaries](https://www.geoboundaries.org/) (ODbL).
 
 ## Answers
