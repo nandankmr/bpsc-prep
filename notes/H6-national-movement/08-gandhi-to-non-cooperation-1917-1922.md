@@ -22,19 +22,19 @@
 
 In January 1915 Gandhi came home from South Africa with a new method, **satyagraha**: break an unjust order openly and without violence, and accept the punishment. Petitions needed English and bombs needed a few brave men; satyagraha needed only numbers.
 
-Bihar gave him a place to prove it. At the Lucknow Congress of 1916, Raj Kumar Shukla of **Champaran** begged him to come and see. European planters there forced tenants to grow indigo on three kathas in every twenty, the **tinkathia** system, and when synthetic dye made indigo unprofitable they squeezed the tenants for cash instead.
+Bihar gave him a place to prove it. At the Lucknow Congress of 1916, Raj Kumar Shukla of **Champaran** begged him to come and see. European planters there forced tenants to grow indigo on three kathas (a local land unit) in every twenty. This was the **tinkathia** system. When synthetic dye made indigo unprofitable, the planters squeezed the tenants for cash instead.
 
 Gandhi reached Motihari in April 1917 and was ordered to leave. He refused and offered to accept the punishment, and the government withdrew the case: India's **first civil disobedience**. With Bihar's lawyers, among them Rajendra Prasad, he recorded thousands of peasants' statements. Bihar also remembers Batak Mian, the cook who would not poison him. The government appointed the **Champaran Agrarian Committee** with Gandhi as a member, and in 1918 a law abolished tinkathia.
 
-In 1918 Gujarat gave two more tests. Ahmedabad's mill workers wanted a 35% raise; when the strikers wavered, Gandhi went on his **first hunger strike**, and the owners accepted arbitration. In Kheda, where the crops had failed, the peasants refused to pay revenue, with **Vallabhbhai Patel** at Gandhi's side. Three local fights, three wins.
+In 1918 Gujarat gave two more tests. Ahmedabad's mill workers wanted a 35% raise. When the strikers wavered, Gandhi went on his **first hunger strike**, and the owners accepted arbitration (a neutral umpire's decision). In Kheda, where the crops had failed, the peasants refused to pay revenue, with **Vallabhbhai Patel** at Gandhi's side. Three local fights, three wins.
 
-Then 1919 turned loyal India against the Raj. Indians had fought for Britain and expected self-rule. The 1918 reform proposals disappointed the Congress, and the moderates who accepted them left to form the Liberal Federation. In March 1919 the **Rowlatt Act** allowed jail without trial for up to two years. Gandhi called an all-India hartal on 6 April. On 13 April General Dyer fired on a crowd trapped in **Jallianwala Bagh**, Amritsar; the official count was 379 dead. Tagore gave up his knighthood.
+Then 1919 turned loyal India against the Raj. Indians had fought for Britain and expected self-rule. The 1918 reform proposals disappointed the Congress, and the moderates who accepted them left to form the Liberal Federation. In March 1919 the **Rowlatt Act** allowed jail without trial for up to two years. Gandhi called an all-India hartal (a general strike) on 6 April. On 13 April General Dyer fired on a crowd trapped in **Jallianwala Bagh**, Amritsar. The official count was 379 dead. Tagore gave up his knighthood.
 
-The reforms came as the Government of India Act 1919: Indian ministers got education and health, the Governor kept police and money. This **dyarchy** was responsibility without power. Muslims were angry that the victors were breaking up Turkey, whose Sultan was the **Khalifa**. Gandhi tied the three wrongs, Punjab, Khilafat and Swaraj denied, into one struggle.
+The reforms came as the Government of India (GoI) Act 1919. Indian ministers got education and health; the Governor kept police and money. This **dyarchy** (dual rule) gave responsibility without power. Muslims were angry that the victors were breaking up Turkey, whose Sultan was the **Khalifa**. Gandhi tied three wrongs into one struggle: Punjab, Khilafat and Swaraj denied.
 
-**Non-Cooperation** began on 1 August 1920, the day Tilak died. A special Congress at Calcutta adopted it, and at Nagpur a four-anna membership turned the Congress into a **mass party**. Students left government colleges, lawyers gave up their practice, and national schools opened, Bihar Vidyapith in Patna among them. Only Madras's Justice Party broke the council boycott. In Bihar, Swami Vidyanand led tenants against the Darbhanga Raj.
+The **Non-Cooperation Movement** (NCM) began on 1 August 1920, the day Tilak died. A special Congress at Calcutta adopted it, and at Nagpur a four-anna membership turned the Congress into a **mass party**. Students left government colleges, lawyers gave up their practice, and national schools opened, Bihar Vidyapith in Patna among them. Only Madras's Justice Party broke the council boycott. In Bihar, Swami Vidyanand led tenants against the Darbhanga Raj.
 
-In February 1922 a crowd at **Chauri Chaura** burned a police station, killing 22 policemen, and Gandhi called the movement off. He was arrested in **March 1922** and jailed for six years. There was no Swaraj in a year, but peasants, workers, students and Muslims had marched together, and Indians had lost their fear of the Raj.
+In February 1922 a crowd at **Chauri Chaura** burned a police station, killing 22 policemen. The movement had turned violent, so Gandhi called it off. He was arrested in **March 1922** and jailed for six years. There was no Swaraj in a year. But peasants, workers, students and Muslims had marched together, and Indians had lost their fear of the Raj.
 
 > **Close the page and write five lines:** what Champaran proved, what 1919 broke, which three wrongs Non-Cooperation joined, how far it spread, and why it stopped.
 
@@ -95,10 +95,10 @@ In February 1922 a crowd at **Chauri Chaura** burned a police station, killing 2
 |---|---|
 | ★ The wrong | **Tinkathia**: indigo on **3 kathas of every 20** (3/20 of the holding); later, cash dues as indigo stopped paying |
 | Who brought Gandhi | **Raj Kumar Shukla**, a local cultivator, at the **Lucknow Congress (1916)** |
-| The defiance | Reached Motihari, **April 1917**; ordered to leave; refused and offered to accept punishment; **case withdrawn**: the **first civil disobedience** in India. With him: **Rajendra Prasad**, Braj Kishore Prasad, Anugrah Narayan Sinha, J. B. Kripalani |
-| ★ Government's answer | **Champaran Agrarian Committee** (June 1917) with **Gandhi as a member**: BPSC says "in agreement between the Indian Government and Gandhiji" (71st) |
-| Result | **Champaran Agrarian Act 1918** abolished tinkathia; planters refunded **25%** of the money taken; within a few years most had left |
-| ★ Batak Mian | The planter's cook remembered for **refusing to poison Gandhi** (1917): asked **twice** (68th, 69th) |
+| The defiance | Gandhi reached Motihari in **April 1917** and was ordered to leave. He refused and offered to accept punishment, so the **case was withdrawn**: the **first civil disobedience** in India. With him: **Rajendra Prasad**, Braj Kishore Prasad, Anugrah Narayan Sinha, J. B. Kripalani |
+| ★ Government's answer | **Champaran Agrarian Committee** (June 1917) with **Gandhi as a member** |
+| Result | The **Champaran Agrarian Act 1918** abolished tinkathia. Planters refunded **25%** of the money taken, and within a few years most had left |
+| ★ Batak Mian | The planter's cook remembered for **refusing to poison Gandhi** (1917) |
 
 </div>
 
@@ -109,17 +109,17 @@ In February 1922 a crowd at **Chauri Chaura** burned a police station, killing 2
 | | Ahmedabad mill strike, **February–March 1918** | Kheda (Gujarat), **March–June 1918** |
 |---|---|---|
 | Issue | Workers wanted a 35% raise; owners locked them out | Crops failed; full revenue demanded |
-| ★ Method | **Gandhi's first hunger strike** (69th) | Refusal to pay revenue |
+| ★ Method | **Gandhi's first hunger strike** | Refusal to pay revenue |
 | With, result | **Anasuya Sarabhai**; arbitration, the raise won | **Vallabhbhai Patel**, Indulal Yagnik; collection eased for the poor |
 
 </div>
 
-- **Order: Champaran (1917) → Ahmedabad → Kheda (1918)**: "**CAK**". Earlier: first big speech, **BHU, February 1916** (68th).
+- **Order: Champaran (1917) → Ahmedabad → Kheda (1918)**: "**CAK**". Before these, Gandhi gave his first major speech at **Banaras Hindu University (BHU), February 1916**.
 
 ### 3. Rowlatt Act and Jallianwala Bagh, 1919 · not asked in the 68th–71st Prelims
 
 - ★ **Rowlatt Act (March 1919):** **detention without trial for up to two years**. ◆ **Mazharul Haque**, Jinnah and Malaviya resigned from the Imperial Legislative Council.
-- **Rowlatt Satyagraha:** **all-India hartal, 6 April**; withdrawn after violence as a **"Himalayan miscalculation"**.
+- **Rowlatt Satyagraha:** **all-India hartal, 6 April**; withdrawn after violence; Gandhi called it a **"Himalayan miscalculation"**.
 - ★ **Jallianwala Bagh, Amritsar, 13 April 1919:** **General Dyer** fired on a crowd in a walled garden; official toll **379**, Indian estimates far higher.
 - **Reactions:** **Tagore renounced his knighthood**; the **Hunter Committee** (October 1919) let Dyer off lightly.
 
@@ -129,10 +129,10 @@ In February 1922 a crowd at **Chauri Chaura** burned a police station, killing 2
 
 | Area | Government of India Act 1919 (royal assent 23 December 1919; in force 1921) |
 |---|---|
-| ★ Before it | Congress criticised the **Montford Report (1918)**; old moderates (Sapru, Jayakar, Chintamani) left to form the **Indian National Liberal Federation** (68th). ◆ **Syed Hasan Imam** chaired the special session, **Bombay, August 1918** |
+| ★ Before it | Congress criticised the **Montford (Montagu–Chelmsford) Report, 1918**. Old moderates (Sapru, Jayakar, Chintamani) left to form the **Indian National Liberal Federation**. ◆ **Syed Hasan Imam** chaired the special session, **Bombay, August 1918** |
 | ★ Provinces: **dyarchy** | **Transferred** subjects (education, health, local government, agriculture) under Indian ministers answerable to the legislature; **reserved** subjects (police, land revenue, finance) under the Governor |
 | Centre: **bicameral** | **Central Legislative Assembly** (145 members, 104 elected) and **Council of State** (60) |
-| Electorates | Separate electorates **extended** to Sikhs, Indian Christians, Anglo-Indians and Europeans · review after **10 years** (hence the Simon Commission) |
+| Electorates | Separate electorates **extended** to Sikhs, Indian Christians, Anglo-Indians and Europeans. A review was due after **10 years** (hence the Simon Commission) |
 
 </div>
 
@@ -142,9 +142,9 @@ In February 1922 a crowd at **Chauri Chaura** burned a police station, killing 2
 
 | | Non-Cooperation |
 |---|---|
-| Causes: "**P-K-S**" | **Punjab** (Rowlatt, Jallianwala), **Khilafat** (the Treaty of Sèvres, 1920, broke up Turkey, whose Sultan was the **Khalifa**; led by the **Ali brothers** and Abul Kalam Azad) and **Swaraj** denied (dyarchy) |
-| ★ Calcutta (special), September 1920 | President **Lala Lajpat Rai**: Non-Cooperation **adopted** |
-| Nagpur, December 1920 | President C. Vijayaraghavachariar: **ratified**; Swaraj by peaceful means; **4-anna** membership |
+| Causes: "**P-K-S**" | **Punjab**: the Rowlatt Act and Jallianwala. **Khilafat**: the Treaty of Sèvres (1920) broke up Turkey, whose Sultan was the **Khalifa**; led by the **Ali brothers** and Abul Kalam Azad. **Swaraj** denied: dyarchy only |
+| ★ Calcutta (special), September 1920 | President **Lala Lajpat Rai**; Non-Cooperation **adopted** |
+| Nagpur, December 1920 | President C. Vijayaraghavachariar. Non-Cooperation **ratified**, with Swaraj by peaceful means as the goal and a **4-anna** (quarter-rupee) membership |
 
 </div>
 
@@ -153,10 +153,10 @@ In February 1922 a crowd at **Chauri Chaura** burned a police station, killing 2
 | | How it spread and ended |
 |---|---|
 | Programme | Boycott titles, schools, courts, the **1920 council elections**, foreign cloth; build national schools (Jamia Millia, Kashi Vidyapith, ◆ Bihar Vidyapith), khadi |
-| ★ In the towns (68th) | Students, teachers and lawyers (C. R. Das, Motilal Nehru, ◆ Rajendra Prasad), not only the rich or upper castes. Only **Madras's Justice Party contested** the councils |
-| Beyond | Awadh peasants, the Mappila revolt (1921); the **AITUC** founded, **1920** (70th re-exam) |
-| ★ The end | **Chauri Chaura** (Gorakhpur, UP), **4 February 1922** (some books: 5th): 22 policemen killed. Suspended at **Bardoli** (12 February). **Gandhi arrested 10 March 1922** (68th: not 1921); six years, released 1924 |
-| ★ ◆ Bihar | **Swami Vidyanand** led tenants against the **Darbhanga Raj** (1919–20) (68th) · **Bihar Vidyapith**, opened by Gandhi, Patna, **6 February 1921** · **Sadaqat Ashram** (Mazharul Haque, 1921), later the Bihar Congress headquarters · **S. P. Sinha**, Governor of Bihar and Orissa from 29 December 1920, the **first Indian governor of a province** |
+| ★ In the towns | Students, teachers and lawyers (C. R. Das, Motilal Nehru, ◆ Rajendra Prasad), not only the rich or upper castes. Only **Madras's Justice Party contested** the councils |
+| Beyond | Awadh peasants, the Mappila revolt (1921); the **All India Trade Union Congress (AITUC)** founded, **1920** |
+| ★ The end | **Chauri Chaura** (Gorakhpur, UP), **4 February 1922** (some books: 5th): 22 policemen killed. Suspended at **Bardoli** (12 February). **Gandhi arrested 10 March 1922**; six years, released 1924 |
+| ★ ◆ Bihar | **Swami Vidyanand** led tenants against the **Darbhanga Raj** (a zamindari estate), 1919–20. **Bihar Vidyapith**: opened by Gandhi, Patna, **6 February 1921**. **Sadaqat Ashram** (Mazharul Haque, 1921): later the Bihar Congress headquarters. **S. P. Sinha**: Governor of Bihar and Orissa from 29 December 1920, the **first Indian governor of a province** |
 
 </div>
 
@@ -273,16 +273,17 @@ In February 1922 a crowd at **Chauri Chaura** burned a police station, killing 2
 
 | Year | Event | Remember |
 |---|---|---|
-| 1917 | ★ ◆ **Champaran** | Shukla · **tinkathia 3/20** · first civil disobedience · committee with Gandhi |
-| 1918 | ★ **Ahmedabad · Kheda** · Champaran Act | **First hunger strike** · Patel · tinkathia abolished |
-| 1918 | ★ Montford Report | Moderates → **Liberal Federation** · ◆ Hasan Imam, Bombay |
+| 1917 | ★ ◆ **Champaran** | Shukla invites · **tinkathia 3/20** · first civil disobedience, then a committee with Gandhi |
+| 1918 | ★ **Ahmedabad · Kheda** · Champaran Act | **First hunger strike** · Patel at Kheda · tinkathia abolished |
+| 1918 | ★ Montford (Montagu–Chelmsford) Report | Moderates → **Liberal Federation** · ◆ Hasan Imam, Bombay |
 | 1919 | ★ **Rowlatt · Jallianwala (13 April)** | Detention without trial · Dyer · 379 |
-| 1919 | **GoI Act** (in force 1921) | **Dy-Bi-Se** · 145/104 · 10-year review |
-| 1920 | ★ **NCM**, 1 August · Calcutta · Nagpur | Tilak dies · **P-K-S** · Lajpat Rai · 4 annas · Justice Party |
-| 1919–21 | ◆ Bihar | **Swami Vidyanand** · Bihar Vidyapith · Sadaqat Ashram · S. P. Sinha |
+| 1919 | **Government of India Act** (in force 1921) | **Dy-Bi-Se** · Assembly of 145, 104 elected · 10-year review |
+| 1920 | ★ **Non-Cooperation Movement** begins, 1 August | Tilak dies that day · causes: **P-K-S** |
+| 1920 | Calcutta (September) · Nagpur (December) | Lajpat Rai presides · 4-anna membership · only the Justice Party contests |
+| 1919–21 | ◆ Bihar | **Swami Vidyanand** vs Darbhanga Raj · Bihar Vidyapith, Sadaqat Ashram · S. P. Sinha, first Indian governor |
 | 1922 | ★ **Chauri Chaura** · Bardoli · arrest | 4 Feb, 22 police · **10 March 1922** · six years |
 
-**Mnemonics:** "**CAK**": Champaran → Ahmedabad → Kheda · "**P-K-S**": Punjab, Khilafat, Swaraj denied · "**Dy-Bi-Se**": the 1919 Act.
+**Mnemonics:** "**CAK**": Champaran → Ahmedabad → Kheda · "**P-K-S**": Punjab, Khilafat, Swaraj denied · "**Dy-Bi-Se**": the 1919 Act (Dyarchy in provinces, Bicameral centre, Separate electorates extended).
 
 **Review:** ☐ next day · ☐ 1 week · ☐ 1 month (cover the right-hand column and recall each row)
 
@@ -299,7 +300,7 @@ Bipan Chandra et al., *India's Struggle for Independence* · Rajiv Ahir, *A Brie
 
 **From earlier docs:** 1. 1885, Bombay; W. C. Bonnerjee. 2. Lala Lajpat Rai. 3. The Indian Councils Act 1909 (Morley-Minto). 4. 1912; 22 March. 5. Lucknow, 1916.
 
-**PYQs (official keys):** 1. A. 2. B (also asked in the 68th). 3. C. 4. B (the 69th also asked the Agrarian Committee: C). 5. C: Rajendra Prasad. (Not printed here: the 70th re-exam asked which Act made Bihar's legislature bicameral; BPSC's key, like the Bihar Legislative Council's own website, says 1919, but section 60 of the 1935 Act did it.) 6. A. 7. C: he was arrested in March 1922. 8. C: statement 1 is false, and the Justice Party contested.
+**PYQs (official keys):** 1. A: BPSC treats the committee as an agreement between the Government and Gandhi, who sat on it. 2. B (also asked in the 68th). 3. C: Ahmedabad, 1918. 4. B (the 69th also asked the Agrarian Committee: C). 5. C: Rajendra Prasad. (Not printed here: the 70th re-exam asked which Act made Bihar's legislature bicameral; BPSC's key, like the Bihar Legislative Council's own website, says 1919, but section 60 of the 1935 Act did it. Also asked: the moderates' Liberal Federation of 1918 (68th) and the AITUC's founding year, 1920 (70th re-exam).) 6. A. 7. C: he was arrested in March 1922; B is true (BHU, February 1916). 8. C: statement 1 is false, and the Justice Party contested.
 
 **Self-test:** 1. Indigo on 3 kathas in every 20: 3/20. 2. Raj Kumar Shukla; the Lucknow Congress, 1916. 3. The Ahmedabad mill strike, 1918; a 35% raise. 4. Detention without trial for up to two years. 5. Punjab, Khilafat, Swaraj denied. 6. The Justice Party (Madras). 7. Kheda (1918) → Jallianwala (1919) → Calcutta (Sept 1920) → Nagpur (Dec 1920) → Chauri Chaura (1922). 8. a-3, b-4, c-1, d-2.
 
