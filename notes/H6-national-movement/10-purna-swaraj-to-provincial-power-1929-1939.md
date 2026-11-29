@@ -2,17 +2,17 @@
 
 *Doc 10 · Week 5 · National Movement 3A: Purna Swaraj to Provincial Power (1929–1939) · two sittings of about 1 hour each*
 
-> **How to read this:** read **the story** first, with no notes, then **the core**. Keep the **exam corner** for a separate session.
+> **How to read this.** Read **the story** first without taking notes, then read **the core**. Keep the **exam corner** for a separate session.
 >
-> **Legend:** ★ = must-know (asked before, or very likely). ◆ = Bihar link. Everything else is good to know.
+> **Legend.** ★ marks must-know facts that have appeared in the exam or are very likely to appear. ◆ marks Bihar links. Everything else is good to know.
 
-**Before you read**, guess these three:
+**Before you read**, take a guess at these three questions.
 
 1. Why does India's Republic Day fall on 26 January?
 2. Bihar has no sea coast. What did its villages refuse to pay in 1930 instead?
 3. Who was Bihar's first premier in 1937? (Hint: not Shri Krishna Sinha.)
 
-**From earlier docs**, answer from memory:
+**From earlier docs**, answer from memory.
 
 <div style="columns: 2; column-gap: 22pt">
 
@@ -26,29 +26,29 @@
 
 ## The story (read this first)
 
-Britain ignored the Congress's 1928 demand for dominion status, so at **Lahore in December 1929**, under Jawaharlal Nehru, the Congress made **Purna Swaraj**, complete independence, its goal, and raised the tricolour by the Ravi. 26 January 1930 was kept as Independence Day, which is why the Constitution began on that date in 1950.
+At **Lahore in December 1929**, the Congress under Jawaharlal Nehru made **Purna Swaraj** (complete independence) its goal. It did so because Britain had ignored its 1928 demand for dominion status (self-government within the British Empire). The Congress raised the tricolour by the Ravi. The Constitution took effect on 26 January 1950 because 26 January 1930 had been observed as Independence Day.
 
-Gandhi chose salt: everyone needed it, the state taxed it, and anyone could make it. On 12 March 1930 he left Sabarmati Ashram with 78 followers, and on 6 April, at **Dandi**, he picked up salt. Civil Disobedience spread: Sarojini Naidu led volunteers onto the Dharasana salt works, and in Peshawar soldiers refused to fire on Ghaffar Khan's Red Shirts. **Women came out in large numbers** for the first time, picketing liquor and foreign-cloth shops.
+Gandhi chose salt because everyone needed it, the state taxed it, and anyone could make it. He left Sabarmati Ashram with 78 followers on 12 March 1930. On 6 April he picked up salt at **Dandi**. The Civil Disobedience Movement (CDM) spread. Sarojini Naidu led volunteers onto the Dharasana salt works. In Peshawar, soldiers refused to fire on Ghaffar Khan's Red Shirts. **Women came out in large numbers** for the first time and picketed liquor and foreign-cloth shops.
 
-Bihar has no sea, so after token salt-making at Patna its villages refused the **chaukidari tax**, which paid the village watchmen.
+Bihar's villages refused the **chaukidari tax** (tax to pay village watchmen) after token salt-making at Patna because Bihar has no coast.
 
-After a first Round Table Conference without the Congress, Viceroy Irwin talked to Gandhi. The **Gandhi-Irwin Pact (March 1931)** freed prisoners and allowed coastal salt-making; the Congress paused the movement and agreed to attend the next conference. It did not save Bhagat Singh, hanged on 23 March 1931. Days later the Karachi Congress passed its first resolution on **Fundamental Rights**.
+After the first Round Table Conference (RTC) met without the Congress, Viceroy Irwin talked to Gandhi. The **Gandhi-Irwin Pact (March 1931)** freed prisoners and allowed coastal salt-making. The Congress paused the movement and agreed to attend the next conference. Bhagat Singh was still hanged on 23 March 1931. Days later the Karachi Congress passed its first resolution on **Fundamental Rights**.
 
-Gandhi went to the second conference as the Congress's only representative; it broke down over the minorities, and the struggle resumed. Britain's **Communal Award** gave the depressed classes separate electorates. Gandhi, fearing a split of Hindu society, fasted in Yerwada jail until Ambedkar agreed to the **Poona Pact**: more seats, reserved within a joint electorate. He then founded the Harijan Sevak Sangh.
+Gandhi was the Congress's only representative at the second conference. It broke down because the delegates disagreed over minorities. The struggle resumed. Britain's **Communal Award** gave the depressed classes (the period's term for Dalits) separate electorates. In separate electorates, each group elects its own representatives. Gandhi fasted in Yerwada jail because he feared Hindu society would split. The fast lasted until Ambedkar agreed to the **Poona Pact**. It reserved more seats within a joint electorate (groups vote together). Gandhi then founded the Harijan Sevak Sangh.
 
-After Civil Disobedience ended in 1934, young Congressmen met at Patna and founded the **Congress Socialist Party**, with Jayaprakash Narayan as secretary. Bihar's peasants had their own leader: **Swami Sahajanand Saraswati**, who founded the Bihar Kisan Sabha at the Sonepur fair in 1929 and in 1936 became the first president of the All India Kisan Sabha.
+After Civil Disobedience ended in 1934, young Congressmen met at Patna and founded the **Congress Socialist Party (CSP)**. Jayaprakash Narayan was its secretary. **Swami Sahajanand Saraswati** led Bihar's peasants. He founded the Bihar Kisan Sabha (peasants' association) at the Sonepur fair in 1929. In 1936 he became the first president of the All India Kisan Sabha.
 
-Britain's answer to the decade was the Government of India Act 1935. Its federation never came, but its **provincial autonomy** put elected Indian ministers in charge of the provinces. The Congress won the 1937 elections and governed 8 of the 11 provinces, Bihar's under Shri Krishna Sinha. Power brought compromise with the zamindars, and the Kisan Sabha turned on its own ministry in the **Bakasht struggle**.
+Britain answered with the 1935 Act. Its federation never formed. Under **provincial autonomy**, elected Indian ministers ran the provinces. The Congress won the 1937 elections and governed 8 of the 11 provinces. Shri Krishna Sinha led its Bihar ministry. The Kisan Sabha challenged its own ministry in the **Bakasht struggle** because the ministry compromised with the zamindars (landlords).
 
-The decade bred new parties: Mashriqi's Khaksars, Ambedkar's Independent Labour Party, and Bose's Forward Bloc. Bose beat Gandhi's candidate at **Tripuri in 1939**, then resigned without Gandhi's support; Rajendra Prasad took over. In September 1939 Britain took India into the war without asking any Indian, and the Congress ministries resigned. In ten years the Congress had demanded, defied and governed.
+New parties included Mashriqi's Khaksars, Ambedkar's Independent Labour Party and Bose's Forward Bloc. Bose beat Gandhi's candidate at **Tripuri in 1939**. He resigned because he lacked Gandhi's support. Rajendra Prasad took over. The Congress ministries resigned because Britain took India into the war in September 1939 without asking any Indian. In ten years the Congress had demanded, defied and governed.
 
-> **Close the page and write five lines:** Lahore and salt, the pact and Karachi, Poona, the 1935 Act and the ministries, Bihar's kisans.
+> **Close the page and write five lines.** Cover Lahore and salt, the pact and Karachi, Poona, the 1935 Act and the ministries, and Bihar's peasants.
 
 <div style="break-inside: avoid">
 
 ## The picture: one decade, two fights
 
-Bihar's kisans and the Congress fought together until 1937, then split.
+Bihar's peasants and the Congress fought together until 1937, then split. KS stands for Kisan Sabha.
 
 <div style="width:88%">
 <svg viewBox="0 0 680 214" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="10">
@@ -98,18 +98,18 @@ Bihar's kisans and the Congress fought together until 1937, then split.
 
 | Event | Remember |
 |---|---|
-| ★ **Lahore, Dec 1929** | President **Jawaharlal Nehru**: **Purna Swaraj** the goal; tricolour on the **Ravi, 31 Dec**; **26 Jan 1930**, first Independence Day |
-| ★ **Dandi March** | **12 March 1930** from **Sabarmati** with **78** followers; salt law broken at **Dandi, 6 April** |
-| Spread | **Sarojini Naidu** (Dharasana) · Rajaji (Vedaranyam) · **Peshawar**: the **Garhwal Rifles refused to fire** on Ghaffar Khan's Red Shirts |
-| Women | Out in large numbers **for the first time**; BPSC's example: **Ambabai of Karnataka** (69th) |
+| ★ **Lahore, Dec 1929** | With **Jawaharlal Nehru** as president, the Congress adopted **Purna Swaraj**. It raised the tricolour by the **Ravi** on **31 Dec**. The first Independence Day was **26 Jan 1930**. |
+| ★ **Dandi March** | Gandhi left **Sabarmati** with **78** followers on **12 March 1930**. He broke the salt law at **Dandi** on **6 April**. |
+| Spread | **Sarojini Naidu** led volunteers at Dharasana and Rajaji at Vedaranyam. At **Peshawar**, the **Garhwal Rifles refused to fire** on Ghaffar Khan's Red Shirts. |
+| Women | Women joined in large numbers **for the first time**. **Ambabai of Karnataka** is one example. |
 
 </div>
 
 ### 2. Round Tables, the pact and Karachi (1930–1932) · Prelims ×1
 
-- **Round Tables:** the 1st (1930) and 3rd (1932) without the Congress; **Gandhi alone at the 2nd** (1931), which **failed over the minorities**.
-- ★ **Gandhi-Irwin Pact, 5 March 1931:** prisoners freed, **coastal salt-making** allowed; the Congress **paused** and **joined the 2nd RTC**.
-- ★ **Karachi, March 1931** (president **Vallabhbhai Patel**): the **first resolution on Fundamental Rights**, with an economic programme (69th).
+- The Congress skipped the **1st (1930) and 3rd (1932) Round Table Conferences**. **Gandhi alone represented the Congress at the 2nd** (1931). It **failed because delegates disagreed over minorities**.
+- ★ The **Gandhi-Irwin Pact of 5 March 1931** freed prisoners and allowed **coastal salt-making**. The Congress **paused** the movement and **joined the 2nd RTC**.
+- ★ At **Karachi in March 1931**, the Congress passed its **first resolution on Fundamental Rights**, with an economic programme. **Vallabhbhai Patel** presided.
 
 <div style="break-inside: avoid">
 
@@ -117,13 +117,13 @@ Bihar's kisans and the Congress fought together until 1937, then split.
 
 | | Communal Award | ★ Poona Pact |
 |---|---|---|
-| Date, by | **16 Aug 1932**, PM **Ramsay MacDonald** | **24 Sep 1932**, **Ambedkar**, after Gandhi's **fast** |
+| Date and person | Prime Minister **Ramsay MacDonald** announced it on **16 Aug 1932**. | **Ambedkar** agreed on **24 Sep 1932** after Gandhi's **fast**. |
 | Depressed classes | **Separate electorates** | **Reserved seats in a joint electorate** |
-| Seats | 71 in the provinces | **148** (some books: 147); **18%** at the Centre |
+| Seats | 71 in the provinces | **148** in the provinces (147 in some books) and **18%** at the Centre |
 
 </div>
 
-- ★ **Harijan Sevak Sangh:** **Gandhi, 30 September 1932**; G. D. Birla president, A. V. Thakkar secretary (68th).
+- ★ **Gandhi** founded the **Harijan Sevak Sangh** on **30 September 1932**. G. D. Birla was president and A. V. Thakkar was secretary.
 
 <div style="break-inside: avoid">
 
@@ -131,23 +131,27 @@ Bihar's kisans and the Congress fought together until 1937, then split.
 
 | Feature | What it meant |
 |---|---|
-| **Federation**, dyarchy at the Centre | Provinces + princely states; defence and foreign affairs reserved. **Never formed**: the princes stayed out |
-| ★ **Provincial autonomy** | **Dyarchy in the provinces ended**: elected ministers for all provincial subjects (from **1937**) |
-| Three lists | **Federal (59), Provincial (54), Concurrent (36)**; **residuary powers with the Governor-General** |
-| Other | **Separate electorates extended**; about **10%** could vote · **Federal Court** (1937) · Burma separated · Sind and ◆ **Orissa, cut from Bihar** (1936) · ◆ Bihar among six provinces given **two houses** (s. 60) |
+| **Federation** | The Act proposed a union of provinces and princely states. It **never formed** because the princes stayed out. |
+| Dyarchy at the Centre | Dyarchy splits subjects between two authorities. The Act kept defence and foreign affairs outside ministers' control as reserved subjects. |
+| ★ **Provincial autonomy** | **Dyarchy in the provinces ended**. From **1937**, elected ministers handled all provincial subjects. |
+| Three lists | The Act listed **59 Federal, 54 Provincial and 36 Concurrent** (shared) subjects. The **Governor-General held residuary powers** (powers over unlisted subjects). |
+| Electorates and voting | The Act **extended separate electorates**. About **10%** had the right to vote. |
+| **Federal Court** | The court was set up in **1937**. |
+| Territorial changes | Burma was separated and Sind became a province. ◆ **Orissa was separated from Bihar** (1936). |
+| ◆ Bihar's legislature | Bihar was one of six provinces to get **two houses** (section 60). |
 
 </div>
 
-Nehru's verdict: **"a machine with strong brakes but no engine"**.
+Nehru called it **"a machine with strong brakes but no engine"**.
 
 ### 5. Ministries, new parties and the Bose crisis (1934–1939) · Prelims ×4
 
-- ★ **1937 elections:** **majorities in 5 provinces** (Madras, UP, CP, **Bihar**, Orissa); ministries in **8 of 11**. All **resigned in Oct–Nov 1939** over the war; the League's **"Day of Deliverance"**, 22 December.
-- Princely states: the **Praja Mandal movement** (68th).
+- ★ In the **1937 elections**, the Congress won **majorities in 5 provinces** (Madras, United Provinces, Central Provinces, **Bihar** and Orissa). It formed ministries in **8 of 11** provinces. All **resigned in Oct–Nov 1939** because Britain took India into the war. The Muslim League marked its **"Day of Deliverance"** on 22 December.
+- The **Praja Mandal movement** (people's associations) took place in the princely states.
 
 <div style="break-inside: avoid">
 
-★ **Parties of the 1930s** (the 70th matched all four):
+★ **Parties of the 1930s**
 
 | Organisation | Year | Founder / leader |
 |---|---|---|
@@ -158,7 +162,7 @@ Nehru's verdict: **"a machine with strong brakes but no engine"**.
 
 </div>
 
-★ **Bose:** president at **Haripura (1938)**; re-elected for **Tripuri (1939)**, beating Gandhi's candidate **Pattabhi Sitaramayya** (1,580 to 1,377). He **resigned in April 1939**; **Rajendra Prasad** took over (70th re-exam).
+★ **Bose** was president at **Haripura (1938)**. He won re-election for **Tripuri (1939)** against Gandhi's candidate **Pattabhi Sitaramayya** (1,580 to 1,377). He **resigned in April 1939**. **Rajendra Prasad** took over.
 
 <div style="break-inside: avoid">
 
@@ -166,29 +170,31 @@ Nehru's verdict: **"a machine with strong brakes but no engine"**.
 
 | Year | ◆ Remember |
 |---|---|
-| ★ 1929 | **Bihar Provincial Kisan Sabha**, **Sonepur fair** (November); president **Swami Sahajanand Saraswati** (71st) |
-| 1930 | Salt at **Nakhas Pind** (some books: Nakhas Pond), Patna; **no-chaukidari-tax** campaign (68th). *Gharib Hindustan* banned: **Mohd. Wali Hassan** (BPSC, 70th) |
-| 1934 | **Earthquake, 15 January** · **CSP** founded at **Patna, 17 May** · **Rajendra Prasad** Congress president |
-| 1936 | Sahajanand **first president, All India Kisan Sabha** (Lucknow, 11 April). His paper: ***Lok Sangraha*** (BPSC, 70th) |
-| 1937 | **Mohammad Yunus** first premier (**1 April – 19 July**); then **Shri Krishna Sinha** from **20 July**. First elected Council chairman: **Rajiv Ranjan Sinha** (70th re-exam) |
-| Feb 1938 | Sinha ministry **resigned over the release of political prisoners** (68th) |
-| ★ 1937–39 | **Bakasht struggle** for land zamindars claimed as their own: **Sahajanand** (69th); Karyanand Sharma, Rahul Sankrityayan |
+| ★ 1929 | The **Bihar Provincial Kisan Sabha** began at the **Sonepur fair** in November. **Swami Sahajanand Saraswati** was president. |
+| 1930 | Protesters made salt at **Nakhas Pind** (Nakhas Pond in some books) in Patna. They campaigned **against paying the chaukidari tax**. *Gharib Hindustan* was banned. |
+| 1934 | An **earthquake struck on 15 January**. The **CSP** was founded at **Patna on 17 May**. **Rajendra Prasad** became Congress president. |
+| 1936 | Sahajanand became the **first president of the All India Kisan Sabha** at Lucknow on 11 April. His paper was ***Lok Sangraha***. |
+| 1937 | **Mohammad Yunus** served as the first premier (head of the provincial government) from **1 April to 19 July**. **Shri Krishna Sinha** took over on **20 July**. **Rajiv Ranjan Sinha** was the Legislative Council's first elected chairman. |
+| Feb 1938 | The Sinha ministry **resigned because of a dispute over releasing political prisoners**. |
+| ★ 1937–39 | The **Bakasht struggle** centred on land that zamindars claimed as their own. **Sahajanand** led it. Karyanand Sharma and Rahul Sankrityayan took part. |
 
 </div>
 
 ## Traps and don't-confuse
 
-- **Lahore 1929** = Congress, **Purna Swaraj**. Lahore 1940 = League, Pakistan Resolution.
-- **Haripura 1938**, **Tripuri 1939** (a 71st question saying "Tripuri 1938" was deleted).
-- "Chief Minister of Bihar in March 1939?" → **None of the above** (71st): the post was **premier**, Sinha's since 1937. The first premier was **Yunus**.
-- Bihar bicameral: BPSC's key says the **1919 Act** (70th re-exam), as does the Council's own website; the 1935 Act (s. 60) actually created it. In the exam, give BPSC's answer.
-- The **RBI** came from the RBI Act 1934, not the 1935 Act.
+- The Congress adopted **Purna Swaraj** at **Lahore in 1929**. The League adopted the Pakistan Resolution at Lahore in 1940.
+- **Haripura was in 1938** and **Tripuri was in 1939**. The 71st dropped a question that said "Tripuri 1938".
+- The 71st asked "Chief Minister of Bihar in March 1939?" The answer was **None of the above** because the post was called **premier**. Sinha had held it since 1937. **Yunus** was first.
+- The 1935 Act created Bihar's two houses (section 60). The **Bihar Public Service Commission (BPSC)** key for the 70th re-exam and the Council's website give the **1919 Act**. In the exam, give BPSC's answer.
+- The **Reserve Bank of India (RBI)** was established under its own 1934 Act.
+- The 68th asked about the Harijan Sevak Sangh, Praja Mandal, the chaukidari tax and the February 1938 resignation. The 69th asked about Ambabai, Karachi and Sahajanand's role in Bakasht.
+- The 70th matched all four parties. Its key names **Mohd. Wali Hassan** as the author of *Gharib Hindustan* and gives *Lok Sangraha* for Sahajanand. The re-exam asked about Bose and Bihar's first elected Council chairman. The 71st asked about the Bihar Provincial Kisan Sabha.
 
 ## Exam corner
 
 ### Why this matters
-Prelims: 18 questions in five papers (68th–71st, the 70th held twice), **10 on Bihar**.
-Mains: none yet on this decade, but every year's short note was an Act (1858, 1892, 1861, 1909).
+The five Prelims papers (68th–71st, with the 70th held twice) had 18 previous-year questions (PYQs) on this decade, **10 on Bihar**. See the multiple-choice questions (MCQs) below.
+Mains has yet to ask about this decade. Each year's short note covered an Act (1858, 1892, 1861, 1909).
 
 ### PYQs as real MCQs (answers on the last page)
 
@@ -226,15 +232,15 @@ Mains: none yet on this decade, but every year's short note was an Act (1858, 18
 
 **Model short note.** *Government of India Act, 1935* (likely, not yet asked; 7–8 marks)
 
-> *Context.* Built on the Round Table Conferences and the White Paper (1933); 321 sections. *Provisions.* An **all-India federation** of provinces and princely states, never formed because the princes stayed out; **provincial autonomy**, with elected ministers replacing dyarchy in the provinces; dyarchy at the Centre; three lists, with residuary powers to the Governor-General; a Federal Court; wider separate electorates; and new provinces, Sind and Orissa. *Assessment.* Governors kept special powers and only about a tenth of the people could vote: Nehru's "machine with strong brakes but no engine". Yet the 1937 ministries, Bihar's included, ran under it, and our Constitution borrowed much of its frame.
+> *Context.* The Act drew on the Round Table Conferences and the 1933 White Paper (government proposals). It had 321 sections. *Provisions.* The Act proposed an **all-India federation** of provinces and princely states. It never formed because the princes stayed out. The Act provided for dyarchy at the Centre. Under **provincial autonomy**, elected ministers replaced provincial dyarchy. Three lists divided subjects, with residuary powers going to the Governor-General. The Act provided for a Federal Court, extended separate electorates and created the provinces of Sind and Orissa. *Assessment.* Governors kept special powers. Only about a tenth of the people had the vote. Nehru called it a "machine with strong brakes but no engine". The 1937 ministries, including Bihar's, operated under the Act. Our Constitution borrowed much of its framework.
 
 </div>
 
 **Long-answer skeleton.** *Trace the growth of the Kisan Sabha movement in Bihar under Swami Sahajanand Saraswati and assess its relationship with the national movement.* (likely, not yet asked; 38 marks; about 580 words)
 
-- *Intro (about 60 words, write it like this):* "Bihar's peasants carried two burdens, the Raj and the zamindar. Swami Sahajanand Saraswati organised them in the Kisan Sabha, founded at the Sonepur fair in 1929. It marched with the Congress against the Raj, but once the Congress governed Bihar in 1937, it fought that government's compromise with the zamindars."
-- *Body (470 words):* Roots (80): rents, levies, evictions · Growth (130): Sonepur, AIKS, abolish zamindari · Clash (150): the 1937 ministry, Bakasht · National link (110): mass base, CSP, Quit India.
-- *Conclusion (about 50 words, write it like this):* "The Kisan Sabha made Bihar's tenants a political force. Its quarrel with the Congress showed that freedom alone would not settle the land question, and its demand to abolish zamindari became one of Bihar's first laws after 1947."
+- *Intro (about 60 words, write it like this).* "Bihar's peasants faced pressure from both the Raj and the zamindars. Swami Sahajanand Saraswati organised them in the Kisan Sabha, founded at the Sonepur fair in 1929. The Sabha marched with the Congress against the Raj. When the Congress took office in Bihar in 1937, the Sabha opposed the ministry's compromise with the zamindars."
+- *Body (470 words).* Start with rents, levies and evictions (80). Trace growth from Sonepur to the All India Kisan Sabha and the demand to abolish zamindari (130). Cover the clash over Bakasht with the 1937 ministry (150). Link the mass base, CSP and Quit India to the national movement (110).
+- *Conclusion (about 50 words, write it like this).* "The Kisan Sabha made Bihar's tenants a political force. Its quarrel with the Congress showed that freedom alone would not settle the land question. The Sabha's demand to abolish zamindari became one of Bihar's first laws after 1947."
 
 ### Self-test
 
@@ -247,7 +253,7 @@ Mains: none yet on this decade, but every year's short note was an Act (1858, 18
 5. Whom did Bose beat for Tripuri? Who succeeded him?
 6. Bihar's first premier, and for how long?
 7. *Order:* Poona Pact · Karachi session · Dandi March · CSP at Patna · Forward Bloc.
-8. *Match:* (a) Khaksars (b) Harijan Sevak Sangh (c) Bakasht struggle (d) Fundamental Rights resolution → (1) Gandhi (2) Karachi (3) Mashriqi (4) Sahajanand.
+8. *Match* (a) Khaksars (b) Harijan Sevak Sangh (c) Bakasht struggle (d) Fundamental Rights resolution with (1) Gandhi (2) Karachi (3) Mashriqi (4) Sahajanand.
 
 </div>
 
@@ -255,19 +261,19 @@ Mains: none yet on this decade, but every year's short note was an Act (1858, 18
 
 | Year | What | Remember |
 |---|---|---|
-| 1929 | Lahore · ◆ Kisan Sabha | ★ **Nehru, Purna Swaraj** · ★ ◆ **Sahajanand, Sonepur** |
-| 1930 | Dandi March | ★ **12 Mar – 6 Apr**, 78 · Peshawar · women, **Ambabai** · ◆ **chaukidari tax** |
-| 1930–32 | Round Tables | Gandhi only at the **2nd** |
-| 1931 | Gandhi-Irwin · Karachi | ★ 5 Mar · Bhagat Singh hanged 23 Mar · ★ **Fundamental Rights** |
-| 1932 | Award · Poona | MacDonald · ★ **joint electorate, 148** · ★ **Harijan Sevak Sangh** |
-| 1934 | CDM ends | ◆ earthquake · ◆ **CSP at Patna** (JP) |
-| 1935 | Government of India Act | ★ **Provincial autonomy** · no federation · ◆ Orissa out |
-| 1936 | AIKS · ILP | ◆ Sahajanand president · Ambedkar |
-| 1937 | Elections | ★ **8 of 11** · ◆ **Yunus**, then **S. K. Sinha** · ★ ◆ **Bakasht** |
-| 1938 | Haripura | Bose president · ◆ Bihar ministry quits over **prisoners** |
-| 1939 | Tripuri · war | ★ Bose beats **Pattabhi** → **Rajendra Prasad** · Forward Bloc · ministries quit |
+| 1929 | Lahore · ◆ Kisan Sabha | ★ **Nehru and Purna Swaraj** · ★ ◆ **Sahajanand at Sonepur** |
+| 1930 | Dandi March | ★ **12 Mar – 6 Apr**, 78 marchers. Peshawar and women's participation (**Ambabai**) · ◆ **chaukidari tax** |
+| 1930–32 | Round Tables | Gandhi alone represented the Congress at the **2nd**. |
+| 1931 | Gandhi-Irwin · Karachi | ★ Pact on 5 Mar · Bhagat Singh hanged on 23 Mar · ★ **Fundamental Rights** resolution |
+| 1932 | Award · Poona | MacDonald's award · ★ **148 seats in a joint electorate** · ★ **Harijan Sevak Sangh** |
+| 1934 | Civil Disobedience ends | ◆ Earthquake · ◆ **Congress Socialist Party at Patna** (Jayaprakash Narayan) |
+| 1935 | Government of India Act | ★ **Provincial autonomy** · federation never formed · ◆ Orissa separated |
+| 1936 | All India Kisan Sabha · Independent Labour Party | ◆ Sahajanand presided over the Sabha. Ambedkar founded the party. |
+| 1937 | Elections | ★ Congress governed **8 of 11** · ◆ **Yunus**, then **Shri Krishna Sinha** · ★ ◆ **Bakasht** |
+| 1938 | Haripura | Bose became president. ◆ Bihar's ministry quit over **prisoners**. |
+| 1939 | Tripuri · war | ★ Bose beat **Pattabhi** → **Rajendra Prasad** succeeded Bose · Forward Bloc formed · ministries quit |
 
-**Mnemonics:** "**Demand, Defy, Govern**": 1929, 1930–34, 1937–39. · "**K-C-I-F**", 31-34-36-39: Khaksars, CSP, ILP, Forward Bloc.
+**Mnemonics.** **Demand** recalls Lahore (1929), **Defy** recalls Civil Disobedience (1930–34) and **Govern** recalls the Congress ministries (1937–39). **K-C-I-F** stands for Khaksars (31), Congress Socialist Party (34), Independent Labour Party (36) and Forward Bloc (39).
 
 **Review:** ☐ next day · ☐ 1 week · ☐ 1 month
 

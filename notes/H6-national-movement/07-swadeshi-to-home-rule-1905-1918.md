@@ -1,22 +1,22 @@
 # From Swadeshi to Home Rule (1905–1918)
 
-*Doc 07 · Week 3 · National Movement 1B: Swadeshi to Home Rule (1905–1918) · two sittings of about 1 hour each*
+*Doc 07, Week 3. National Movement 1B covers Swadeshi to Home Rule (1905–1918). Allow two sittings of about 1 hour each.*
 
-> **How to read this:** read **the story** first, with no notes, then **the core**. Keep the **exam corner** for a separate session.
+> **How to read this.** Read **the story** without taking notes, then read **the core**. Save the **exam corner** for a separate sitting. It presents past-year questions (PYQs) from the Bihar Public Service Commission (BPSC) as multiple-choice questions (MCQs).
 >
-> **Legend:** ★ = must-know (asked before, or very likely). ◆ = Bihar link. Everything else is good to know.
+> **Legend.** ★ marks must-know facts that have been tested or are very likely to be tested. ◆ marks a Bihar link. The rest is good to know.
 
 **Before you read**, guess these three:
 
 1. Bihar Diwas falls on 22 March. What happened that day, and in which year?
-2. The 1909 reforms first let Indians be elected, yet are called a poison pill. Why?
+2. The 1909 reforms brought formal elections to the councils. Why are the reforms called a poison pill?
 3. The Congress split in 1907. Where did it reunite, and when?
 
 **From earlier docs**, answer from memory:
 
 <div style="columns: 2; column-gap: 22pt">
 
-1. Who put forward the drain theory, and in which book (1901)?
+1. Who put forward the drain theory (India’s wealth flowing to Britain)? In which book of 1901?
 2. Where and when did the Congress first meet? Who presided?
 3. Which bill of 1883 showed that organised agitation works?
 4. Which Councils Act first let Indians discuss the budget?
@@ -26,29 +26,29 @@
 
 ## The story (read this first)
 
-In July 1905 Viceroy **Curzon** announced that Bengal would be cut in two. The official reason was size. Indians saw a plan to weaken the nerve centre of nationalism: the line gave Muslims a majority in the east and left Bengalis outnumbered in the west. The partition took effect on **16 October 1905**, a day Bengal kept as one of mourning.
+In July 1905 Viceroy **Curzon** announced that Bengal would be split in two. The official reason was the province’s size. The new boundary made Muslims the majority in the east and left Bengalis outnumbered in the west. Indians saw a plan to weaken the centre of nationalism because the partition split Bengalis by religion and region. Bengal observed a day of mourning when the partition took effect on **16 October 1905**.
 
-Petitions had failed, so Bengal tried something new. On 7 August 1905 a meeting in Calcutta's Town Hall resolved to boycott British goods. People burned foreign cloth and opened national schools. It was the first time **swadeshi and boycott** were used as weapons of struggle, and students, women and shopkeepers now stood beside the lawyers.
+Bengal tried a new approach because petitions had failed. On 7 August 1905 a meeting at Calcutta’s Town Hall voted to boycott British goods. People burned foreign cloth and opened national schools. For the first time, people used **swadeshi** (using goods made at home) and **boycott** as methods of struggle. Students, women and shopkeepers now joined the lawyers.
 
-New methods brought new leaders. **Lal-Bal-Pal** (Lala Lajpat Rai, Bal Gangadhar Tilak, Bipin Chandra Pal) and Aurobindo Ghosh wanted the boycott spread across India. At Calcutta in 1906 the Congress, under Dadabhai Naoroji, declared **swaraj** its goal. The British looked for allies, and in December 1906 the Muslim League was founded at Dhaka.
+New leaders came forward as the movement adopted new methods. Aurobindo Ghosh and the trio **Lal-Bal-Pal** (Lala Lajpat Rai, Bal Gangadhar Tilak and Bipin Chandra Pal) wanted the boycott to reach all India. Under Dadabhai Naoroji, the Congress declared **swaraj** (self-rule) its goal at Calcutta in 1906. The British looked for allies. The Muslim League was founded at Dhaka in December 1906.
 
-The Congress now pulled apart. The moderates feared that defiance would cost them the reforms promised from London; the extremists felt they were wasting a mass movement. At **Surat in 1907** the session broke up in chaos, and Tilak was soon jailed for six years. With open protest crushed, some young men turned to bombs. At **Muzaffarpur in Bihar**, on 30 April 1908, Khudiram Bose and Prafulla Chaki bombed a carriage they thought carried the magistrate Kingsford. It killed two Englishwomen, and Khudiram, aged 18, was hanged.
+The Congress now pulled apart. The moderates feared that open defiance would cost them the reforms London had promised. The extremists felt the Congress was wasting a mass movement. The session at **Surat in 1907** broke up in chaos. Tilak was soon jailed for six years. Some young men turned to bombs because the authorities had crushed open protest. On 30 April 1908 Khudiram Bose and Prafulla Chaki bombed a carriage in **Muzaffarpur in Bihar**. They thought the magistrate Kingsford was inside. The bomb killed two Englishwomen. Khudiram was hanged at age 18.
 
-Britain's answer was to rally the moderates and divide the rest. The **Indian Councils Act 1909** (Morley-Minto) let Indians be elected to the councils for the first time, but gave Muslims **separate electorates**: only Muslims would vote for Muslim seats.
+Britain sought to rally the moderates and divide the rest. The **Indian Councils Act 1909** (Morley-Minto) brought formal elections to the councils; the 1892 Act had allowed only indirect "recommendation" of members. It also gave Muslims **separate electorates** (only Muslims voted for Muslim seats).
 
-Then Britain retreated. At the Delhi Durbar of December 1911, King George V annulled the partition and announced that the capital would move to Delhi. Bihar, whose leaders had long campaigned to leave Bengal, became a province: **Bihar and Orissa**, proclaimed on 22 March 1912. The revolutionaries were not won over. A bomb hit Viceroy Hardinge as he entered Delhi in 1912, and in America Indian migrants founded the **Ghadar Party** (1913), with Har Dayal as its voice.
+Britain then backed down. At the December 1911 Delhi Durbar (royal assembly), King George V cancelled the partition and announced the capital’s move to Delhi. Bihar’s leaders had long campaigned to leave Bengal. **Bihar and Orissa** was proclaimed a province on 22 March 1912. The revolutionaries kept up their efforts. A bomb hit Viceroy Hardinge as he entered Delhi in 1912. In 1913 Indian migrants in America founded the **Ghadar Party**. Har Dayal spoke for the party.
 
-The First World War brought the pieces back together. Tilak was free, and the deaths of Gokhale and Pherozeshah Mehta (1915) removed the men who had kept him out. Muslim opinion had turned too, hurt by the annulment. In 1916 Tilak and Annie Besant launched **Home Rule Leagues**, and that December at **Lucknow** the two wings reunited and the Congress and the League signed a pact.
+The Congress wings drew together during the First World War. Tilak was free. He faced fewer obstacles because Gokhale and Pherozeshah Mehta, who had kept him out, died in 1915. Muslim opinion had shifted because the reversal of Bengal’s partition had caused resentment. Tilak and Annie Besant launched **Home Rule Leagues** in 1916 to seek self-government within the British Empire. That December the Congress wings reunited at **Lucknow**. The Congress and the Muslim League also signed a pact there.
 
-In 1917 Britain promised self-government, step by step. The Montford report (1918) disappointed the Congress, and the last moderates left to form the Liberal Federation. A new leader had already found his method in Bihar: Gandhi, at Champaran in 1917.
+In 1917 Britain promised gradual self-government. The Congress was disappointed by the Montford report (1918). The remaining moderates left and formed the Liberal Federation. A new leader named Gandhi had already found his method at Champaran in Bihar in 1917.
 
-> **Close the page and write five lines:** the partition, the split, the 1909 trick, the reversal of 1911–12, and the reunion of 1916.
+> **Close the page and write five lines** on the partition, the split, the 1909 reforms, the reversal of 1911–12 and the reunion of 1916.
 
 <div style="break-inside: avoid">
 
 ## The picture: two splits, one reunion
 
-Two seams opened in 1906–09, by method and by religion; Lucknow closed both in 1916.
+From 1906 to 1909 two divisions opened, one over methods and one along religious lines. At Lucknow in 1916, the Congress reunited and reached an agreement with the Muslim League.
 
 <div style="width:88%">
 <svg viewBox="0 0 680 262" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Helvetica, sans-serif" font-size="11">
@@ -98,9 +98,9 @@ Two seams opened in 1906–09, by method and by religion; Lucknow closed both in
 
 | Event | Remember |
 |---|---|
-| ★ **Partition, 16 Oct 1905** | Curzon's partition **took effect**: mourning, and rakhis tied for unity (Tagore). Boycott resolution: 7 Aug 1905 |
-| ★ Swadeshi movement | **Swadeshi and boycott** adopted as methods **for the first time** (68th); also national education, samitis |
-| ★ **Delhi Durbar, 12 Dec 1911** | George V annulled the partition and announced the **capital's move to Delhi**; the government moved in **1912**, BPSC's answer (70th) |
+| ★ **Partition, 16 Oct 1905** | Curzon’s partition **took effect**. People mourned and tied rakhis (threads worn on the wrist) for unity at Tagore’s urging. The boycott resolution passed on 7 Aug 1905. |
+| ★ Swadeshi movement | The movement used **swadeshi and boycott** as methods of struggle **for the first time**. It also promoted national education and samitis (local associations). |
+| ★ **Delhi Durbar, 12 Dec 1911** | George V cancelled the partition and announced the **capital’s move to Delhi**. The government moved in **1912**. |
 
 </div>
 
@@ -110,9 +110,9 @@ Two seams opened in 1906–09, by method and by religion; Lucknow closed both in
 
 | Event | Remember |
 |---|---|
-| ★ **Calcutta, Dec 1906** | **Dadabhai Naoroji** declared **swaraj** the goal; four resolutions: swaraj, swadeshi, boycott, national education. He unfurled the "Flag of Swaraj" (68th) |
-| Muslim League, 30 Dec 1906 | Founded at **Dhaka**, after the Aga Khan's deputation to Minto at Simla |
-| Surat, Dec 1907 | Moderates (Gokhale, Mehta: reform by petition) and extremists (**Lal-Bal-Pal**, Aurobindo: swaraj by boycott) part. Tilak: six years in **Mandalay** (1908) |
+| ★ **Calcutta, Dec 1906** | **Dadabhai Naoroji** declared **swaraj** the goal and unfurled the “Flag of Swaraj”. The four resolutions covered swaraj, swadeshi, boycott and national education. |
+| Muslim League, 30 Dec 1906 | The League formed at **Dhaka** after the Aga Khan’s delegation met Minto at Simla. |
+| Surat, Dec 1907 | The moderates and extremists split. Gokhale and Mehta sought reform by petition. **Lal-Bal-Pal** and Aurobindo sought swaraj through boycott. Tilak was jailed in **Mandalay** for six years (1908). |
 
 </div>
 
@@ -120,14 +120,14 @@ Two seams opened in 1906–09, by method and by religion; Lucknow closed both in
 
 ### 3. Indian Councils Act 1909 (Morley-Minto) · Mains ×1
 
-The third step: **Nominate (1861) → Discuss (1892) → Elect (1909)**.
+**Nominate, discuss, elect** gives the order of the three steps. Councils moved from nomination (1861) to discussion (1892) and then to election (1909).
 
 | | 1909 |
 |---|---|
 | Names | **Morley** (Secretary of State) and **Minto** (Viceroy) |
-| New | Indians **elected** (indirectly, narrow franchise); central council up to 60 additional members; supplementary questions; budget resolutions |
-| ★ The catch | **Separate electorates**: only Muslims voted for Muslim seats |
-| First | **S. P. Sinha**, first Indian on the Viceroy's Executive Council |
+| New | Indians won seats by **indirect election** (voting through intermediaries). Voting rights were limited. The central council gained as many as 60 additional members. Members could ask follow-up questions and move budget resolutions (formal proposals on the budget). |
+| ★ The catch | Muslims had **separate electorates**. Only Muslims voted for Muslim seats. |
+| First | **S. P. Sinha** became the first Indian on the Viceroy’s Executive Council. |
 
 </div>
 
@@ -137,10 +137,9 @@ The third step: **Nominate (1861) → Discuss (1892) → Elect (1909)**.
 
 | Event | Remember |
 |---|---|
-| ★ ◆ **Muzaffarpur, 30 Apr 1908** | **Khudiram Bose** and Prafulla Chaki, aiming at Kingsford; Khudiram hanged 11 Aug 1908 |
-| ★ **Bomb at Hardinge, 23 Dec 1912** | At his **state entry into Delhi**; planned by Rash Behari Bose (71st) |
-| ★ **Ghadar Party, 1913** | **San Francisco**; Sohan Singh Bhakna, **Har Dayal** (the 71st: a chair in Indian philosophy in California, 1911) |
-| Centres abroad (70th) | Swadeshi Sevak Home, **Vancouver** · United India House, **Seattle** · Yugantar Ashram, **San Francisco** · INA, **Rangoon** |
+| ★ ◆ **Muzaffarpur, 30 Apr 1908** | **Khudiram Bose** and Prafulla Chaki targeted Kingsford. Khudiram was hanged on 11 Aug 1908. |
+| ★ **Bomb at Hardinge, 23 Dec 1912** | The bomb was thrown during Hardinge’s **state entry into Delhi** (ceremonial arrival). Rash Behari Bose planned the attack. |
+| ★ **Ghadar Party, 1913** | Sohan Singh Bhakna and **Har Dayal** were key figures in the party based in **San Francisco**. |
 
 </div>
 
@@ -150,11 +149,10 @@ The third step: **Nominate (1861) → Discuss (1892) → Elect (1909)**.
 
 | Event | Remember |
 |---|---|
-| Home Rule, 1916 | **Tilak** (April, Belgaum), then **Annie Besant** (September, Madras): self-government within the Empire |
-| ★ **Lucknow, Dec 1916** | Moderates and extremists **reunited**; **Congress-League pact**, the Congress accepting separate electorates. Muslim opinion had turned (Azad's ***Al-Hilal***, 1912: 68th) |
-| Montagu, 20 Aug 1917 | "Progressive realisation of responsible government" |
-| ★ **Montford Report, 1918** | The Congress was critical; the old moderates left and formed the **Indian National Liberal Federation** (68th) |
-| 69th chronology | Surat (1907) → Minto-Morley (1909) → Home Rule (1916) → Kheda (1918) |
+| Home Rule, 1916 | Both leagues sought self-government within the British Empire. **Tilak** started his league in Belgaum in April. **Annie Besant** started hers in Madras in September. |
+| ★ **Lucknow, Dec 1916** | The Congress moderates and extremists **reunited**. In the **Congress-League pact**, the Congress accepted separate electorates. Muslim opinion had shifted by then. |
+| Montagu, 20 Aug 1917 | “Progressive realisation of responsible government” (government answerable to elected representatives) was Britain’s promise. |
+| ★ **Montford Report, 1918** | The Congress criticised the report. The old moderates left and formed the **Liberal Federation**. |
 
 </div>
 
@@ -164,25 +162,31 @@ The third step: **Nominate (1861) → Discuss (1892) → Elect (1909)**.
 
 | Event | Remember |
 |---|---|
-| ◆ Separation campaign | **Sachchidananda Sinha**; **Mahesh Narayan** (his 1906 booklet) |
-| ★ ◆ **Bihar and Orissa** | **Proclaimed 22 Mar 1912** (Bihar Diwas), **in force 1 Apr 1912**; Patna (69th, 70th ×2) |
-| ◆ Patna Congress, 1912 | At Bankipur; president **R. N. Mudholkar**; the first session in Bihar (70th) |
-| ◆ 1918 | Besant toured Bihar for Home Rule (71st) |
+| ◆ Separation campaign | **Sachchidananda Sinha** and **Mahesh Narayan** campaigned for a separate province. Mahesh Narayan wrote a booklet in 1906. |
+| ★ ◆ **Bihar and Orissa** | The province was **proclaimed on 22 Mar 1912** (Bihar Diwas) and came into being on **1 Apr 1912**. Patna was its capital. |
+| ◆ Patna Congress, 1912 | **R. N. Mudholkar** presided at Bankipur. This was the Congress’s first session in Bihar. |
+| ◆ 1918 | Besant toured Bihar for Home Rule. |
 
 </div>
 
 ## Traps and don't-confuse
 
-- "Father of communal electorates" is **Minto** (Viceroy), not Morley.
-- **Capital:** announced 1911, moved **1912**. **Bihar:** in force **April 1912**; "Bihar State formed: 1906 / 1915 / 1911?" → **None of the above**.
-- Patna 1912: **Mudholkar** (BPSC printed "Madhulkar"). Bihar's Hasan Imam presided in 1918, at **Bombay**.
-- **Tilak's** league came first (April 1916). *Al-Hilal* is **Azad's**; *The Comrade*, Mohammad Ali's.
+- Viceroy **Minto** is called the “father of communal electorates”. Morley was Secretary of State.
+- The capital move was announced in 1911. The government moved in **1912**, the 70th paper’s keyed answer.
+- Bihar’s new province took effect in **April 1912**. For “Bihar State formed: 1906 / 1915 / 1911?” the answer is **None of the above**. Revise the province for the 69th and both 70th papers.
+- **Mudholkar** presided at Patna in 1912. The 70th paper printed “Madhulkar”. Bihar’s Hasan Imam presided at **Bombay** in 1918.
+- **Tilak’s** league came first (April 1916). The correct order for the 69th was Surat (1907), Minto-Morley (1909), Home Rule (1916) and Kheda (1918).
+- *Al-Hilal* was **Azad’s** (1912, 68th). *The Comrade* was Mohammad Ali’s.
+- The 68th paper also tested the first use of swadeshi and boycott, Naoroji’s Flag of Swaraj and the Liberal Federation.
+- Overseas centres (70th). Swadeshi Sevak Home was in **Vancouver**, United India House in **Seattle** and Yugantar Ashram in **San Francisco**. The Indian National Army (INA) headquarters was in **Rangoon**.
+- The 71st paper tested the attack at Hardinge’s state entry and Besant’s Bihar tour. It also linked Har Dayal to a chair in Indian philosophy in California in 1911.
 
 ## Exam corner
 
 ### Why this matters
-Prelims: 14 questions in five papers (68th–71st, the 70th held twice), five on Bihar.
-Mains: the 1909 Act (71st, 7 marks), and this period in a 38-marker (71st).
+Five Prelims papers from the 68th to the 71st included 14 questions on this period. The 70th was held twice. Five questions were on Bihar.
+
+In the 71st Mains, General Studies Paper 1 (GS1) included a 7-mark question on the 1909 Act. A 38-mark question covered this period.
 
 ### PYQs as real MCQs (answers on the last page)
 
@@ -227,7 +231,7 @@ Mains: the 1909 Act (71st, 7 marks), and this period in a 38-marker (71st).
 **Long-answer skeleton.** *Discuss the transformation of the Indian national movement from early constitutional agitation to mass mobilisation, highlighting Bihar's role at different historical junctures.* (BPSC 71st Mains GS1, 38 marks; about 580 words)
 
 - *Intro (about 60 words, write it like this):* "The Congress began in 1885 as educated men petitioning the government; by 1942 it could call whole villages into revolt. The change came in stages, each set off by a British act and each widening who took part. Bihar was present at every stage, and at Champaran it opened the mass phase."
-- *Body (470 words):* 1885–1905 (90): petitions, drain theory, Councils Acts · 1905–1918 (150): swadeshi, revolutionaries, Home Rule; ◆ Muzaffarpur, province, Bankipur · 1917–1922 (120): ◆ Champaran, Non-Cooperation · 1930–1942 (110): Quit India; ◆ Kisan Sabha.
+- *Body (470 words).* For 1885–1905 (90), cover petitions, the drain theory and the Councils Acts. For 1905–1918 (150), cover swadeshi, the revolutionaries and Home Rule. Include ◆ Muzaffarpur, the new province and Bankipur. For 1917–1922 (120), cover ◆ Champaran and Non-Cooperation. For 1930–1942 (110), cover Quit India and ◆ Kisan Sabha (peasants’ association).
 - *Conclusion (about 50 words, write it like this):* "Each stage widened the base: the educated few in 1885, students and traders in 1905, peasants after 1917, the whole people in 1942. Bihar was no side-story: it gave Gandhi his first satyagraha in India and Quit India some of its fiercest resistance."
 
 ### Self-test
@@ -240,8 +244,8 @@ Mains: the 1909 Act (71st, 7 marks), and this period in a 38-marker (71st).
 4. 1909 Act: what was new, and the catch?
 5. Muzaffarpur 1908: the target, and who was hanged?
 6. The two Home Rule Leagues: who, where, when?
-7. *Order:* Ghadar Party · Hardinge bomb · Surat split · Lucknow Pact · Muzaffarpur bomb.
-8. *Match:* (a) *Al-Hilal* (b) Ghadar Party (c) separate electorates (d) Mandalay jail → (1) Minto (2) Tilak (3) Azad (4) Har Dayal.
+7. *Order:* Ghadar Party, Hardinge bomb, Surat split, Lucknow Pact, Muzaffarpur bomb.
+8. Match (a) *Al-Hilal*, (b) Ghadar Party, (c) separate electorates and (d) Mandalay jail with (1) Minto, (2) Tilak, (3) Azad and (4) Har Dayal.
 
 </div>
 
@@ -249,24 +253,28 @@ Mains: the 1909 Act (71st, 7 marks), and this period in a 38-marker (71st).
 
 | Year | What | Remember |
 |---|---|---|
-| 1905 | Partition of Bengal | Curzon · ★ **16 Oct** · **first swadeshi and boycott** |
-| 1906 | Calcutta Congress · League | ★ **Naoroji, swaraj** + 4 resolutions · League, Dhaka, 30 Dec |
-| 1907–08 | Surat split · Muzaffarpur | Extremists out · ★ ◆ **Khudiram Bose**, 30 Apr 1908 · Tilak to Mandalay |
-| 1909 | Morley-Minto | **Elect** · 60 · ★ **separate electorates** · S. P. Sinha |
-| 1911 | Delhi Durbar, 12 Dec | ★ Partition annulled · capital → Delhi (moved **1912**) |
-| 1912 | Bihar and Orissa · Bankipur · Hardinge | ★ ◆ **22 Mar** (Bihar Diwas), in force **1 Apr** · ◆ Mudholkar · ★ bomb, 23 Dec |
-| 1913 | Ghadar Party | ★ **Har Dayal**, San Francisco · Sohan Singh Bhakna |
-| 1916 | Home Rule · Lucknow | Tilak (Apr), Besant (Sep) · ★ **reunion + Congress-League pact** |
-| 1917–18 | Montagu Declaration · Champaran · Montford | ◆ Gandhi · ★ moderates leave → **Liberal Federation** |
+| 1905 | Partition of Bengal | Curzon’s partition took effect ★ **16 Oct**. **First use of swadeshi and boycott.** |
+| 1906 | Calcutta Congress and Muslim League | ★ **Naoroji, swaraj** and 4 resolutions. League founded in Dhaka, 30 Dec. |
+| 1907–08 | Surat split and Muzaffarpur | Extremists out, Tilak jailed in Mandalay. ★ ◆ **Khudiram Bose**, 30 Apr 1908. |
+| 1909 | Morley-Minto | **Elections**, up to 60 additional central council seats and ★ **separate electorates**. S. P. Sinha on the Executive Council. |
+| 1911 | Delhi Durbar, 12 Dec | ★ The partition was cancelled. The capital moved to Delhi in **1912**. |
+| 1912 | Bihar and Orissa, Bankipur and Hardinge | ★ ◆ Proclaimed **22 Mar** (Bihar Diwas), in force **1 Apr**. ◆ Mudholkar at Bankipur. ★ Bomb at Hardinge, 23 Dec. |
+| 1913 | Ghadar Party | ★ **Har Dayal** and Sohan Singh Bhakna in San Francisco. |
+| 1916 | Home Rule and Lucknow | Tilak’s league in Apr, Besant’s in Sep. ★ **Congress reunion and pact with the Muslim League.** |
+| 1917–18 | Montagu Declaration, Champaran and Montford | ◆ Gandhi at Champaran. ★ Moderates left and formed the **Liberal Federation**. |
 
-**Mnemonics:** "**Lal-Bal-Pal**": Punjab, Maharashtra, Bengal. · "**Nominate → Discuss → Elect**": 1861 → 1892 → 1909. · The four of 1906: "**Swaraj needs Swadeshi, Boycott and National education.**"
+**Lal-Bal-Pal** links Lajpat Rai with Punjab, Tilak with Maharashtra and Bipin Chandra Pal with Bengal.
 
 **Review:** ☐ next day · ☐ 1 week · ☐ 1 month
 
 <div style="break-before: page"></div>
 
 ## Sources
-Spectrum, *A Brief History of Modern India* · Bipan Chandra et al., *India's Struggle for Independence* · Britannica: Indian Councils Act 1909, Home Rule League, Lucknow Pact · Banglapedia: Partition of Bengal 1905; Kshudiram Basu · Proclamation of 22 March 1912 creating Bihar and Orissa (effective 1 April 1912) · Gokhale Institute library: Congress *Proceedings*, Bankipur 1912; Mahesh Narain, *Partition of Bengal or the Separation of Behar* (1906) · BPSC 68th–71st Prelims and Mains papers and final answer keys (bpsc.bihar.gov.in).
+Spectrum, *A Brief History of Modern India*, and Bipan Chandra et al., *India’s Struggle for Independence*. Britannica entries on the Indian Councils Act 1909, the Home Rule League and the Lucknow Pact. Banglapedia entries on the 1905 Partition of Bengal and Kshudiram Basu.
+
+Proclamation of 22 March 1912 creating Bihar and Orissa (effective 1 April 1912). Congress *Proceedings* for Bankipur 1912 at the Gokhale Institute library. Mahesh Narain, *Partition of Bengal or the Separation of Behar* (1906).
+
+BPSC 68th–71st Prelims and Mains papers and final answer keys (bpsc.bihar.gov.in). The 68th Prelims gives the full name **Indian National Liberal Federation**.
 
 ## Answers
 
