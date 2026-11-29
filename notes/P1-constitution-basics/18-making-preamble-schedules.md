@@ -16,17 +16,17 @@
 
 In 1946 Britain sent three Cabinet ministers to plan the handover. Their **Cabinet Mission Plan** of 16 May 1946 proposed a Constituent Assembly of 389 members: 296 for British India and 93 for the princely states. The provincial assemblies, not the people, chose the members, and the Congress won 208 seats to the Muslim League's 73. The League then turned against the plan, and when the Assembly first met in Delhi on **9 December 1946**, its members stayed away.
 
-The oldest member, Bihar's **Sachchidananda Sinha**, took the chair as provisional chairman. Two days later it elected another Bihari, **Rajendra Prasad**, as president. On 13 December Nehru moved the Objectives Resolution: an independent sovereign republic, all power from the people, justice, equality and freedom for every citizen, and safeguards for minorities. Adopted on 22 January 1947, it was the Preamble in embryo.
+The oldest member, Bihar's **Sachchidananda Sinha**, took the chair as provisional chairman. Two days later it elected another Bihari, **Rajendra Prasad**, as president. On 13 December Nehru moved the Objectives Resolution. It promised an independent sovereign republic, with all power from the people. Every citizen would have justice, equality and freedom, and minorities would have safeguards. Adopted on 22 January 1947, it was the Preamble in embryo.
 
 Partition changed the Assembly. The Independence Act of 1947 made it sovereign and also the legislature, and with Pakistan's members gone, 389 seats became 299. On 29 August 1947 the Assembly set up a seven-member Drafting Committee under **B. R. Ambedkar**.
 
-The framers were not writing on a blank page. Their largest single source was the Government of India Act 1935, already familiar machinery: governors, a federal court, public service commissions, emergency powers. From Britain they took parliamentary government, from the USA **fundamental rights** and judicial review, and from Ireland the **Directive Principles**. To the charge of copying, Ambedkar replied that little could be new so late in history; the merit lay in adapting tested ideas to India.
+The framers were not writing on a blank page. Their largest single source was the Government of India Act 1935, already familiar machinery: governors, a federal court, public service commissions, emergency powers. From Britain they took parliamentary government, from the USA **fundamental rights** and judicial review, and from Ireland the **Directive Principles**. To the charge of copying, Ambedkar replied that little could be new so late in history. The merit lay in adapting tested ideas to India.
 
-On **26 November 1949** the Assembly adopted the Constitution: a Preamble, 395 articles and 8 schedules. Citizenship and election provisions took effect at once; the rest waited for **26 January 1950**, the anniversary of Purna Swaraj Day (1930). The work had taken 2 years, 11 months and 18 days.
+On **26 November 1949** the Assembly adopted the Constitution: a Preamble, 395 articles and 8 schedules. Citizenship and election provisions took effect at once; the rest waited for **26 January 1950**, chosen because it was the anniversary of Purna Swaraj Day (1930). The work had taken 2 years, 11 months and 18 days.
 
 Was the Preamble, the Resolution's heir, part of the Constitution? In the **Berubari** reference (1960) the Supreme Court said no: it was only a key to the framers' minds. In **Kesavananda Bharati** (1973) it said yes, so the Preamble can be amended, though not in a way that destroys the basic features. In 1976 the 42nd Amendment added "socialist", "secular" and "integrity", the only change so far.
 
-The schedules are annexures: lists, forms and tables. The Fifth governs Scheduled Areas and tribes across India; the Sixth, the tribal areas of four north-eastern states. Bihar soon forced a new one. In March 1951 the Patna High Court struck down the **Bihar Land Reforms Act**, which abolished zamindari, for breaching equality before law. Parliament answered with the First Amendment (1951), whose **Ninth Schedule** shields such laws; Bihar's Act is its first entry. Later amendments added the Tenth (anti-defection, 1985) and the Eleventh and Twelfth (panchayats and municipalities, 1992).
+The schedules are annexures: lists, forms and tables. The Fifth governs Scheduled Areas and tribes across India; the Sixth, the tribal areas of four north-eastern states. Bihar soon forced a new one. In March 1951 the Patna High Court struck down the **Bihar Land Reforms Act**, which abolished zamindari (the landlord system), for breaching equality before law. Parliament answered with the First Amendment (1951), whose **Ninth Schedule** shields such laws; Bihar's Act is its first entry. Later amendments added the Tenth (anti-defection, 1985) and the Eleventh and Twelfth (panchayats and municipalities, 1992).
 
 > **Close the page and write five lines:** how the Assembly was formed, its two Bihar leaders, what was borrowed and why, the two dates, and why the Preamble's status changed.
 
@@ -79,58 +79,65 @@ Each phrase is a goal; the articles deliver it. Courts read articles in the Prea
 
 | Date | Event | Remember |
 |---|---|---|
-| 16 May 1946 | **Cabinet Mission Plan**; Jul–Aug elections, **indirect** | 389 seats (296 + 93 states); Congress 208, League 73 |
-| ★ 9 · 11 Dec 1946 | First sitting (211 present ⚠️ 207) → president | ◆ **Sachchidananda Sinha** (provisional) → ◆ **Rajendra Prasad** |
+| 16 May 1946 | **Cabinet Mission Plan**; Jul–Aug elections were **indirect** | 389 seats (296 provinces, 93 states); Congress 208, League 73 |
+| ★ 9 and 11 Dec 1946 | First sitting (211 present; ⚠️ some say 207); president elected two days later | ◆ **Sachchidananda Sinha**, provisional chairman; ◆ **Rajendra Prasad**, president |
 | 13 Dec 1946 | **Objectives Resolution** (**Nehru**); adopted 22 Jan 1947 | Became the Preamble |
 | ★ 29 Aug 1947 | **Drafting Committee**, 7 members (Assembly now **299**) | Chairman **B. R. Ambedkar** |
-| ★ 26 Nov 1949 → 26 Jan 1950 | **Adopted** (395 articles, 22 parts, 8 schedules) → **in force** | Constitution Day → Republic Day |
+| ★ 26 Nov 1949 and 26 Jan 1950 | **Adopted** (395 articles, 22 parts, 8 schedules); **in force** from the second date | Now Constitution Day and Republic Day |
 
 </div>
 
 - ★ **Time taken: 2 years, 11 months, 18 days** (11 sessions). **284** members signed on 24 Jan 1950.
 - **Drafting Committee**: Ambedkar, Gopalaswamy Ayyangar, Alladi Krishnaswamy Ayyar, K. M. Munshi, Saadulla, N. Madhava Rau, T. T. Krishnamachari (the last two replaced B. L. Mitter and D. P. Khaitan).
-- Chairs: **Nehru** (Union Powers, Union Constitution), **Patel** (Provincial, Advisory). From 26 Jan 1950: **provisional Parliament** until 1952.
-- ◆ Bihar also sent Jagjivan Ram, K. T. Shah, **Jaipal Singh** (Adivasi voice), **Kameshwar Singh** of Darbhanga.
+- Committee chairs: **Nehru** led Union Powers and Union Constitution; **Patel** led Provincial Constitution and Advisory. From 26 Jan 1950 until 1952 the Assembly sat as the **provisional Parliament**.
+- ◆ Bihar also sent Jagjivan Ram, K. T. Shah, **Jaipal Singh** (voice of the Adivasis) and **Kameshwar Singh** of Darbhanga.
 
 ### 2. Sources and salient features · Prelims ×3
 
-- **Salient features**: **lengthiest written constitution** (about 470 articles ⚠️ 448 by another count; 25 parts; 12 schedules) · **rigid yet flexible** · **federal with a unitary bias** (Art 1) · parliamentary · **universal adult franchise** (Art 326) · secular.
-- **As of Nov 2026**: the latest amendment is the **106th (2023)**, women's reservation.
+- **Size:** the **lengthiest written constitution**, with about 470 articles (⚠️ 448 by another count), 25 parts and 12 schedules.
+- **Nature:** **rigid yet flexible**; parliamentary and secular; **federal with a unitary bias** (Article 1 calls India a "Union of States").
+- **Voting:** every adult votes, by **universal adult franchise** (Article 326).
+- **As of Nov 2026**, the latest amendment is the **106th (2023)**, which reserves seats for women.
 
 <div style="break-inside: avoid">
 
 | Source | What India took |
 |---|---|
-| **GoI Act 1935** | Federal scheme, governor, judiciary, public service commissions, emergency provisions |
+| **Government of India Act 1935** | Federal scheme, governor, judiciary, public service commissions, emergency provisions |
 | **Britain** | Parliamentary system, rule of law, **equality before law**, single citizenship, writs |
 | ★ **USA** | **Fundamental rights**, judicial review, impeachment of the President, Vice-President |
 | ★ **Ireland** | **Directive Principles**, Rajya Sabha nominations, method of electing the President |
-| Canada · Australia | **Strong Centre**, residuary powers · **Concurrent List**, joint sitting |
-| USSR · France | **Fundamental duties**, the justice ideal · republic; liberty, equality, fraternity |
-| Weimar · S. Africa · Japan | Emergency suspension of rights · **amendment procedure** · **procedure established by law** |
+| Canada | **Strong Centre**, residuary powers (subjects on no list) |
+| Australia | **Concurrent List**, joint sitting of the two Houses |
+| USSR | **Fundamental duties**; the ideal of social, economic and political justice |
+| France | Republic; liberty, equality, fraternity |
+| Weimar Germany | Suspension of fundamental rights during an emergency |
+| South Africa | **Amendment procedure** |
+| Japan | **Procedure established by law** |
 
 </div>
 
 ### 3. The Preamble · Prelims ×2, Mains ×1
 
-
-- The picture gives its words in order: source (**the people**), nature of the state, objectives, date (**26 Nov 1949**). Passed **last**; **not enforceable** in court.
+- The Preamble has four parts, in the picture's order: the source of power (**the people**), the nature of the state, the objectives, and the date of adoption (**26 Nov 1949**).
+- The Assembly passed it **last**. No court can enforce it (**not enforceable**).
 
 <div style="break-inside: avoid">
 
 | Case or amendment | What it said |
 |---|---|
 | **Berubari Union** reference (1960) | **Not part** of the Constitution; a key to the framers' minds |
-| ★ **Kesavananda Bharati** (1973) | **Is part** (Berubari overruled); amendable, but not its basic features. LIC (1995): an integral part |
-| ★ **42nd Amendment** (1976) | Added **socialist, secular, integrity**; its only amendment so far |
-| *Balram Singh v. Union of India* (25 Nov 2024) | Upheld "socialist" and "secular": the amending power reaches the Preamble |
+| ★ **Kesavananda Bharati** (1973) | **Is part** of the Constitution (Berubari overruled). It can be amended, but not its basic features. Life Insurance Corporation (LIC) case (1995): an integral part |
+| ★ **42nd Amendment** (1976) | Added **socialist, secular, integrity**: the Preamble's only amendment so far |
+| *Balram Singh v. Union of India* (25 Nov 2024) | Upheld "socialist" and "secular"; Parliament's amending power extends to the Preamble |
 
 </div>
 
 ### 4. National symbols · Prelims ×1
 
 - ★ **National flag**: adopted **22 July 1947** by the Assembly; ratio 3:2; Ashoka Chakra with 24 spokes.
-- **Anthem** (*Jana Gana Mana*, first sung 27 Dec 1911) and **song** (*Vande Mataram*, from *Anandamath*): both adopted **24 Jan 1950**. **Emblem** (Sarnath lions, *Satyameva Jayate*): 26 Jan 1950. **Saka calendar**: 22 March 1957.
+- **National anthem** (*Jana Gana Mana*, first sung 27 Dec 1911) and **national song** (*Vande Mataram*, from *Anandamath*): both adopted **24 Jan 1950**.
+- **State emblem** (the Sarnath lions, motto *Satyameva Jayate*): adopted 26 Jan 1950. **National calendar** (Saka): adopted 22 March 1957.
 
 ### 5. The twelve schedules · Prelims ×3
 
@@ -139,30 +146,30 @@ Each phrase is a goal; the articles deliver it. Courts read articles in the Prea
 | No. | What it holds | Articles | Amendment |
 |---|---|---|---|
 | 1 | States and union territories | 1, 4 | — |
-| 2 | Pay: President, governors, presiding officers, judges, CAG | 59, 125, 148… | — |
+| 2 | Salaries: President, governors, presiding officers, judges, Comptroller and Auditor General (CAG) | 59, 125, 148… | — |
 | 3 | **Forms of oaths**: ministers, MPs, MLAs, judges, CAG | 75, 99, 124… | — |
-| 4 | **Rajya Sabha seats** for states and UTs | 4, 80 | — |
+| 4 | **Rajya Sabha seats** for states and union territories | 4, 80 | — |
 | ★ 5 | **Scheduled Areas and Scheduled Tribes** | 244(1) | — |
 | 6 | **Tribal areas: Assam, Meghalaya, Tripura, Mizoram** | 244(2) | — |
-| 7 | **Union, State, Concurrent Lists**: 97, 66, 47 at first (~98, 59, 52 now ⚠️) | 246 | — |
+| 7 | **Union, State, Concurrent Lists**: 97, 66, 47 at first; about 98, 59, 52 now ⚠️ | 246 | — |
 | 8 | **Languages**: 14 at first, **22** now | 344, 351 | — |
-| ★ 9 | Laws shielded from rights challenge (◆ land reform) | 31B | **1st, 1951** |
+| ★ 9 | Laws shielded from challenge under fundamental rights (◆ land reform) | 31B | **1st, 1951** |
 | ★ 10 | **Anti-defection** | 102(2), 191(2) | **52nd, 1985** |
 | 11 | **Panchayats**: 29 matters | 243G | 73rd, 1992 |
 | 12 | **Municipalities**: 18 matters | 243W | 74th, 1992 |
 
 </div>
 
-- ◆ **Ninth Schedule**: Patna High Court struck down the **Bihar Land Reforms Act 1950** (Art 14, March 1951) → **1st Amendment** (Arts 31A, 31B); the Act is **entry 1**. Upheld largely in *State of Bihar v. Kameshwar Singh* (1952).
-- **Eighth Schedule**: Sindhi (21st, 1967); Konkani, Manipuri, Nepali (71st, 1992); Bodo, Dogri, ◆ **Maithili**, Santhali (**92nd, 2003**).
+- ◆ **Ninth Schedule**: in March 1951 the Patna High Court struck down the **Bihar Land Reforms Act 1950** for breaching equality before law (Article 14). Parliament replied with the **1st Amendment** (Articles 31A, 31B), and the Act became **entry 1**. The Supreme Court largely upheld the Act in *State of Bihar v. Kameshwar Singh* (1952).
+- **Eighth Schedule** languages added later: Sindhi (21st Amendment, 1967); Konkani, Manipuri, Nepali (71st, 1992); Bodo, Dogri, ◆ **Maithili**, Santhali (**92nd, 2003**).
 
 ## Traps and don't-confuse
 
-- **Sinha** (provisional chairman) ≠ **Prasad** (president) ≠ **Ambedkar** (Drafting Committee).
-- **Adopted 26 Nov 1949** ≠ **in force 26 Jan 1950** ≠ signed 24 Jan 1950.
-- **Fifth Schedule**: scheduled areas anywhere ≠ **Sixth**: only Assam, Meghalaya, Tripura, Mizoram.
-- The President's and Vice-President's oaths are **not** in the Third Schedule (Arts 60, 69).
-- Art 14: "equality before law" is **British**, "equal protection of laws" **American**. Residuary powers: **Canada**.
+- Three different chairs: **Sinha** was provisional chairman, **Prasad** the elected president, and **Ambedkar** chaired the Drafting Committee.
+- Three different dates: **adopted 26 Nov 1949**, signed 24 Jan 1950, **in force 26 Jan 1950**.
+- The **Fifth Schedule** covers scheduled areas anywhere in India; the **Sixth** covers only Assam, Meghalaya, Tripura and Mizoram.
+- The President's and Vice-President's oaths are **not** in the Third Schedule; they sit in Articles 60 and 69.
+- In Article 14, "equality before law" is **British**, while "equal protection of laws" is **American**. Residuary powers come from **Canada**.
 
 ## Exam corner
 
@@ -211,7 +218,7 @@ Mains (GS Paper 2): the Preamble as a blueprint (69th, 7 marks); the making and 
 
 *Intro (about 45 words, write it like this):* "Between December 1946 and November 1949 an indirectly elected Constituent Assembly, led by Rajendra Prasad, with B. R. Ambedkar chairing its Drafting Committee, wrote the world's longest constitution. It borrowed openly from the 1935 Act and a dozen countries. Was it merely a copy?"
 
-- *Making (90):* Cabinet Mission Plan, 389 → 299, Objectives Resolution; ◆ Sinha, Prasad.
+- *Making (90):* Cabinet Mission Plan, 389 seats cut to 299, Objectives Resolution; ◆ Sinha, Prasad.
 - *Borrowed (110):* the 1935 Act; Britain, USA, Ireland, Canada; a short table.
 - *Adapted (110):* adult franchise at once, untouchability abolished; Ambedkar's defence.
 - *It lives (60):* ◆ Ninth Schedule from Bihar's land reform; Berubari to Kesavananda.
@@ -237,20 +244,25 @@ Mains (GS Paper 2): the Preamble as a blueprint (69th, 7 marks); the making and 
 
 | When | What | Remember |
 |---|---|---|
-| ★ 9 · 11 Dec 1946 | First sitting · president | ◆ **Sinha** (provisional) · ◆ **Prasad** |
-| 13 Dec 1946 | Objectives Resolution | **Nehru**; became the Preamble · Cabinet Mission Plan: 389 seats, indirect |
+| 16 May 1946 | Cabinet Mission Plan | 389 seats, indirectly elected |
+| ★ 9 · 11 Dec 1946 | First sitting · president elected | ◆ **Sinha** (provisional chairman) · ◆ **Prasad** (president) |
+| 13 Dec 1946 | Objectives Resolution | **Nehru**; became the Preamble |
 | ★ 22 Jul 1947 | National flag adopted | 3:2, 24 spokes |
 | ★ 29 Aug 1947 | Drafting Committee | **Ambedkar**, 7 members |
-| ★ 26 Nov 1949 · 26 Jan 1950 | Adopted · in force | 395 articles, 8 schedules · Purna Swaraj Day |
+| ★ 26 Nov 1949 · 26 Jan 1950 | Adopted · in force | 395 articles, 8 schedules · 26 Jan was Purna Swaraj Day |
 | ★ Time taken | 1946–1949 | **2 years, 11 months, 18 days** |
-| ★ Sources | Borrowed features | **USA**: fundamental rights · **Ireland**: Directive Principles · **Britain**: parliamentary system · **1935 Act**: the frame |
+| ★ Sources | Borrowed features | **USA**: fundamental rights · **Ireland**: Directive Principles<br>**Britain**: parliamentary system · **1935 Act**: the basic frame |
 | ★ 1960 · 1973 | Preamble cases | Berubari: not part · **Kesavananda: part** · (LIC 1995: integral) |
 | ★ 1976 | 42nd Amendment | **Socialist, secular, integrity** |
 | ★ 5th · 6th | Tribal schedules | **Scheduled areas** · **Assam, Meghalaya, Tripura, Mizoram** |
-| ★ 9th · 10th | 1951 · 1985 | ◆ **1st Amdt**, Bihar Land Reforms Act · **52nd**: anti-defection |
-| 11th · 12th · 8th | 1992 · 1992 · 22 languages | 73rd: panchayats · 74th: municipalities · ◆ Maithili (2003) |
+| ★ 9th · 10th | 1951 · 1985 | ◆ **1st Amendment**, Bihar Land Reforms Act · **52nd**: anti-defection |
+| 11th · 12th | both 1992 | 73rd: panchayats · 74th: municipalities |
+| 8th | 22 languages | ◆ Maithili added by the 92nd (2003) |
 
-**Mnemonics:** the twelve schedules, "**TEARS OF OLD PM**": Territories, Emoluments, Affirmations (oaths), Rajya Sabha, Scheduled areas, Other (north-east) tribal areas, Federal lists, Official languages, Land reforms, Defection, Panchayats, Municipalities · the 42nd's words, "**S-S-I**" · the Preamble's goals in order, "**J-L-E-F**": Justice, Liberty, Equality, Fraternity.
+**Mnemonics:**
+
+- The twelve schedules, "**TEARS OF OLD PM**": Territories, Emoluments (salaries), Affirmations (oaths), Rajya Sabha, Scheduled areas, Other (north-east) tribal areas, Federal lists, Official languages, Land reforms, Defection, Panchayats, Municipalities.
+- The 42nd's three words, "**S-S-I**": Socialist, Secular, Integrity. The Preamble's goals in order, "**J-L-E-F**": Justice, Liberty, Equality, Fraternity.
 
 **Review** (cover the right-hand column and recall each row): ☐ next day · ☐ 1 week · ☐ 1 month
 
