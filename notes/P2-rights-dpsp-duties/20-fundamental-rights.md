@@ -28,13 +28,13 @@
 
 Colonial rule taught Indians what it means to have no rights a court will enforce. The Rowlatt Act of 1919 allowed detention without trial; nationalists answered with charters of rights in the Nehru Report (1928) and the Karachi resolution (1931). Following the American Bill of Rights, the framers made the rights **justiciable**: a person could go to court if the state broke them. Unlike the American version, most came with their limits written in, such as public order for free speech.
 
-Part III (Articles 12–35) binds the **"State"**: governments, legislatures, local bodies and other public authorities. Article 13 makes any law that breaks a Fundamental Right void, a root of judicial review. Some rights belong to everyone on Indian soil, such as the right to life and Article 14's equality before law, a British phrase paired with the American "equal protection of the laws". Others, such as the six freedoms of Article 19, belong to citizens only.
+Part III (Articles 12–35) binds the **"State"**: governments, legislatures, local bodies and other public authorities. Article 13 makes void any law that breaks a Fundamental Right. This is a root of judicial review. Some rights belong to everyone on Indian soil, such as the right to life and equality before law (Article 14). That phrase is British; Article 14 pairs it with the American "equal protection of the laws". Others, such as the six freedoms of Article 19, belong to citizens only.
 
 A right is worth only its remedy. **Article 32** lets a person go straight to the Supreme Court, which can issue five **writs**, from habeas corpus to quo warranto. Ambedkar called it "the very soul of the Constitution and the very heart of it" (9 December 1948). Article 226 gives the High Courts the same writs, "for any other purpose" too.
 
-At first the court read the rights narrowly. In *A. K. Gopalan* (1950) it held that "procedure established by law" in Article 21 meant any procedure a legislature enacted, fair or not. In *ADM Jabalpur* (1976), during the Emergency, it held that a detainee could not even seek habeas corpus. The backlash shaped today's law. The **44th Amendment (1978)** made Articles 20 and 21 unsuspendable, and in **Maneka Gandhi (1978)** the court held that any procedure taking life or liberty must be "fair, just and reasonable".
+At first the court read the rights narrowly. In *A. K. Gopalan* (1950) it held that "procedure established by law" in Article 21 meant any procedure a legislature enacted, fair or not. In *ADM Jabalpur* (1976), during the Emergency, it held that a detainee could not even seek habeas corpus. The backlash shaped today's law. The **44th Amendment (1978)** made Articles 20 and 21 unsuspendable, even in an emergency. In **Maneka Gandhi (1978)** the court held that any procedure taking life or liberty must be "fair, just and reasonable".
 
-From then on Article 21 grew, and Bihar supplied early cases. In *Hussainara Khatoon* (1979) the court found undertrials held in Bihar's jails longer than the sentences they could have received, and read a **right to speedy trial** into Article 21; the petition is often called India's first PIL. Legal aid, livelihood and a clean environment followed. In 2002 the 86th Amendment added Article 21A, free and compulsory education for children aged 6 to 14. In **Puttaswamy (2017)** nine judges unanimously held privacy to be a Fundamental Right; in October 2026 the court said the same of internet access.
+From then on Article 21 grew, and Bihar supplied early cases. In *Hussainara Khatoon* (1979) the court found Bihar's undertrials (prisoners awaiting trial) jailed longer than their possible sentences. So the court read a **right to speedy trial** into Article 21. The petition is often called India's first public interest litigation (PIL). Legal aid, livelihood and a clean environment followed. In 2002 the 86th Amendment added Article 21A, free and compulsory education for children aged 6 to 14. In **Puttaswamy (2017)** nine judges unanimously held privacy to be a Fundamental Right; in October 2026 the court said the same of internet access.
 
 One right was taken away. Zamindars had used the right to property against land reform, starting with Bihar's law in 1951; the 44th Amendment removed it from Part III, and it survives as **Article 300A**, a constitutional right that is not a Fundamental Right.
 
@@ -106,7 +106,7 @@ Left to right: the rights, the courts, and the emergency switch.
 <text x="150" y="20" font-weight="bold">1976</text><text x="150" y="34">ADM Jabalpur</text>
 <text x="245" y="20" font-weight="bold">1978</text><text x="245" y="34">Maneka · 44th</text>
 <text x="340" y="20" font-weight="bold">1979</text><text x="340" y="34">◆ Hussainara</text>
-<text x="435" y="20" font-weight="bold">2002</text><text x="435" y="34">86th Amdt</text>
+<text x="435" y="20" font-weight="bold">2002</text><text x="435" y="34">86th Amendment</text>
 <text x="530" y="20" font-weight="bold">2017</text><text x="530" y="34">Puttaswamy</text>
 <text x="628" y="20" font-weight="bold">2026</text><text x="628" y="34">internet ⚠️</text>
 <text x="55" y="62">any law's</text><text x="55" y="75">procedure</text>
@@ -127,22 +127,28 @@ Left to right: the rights, the courts, and the emergency switch.
 
 ### 1. The frame: who is bound, who can claim · Prelims ×1
 
-- ★ **Art 12:** the **"State"** = Union and state governments and legislatures, local bodies, "other authorities" (e.g. LIC, ONGC). **Art 13:** laws breaking Fundamental Rights are **void**, the basis of judicial review.
-- ★ **Citizens only: Arts 15, 16, 19, 29, 30.** Everyone, foreigners included: **14, 20, 21, 21A, 22, 23–28** (Art 22's safeguards exclude enemy aliens).
-- **Arts 33–35:** armed forces and police · martial law · laws by Parliament only.
+- ★ **Who is bound:** the **"State"** (Art 12). It means the Union and state governments and legislatures, local bodies and "other authorities", such as LIC and ONGC (public corporations).
+- **What happens to a bad law:** a law that breaks a Fundamental Right is **void** (Art 13). This is the basis of judicial review.
+- ★ **Who can claim:** **citizens only for Arts 15, 16, 19, 29, 30.** Everyone, foreigners included, for **14, 20, 21, 21A, 22, 23–28**. But Art 22's arrest safeguards exclude enemy aliens (citizens of an enemy country).
+- **Special cases (Arts 33–35):** Parliament may limit the rights of the armed forces and police, and rights during martial law (military rule). Some of these laws only Parliament can make.
 
 ### 2. Right to equality, Arts 14–18 · Prelims ×2, Mains ×1
 
+<div style="break-inside: avoid">
+
 | Article | What it says |
 |---|---|
-| ★ 14 | **Equality before law** (Britain) and **equal protection of the laws** (USA); reasonable classification allowed |
-| 15 | No discrimination on religion, race, caste, sex, birthplace · 15(4) backward classes (**1st, 1951**) · 15(6) EWS |
-| 16 | Equal opportunity in public jobs · 16(4) backward classes · 16(4A) SC/ST promotions · 16(6) EWS |
+| ★ 14 | **Equality before law** (Britain) and **equal protection of the laws** (USA). Reasonable classification (treating unlike groups differently) is allowed |
+| 15 | No discrimination on religion, race, caste, sex or birthplace. Exceptions: 15(4) for backward classes (**1st Amendment, 1951**); 15(6) for EWS (Economically Weaker Sections) |
+| 16 | Equal opportunity in public jobs. Reservation: 16(4) for backward classes, 16(4A) for promotions of Scheduled Castes and Tribes (SC/ST), 16(6) for EWS |
 | ★ 17 | **Untouchability abolished**; practising it is an offence (Protection of Civil Rights Act, 1955) |
 | 18 | Titles abolished (not military or academic); Bharat Ratna is not a title (1996) |
 
-- **Reservation:** *Indra Sawhney* (1992): **50% ceiling** · EWS upheld (2022) · SCs may be sub-classified (2024).
-- **Gender:** *Handbook on Combating Gender Stereotypes*, **16 Aug 2023** (CJI **D. Y. Chandrachud**): "street sexual harassment", not "eve teasing". Called "too Harvard-oriented" by CJI Surya Kant (Feb 2026); not withdrawn.
+</div>
+
+- **Reservation:** *Indra Sawhney* (1992) set a **50% ceiling**. The EWS quota was upheld (2022), and SCs may be sub-classified (2024).
+- **Gender:** the *Handbook on Combating Gender Stereotypes* came out on **16 Aug 2023**, under Chief Justice of India (CJI) **D. Y. Chandrachud**. It says "street sexual harassment", not "eve teasing".
+- **Its critics:** CJI Surya Kant called it "too Harvard-oriented" (Feb 2026), but it has not been withdrawn.
 
 ### 3. Right to freedom, Arts 19–22, and Article 21 · Prelims ×1
 
@@ -150,23 +156,25 @@ Left to right: the rights, the courts, and the emergency switch.
 
 | Article | What it says |
 |---|---|
-| 19(1) | ★ **Six freedoms, citizens only:** (a) speech (b) peaceful assembly (c) associations, unions, co-operatives (97th, 2011) (d) movement (e) residence (g) profession, trade. (f) property: deleted 1978 |
+| 19(1) | ★ **Six freedoms, citizens only:** (a) speech (b) peaceful assembly (c) associations, unions, co-operatives (97th Amendment, 2011) (d) movement (e) residence (g) profession, trade. (f) property: deleted 1978 |
 | 19(2‑6) | Only **"reasonable restrictions"** by law, e.g. security, public order, decency, defamation |
-| 20 | No retrospective criminal law · no **double jeopardy** · no forced self-incrimination |
-| 21A | ★ **Free and compulsory education, ages 6–14** (**86th, 2002**); the RTE Act, 2009 implements it |
-| 22 | Arrest: grounds, a lawyer, a magistrate within **24 hours**; not for enemy aliens or preventive detention |
+| 20 | No criminal law with retrospective effect. No **double jeopardy** (being tried and punished twice for one offence). No forced self-incrimination (testifying against oneself) |
+| 21A | ★ **Free and compulsory education, ages 6–14** (**86th Amendment, 2002**). The Right to Education (RTE) Act, 2009 implements it |
+| 22 | On arrest: the grounds, a lawyer, and a magistrate within **24 hours**. Not for enemy aliens or preventive detention (holding someone to prevent a crime) |
 
 </div>
 
-- ★ **Art 21 cases:** *Gopalan* (1950): any enacted procedure · ***Maneka Gandhi*** (**1978**): **"fair, just and reasonable"** · ***Puttaswamy*** (**24 Aug 2017**): **privacy is a Fundamental Right**, 9:0.
-- **Art 21 also covers:** speedy trial (◆ 1979) · legal aid · livelihood (*Olga Tellis*, 1985) · dying with dignity (2018) · internet access (*Anuradha Bhasin*, 2020, under Art 19; a 2026 ruling under Art 21 rests on one report ⚠️).
+- ★ **Art 21 cases:** *Gopalan* (1950) accepted any enacted procedure. ***Maneka Gandhi*** (**1978**) required it to be **"fair, just and reasonable"**. ***Puttaswamy*** (**24 Aug 2017**) held **privacy is a Fundamental Right**, 9:0.
+- **Art 21 also covers** speedy trial (◆ 1979), legal aid, livelihood (*Olga Tellis*, 1985) and dying with dignity (2018).
+- **Internet access:** *Anuradha Bhasin* (2020) placed it under Art 19. A 2026 ruling under Art 21 rests on one report ⚠️.
 
 ### 4. Exploitation, religion, culture, property: Arts 23–30 · no PYQ yet
 
-- **23 · 24:** no trafficking, *begar* or forced labour · no child **under 14** in factories, mines or hazardous work.
-- **25–28:** profess, practise, propagate religion, subject to public order, morality, health · no religious tax · no religious teaching where the state **wholly funds** the institution.
-- **29 · 30:** citizens may conserve their language, script, culture · religious and linguistic **minorities** may run their own educational institutions.
-- ★ **Property:** Arts 19(1)(f) and 31 deleted by the **44th (1978)** → **Art 300A**: no deprivation "save by authority of law"; enforced through Art 226, not Art 32.
+- **Against exploitation (23, 24):** no trafficking, *begar* (unpaid forced work) or other forced labour. No child **under 14** works in factories, mines or hazardous jobs.
+- **Religion (25–28):** everyone may profess, practise and propagate religion, subject to public order, morality and health. There is no religious tax.
+- **Religious teaching:** none in an institution the state **wholly funds**.
+- **Culture and education (29, 30):** citizens may conserve their language, script and culture. Religious and linguistic **minorities** may run their own educational institutions.
+- ★ **Property:** the **44th Amendment (1978)** deleted Arts 19(1)(f) and 31. Property is now under **Art 300A**: no one loses it "save by authority of law" (except under a law). It is enforced through Art 226, not Art 32.
 
 ### 5. Remedies: Article 32, the writs, Article 226, emergencies · Prelims ×2, Mains ×2
 
@@ -174,17 +182,17 @@ Left to right: the rights, the courts, and the emergency switch.
 
 | ★ Writ ("literally") | Use |
 |---|---|
-| **Habeas corpus** ("have the body") | Produce a detained person; lies against anyone, even private persons |
-| **Mandamus** ("we command") | Make a public authority do its duty; not the President, a Governor, a private person |
+| **Habeas corpus** ("have the body") | Produce a detained person in court. Issued against anyone, even private persons |
+| **Mandamus** ("we command") | Make a public authority do its duty. Not against the President, a Governor or a private person |
 | **Prohibition** ("to forbid") | **Stop** a lower court from hearing a case beyond its jurisdiction |
 | **Certiorari** ("to be certified") | **Quash** an order already passed without jurisdiction |
 | **Quo warranto** ("by what authority") | Make a public office-holder show their right to it |
 
 </div>
 
-- **Art 32 vs 226:** 32 is **itself a Fundamental Right**; 226 is discretionary but wider: **other legal rights** too.
-- ★ Art 32: **"the very soul of the Constitution and the very heart of it"** (Ambedkar, 9 Dec 1948); Arts 32, 226 are basic structure (1997).
-- ★ **Emergency:** **Art 358**: for **war or external aggression**, Art 19 is suspended automatically. **Art 359**: a President's order suspends court enforcement of named rights. Since the 44th, **never Arts 20 and 21**.
+- **Art 32 vs 226:** Art 32 is **itself a Fundamental Right**. Art 226 is discretionary but wider: it covers **other legal rights** too.
+- ★ **Ambedkar on Art 32:** **"the very soul of the Constitution and the very heart of it"** (9 Dec 1948). Arts 32 and 226 are part of the basic structure (1997).
+- ★ **Emergency:** in **war or external aggression**, Art 19 is suspended automatically (**Art 358**). Under **Art 359**, a President's order suspends court enforcement of named rights. Since the 44th Amendment, **never Arts 20 and 21**.
 
 ### 6. ◆ Bihar and Fundamental Rights
 
@@ -192,13 +200,13 @@ Left to right: the rights, the courts, and the emergency switch.
 
 | Year | Case or event | Right |
 |---|---|---|
-| 1951 | ◆ *Kameshwar Singh*: Patna HC voids Bihar's zamindari law | Art 14 → 1st Amdt |
-| 1978 | ◆ **Karpoori Thakur formula**: 26% (12% EBC, 8% BC, 3% women, 3% poor) | Art 16(4) |
+| 1951 | ◆ *Kameshwar Singh*: Patna High Court voids Bihar's zamindari law | Art 14; led to the 1st Amendment |
+| 1978 | ◆ **Karpoori Thakur formula**: 26% quota. Split: 12% EBC (Extremely Backward Classes), 8% BC (Backward Classes), 3% women, 3% poor | Art 16(4) |
 | 1979 | ◆ *Hussainara Khatoon v. Home Secretary, State of Bihar* | Speedy trial, PIL |
 | 1981 | ◆ *Khatri v. State of Bihar*: Bhagalpur undertrials blinded by police | Free legal aid |
 | 1983 | ◆ *Rudul Sah v. State of Bihar*: jailed 14 years after acquittal | Compensation |
-| 2023 | ◆ Patna HC upholds the **caste survey** (1 Aug); EBC 36.01%, SC 19.65% | Privacy · 16(4) |
-| 2024 | ◆ Patna HC (20 Jun) voids quotas raised **from 50% to 65%** | Arts 14–16 |
+| 2023 | ◆ Patna High Court upholds the **caste survey** (1 Aug). Survey shares: EBC 36.01%, SC 19.65% | Privacy, 16(4) |
+| 2024 | ◆ Patna High Court (20 Jun) voids quotas raised **from 50% to 65%** | Arts 14–16 |
 
 </div>
 
@@ -206,16 +214,16 @@ Left to right: the rights, the courts, and the emergency switch.
 
 ## Traps and don't-confuse
 
-- **Art 32 is itself a Fundamental Right; Art 226 is not**, yet 226 is wider.
-- **Art 358**: only Art 19, only war or external aggression, automatic. **Art 359**: by the President's order; never 20, 21.
+- **Art 32 is itself a Fundamental Right; Art 226 is not.** Yet Art 226 is wider, since it covers other legal rights.
+- **Art 358** suspends only Art 19, only in war or external aggression, and automatically. **Art 359** needs the President's order and never covers Arts 20 and 21.
 - **Prohibition** stops a pending case; **certiorari** quashes a decided one.
 - **Property** went with the **44th** (1978), not the 42nd. **Art 21A** came by the **86th** (2002); the RTE Act (2009) only implements it.
 
 ## Exam corner
 
 ### Why this matters
-Mains: Art 32 (70th GS2), writs (71st GS2), gender stereotypes (69th GS1).
-Prelims: only seven questions so far (68th–71st); five are below, two on borrowed sources left out.
+Mains: Art 32 (70th, General Studies Paper 2), writs (71st, GS2), gender stereotypes (69th, GS1).
+Prelims: only seven questions so far (68th–71st). Five are below; two on the Constitution's borrowed sources are left out.
 
 ### PYQs as real MCQs (answers on the last page)
 
@@ -301,14 +309,14 @@ Prelims: only seven questions so far (68th–71st); five are below, two on borro
 
 | Topic | Remember |
 |---|---|
-| Frame | ★ Art 12 "State" · Art 13 void laws (judicial review) · ★ citizens only: **15, 16, 19, 29, 30** |
-| Equality 14–18 | ★ 14 (Britain + USA) · 15(4), 16(4) reservation · ★ **17 untouchability** · 18 titles · Indra Sawhney 1992 (50%) · gender Handbook, 16 Aug 2023 |
-| Freedom 19–22 | ★ **19: six freedoms**, reasonable restrictions · 20 · 21 · ★ **21A (86th, 2002)** · 22 (24 hours) |
+| Frame | ★ Art 12: the "State" is bound. Art 13: rights-breaking laws are void (judicial review). ★ Citizens only: **15, 16, 19, 29, 30** |
+| Equality 14–18 | ★ 14: British and US phrases. Reservation: 15(4), 16(4), capped at 50% (Indra Sawhney 1992). ★ **17: untouchability** abolished; 18: titles. Gender Handbook: 16 Aug 2023 |
+| Freedom 19–22 | ★ **19: six freedoms**, with reasonable restrictions. ★ **21A: school, 6–14 (86th, 2002)**. 22: magistrate within 24 hours |
 | Article 21 | Gopalan 1950 → ADM Jabalpur 1976 → ★ **Maneka 1978** → ◆ Hussainara 1979 → ★ **Puttaswamy 2017** → internet 2026 ⚠️ |
-| 23–30 · property | 23 forced labour · 24 under 14 · 25–28 religion · 29–30 minorities · ★ **44th (1978) → Art 300A** |
+| 23–30, property | 23–24: no forced labour, no child labour under 14. 25–28: religion; 29–30: minorities. ★ **44th (1978) → Art 300A** |
 | Remedies | ★ **Art 32 "heart and soul"** · ★ five writs · Art 226 wider |
 | Emergency | ★ **358** (Art 19, war/aggression, automatic) · **359** (order) · never 20, 21 |
-| ◆ Bihar | Kameshwar Singh 1951 · Karpoori Thakur 1978 · Hussainara 1979 · Khatri 1981 · Rudul Sah 1983 · survey 2023 · 65% struck 2024 |
+| ◆ Bihar | Cases: Kameshwar Singh 1951, Hussainara 1979, Khatri 1981, Rudul Sah 1983. Quotas: Karpoori Thakur 1978; caste survey 2023; 65% struck down 2024 |
 
 **Mnemonics:** Art 19's six freedoms = "**SAAM RP**": Speech, Assembly, Association, Movement, Residence, Profession. · Five writs = "**Have My Pen, Copy Quickly**": Habeas corpus, Mandamus, Prohibition, Certiorari, Quo warranto.
 
