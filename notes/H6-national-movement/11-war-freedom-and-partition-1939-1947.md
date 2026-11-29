@@ -30,13 +30,13 @@ In September 1939 the Viceroy, Linlithgow, declared India at war with Germany wi
 
 Unwilling to help Hitler with a mass movement, Gandhi chose a symbolic protest: **Individual Satyagraha**. From 17 October 1940 chosen people made anti-war speeches and courted arrest. The first was **Vinoba Bhave, at Pavnar** near Wardha; the second was Nehru.
 
-With Japan at India's door, Britain sent Stafford Cripps in March 1942. He offered dominion status after the war, but **any province could opt out**, which opened a door to Pakistan. Gandhi called it a **"post-dated cheque"**, and both the Congress and the League said no.
+With Japan at India's door, Britain sent Stafford Cripps in March 1942. He offered dominion status (self-rule under the British Crown) after the war, but **any province could opt out**, which opened a door to Pakistan. Gandhi called it a **"post-dated cheque"**, and both the Congress and the League said no.
 
-On 8 August 1942, at Gowalia Tank in Bombay, the Congress passed the **Quit India** resolution, and Gandhi gave the country one mantra: **"Do or Die"**. By morning every leader was in jail, but the people rose anyway. They tore up railway lines and attacked police stations, and at Ballia, Tamluk, Satara and Talcher they set up parallel governments. The League stayed out; Jinnah's answer was "Divide and Quit".
+On 8 August 1942, at Gowalia Tank in Bombay, the Congress passed the **Quit India** resolution. Gandhi gave the country one mantra: **"Do or Die"**. By morning every leader was in jail, but the people rose anyway. They tore up railway lines and attacked police stations, and at Ballia, Tamluk, Satara and Talcher they set up parallel governments. The League stayed out; Jinnah's answer was "Divide and Quit".
 
-Bihar, with eastern UP, rose hardest of all. On 11 August seven students were shot dead as they tried to hoist the tricolour on the **Patna Secretariat**. In November **Jayaprakash Narayan** climbed over the wall of Hazaribagh jail and went underground, training guerrilla squads, the Azad Dasta, from bases in Nepal.
+Bihar, with eastern UP, rose hardest of all. On 11 August seven students were shot dead as they tried to hoist the tricolour on the **Patna Secretariat**. In November **Jayaprakash Narayan** (JP) climbed over the wall of Hazaribagh jail and went underground, training guerrilla squads, the Azad Dasta, from bases in Nepal.
 
-Subhas Chandra Bose took another road. He escaped house arrest in Calcutta in January 1941 and reached Germany, then Japanese-held Asia. On 21 October 1943, in **Singapore**, he proclaimed the **Provisional Government of Free India** (Azad Hind), which nine Axis-aligned countries recognised, and led the Indian National Army towards India: "Delhi Chalo". It was beaten at Imphal. But when Britain tried three INA officers, a Hindu, a Muslim and a Sikh, at the Red Fort in 1945, the whole country stood behind them, and in February 1946 the navy's ratings mutinied in Bombay. Britain could no longer count on Indian soldiers.
+Subhas Chandra Bose took another road. He escaped house arrest in Calcutta in January 1941 and reached Germany, then Japanese-held Asia. On 21 October 1943, in **Singapore**, he proclaimed the **Provisional Government of Free India** (Azad Hind). Nine Axis-aligned countries recognised it. He led the Indian National Army (INA) towards India: "Delhi Chalo". It was beaten at Imphal. In 1945 Britain tried three INA officers, a Hindu, a Muslim and a Sikh, at the Red Fort. The whole country stood behind them. In February 1946 the navy's ratings (sailors below officer rank) mutinied in Bombay. Britain could no longer count on Indian soldiers.
 
 Britain, broke after the war, was ready to go. In 1946 a **Cabinet Mission** of three ministers, Pethick-Lawrence, Cripps and Alexander, came to plan the transfer of power. It rejected a full Pakistan and proposed a loose union, but the two sides read it differently. The League called **Direct Action** on 16 August 1946, and Calcutta, then Noakhali and Bihar, saw mass killing.
 
@@ -74,7 +74,7 @@ Two lanes forced Britain out; the third decided that it left two countries.
 <text x="233" y="116">Bose escapes, Jan 1941</text>
 <text x="329" y="144" font-weight="bold">Azad Hind, Oct 1943</text>
 <text x="420" y="116">INA trials, Nov 1945</text>
-<text x="470" y="144">RIN mutiny, Feb 1946</text>
+<text x="470" y="144">Navy mutiny, Feb 1946</text>
 <text x="186" y="194">Lahore Resolution, Mar 1940</text>
 <text x="337" y="222">"Divide and Quit", Dec 1943</text>
 <text x="408" y="194">Simla fails, 1945</text>
@@ -108,9 +108,9 @@ Two lanes forced Britain out; the third decided that it left two countries.
 
 | Event | Remember |
 |---|---|
-| Lahore, 23 Mar 1940 | The League's **Pakistan Resolution** |
-| ★ Individual Satyagraha | From 17 Oct 1940, symbolic. First **Vinoba Bhave at Pavnar** (Wardha, Maharashtra), then Nehru (68th) |
-| ★ Cripps, Mar 1942 | Dominion after the war, but **provinces could opt out**. Gandhi: a "post-dated cheque" |
+| Lahore, 23 Mar 1940 | The Muslim League passed its **Pakistan Resolution**. |
+| ★ Individual Satyagraha | The symbolic protest began on 17 Oct 1940. **Vinoba Bhave** went first, **at Pavnar** (Wardha, Maharashtra). Nehru was second. |
+| ★ Cripps, Mar 1942 | Cripps offered dominion status after the war, but **provinces could opt out** (stay outside the Union). Gandhi called it a "post-dated cheque". |
 
 </div>
 
@@ -120,21 +120,21 @@ Two lanes forced Britain out; the third decided that it left two countries.
 
 | Event | Remember |
 |---|---|
-| ★ 8 Aug 1942 | **Gowalia Tank, Bombay**. Gandhi: **"Do or Die"**, "We shall either free India or die in the attempt" (70th, 71st) |
-| 9 Aug | Leaders jailed (Gandhi: **Aga Khan Palace**, Pune); **Aruna Asaf Ali** hoisted the flag; **Usha Mehta**'s secret radio |
-| ★ Jinnah's reply | **"Divide and Quit"** (71st), Karachi, Dec 1943 ⚠️. League, Mahasabha and Communists stayed out |
+| ★ 8 Aug 1942 | The Congress passed the resolution at **Gowalia Tank, Bombay**. Gandhi's call was **"Do or Die"**: "We shall either free India or die in the attempt". |
+| 9 Aug | Leaders were jailed; Gandhi was held at the **Aga Khan Palace**, Pune. **Aruna Asaf Ali** hoisted the flag. **Usha Mehta** ran a secret radio. |
+| ★ Jinnah's reply | Jinnah answered with **"Divide and Quit"** at Karachi, Dec 1943 ⚠️. The League, the Hindu Mahasabha and the Communists stayed out. |
 
 </div>
 
 <div style="break-inside: avoid">
 
-★ **Parallel governments** (70th):
+★ **Parallel governments** (rebel-run local administrations):
 
 | Place | Name, leader |
 |---|---|
-| **Ballia** (UP) | Chittu Pande, Aug 1942: the first, about a week |
+| **Ballia** (UP) | Chittu Pande led the first, in Aug 1942. It lasted about a week. |
 | **Tamluk** (Bengal) | **Jatiya Sarkar**, 1942–44 |
-| **Satara** (Maharashtra) | **Prati Sarkar**, 1943–45, the longest; Nana Patil |
+| **Satara** (Maharashtra) | **Prati Sarkar**, led by Nana Patil, 1943–45: the longest |
 | **Talcher** (Orissa) | **Praja Mandal** |
 
 </div>
@@ -145,16 +145,16 @@ Two lanes forced Britain out; the third decided that it left two countries.
 
 | When | Event |
 |---|---|
-| Jan 1941 | Bose escapes house arrest in Calcutta → Kabul → Germany |
-| ★ 21 Oct 1943 | **Azad Hind** government, **Singapore**; recognised by **9** countries (70th) |
-| Aug 1945 | Bose reported killed in an air crash ⚠️ disputed |
-| Nov 1945 | **Red Fort trials**: Shah Nawaz Khan, Prem Sahgal, G. S. Dhillon; defended by **Bhulabhai Desai** |
-| 18 Feb 1946 | **RIN mutiny**, HMIS Talwar, Bombay; **Patel** got the ratings to surrender |
+| Jan 1941 | Bose escaped house arrest in Calcutta. He went through Kabul to Germany. |
+| ★ 21 Oct 1943 | Bose proclaimed the **Azad Hind** (Free India) government in **Singapore**. **Nine** countries recognised it. |
+| Aug 1945 | Bose was reported killed in an air crash. His death is disputed ⚠️. |
+| Nov 1945 | The **Red Fort trials** charged three INA officers: Shah Nawaz Khan, Prem Sahgal and G. S. Dhillon. **Bhulabhai Desai** defended them. |
+| 18 Feb 1946 | Ratings of the **Royal Indian Navy (RIN)** mutinied at HMIS Talwar, Bombay. **Patel** persuaded them to surrender. |
 
 </div>
 
-- **"Delhi Chalo"** (71st), "Jai Hind"; the women's Rani Jhansi Regiment (Lakshmi Swaminathan).
-- **S. A. Dange** was a Communist trade unionist, never INA (70th re-exam).
+- The INA's slogans were **"Delhi Chalo"** (On to Delhi) and "Jai Hind". Its women's unit was the **Rani Jhansi Regiment**, led by Lakshmi Swaminathan.
+- **S. A. Dange** was a Communist trade unionist. He was never part of the INA.
 
 ### 4. Transfer of power and Partition (1945–1947) · Prelims ×7
 
@@ -162,16 +162,16 @@ Two lanes forced Britain out; the third decided that it left two countries.
 
 | Event | Remember |
 |---|---|
-| Simla, 1945 | Failed: **Jinnah** wanted the League alone to name every Muslim |
-| ★ Cabinet Mission, 1946 | **Pethick-Lawrence, Cripps, A. V. Alexander**, to work out the **transfer of power** (68th, 69th). No full Pakistan; provinces in groups A, B, C |
-| ★ 16 Aug 1946 | **Direct Action Day**: the Great Calcutta Killing (70th) |
-| Interim govt, 2 Sep 1946 | Nehru, External Affairs · Patel, Home · ◆ **Rajendra Prasad, Food and Agriculture** (70th re-exam) · from 26 Oct, Liaquat Ali Khan, Finance |
-| ★ Attlee, 20 Feb 1947 | Britain to leave **by June 1948** (68th) |
-| ★ June–Aug 1947 | **3 June Plan**; **Indian Independence Act** (18 Jul): **two dominions** (71st). **Radcliffe** chaired both boundary commissions (68th) |
+| Simla, 1945 | The conference failed because **Jinnah** wanted the League alone to name every Muslim member. |
+| ★ Cabinet Mission, 1946 | Three ministers, **Pethick-Lawrence, Cripps and A. V. Alexander**, came to plan the **transfer of power**. They rejected a full Pakistan and grouped the provinces into A, B and C. |
+| ★ 16 Aug 1946 | The League's **Direct Action Day** led to the Great Calcutta Killing. |
+| Interim government, 2 Sep 1946 | Nehru held External Affairs and Patel held Home. ◆ **Rajendra Prasad** held **Food and Agriculture**. Liaquat Ali Khan held Finance from 26 Oct. |
+| ★ Attlee, 20 Feb 1947 | Britain would leave **by June 1948**. |
+| ★ June–Aug 1947 | The **3 June Plan** came first. The **Indian Independence Act** (18 Jul) created **two dominions**. **Radcliffe** chaired both boundary commissions. |
 
 </div>
 
-Also asked (70th): the national flag was adopted on **22 July 1947**.
+The Constituent Assembly adopted the national flag on **22 July 1947**.
 
 ### 5. Bihar, 1940–1947 · Prelims ×3, Mains ×2
 
@@ -179,13 +179,13 @@ Also asked (70th): the national flag was adopted on **22 July 1947**.
 
 | Event | Remember |
 |---|---|
-| ◆ Ramgarh, 1940 | Congress session (now in Jharkhand); president **Abul Kalam Azad** |
-| ◆ Satyagraha, 1940 | **Shri Krishna Singh** is usually named Bihar's first; the 71st key pairs it with Shyam Narayan Singh ⚠️ |
-| ★ ◆ 11 Aug 1942 | **Patna Secretariat**: **seven students** shot dead hoisting the tricolour. Martyrs' Memorial, foundation laid 15 Aug 1947 |
-| ★ ◆ Nov 1942 | **JP** escaped over the **Hazaribagh** jail wall on Diwali night; his **Azad Dasta** (Nepal) freed him and Lohia from Hanuman Nagar jail, May 1943 |
-| ◆ "Bihar Kesari" | **Shri Krishna Singh** (69th) |
-| ◆ 1946–47 | Bihar riots (Oct–Nov 1946); Gandhi in Bihar, March 1947 |
-| ◆ Dec 1946 | Constituent Assembly: **Sachchidananda Sinha** chaired the first sitting (9 Dec); **Rajendra Prasad** elected president (11 Dec) |
+| ◆ Ramgarh, 1940 | The Congress held its session here (now in Jharkhand). **Abul Kalam Azad** presided. |
+| ◆ Satyagraha, 1940 | **Shri Krishna Singh** is usually named Bihar's first individual satyagrahi. BPSC's key differs ⚠️ (see Traps). |
+| ★ ◆ 11 Aug 1942 | **Seven students** were shot dead hoisting the tricolour on the **Patna Secretariat**. The Martyrs' Memorial's foundation was laid on 15 Aug 1947. |
+| ★ ◆ Nov 1942 | **JP** escaped over the **Hazaribagh** jail wall on Diwali night. In May 1943 his **Azad Dasta** (guerrilla squads based in Nepal) freed him and Lohia from Hanuman Nagar jail. |
+| ◆ "Bihar Kesari" (Lion of Bihar) | The title belongs to **Shri Krishna Singh**. |
+| ◆ 1946–47 | Riots struck Bihar in Oct–Nov 1946. Gandhi was in Bihar in March 1947. |
+| ◆ Dec 1946 | **Sachchidananda Sinha** chaired the Constituent Assembly's first sitting (9 Dec). **Rajendra Prasad** was elected president (11 Dec). |
 
 </div>
 
@@ -193,8 +193,8 @@ The seven (spellings vary): Umakant Prasad Sinha, Ramanand Singh, Satish Prasad 
 
 ### 6. Also asked: princely states and the Bombay Plan · Prelims ×2
 
-- The **Praja Mandal** movement was the princely states' parallel struggle (68th).
-- **Bombay Plan** (1944), by eight industrialists and economists including J. R. D. Tata, G. D. Birla, Lala Shri Ram, Purshottamdas Thakurdas and John Mathai; **not Dhirubhai Ambani** (70th).
+- The **Praja Mandal** movement (people's associations) was the princely states' parallel struggle.
+- Eight industrialists and economists drew up the **Bombay Plan** (1944). They included J. R. D. Tata, G. D. Birla, Lala Shri Ram, Purshottamdas Thakurdas and John Mathai, but **not Dhirubhai Ambani**.
 
 ## Traps and don't-confuse
 
@@ -202,6 +202,7 @@ The seven (spellings vary): Umakant Prasad Sinha, Ramanand Singh, Satish Prasad 
 - "Raiyati Sarkar – Kheda" is **invented** (70th); Kheda was Gandhi's 1918 satyagraha.
 - Azad Hind was a **Provisional** government, not "Provincial"; Tripuri was **1939**: slips that got a 71st question deleted.
 - Cripps came **twice**: 1942, and with the Cabinet Mission, 1946.
+- Most books name **Shri Krishna Singh** Bihar's first individual satyagrahi. The 71st key pairs **Shyam Narayan Singh** with it ⚠️. In the exam, give BPSC's answer.
 
 ## Exam corner
 
@@ -256,7 +257,7 @@ Mains: Bihar in Quit India (70th, 8 marks); JP and Quit India (71st, 6 marks).
 **Long-answer skeleton.** *Why did the British leave India in 1947, and why did freedom come with Partition?* (likely question, not yet asked; 38 marks; about 550 words)
 
 - *Intro (about 60 words, write it like this):* "In 1939 Britain took India into a world war without asking a single Indian; eight years later it left in a hurry. Three pressures did it: a people who would no longer obey, soldiers who could no longer be trusted, and a Britain too weak to hold on. A fourth, the communal divide, decided that it left two states."
-- *Body (440 words):* mass pressure (110): Quit India, ◆ Patna, JP · the forces (100): Azad Hind, Red Fort, RIN · British weakness (80) · Partition (150): Lahore, Cripps's opt-out, Direct Action, Mountbatten's haste.
+- *Body (440 words):* mass pressure (110: Quit India, ◆ Patna, JP); the armed forces (100: Azad Hind, Red Fort, navy mutiny); British weakness (80); Partition (150: Lahore, Cripps's opt-out, Direct Action, Mountbatten's haste).
 - *Conclusion (about 50 words, write it like this):* "Indian pressure decided that Britain would go; the League's demand, and Britain's readiness to concede it, decided how. Freedom was the work of the whole people; Partition was the price of a divide that a hurried exit did nothing to heal."
 
 ### Self-test
@@ -283,10 +284,10 @@ Mains: Bihar in Quit India (70th, 8 marks); JP and Quit India (71st, 6 marks).
 | 1939–40 | War · Lahore | Ministries quit · Pakistan demand · ◆ Ramgarh (Azad) |
 | 1940 | Individual Satyagraha | ★ **Vinoba, Pavnar**, 17 Oct; Nehru second |
 | 1942 | Cripps · Quit India | ★ opt-out, "post-dated cheque" · ★ **8 Aug, Gowalia Tank, "Do or Die"** · ★ Ballia, Tamluk, Satara, Talcher |
-| 1942 | ◆ Bihar | ★ **Patna Secretariat, 11 Aug**, seven students · ★ **JP, Hazaribagh** → Azad Dasta |
+| 1942 | ◆ Bihar | ★ **Patna Secretariat, 11 Aug**, seven students · ★ **JP (Jayaprakash), Hazaribagh** → Azad Dasta |
 | 1943 | Azad Hind · Karachi | ★ **21 Oct, Singapore, 9 countries** · ★ Jinnah, **"Divide and Quit"** |
 | 1944–45 | Bombay Plan · Red Fort trials | **Not Dhirubhai** · Shah Nawaz, Sahgal, Dhillon |
-| 1946 | RIN · Cabinet Mission · Direct Action · interim govt | ★ **Pethick-Lawrence, Cripps, Alexander** · ★ **16 Aug** · ◆ Prasad, Food and Agriculture |
+| 1946 | Navy mutiny · Cabinet Mission · Direct Action, interim government | ★ **Pethick-Lawrence, Cripps, Alexander** · ★ **16 Aug** · ◆ Prasad, Food and Agriculture |
 | 1947 | Attlee · 3 June Plan · Act | ★ **by June 1948** · ★ **two dominions**, **Radcliffe** · 15 Aug |
 
 **Mnemonics:** "**Gandhi Does, Bose Drives, Jinnah Divides**": Do or Die, Delhi Chalo, Divide and Quit. · Cabinet Mission = "**PCA**": Pethick-Lawrence, Cripps, Alexander. · Azad Hind's nine = "**3 Axis + Croatia + Japan's 5**": Germany, Italy, Japan; Croatia; Burma, Thailand, Philippines, Manchukuo, Nanjing.
@@ -307,6 +308,8 @@ Spectrum, *A Brief History of Modern India* · Bipan Chandra et al., *India's St
 **From earlier docs:** 1. It had no Indian member. 2. Lahore, 1929, under Jawaharlal Nehru. 3. Dandi, 6 April 1930. 4. The Gandhi-Irwin Pact. 5. Eight of the eleven.
 
 **PYQs (official keys):** 1. B · 2. B (Kheda is 1918) · 3. B · 4. D (c-2 by elimination; most sources name Shri Krishna Singh as Bihar's first satyagrahi ⚠️) · 5. C · 6. A · 7. C · 8. B.
+
+**Where asked:** The 68th asked about Pavnar, the Cabinet Mission's aim, Attlee's date, Radcliffe and Praja Mandal. The 69th asked about the Cabinet Mission and "Bihar Kesari". The 70th asked about "Do or Die", parallel governments, Azad Hind's nine, Direct Action, the flag and the Bombay Plan. Its re-exam asked about Prasad's portfolio and S. A. Dange. The 71st asked about "Do or Die", "Divide and Quit", "Delhi Chalo" and the two dominions.
 
 **Self-test:** 1. A mass movement might have helped the Axis. 2. Any province could opt out. 3. Ballia, Tamluk, Satara, Talcher. 4. Seven students were shot hoisting the tricolour. 5. Over the jail wall on Diwali night; the Azad Dasta. 6. Shah Nawaz Khan, Prem Sahgal, G. S. Dhillon: a Muslim, a Hindu and a Sikh. 7. Pethick-Lawrence, Cripps, Alexander; a full Pakistan. 8. Individual Satyagraha → Cripps → Azad Hind → Direct Action → Attlee. 9. a-3, b-4, c-1, d-2. 10. Sachchidananda Sinha; Rajendra Prasad.
 

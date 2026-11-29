@@ -16,13 +16,13 @@
 
 ## The story (read this first)
 
-In 1857 northern India rose against the East India Company and lost. In 1858 the Crown took over: power moved from the Company to a Secretary of State in London, and the Governor-General became the Viceroy. What followed looked calm. But over the next forty years British rule did four things that, without meaning to, created Indian nationalism.
+In 1857 northern India rose against the East India Company and lost. In 1858 the Crown took over. Power moved from the Company to a Secretary of State in London, and the Governor-General became the Viceroy. What followed looked calm. But over the next forty years British rule did four things that, without meaning to, created Indian nationalism.
 
 It **unified** India. One government, one law and one army now ran the subcontinent, tied together by railways and the telegraph. A Calcutta lawyer could read about a Bombay famine that week, and travel to meet people who felt as he did.
 
-It **educated** a new class. English schools and colleges (Patna got its college in 1863) produced lawyers, teachers and journalists who read British thinkers on liberty and noticed that none of it applied to them. Reformers and scholars who rediscovered India's past gave them **pride in what India had been**.
+It **educated** a new class. English schools and colleges (Patna got its college in 1863) produced lawyers, teachers and journalists. They read British thinkers on liberty and noticed that none of it applied to them. Reformers and scholars who rediscovered India's past gave them **pride in what India had been**.
 
-It **exploited**. Dadabhai Naoroji did the arithmetic: India's wealth flowed to Britain as salaries, pensions, profits and "home charges", while Indians stayed poor and famines killed millions. He called it **the drain**, and gathered his case in *Poverty and Un-British Rule in India* (1901).
+It **exploited**. Dadabhai Naoroji did the arithmetic. India's wealth flowed to Britain as salaries, pensions, profits and "home charges" (London's costs, billed to India). Meanwhile Indians stayed poor and famines killed millions. He called it **the drain**, and gathered his case in *Poverty and Un-British Rule in India* (1901).
 
 It **insulted**. Viceroy Lytton held a lavish Delhi Durbar in 1877 while a famine raged. He gagged Indian-language newspapers with the **Vernacular Press Act (1878)** and disarmed Indians with the Arms Act, which spared Europeans.
 
@@ -30,9 +30,9 @@ His successor Ripon repealed the press law and brought in the **Ilbert Bill (188
 
 <figure class="side" style="width:24%"><img src="img/inc-1885-first-session.jpg" alt=""><figcaption>The first Congress session, Bombay, December 1885</figcaption></figure>
 
-So Indians organised. Associations sprang up in four cities; the strongest was Surendranath Banerjea's Indian Association (1876). Then on **28 December 1885**, 72 delegates met in Bombay and founded the **Indian National Congress**, with W. C. Bonnerjee presiding. A retired British official, A. O. Hume, helped organise it. Was it a British "safety valve" for Indian anger, as Lala Lajpat Rai later charged? Or did Indians use Hume as a harmless-looking front, a "lightning conductor", so the government would not crush it?
+So Indians organised. Associations sprang up in four cities. The strongest was Surendranath Banerjea's Indian Association (1876). Then on **28 December 1885**, 72 delegates met in Bombay and founded the **Indian National Congress**, with W. C. Bonnerjee presiding. A retired British official, A. O. Hume, helped organise it. Was it a British "safety valve" for Indian anger, as Lala Lajpat Rai later charged? Or did Indians use Hume as a harmless-looking front, a "lightning conductor", so the government would not crush it?
 
-The first leaders, the **moderates**, trusted British justice and used petition, prayer and protest. Their real weapon was evidence: the drain theory and R. C. Dutt's economic history showed that India's poverty was *caused* by British rule. They won a little: the 1861 Councils Act had seated a few nominated Indians; the **Indian Councils Act 1892** let members discuss the budget and ask questions, though not vote.
+The first leaders, the **moderates**, trusted British justice and used petition, prayer and protest. Their real weapon was evidence: the drain theory and R. C. Dutt's economic history showed that India's poverty was *caused* by British rule. They won a little. The 1861 Councils Act had seated a few nominated Indians. The **Indian Councils Act 1892** let members discuss the budget and ask questions, though not vote.
 
 By 1905 a younger, angrier generation felt politeness had achieved too little. Then Viceroy Curzon partitioned Bengal, and the movement changed character. That is the next doc.
 
@@ -73,19 +73,26 @@ By 1905 a younger, angrier generation felt politeness had achieved too little. T
 
 ### 1. Why nationalism emerged · Prelims ×1, Mains ×2
 
-Use the picture's four arrows (unified, educated, exploited, insulted) plus Indian factors; both Mains questions (68th, 70th) fit this frame.
+Use the picture's four arrows (unified, educated, exploited, insulted), then add the Indian factors. Both Mains questions (68th, 70th) fit this frame.
 
-- ★ **Drain of wealth**: Naoroji, first set out in London in 1867; famines; ruined crafts.
-- ★ **Rediscovery of India's past**: history rewritten to refute "backward Indians"; pride; a call to struggle (68th).
+- ★ **Drain of wealth**: Naoroji first set out the theory in London in 1867. Exploitation also meant famines and ruined crafts.
+- ★ **Rediscovery of India's past**: Indians rewrote history to refute the British picture of "backward Indians". It gave them pride and a call to struggle.
 
 ### 2. Lytton and Ripon: the push · Prelims ×4
 
+Lytton's measures insulted Indians. Ripon's reforms set off a European backlash, which taught Indians that agitation works.
+
 <div style="break-inside: avoid">
 
-| | Lytton (1876–80): reactionary | Ripon (1880–84): liberal |
+| Viceroy | Measure | What it did |
 |---|---|---|
-| Press | ★ **Vernacular Press Act 1878**, the "Gagging Act": Indian-language papers only | **Repealed it** (1882) |
-| Other | Delhi Durbar, 1 Jan 1877 (Victoria proclaimed Empress) · Arms Act 1878 (licences for Indians only) · ICS age 21 → 19 · Strachey Famine Commission | ★ **Ilbert Bill 1883**: Indian judges could try Europeans. Diluted in 1884: a European could demand a jury, half of it European |
+| **Lytton** (1876–80), reactionary | Delhi Durbar, 1 Jan 1877 | Proclaimed Victoria Empress of India |
+| | ★ **Vernacular Press Act 1878**, the "Gagging Act" | Muzzled Indian-language papers only |
+| | Arms Act 1878 | Made only Indians need a licence for arms |
+| | Indian Civil Service (ICS) | Cut the maximum age for its exam from 21 to 19 |
+| | Strachey Commission | A commission on famine |
+| **Ripon** (1880–84), liberal | Vernacular Press Act | **Repealed it** (1882) |
+| | ★ **Ilbert Bill 1883** | Let Indian judges try Europeans. Diluted in 1884: a European accused could demand a jury, half of it European. |
 
 </div>
 
@@ -105,58 +112,60 @@ Use the picture's four arrows (unified, educated, exploited, insulted) plus Indi
 
 <figure class="side"><img src="img/ao-hume-1889.jpg" alt=""><figcaption>A. O. Hume (1889)</figcaption></figure>
 
-- ★ **28 December 1885, Bombay** (Gokuldas Tejpal Sanskrit College): 72 delegates, organised by A. O. Hume; first president **W. C. Bonnerjee**.
-- ★ Safety-valve theory: the Congress as a British-made outlet for discontent. **Lala Lajpat Rai** used it to attack the moderates (*Young India*, 1916). Asked in the 69th and 71st.
+- ★ **28 December 1885, Bombay**: 72 delegates met at Gokuldas Tejpal Sanskrit College. A. O. Hume organised the meeting, and the first president was **W. C. Bonnerjee**.
+- ★ **Safety-valve theory**: the Congress was a British-made outlet for Indian discontent. **Lala Lajpat Rai** used it to attack the moderates (*Young India*, 1916).
 - **Lightning-conductor view** (historian Bipan Chandra): the founders used Hume as a harmless-looking front.
 - *The Indian Mirror* called the Congress the "nucleus of a future Parliament".
-- Early sessions: 1885 Bombay, Bonnerjee · 1887 Madras, ★ **Badruddin Tyabji**, the first Muslim president · 1888 Allahabad, George Yule, the first British president.
+- Early sessions: Bombay in 1885 under Bonnerjee. At Madras in 1887, ★ **Badruddin Tyabji** became the first Muslim president. At Allahabad in 1888, George Yule became the first British president.
 
 ### 4. The moderates (1885–1905) · Prelims ×3, Mains ×1
 
 <figure class="side"><img src="img/dadabhai-naoroji-1892.jpg" alt=""><figcaption>Dadabhai Naoroji (1892)</figcaption></figure>
 
-- Who and how: Naoroji, Gokhale, Mehta, Banerjea, Ranade, Dutt; ★ the **3 Ps**: petition, prayer, protest.
+- Leaders: Naoroji, Gokhale, Mehta, Banerjea, Ranade and Dutt.
+- Method: ★ the **3 Ps**, petition, prayer and protest.
 
 <div style="break-inside: avoid">
 
 | Achievements | Limits |
 |---|---|
-| **The economic critique of British rule**: Naoroji's *Poverty and Un-British Rule in India* (1901); R. C. Dutt's *Economic History of India* | Narrow base: the educated urban elite |
+| **The economic critique of British rule**: Naoroji's *Poverty and Un-British Rule in India* (1901) and R. C. Dutt's *Economic History of India* | Narrow base: the educated urban elite |
 | Political education and a national platform | Too much faith in British goodwill |
 | The Councils Act 1892 | No mass movement |
 
 </div>
 
-- First critic from within: Aurobindo Ghosh attacked the moderates' "mendicancy" in **"New Lamps for Old"** (*Indu Prakash*, 1893–94).
-- Communal counter-current: **Theodore Beck**, Principal of the MAO College, Aligarh (1883–99), encouraged Muslim separatism.
+- First critic from within: Aurobindo Ghosh attacked the moderates' "mendicancy" (politics of begging) in **"New Lamps for Old"** (*Indu Prakash*, 1893–94).
+- Communal counter-current: **Theodore Beck** encouraged Muslim separatism. He was Principal of the Muhammadan Anglo-Oriental (MAO) College, Aligarh, from 1883 to 1899.
 
 ### 5. Bihar in this period · Prelims ×1, Mains ×4
 
-Bihar was part of the Bengal Presidency until 1912. Mains has asked about Western education in Bihar every year from the 68th to the 71st (a short note in the 71st, 38-markers before); a later doc covers it in full.
+Bihar was part of the Bengal Presidency until 1912. Mains asked about Western education in Bihar every year from the 68th to the 71st. The 71st set a short note; earlier papers set 38-markers. A later doc covers it in full.
 
-- ◆ ★ **Patna College, 1863**: Bihar's oldest college (asked in the 70th re-exam).
-- ◆ **Bihar Bandhu** (1872, Keshav Ram Bhatt): an early Hindi paper; it moved its press from Calcutta to Patna in 1874.
-- ◆ **Bihar Times** (1894 ⚠️, one source says 1903): Sachchidananda Sinha and Mahesh Narayan; it argued for a separate Bihar.
+- ◆ ★ **Patna College, 1863**: Bihar's oldest college.
+- ◆ **Bihar Bandhu** (1872, Keshav Ram Bhatt): an early Hindi paper. It moved its press from Calcutta to Patna in 1874.
+- ◆ **Bihar Times** (1894 ⚠️, one source says 1903): the paper of Sachchidananda Sinha and Mahesh Narayan. It argued for a separate Bihar.
 
 <div style="break-inside: avoid">
 
-### 6. Constitutional steps: 1858 → 1861 → 1892 · Mains ×3
+### 6. Constitutional steps: 1858, 1861, 1892 · Mains ×3
 
-Short notes: 1858 (68th), 1892 (69th), 1861 (70th); the 71st asked 1909 (next doc).
+Mains short notes asked about 1858 (68th), 1892 (69th) and 1861 (70th). The 71st asked about 1909, covered in the next doc.
 
-| | 1858 (Govt of India Act) | ★ 1861 (Councils Act) | ★ 1892 (Councils Act) |
+| | 1858 (Government of India Act) | ★ 1861 (Councils Act) | ★ 1892 (Councils Act) |
 |---|---|---|---|
 | Big idea | **Crown** replaces Company | **Nominate** Indians (advisory only) | **Discuss** the budget (no vote); ask questions (no supplementaries) |
-| Key points | Secretary of State + Council of India (15); Viceroy (Canning first); Queen's Proclamation, Allahabad, 1 Nov 1858 | A few **nominated** non-officials (1862: Raja of Benaras, Maharaja of Patiala, Sir Dinkar Rao); portfolio system; Viceroy's ordinances | Central council: 10–16 additional members; **indirect election** in practice (bodies recommend, Viceroy nominates) |
+| Key points | A Secretary of State, advised by a 15-member Council of India. Canning was the first Viceroy. The Queen's Proclamation was read at Allahabad on 1 Nov 1858. | The Viceroy added a few **nominated** non-official members. In 1862 he named the Raja of Benaras, the Maharaja of Patiala and Sir Dinkar Rao. It recognised the portfolio system (each member ran a department). The Viceroy could issue ordinances (temporary laws without the council). | The central council got 10–16 additional members. In practice this meant **indirect election**: bodies such as universities recommended members, and the Viceroy nominated them. |
 
 </div>
 
 ## Traps and don't-confuse
 
-- **East India Association** (Naoroji, London, 1866) ≠ **Indian Association** (Surendranath Banerjea, Calcutta, 1876).
-- **Safety valve** = critics' view (Lajpat Rai) ≠ **lightning conductor** = Bipan Chandra's reading of the founders.
-- The **Ilbert Bill is Ripon's**, not Lytton's (the 69th's trap).
-- **Royal Titles Act 1876** ≠ **Delhi Durbar, 1 Jan 1877**, where Victoria was proclaimed Empress in India. Asked "under the Royal Titles Act, when?", BPSC's key said **1877**.
+- The **East India Association** was Naoroji's (London, 1866). The **Indian Association** was Surendranath Banerjea's (Calcutta, 1876).
+- The **safety valve** is the critics' view (Lajpat Rai, asked in the 69th and 71st). The **lightning conductor** is Bipan Chandra's reading of the founders.
+- The **Ilbert Bill is Ripon's**, not Lytton's. This was the 69th's trap.
+- The **Royal Titles Act** dates from 1876. Victoria was proclaimed Empress of India at the **Delhi Durbar, 1 Jan 1877**. Asked "under the Royal Titles Act, when?", BPSC's key said **1877**.
+- The 68th tested the rediscovery of the past; the 70th re-exam tested Patna College's year.
 
 ## Exam corner
 
@@ -164,9 +173,11 @@ Short notes: 1858 (68th), 1892 (69th), 1861 (70th); the 71st asked 1909 (next do
 Mains: a constitutional short note every year (68th–71st) and a 38-marker in the 68th, 69th and 70th.
 Prelims: 14 questions in the five papers from the 68th to the 71st (the 70th was held twice).
 
+<div style="break-before: page"></div>
+
 ### PYQs as real MCQs (answers on the last page)
 
-Mark each *sure*, *50-50* or *skip*; with −⅓ marking, only a 50-50 guess pays.
+Mark each *sure*, *50-50* or *skip*; a wrong answer costs a third of a mark, so only a 50-50 guess pays.
 
 <style>.pyq p { break-inside: avoid; }</style>
 <div class="pyq" style="columns: 2; column-gap: 22pt; font-size: 9.5pt">
@@ -235,7 +246,7 @@ Mark each *sure*, *50-50* or *skip*; with −⅓ marking, only a 50-50 guess pay
 
 | Year | What | Remember |
 |---|---|---|
-| 1858 | Govt of India Act | Crown rule · Secretary of State · Viceroy (Canning) |
+| 1858 | Government of India Act | Crown rule · Secretary of State · Viceroy (Canning) |
 | 1861 | ★ Councils Act | **Nominate** Indians · portfolios · ordinances |
 | 1863 | ★ ◆ Patna College | Bihar's oldest college |
 | 1876 | ★ Indian Association | **Surendranath Banerjea**, Calcutta |
