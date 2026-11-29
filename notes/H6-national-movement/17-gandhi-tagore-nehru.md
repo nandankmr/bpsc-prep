@@ -30,15 +30,15 @@ Three men asked one question: once the British are gone, what should India becom
 
 Gandhi found his method in South Africa. In 1906 he led Indians in the Transvaal to break an unjust law openly and accept the punishment. He called it **satyagraha**, holding on to truth: non-violent, and aimed at changing the opponent's heart. In 1909, sailing back from London, he wrote *Hind Swaraj* in Gujarati. It attacked modern civilisation itself: railways, lawyers, doctors, machines. Swaraj, he argued, was not English rule without the English. It was **rule over oneself**. And the means could not be separated from the end: they were "a seed" and "a tree".
 
-From this came his programme. Swadeshi and khadi would make villages self-reliant. Sarvodaya, "the welfare of all", was his name for a Gujarati version of John Ruskin's *Unto This Last* (1908). Trusteeship asked the rich to hold wealth for society. Untouchability had to go, so in 1932 he founded the Harijan Sevak Sangh. Nai Talim, set out at Wardha in 1937, would teach children through a craft.
+From this came his programme. Swadeshi (home-made goods) and khadi (hand-spun cloth) would make villages self-reliant. Sarvodaya, "the welfare of all", was his name for a Gujarati version of John Ruskin's *Unto This Last* (1908). Trusteeship asked the rich to hold wealth for society. Untouchability had to go, so in 1932 he founded the Harijan Sevak Sangh. Nai Talim, set out at Wardha in 1937, would teach children through a craft.
 
-Rabindranath Tagore admired Gandhi, but argued with him. A poet, he won the **Nobel Prize in Literature in 1913** for *Gitanjali*, the first non-European to do so. He feared that nationalism, the worship of the nation, bred war and hatred; his lectures in Japan and America in 1916–17, published as *Nationalism* (1917), said so. His answer was the freedom of the mind. He opened a school at Santiniketan in 1901 and built it into **Visva-Bharati** (1921), a university where East and West would meet. Yet after the Jallianwala Bagh massacre he returned his knighthood (1919).
+Rabindranath Tagore admired Gandhi, but argued with him. A poet, he won the **Nobel Prize in Literature in 1913** for *Gitanjali*, the first non-European to do so. He feared that nationalism, the worship of the nation, bred war and hatred. He said so in lectures in Japan and America in 1916–17, published as *Nationalism* (1917). His answer was the freedom of the mind. He opened a school at Santiniketan in 1901 and built it into **Visva-Bharati** (1921), a university where East and West would meet. Yet after the Jallianwala Bagh massacre he returned his knighthood (1919).
 
-The two disagreed in public. In 1921 Tagore doubted that burning foreign cloth and spinning the charkha could free a people's minds, and Gandhi replied with "The Great Sentinel". After the Bihar earthquake of January 1934, Gandhi called it a punishment for untouchability; Tagore said that tying an earthquake to a sin was unscientific.
+The two disagreed in public. In 1921 Tagore doubted that burning foreign cloth and spinning the charkha (spinning wheel) could free a people's minds. Gandhi replied with "The Great Sentinel". After the Bihar earthquake of January 1934, Gandhi called it a punishment for untouchability. Tagore said that tying an earthquake to a sin was unscientific.
 
-Jawaharlal Nehru, Gandhi's chosen heir, shared Tagore's love of science and the world. In Ahmednagar Fort jail he wrote **The Discovery of India**, which asked Indians to develop a "scientific temper". He believed poverty would be beaten by planning and industry, not by the spinning wheel alone. He chaired the Congress's National Planning Committee in 1938, and as Prime Minister he set up the Planning Commission in 1950. He called the new dams and steel plants "temples of modern India". He wanted a secular state, one that favoured no religion. Abroad he kept India out of both Cold War blocs: **non-alignment**. With China he signed the Panchsheel in 1954, and in 1961 at Belgrade he helped launch the Non-Aligned Movement.
+Jawaharlal Nehru, Gandhi's chosen heir, shared Tagore's love of science and the world. In Ahmednagar Fort jail he wrote **The Discovery of India**, which asked Indians to develop a "scientific temper". He believed poverty would be beaten by planning and industry, not by the spinning wheel alone. He chaired the Congress's National Planning Committee in 1938, and as Prime Minister he set up the Planning Commission in 1950. He called the new dams and steel plants "temples of modern India". He wanted a secular state, one that favoured no religion. Abroad he kept India out of both Cold War blocs: **non-alignment**. With China he signed the Panchsheel (five principles of coexistence) in 1954. In 1961, at Belgrade, he helped launch the Non-Aligned Movement (NAM).
 
-The Constitution shows all three. Its Directive Principles ask for village panchayats and cottage industries, as Gandhi wanted. The anthem is Tagore's *Jana Gana Mana*. And the duty to develop a scientific temper is Nehru's phrase.
+The Constitution shows all three. Its Directive Principles of State Policy (DPSPs) ask for village panchayats and cottage industries, as Gandhi wanted. The anthem is Tagore's *Jana Gana Mana*. And the duty to develop a scientific temper is Nehru's phrase.
 
 > **Close the page and write five lines:** swaraj, Gandhi's programme, Tagore on the nation, two quarrels, Nehru's India.
 
@@ -128,13 +128,13 @@ Each man drew a different India. Solid lines: they argued in public. Dashed line
 | ★ *Hind Swaraj* | Swaraj is **rule over oneself**; modern civilisation is the enemy; means and ends are "**seed**" and "**tree**" | Gujarati, **1909**, on board ship; banned in India, 1910 |
 | Swadeshi, khadi | Use what your neighbourhood makes; spin to make villages self-reliant | Spinners' Association, 1925 |
 | ★ Sarvodaya | "The **welfare of all**" | Gandhi's Gujarati version of **Ruskin's *Unto This Last***, 1908 |
-| Trusteeship | The rich hold wealth **as trustees** for society, not as owners | Socialists called it soft on capital |
+| Trusteeship | The rich hold wealth **as trustees** for society, not as owners | Socialists objected: it left property with the rich |
 | Nai Talim | Basic education **through a productive craft**, in the mother tongue | **Wardha** conference, Oct 1937; Zakir Husain committee |
-| ★ Untouchability | A sin of caste Hindus, to be removed by them | **Harijan Sevak Sangh, 1932** (68th); weekly *Harijan*, 1933 |
+| ★ Untouchability | A sin of caste Hindus, to be removed by them | **Harijan Sevak Sangh, 1932**; weekly *Harijan*, 1933 |
 
 </div>
 
-- Influences: Ruskin, Tolstoy, Thoreau; guru Gokhale. Papers: ***Indian Opinion*** (South Africa, 70th), *Young India*, *Navajivan*, *Harijan*. Slogan: "**Do or Die**", 1942 (70th, 71st).
+- **Influences:** Ruskin, Tolstoy and Thoreau; his political guru was Gokhale. **Papers:** ***Indian Opinion*** (South Africa), *Young India*, *Navajivan* and *Harijan*. **Slogan:** "**Do or Die**", 1942.
 
 ### 2. Tagore: the ideas · Mains ×2
 
@@ -144,10 +144,10 @@ Each man drew a different India. Solid lines: they argued in public. Dashed line
 |---|---|---|
 | Universalism | Humanity above race and nation; East meets West | Visva-Bharati: a world university |
 | ★ Critique of nationalism | The nation-state breeds greed and war | ***Nationalism*** (1917); novel *Ghare Baire* (*The Home and the World*) |
-| ★ Education | Learning in nature and in freedom; rural self-help | **Santiniketan, 1901** → **Visva-Bharati, 1921** → central university, 1951 · Sriniketan (rural work), 1922 |
+| ★ Education | Learning in nature and in freedom; rural self-help | School at **Santiniketan, 1901**; became **Visva-Bharati, 1921**; central university, 1951. Sriniketan (rural work), 1922 |
 | ★ Literature | *Gitanjali*; English *Song Offerings*, London, 1912 | **Nobel Prize, 1913**, first non-European |
 | ★ Protest | Knighted 1915; **returned the knighthood** after Jallianwala Bagh | Letter to Viceroy **Chelmsford**, May **1919** |
-| Music | Rabindra Sangeet; two national anthems | ***Jana Gana Mana*** (adopted 24 Jan 1950); *Amar Shonar Bangla* (Bangladesh) |
+| Music | Rabindra Sangeet (Tagore's songs); two national anthems | ***Jana Gana Mana*** (adopted 24 Jan 1950); *Amar Shonar Bangla* (Bangladesh) |
 
 </div>
 
@@ -159,13 +159,13 @@ Each man drew a different India. Solid lines: they argued in public. Dashed line
 |---|---|---|
 | ★ Scientific temper | Test everything; change your mind when the evidence changes | ***The Discovery of India***, written in **Ahmednagar Fort** jail, published 1946; Article 51A(h), 1976 |
 | Secularism, socialism | The state favours no religion; growth with equity, by consent | "**Socialistic pattern of society**", Congress, Avadi, 1955 |
-| ★ Planning | The state leads development through Five-Year Plans | **National Planning Committee 1938** (chair) → **Planning Commission, 15 March 1950** (Nehru chairman) |
+| ★ Planning | The state leads development through Five-Year Plans | Chaired the **National Planning Committee, 1938**; set up the **Planning Commission, 15 March 1950**, as its chairman |
 | The Plans | First (1951–56): **agriculture**; Second (1956–61): **heavy industry** (Mahalanobis) | Dams and steel plants: "**temples of modern India**" (Bhakra-Nangal, 1954) |
 | ★ Non-alignment | Join neither Cold War bloc; judge each issue on merit | **Panchsheel** with China, **1954**; Bandung, 1955; **NAM, Belgrade, 1961**, with Tito, Nasser, Sukarno, Nkrumah |
 
 </div>
 
-- Also wrote *Glimpses of World History*. Plan goals (68th): growth, modernisation, self-reliance, equity.
+- He also wrote *Glimpses of World History*. The Plans had four goals: growth, modernisation, self-reliance and equity.
 
 ### 4. The three compared, and what the Republic kept · Prelims ×1
 
@@ -173,15 +173,16 @@ Each man drew a different India. Solid lines: they argued in public. Dashed line
 
 | | Gandhi | Tagore | Nehru |
 |---|---|---|---|
-| Nationalism | Swaraj by self-discipline | Distrusted the nation-state | Anti-colonial, internationalist |
+| Nationalism | Swaraj through self-discipline | Distrusted the nation-state | Anti-colonial, internationalist |
 | Village or machine | Village, khadi, few machines | Rural self-help, open to science | Industry, dams, planning |
 | Education | Nai Talim: through a craft | In nature and freedom | Science and research |
 | Religion and state | Equal respect for all faiths | A universal "religion of man" | Secular state |
-| Means and ends | Inseparable: seed and tree | Truth above patriotism | Pragmatic in office |
+| Means and ends | Inseparable: seed and tree | Truth above patriotism | Practical in office |
 
 </div>
 
-- ★ **Gandhian Directive Principles:** **Article 40** (village panchayats), **Article 43** (cottage industries), also 46–48. *Not* Gandhian (71st): Article 44 (**uniform civil code**), Article 41 (**right to work**).
+- ★ **Gandhian Directive Principles** include village panchayats (**Article 40**) and cottage industries (**Article 43**); Articles 46–48 also count.
+- Two are *not* Gandhian: the **uniform civil code** (Article 44) and the **right to work** (Article 41).
 
 ### 5. ◆ Where the three met Bihar · Prelims ×6 and Mains ×3, all on Champaran
 
@@ -191,18 +192,18 @@ Each man drew a different India. Solid lines: they argued in public. Dashed line
 
 ## Traps and don't-confuse
 
-- *Young India*: **Lajpat Rai's** book (1916) ≠ the weekly **Gandhi took over in 1919** (he did not found it).
-- **Santiniketan school 1901** ≠ **Visva-Bharati 1921** ≠ **central university 1951**.
-- **Panchsheel 1954** (India–China) ≠ **Bandung 1955** (Asian-African) ≠ **NAM, Belgrade 1961**.
-- Gandhi's **Sarvodaya** (1908, Ruskin) ≠ Vinoba's later Bhoodan movement.
-- First Plan = **agriculture**; Second = **heavy industry** (Mahalanobis).
+- *Young India*: **Lajpat Rai's** book (1916) is not the weekly that **Gandhi took over in 1919**. Gandhi did not found the weekly.
+- Three Tagore dates: **Santiniketan school 1901**, **Visva-Bharati 1921**, **central university 1951**.
+- Three foreign-policy dates: **Panchsheel 1954** (India–China), **Bandung 1955** (Asian-African), **NAM, Belgrade 1961**.
+- Gandhi's **Sarvodaya** (1908, from Ruskin) is not Vinoba's later Bhoodan (land-gift) movement.
+- The First Plan stressed **agriculture**; the Second stressed **heavy industry** (Mahalanobis).
 - Tagore popularised "Mahatma" for Gandhi; who said it first is disputed ⚠️.
 
 ## Exam corner
 
 ### Why this matters
 Mains (named in the GS1 syllabus): Tagore (68th, 38 marks; 71st, 6), Nehru's foreign policy (71st, 38), Gandhi's constructive work (70th, 38).
-Prelims: seven questions in five papers (68th–71st, the 70th twice), none on Tagore; six are below.
+Prelims: seven questions in five papers (68th–71st, the 70th twice), none on Tagore. Six are below; the seventh (70th) asked about *Indian Opinion*.
 
 ### PYQs as real MCQs (answers on the last page)
 
@@ -265,7 +266,11 @@ Prelims: seven questions in five papers (68th–71st, the 70th twice), none on T
 **Long-answer skeleton.** *To what extent did Nehru's foreign policy reflect idealism and pragmatism? Examine with reference to its main features.* (BPSC 71st Mains GS1, 38 marks; about 550 words)
 
 - *Intro (about 60 words, write it like this):* "Nehru was India's Prime Minister and his own foreign minister from 1947 to 1964. He spoke the language of peace, Panchsheel and anti-colonialism, but he was guarding a poor, newly partitioned country in a Cold War world. His policy is best read as idealism used in the service of national interest, until 1962 showed its limits."
-- *Body (430 words):* main features (100): non-alignment, Panchsheel 1954, Bandung 1955, NAM 1961, anti-colonialism, faith in the UN · idealism (110): peace, disarmament, Asian-African solidarity · pragmatism (140): Commonwealth membership (1949), aid from both blocs, Goa (1961), help from the West after the 1962 war · assessment (80): autonomy kept; China misjudged.
+- *Body (430 words):*
+    - Main features (100): non-alignment, Panchsheel 1954, Bandung 1955, NAM 1961, anti-colonialism, faith in the UN.
+    - Idealism (110): peace, disarmament, Asian-African solidarity.
+    - Pragmatism (140): Commonwealth membership (1949), aid from both blocs, Goa (1961), help from the West after the 1962 war.
+    - Assessment (80): autonomy kept; China misjudged.
 - *Conclusion (about 60 words, write it like this):* "Nehru's idealism was not naive: non-alignment gave a weak new state room to choose, and won it a voice far beyond its power. But the 1962 war showed that principles need force behind them. His successors kept his framework and added the strength he had neglected."
 
 *Variant:* the 68th's 38-marker on Tagore's *ideas of society and culture*: expand the note above.
@@ -293,11 +298,11 @@ Prelims: seven questions in five papers (68th–71st, the 70th twice), none on T
 |---|---|---|---|
 | Core idea | Swaraj = **rule over oneself**; means = ends | **The world above the nation**; freedom of the mind | **Scientific temper**, planning, secular state |
 | Key text | ★ ***Hind Swaraj*, 1909** (Gujarati, on board ship) | ★ ***Nationalism*, 1917** · *Gitanjali* | ★ ***The Discovery of India*** (Ahmednagar Fort; 1946) |
-| Programme | ★ Satyagraha (1906) · ★ Sarvodaya (Ruskin, 1908) · trusteeship · khadi · Nai Talim (Wardha, 1937) | ★ Santiniketan 1901 → **Visva-Bharati 1921** → central university 1951 · Sriniketan 1922 | ★ **Planning Commission, 15 Mar 1950** · First Plan agriculture, Second heavy industry |
+| Programme | ★ Satyagraha (1906) · ★ Sarvodaya (Ruskin, 1908) · trusteeship, khadi and Nai Talim (Wardha, 1937) | ★ Santiniketan 1901 → **Visva-Bharati 1921** → central university 1951 · Sriniketan 1922 | ★ **Planning Commission, 15 Mar 1950** · First Plan agriculture, Second heavy industry |
 | Society | ★ **Harijan Sevak Sangh 1932** · *Harijan* 1933 | Rural self-help | Socialistic pattern (Avadi, 1955) |
-| World | Non-violence as a universal method | ★ **Nobel 1913** · ★ knighthood returned **1919** | ★ **Panchsheel 1954** · Bandung 1955 · **NAM, Belgrade 1961** |
+| World | Non-violence as a universal method | ★ **Nobel 1913** · ★ knighthood returned **1919** | ★ **Panchsheel 1954** · Bandung 1955 · **Non-Aligned Movement, Belgrade 1961** |
 | ◆ Bihar | Champaran 1917 · ★ earthquake **1934** · riots, March 1947 | ★ Earthquake debate, **1934** | |
-| Legacy | ★ DPSPs **Art 40, 43** | *Jana Gana Mana* (adopted 24 Jan 1950) | Art **51A(h)** (1976) |
+| Legacy | ★ Directive Principles, **Art 40, 43** | *Jana Gana Mana* (adopted 24 Jan 1950) | Art **51A(h)** (1976) |
 
 **Mnemonics:** Gandhi's programme = "**Four S and a T**": Satyagraha, Swaraj, Swadeshi, Sarvodaya, Trusteeship. · Tagore's dates "**01-13-19-21**": Santiniketan, Nobel, knighthood returned, Visva-Bharati. · Non-alignment "**P-B-B**", 54-55-61: Panchsheel, Bandung, Belgrade.
 
@@ -315,6 +320,8 @@ M. K. Gandhi, *Hind Swaraj* (1909) and *Unto This Last: A Paraphrase* (mkgandhi.
 **Before you read:** 1. *Hind Swaraj*; modern civilisation (machines, railways, lawyers, doctors), not just British rule. 2. In protest at the Jallianwala Bagh massacre (1919). 3. "Temples of modern India".
 
 **From earlier docs:** 1. Champaran, Bihar. 2. The Ahmedabad mill strike. 3. The violence at Chauri Chaura. 4. Lahore, 1929, under Jawaharlal Nehru. 5. Vinoba Bhave.
+
+**Where asked:** Harijan Sevak Sangh (68th); *Indian Opinion* (70th); "Do or Die" (70th, 71st); Plan goals (68th); non-Gandhian Directive Principles (71st).
 
 **PYQs (official keys):** 1. B (properly the Harijan *Sevak* Sangh) · 2. C · 3. Deleted by BPSC (wrong title; Gandhi edited *Young India* from 1919 but did not start it) · 4. C (Article 44 is a liberal principle, Article 41 a socialist one) · 5. E (every option includes "literature") · 6. B.
 
