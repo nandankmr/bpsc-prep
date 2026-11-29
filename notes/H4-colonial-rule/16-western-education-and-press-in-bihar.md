@@ -2,22 +2,22 @@
 
 *Doc 16 · Week 9 · Colonial Rule 3: Western Education and the Press in Bihar (1813–1947) · two sittings of about 1 hour each*
 
-> **How to read this:** read **the story** first, with no notes. Then study **the core**. Keep the **exam corner** for a separate session; answers are on the last page.
+> **How to read this.** Read **the story** without notes. Then study **the core**. Save the **exam corner** for a separate session. Answers are on the last page.
 >
-> **Legend:** ★ = must-know (asked before, or very likely). ⚠️ = sources differ. ◆ = a Bihar fact in the all-India table. Places now in **Jharkhand** say so.
+> **Legend.** ★ = must-know (asked before or very likely). ⚠️ = sources differ. ◆ = Bihar fact in the all-India table. Places now in **Jharkhand** are marked.
 
-**Before you read**, guess these three:
+**Before you read**, guess the answers.
 
-1. Bihar's first college, and the university that examined it until 1917?
+1. What was Bihar's first college, and which university held its exams until 1917?
 2. Which Hindi paper of 1872 campaigned for Hindi in Bihar's courts?
 3. Bihar's first college for women opened in 1940. Who ran it?
 
-**From earlier docs**, answer from memory:
+**From earlier docs**, answer from memory.
 
 <div style="columns: 2; column-gap: 22pt; font-size: 9.5pt">
 
 1. Which battle (1764) and which grant (1765) gave the Company Bihar's revenue?
-2. Whose campaign led to the 1829 ban on sati, and which Governor-General passed it?
+2. Who campaigned against sati (widow burning), and which Governor-General banned it in 1829?
 3. Who passed the Vernacular Press Act (1878), and who repealed it?
 4. Who ran *The Bihar Times*, and what did it demand?
 5. On what date did Bihar and Orissa come into force as a province?
@@ -26,27 +26,27 @@
 
 ## The story (read this first)
 
-In 1813 Parliament renewed the East India Company's charter and, for the first time, told it to spend on Indian education: at least **one lakh rupees a year**. It did not say how, and Calcutta argued for twenty years: Orientalists wanted Sanskrit, Arabic and Persian learning, Anglicists English and Western science.
+In 1813 Parliament renewed the East India Company's charter. For the first time, it required at least **one lakh rupees a year** for Indian education. It left spending choices open, so Calcutta debated for twenty years. Orientalists wanted Sanskrit, Arabic and Persian. Anglicists wanted English and Western science.
 
-Macaulay settled it in his **Minute of 2 February 1835**, and a month later Bentinck put the money into English. The idea was "downward filtration": teach a few, and they would teach the rest.
+Macaulay backed the Anglicists in his **Minute of 2 February 1835**. A month later Bentinck directed the money to English education. The idea was **downward filtration** (the few teach the rest).
 
-**Wood's Despatch of 1854** drew a ladder: vernacular primary schools at the bottom, English colleges above, universities on top, with grants to private schools and a word for girls and for vocational training. In **1857** universities opened at Calcutta, Bombay and Madras. Bihar was a corner of the Bengal Presidency, so its students sat Calcutta's examinations.
+**Wood's Despatch of 1854** proposed primary schools in local languages, English-medium colleges and universities. It backed grants to private schools, girls' education and vocational training (job training). In **1857** universities opened in Calcutta, Bombay and Madras. Bihar was part of the Bengal Presidency, so its students took Calcutta University's exams.
 
-Bihar climbed slowly. **Patna College** opened in 1863, the Temple Medical School in 1874, and a survey school of 1886 grew into the Bihar School of Engineering. Bengal had started earlier, so Bengalis held most of the posts open to educated Indians in Bihar, and educated Biharis resented it.
+Education expanded slowly in Bihar. **Patna College** opened in 1863 and the Temple Medical School in 1874. An 1886 survey school became the Bihar School of Engineering. Bengal's head start meant Bengalis held most posts open to educated Indians in Bihar. Educated Biharis resented this.
 
-They built colleges of their own, with local patrons and caste associations, at Bhagalpur, Patna and Muzaffarpur. At Muzaffarpur, Syed Imdad Ali's Bihar Scientific Society (1868) even taught Western science in Urdu.
+They built colleges in Bhagalpur, Patna and Muzaffarpur with help from local patrons and caste associations. In Muzaffarpur, Syed Imdad Ali's Bihar Scientific Society (1868) taught Western science in Urdu.
 
-Language mattered as much. ***Bihar Bandhu*** (1872), Bihar's first Hindi paper, campaigned for Hindi in the courts, and in **1881** Hindi in Devanagari replaced Urdu there, opening jobs to Hindi-educated men.
+Language also mattered. Bihar's first Hindi paper, ***Bihar Bandhu*** (1872), campaigned for Hindi in the courts. In **1881** Hindi in Devanagari replaced Urdu there, opening jobs to Hindi-educated men.
 
-The press grew under a watchful state. Lytton's **Vernacular Press Act (1878)** gagged Indian-language papers until Ripon repealed it in 1882. *The Bihar Times* (1894) of Mahesh Narayan and Sachchidananda Sinha argued for a separate province, and won it in 1912.
+The press grew under close government watch. Lytton's **Vernacular Press Act (1878)** silenced Indian-language papers. Ripon repealed it in 1882. Mahesh Narayan and Sachchidananda Sinha's *The Bihar Times* (1894) campaigned for a separate province, which Bihar gained in 1912.
 
-The new province built fast. **Patna University** opened on 1 October 1917, and Bihar's colleges left Calcutta. The Temple school moved to Darbhanga, and Patna got the Prince of Wales Medical College (1925). The engineering school became the Bihar College of Engineering (degree classes from 1924), and Dhanbad got the Indian School of Mines (1926). Science College followed in 1928.
+The new province built institutions quickly. **Patna University** opened on 1 October 1917, and Bihar's colleges left Calcutta University. The Temple school moved to Darbhanga. Patna's Prince of Wales Medical College opened in 1925. The engineering school became the Bihar College of Engineering, with degree classes from 1924. Dhanbad's Indian School of Mines opened in 1926 and Science College followed in 1928.
 
-Agriculture had come earlier: Curzon's research institute at Pusa (1905) and a college at **Sabour** (1908). Women came last: the **Patna Women's College** (1940) was run by the Sisters of the Apostolic Carmel. ***The Searchlight*** (1918) and *The Indian Nation* (1931) carried the freedom struggle to Bihar's readers, and Swami Sahajanand's papers spoke for its peasants.
+Agriculture came earlier with Curzon's research institute at Pusa (1905) and a college at **Sabour** (1908). Women got their own college last. The Sisters of the Apostolic Carmel ran **Patna Women's College** (1940). ***The Searchlight*** (1918) and *The Indian Nation* (1931) covered the freedom struggle for Bihar's readers. Swami Sahajanand's papers spoke for peasants.
 
-Western education gave Bihar a small, decisive class of lawyers, teachers and journalists who won the province and led its freedom movement. But it stayed **narrow**: urban, upper-caste and male, and its technical schools trained subordinate staff for a province with little industry.
+Western education gave Bihar a small, decisive class of lawyers, teachers and journalists. They won the province and led its freedom movement. Education stayed **narrow**, reaching urban, upper-caste men. Technical schools trained junior staff in a province with little industry.
 
-> **Close the page and write five lines:** one lakh (1813), Macaulay and Wood, Patna College and the Bengali head start, *Bihar Bandhu* and Hindi, 1912 and the new institutions.
+> **Close the page and write five lines.** One lakh (1813) · Macaulay and Wood · Patna College and the Bengali head start · *Bihar Bandhu* and Hindi · 1912 and the new institutions.
 
 
 ## The picture: two speeds, before and after 1912
@@ -111,13 +111,13 @@ Western education gave Bihar a small, decisive class of lawyers, teachers and jo
 
 | When | What | Remember |
 |---|---|---|
-| 1800 | Fort William College | Wellesley's; civil servants **in Indian languages** (70th re-exam) |
-| 1813 | ★ Charter Act | **₹1 lakh a year**: the first state money for education |
-| 1835 | ★ **Macaulay's Minute, 2 Feb** | Anglicists win; Bentinck's resolution, 7 Mar (70th re-exam) |
-| 1835–38 | Adam's reports | ◆ Indigenous schools, including **Tirhut and South Bihar** |
-| 1854 | ★ **Wood's Despatch** | "Magna Carta": **English for higher studies**, vernacular primary, **female and vocational education**, grants-in-aid (69th) |
-| 1857 | Universities | **Calcutta**, Bombay, Madras; ◆ Bihar under Calcutta till 1917 |
-| 1882–1929 | Later reviews | Hunter 1882 · Universities Act 1904 · Sadler 1917 · Hartog 1929 |
+| 1800 | Fort William College | Wellesley's college trained civil servants **in Indian languages** (70th re-exam). |
+| 1813 | ★ Charter Act | Set aside **₹1 lakh a year**, the first public funds for education. |
+| 1835 | ★ **Macaulay's Minute, 2 Feb** | The Anglicists prevailed. Bentinck's resolution followed on 7 Mar (70th re-exam). |
+| 1835–38 | Adam's reports | ◆ Covered local schools, including those in **Tirhut and South Bihar**. |
+| 1854 | ★ **Wood's Despatch** | "Magna Carta" (foundational charter). **English for higher studies**, local languages for primary school, **female and vocational education**, grants-in-aid (school funding) (69th). |
+| 1857 | Universities | Opened in **Calcutta**, Bombay and Madras. ◆ Bihar stayed under Calcutta University until 1917. |
+| 1882–1929 | Later reviews | Hunter (1882) · Universities Act (1904) · Sadler (1917) · Hartog (1929) |
 
 </div>
 
@@ -127,17 +127,17 @@ Western education gave Bihar a small, decisive class of lawyers, teachers and jo
 
 | Year | Institution | Remember |
 |---|---|---|
-| 1863 | ★ **Patna College** | Bihar's oldest college; under Calcutta (70th re-exam) |
-| 1883 ⚠️ | T.N.J. College, Bhagalpur | 1887 per Patna University; now T.N.B. College |
-| 1889 | B.N. College, Patna | **Bisheshwar Singh** and Shaligram Singh |
-| 1899 | G.B.B. College, Muzaffarpur | Greer Bhumihar Brahman; **Langat Singh**; now L.S. |
-| 1917 | ★ **Patna University**, 1 Oct | Bihar, Orissa, Nepal; colleges leave Calcutta |
-| 1928 | Science College, Patna | Opened by Irwin, 15 Nov 1928 |
-| 1940 | ★ **Patna Women's College** | **Sisters of the Apostolic Carmel** (68th) |
+| 1863 | ★ **Patna College** | Bihar's oldest college, under Calcutta University (70th re-exam). |
+| 1883 ⚠️ | Tej Narayan Jubilee (T.N.J.) College, Bhagalpur | 1887 per Patna University. Now Tej Narayan Banaili (T.N.B.) College. |
+| 1889 | Bihar National (B.N.) College, Patna | **Bisheshwar Singh** and Shaligram Singh |
+| 1899 | Greer Bhumihar Brahman (G.B.B.) College, Muzaffarpur | **Langat Singh** helped found it. Now L.S. College. |
+| 1917 | ★ **Patna University**, 1 Oct | Covered Bihar, Orissa and Nepal. Colleges left Calcutta University. |
+| 1928 | Science College, Patna | Irwin opened it on 15 Nov 1928. |
+| 1940 | ★ **Patna Women's College** | Run by the **Sisters of the Apostolic Carmel** (68th). |
 
 </div>
 
-- **Also:** Bihar Scientific Society, 1868 (**Syed Imdad Ali**) · Hindi in the courts, **1881** (1880 in some ⚠️) · Shamsul Huda madrasa, Patna, 1912.
+- **Also.** Bihar Scientific Society, 1868 (**Syed Imdad Ali**) · Hindi in the courts, **1881** (1880 in some sources ⚠️) · Shamsul Huda madrasa (Islamic school), Patna, 1912.
 
 ### 3. Technical education in Bihar · Mains ×1
 
@@ -145,57 +145,57 @@ Western education gave Bihar a small, decisive class of lawyers, teachers and jo
 
 | Year | Institution | Remember |
 |---|---|---|
-| 1874 | ★ **Temple Medical School** → Prince of Wales Medical College (1925) | For **Richard Temple**; school to **Darbhanga** in 1925 (college 1927 in one account ⚠️); now PMCH |
-| 1886 | ★ Survey school → **Bihar School of Engineering** (1896) → Bihar College of Engineering (1924) | 1896 per Patna University (1900 elsewhere ⚠️); degree classes 1924; **NIT Patna**, 2004 |
-| 1905 | Research institute, **Pusa** | **Phipps**'s gift; **Curzon**; to **Delhi** (1936) after the 1934 quake |
-| 1908 | ★ **Sabour** agricultural college | Stone laid 17 Aug 1908; a university since 2010 |
-| 1926 | Indian School of Mines, **Dhanbad** | Now Jharkhand; Irwin, 9 Dec 1926; IIT (ISM) |
+| 1874 | ★ **Temple Medical School** | Named for **Richard Temple**. It moved to **Darbhanga** in 1925. Its Patna site became the Prince of Wales Medical College in 1925 (1927 in one account ⚠️). Now Patna Medical College and Hospital (PMCH). |
+| 1886 | ★ Survey school | Became the **Bihar School of Engineering** in 1896 (Patna University) or 1900 ⚠️. Bihar College of Engineering and degree classes followed in 1924. Now **NIT Patna** (National Institute of Technology), since 2004. |
+| 1905 | Research institute, **Pusa** | **Curzon** used **Phipps**'s gift. The 1934 quake damaged the institute. It moved to **Delhi** in 1936. |
+| 1908 | ★ **Sabour** agricultural college | Foundation stone laid 17 Aug 1908. A university since 2010. |
+| 1926 | Indian School of Mines (ISM), **Dhanbad** | Irwin opened it on 9 Dec 1926. Now Indian Institute of Technology (IIT), Jharkhand. |
 
 </div>
 
-- **Critically:** few seats; graduates became surveyors, overseers and subordinates; little industry to absorb them; Pusa lost to Delhi.
+- **Limits of technical education.** Few seats. Graduates became surveyors, overseers and junior staff. Bihar had little industry to employ them and lost Pusa to Delhi.
 
 ### 4. The press: India's laws, Bihar's papers · Prelims ×9
 
-- ★ **Vernacular Press Act, 1878** (Lytton), the **"Gagging Act"**: Indian-language papers only; bonds and **confiscation of the press**; **repealed by Ripon**, 1882 (69th, 70th re-exam).
-- Editors (70th): *Indian Opinion*, **Gandhi** · *Voice of India*, **Naoroji** · *Bengalee*, **Surendranath** · *Free Hindustan*, **Taraknath Das**.
+- ★ Lytton's **Vernacular Press Act, 1878** targeted only Indian-language papers. The **"Gagging Act"** allowed bonds (financial pledges) and **confiscation of the press**. **Ripon repealed it** in 1882 (69th, 70th re-exam).
+- **Editors (70th).** *Indian Opinion*, **Gandhi** · *Voice of India*, **Naoroji** · *Bengalee*, **Surendranath** · *Free Hindustan*, **Taraknath Das**.
 
 <div style="break-inside: avoid">
 
 | Year | Paper | Remember |
 |---|---|---|
-| 1856 ⚠️ | *Akhbar-e-Bihar* | Urdu; Commissioner **William Tayler**'s initiative (one press history). BPSC's key: ***Patna Harkara*** was first (71st) |
-| 1872 | ★ ***Bihar Bandhu*** | **First Hindi paper of Bihar**; Keshav Ram Bhatt; to Patna 1874 |
-| 1872–75 ⚠️ | *The Bihar Herald* | English; **Guru Prasad Sen** |
-| ⚠️ | *Sarva Hitaishi* | **First Hindi daily** per BPSC's key (70th); date unconfirmed |
-| 1894 ⚠️ | *The Bihar Times* | **Mahesh Narayan**, **Sachchidananda Sinha**; *Beharee* from 1906 |
-| 1918 | ★ ***The Searchlight*** | English, Patna; **Sinha** with Rajendra Prasad ⚠️ |
-| 1931 ⚠️ | *The Indian Nation* | Darbhanga Maharaja **Kameshwar Singh**; Hindi sister *Aryavarta*, 1941 |
-| 1930s | *Lok Sangraha*, *Hunkar* | Swami **Sahajanand**'s peasant papers (70th) |
+| 1856 ⚠️ | *Akhbar-e-Bihar* | Urdu paper. Commissioner **William Tayler**'s initiative (one press history). BPSC's key names ***Patna Harkara*** as first (71st). |
+| 1872 | ★ ***Bihar Bandhu*** | **Bihar's first Hindi paper**, linked to Keshav Ram Bhatt. Moved to Patna in 1874. |
+| 1872–75 ⚠️ | *The Bihar Herald* | **Guru Prasad Sen**'s English paper. |
+| ⚠️ | *Sarva Hitaishi* | **First Hindi daily** per BPSC's key (70th). Date unconfirmed. |
+| 1894 ⚠️ | *The Bihar Times* | Run by **Mahesh Narayan** and **Sachchidananda Sinha**. *Beharee* from 1906. |
+| 1918 | ★ ***The Searchlight*** | English paper from Patna. **Sinha** worked with Rajendra Prasad ⚠️. |
+| 1931 ⚠️ | *The Indian Nation* | Darbhanga Maharaja **Kameshwar Singh**'s paper. Hindi sister paper *Aryavarta* (1941). |
+| 1930s | *Lok Sangraha*, *Hunkar* | Swami **Sahajanand**'s peasant papers (70th). |
 
 </div>
 
 ### 5. Impact, 1858–1914 and after · Mains ×3
 
-- **Gains:** a **new middle class** of lawyers, teachers and journalists; the press and the **separate province** (1912); a Hindi reading public; Congress leaders, students in Non-Cooperation, Bihar Vidyapith (1921); colleges founded by patrons and caste associations.
-- **Limits:** a late start behind Bengal; **narrow** (towns, upper castes, men; mass literacy low); Hindi–Urdu rivalry sharpened community identities; technical training small and subordinate; **women last**.
+- **Gains.** Lawyers, teachers and journalists formed a **new middle class**. The press helped win a **separate province** in 1912. A Hindi reading public grew. Graduates led the Congress and students joined Non-Cooperation. Bihar Vidyapith opened in 1921. Patrons and caste associations founded colleges.
+- **Limits.** Bihar started later than Bengal. Education stayed **narrow** (towns, upper castes and men). Literacy stayed low. Hindi–Urdu rivalry sharpened community identities. Technical training stayed small and prepared junior staff. **Women got their own college last.**
 
 <div style="break-inside: avoid">
 
 ## Traps and don't-confuse
 
-- **Patna College 1863** ≠ **Patna University 1917** ≠ **Patna Women's College 1940**.
-- Macaulay's Minute **2 Feb 1835** (decoys: 1 Feb 1835, 12 Feb 1835, 12 Feb 1836) ≠ Bentinck's resolution, 7 Mar.
-- *Bihar Bandhu* = first Hindi **paper** ≠ *Sarva Hitaishi* = first Hindi **daily** (BPSC's key).
-- Bihar's first paper: histories say *Akhbar-e-Bihar* (1856); **BPSC's key says *Patna Harkara***. Mark the key.
+- **Patna College (1863)** · **Patna University (1917)** · **Patna Women's College (1940)** (68th).
+- Macaulay's Minute: **2 Feb 1835** (70th re-exam). Decoys: 1 Feb 1835, 12 Feb 1835 and 12 Feb 1836. Bentinck's resolution: 7 Mar.
+- *Bihar Bandhu* was Bihar's first Hindi **paper**. BPSC's key names *Sarva Hitaishi* as the first Hindi **daily** (70th).
+- Press histories name *Akhbar-e-Bihar* (1856) as Bihar's first paper. **BPSC's key names *Patna Harkara*** (71st). Mark the key.
 
 </div>
 
 ## Exam corner
 
 ### Why this matters
-Mains: Western education in Bihar in every GS1 paper from the 68th to the 71st (three 38-markers, one short note); the syllabus names it, technical education included.
-Prelims: 14 questions on education and the press in five papers (68th–71st, the 70th held twice).
+Every General Studies Paper 1 (GS1) in the 68th–71st Mains asked about Western education in Bihar (three 38-mark questions and one short note). The syllabus includes technical education.
+The five Prelims papers from the 68th to the 71st asked 14 questions on education and the press. The 70th was held twice.
 
 ### PYQs as real MCQs (answers on the last page)
 
@@ -253,16 +253,16 @@ Prelims: 14 questions on education and the press in five papers (68th–71st, th
 
 **Model short note.** *Impact of Western Education in Bihar (1858–1914)* (BPSC 71st Mains GS1, 6 marks)
 
-> *Spread.* After Wood's Despatch, Bihar got Patna College (1863), the Temple Medical School (1874), an engineering school, and private colleges at Bhagalpur, Patna and Muzaffarpur, all under Calcutta University. *Impact.* It created a small **Bihari middle class** of lawyers, teachers and journalists. Resenting the Bengali hold on jobs, they ran *The Bihar Times* and won a **separate province** in 1912. *Bihar Bandhu* and the shift to Hindi in the courts (1881) built a Hindi reading public, and graduates went on to lead the Congress in Bihar. *Limits.* It reached towns, upper castes and men; technical training stayed small, and village schools were neglected.
+> *Spread.* After Wood's Despatch, Patna College (1863), the Temple Medical School (1874) and an engineering school opened. Private colleges opened in Bhagalpur, Patna and Muzaffarpur. All were under Calcutta University. *Impact.* Lawyers, teachers and journalists formed a small **Bihari middle class**. They resented Bengali dominance in jobs and ran *The Bihar Times*. Their campaign won a **separate province** in 1912. *Bihar Bandhu* and Hindi in the courts (1881) built a Hindi reading public. Graduates led the Congress in Bihar. *Limits.* Education reached towns, upper castes and men. Technical training stayed small. Village schools were neglected.
 
 </div>
 
 **Long-answer skeleton.** *Examine the expansion of Western Education in Bihar from mid-nineteenth century onward.* (BPSC 70th Mains GS1, 38 marks; about 550 words)
 
-- *Intro (about 55 words, write it like this):* "Western education reached Bihar late, and through Calcutta. The Charter Act of 1813, Macaulay's Minute of 1835 and Wood's Despatch of 1854 set the policy, but Bihar, a corner of the Bengal Presidency, got its first college only in 1863. The real expansion came after 1912, when the new province built its own institutions."
-- *Body (440 words):* policy (70) · to 1912, under Calcutta: colleges, Temple school, engineering (110) · drivers: Bengali head start, Hindi, patrons, press (80) · after 1912: university, professional colleges, Women's College (110) · *critically:* slow, narrow (70).
-- *Conclusion (about 55 words, write it like this):* "Western education in Bihar grew at two speeds: slowly under Calcutta until 1912, then quickly under its own government. It produced the men who won the province and led its freedom struggle, but it stayed urban, upper-caste and male. Mass education had to wait for independent India."
-- *Variants:* the 69th (development and impact) adds section 5; the 68th (technical education, critically) expands section 3.
+- *Intro (about 55 words).* "Western education reached Bihar late through Calcutta. The Charter Act of 1813, Macaulay's Minute of 1835 and Wood's Despatch of 1854 set the policy. Bihar was part of the Bengal Presidency. Its first college opened in 1863. The new province built its own institutions after 1912, speeding up expansion."
+- *Body (440 words).* Policy (70) · Under Calcutta through 1912: colleges, Temple school and engineering (110) · Bengal's head start, Hindi, patrons and the press (80) · After 1912: university, professional colleges and Women's College (110) · Assess the slow, limited spread (70).
+- *Conclusion (about 55 words).* "Western education in Bihar grew slowly under Calcutta until 1912 and quickly under its own government afterward. The men it educated won the province and led its freedom struggle. Education mainly reached urban, upper-caste men. Mass education had to wait for independent India."
+- *Variants.* For the 69th (development and impact), add section 5. For the 68th (critique of technical education), expand section 3.
 
 ### Self-test
 
@@ -272,10 +272,10 @@ Prelims: 14 questions on education and the press in five papers (68th–71st, th
 2. What did Macaulay's Minute decide, and on what date?
 3. Give three features of Wood's Despatch.
 4. What happened to the Temple Medical School in 1925?
-5. Trace NIT Patna back to its root: four names.
+5. Which four names trace the history of NIT Patna?
 6. Where was the agricultural research institute of 1905, and why did it move?
-7. *Order:* Patna University · *Bihar Bandhu* · Patna College · Patna Women's College · *The Searchlight*.
-8. *Match:* (a) Bihar Scientific Society (b) Patna Women's College (c) *The Indian Nation* (d) *The Bihar Times* → (1) Darbhanga Maharaja (2) Syed Imdad Ali (3) Apostolic Carmel (4) Mahesh Narayan.
+7. *Order:* Patna University, *Bihar Bandhu*, Patna College, Patna Women's College and *The Searchlight*.
+8. *Match.* (a) Bihar Scientific Society, (b) Patna Women's College, (c) *The Indian Nation*, (d) *The Bihar Times* → (1) Darbhanga Maharaja, (2) Syed Imdad Ali, (3) Apostolic Carmel, (4) Mahesh Narayan.
 9. Give two limits of Western education in Bihar.
 
 </div>
@@ -284,16 +284,16 @@ Prelims: 14 questions on education and the press in five papers (68th–71st, th
 
 | Strand | When | Remember |
 |---|---|---|
-| Policy | 1813–1857 | ★ **Charter Act 1813: ₹1 lakh** · ★ **Macaulay, 2 Feb 1835** · ★ **Wood 1854**: English higher, vernacular primary, women, vocational · **Calcutta University 1857** |
-| | 1882–1929 | Hunter 1882 · Universities Act 1904 · Sadler 1917–19 · Hartog 1929 |
-| Colleges | 1863–1899 | ★ **Patna College 1863** · T.N.J. Bhagalpur 1883 ⚠️ · B.N. Patna 1889 · G.B.B. Muzaffarpur 1899 (Langat Singh) |
-| | 1917–1940 | ★ **Patna University, 1 Oct 1917** · Science College 1928 · ★ **Patna Women's College 1940, Apostolic Carmel** |
-| Technical | 1874–1926 | ★ **Temple Medical School 1874** → Prince of Wales Medical College 1925 · ★ survey school 1886 → **Bihar School of Engg 1896 ⚠️** → Bihar College of Engg 1924 → NIT 2004 · Pusa 1905 · ★ **Sabour 1908** · ISM Dhanbad 1926 |
-| Language | 1868–1912 | Bihar Scientific Society 1868 (Imdad Ali) · Hindi in courts 1881 · Shamsul Huda madrasa 1912 |
-| Press | 1856–1941 | Akhbar-e-Bihar 1856 (key: *Patna Harkara*) · ★ **Bihar Bandhu 1872** · Bihar Times 1894 · ★ **Searchlight 1918** · Indian Nation 1931 · ★ **VPA 1878: Lytton; Ripon repeals 1882** |
-| Impact | | Middle class → province → freedom movement · limits: urban, upper-caste, male |
+| Policy | 1813–1857 | ★ **Charter Act (1813), ₹1 lakh** · ★ **Macaulay's Minute (2 Feb 1835)** · ★ **Wood (1854)**: English for higher study, local languages for primary school, women's education, vocational training · **Calcutta University (1857)** |
+| | 1882–1929 | Hunter (1882) · Universities Act (1904) · Sadler (1917–19) · Hartog (1929) |
+| Colleges | 1863–1899 | ★ **Patna College (1863)** · T.N.J., Bhagalpur (1883 ⚠️) · B.N., Patna (1889) · G.B.B., Muzaffarpur (1899, Langat Singh) |
+| | 1917–1940 | ★ **Patna University (1 Oct 1917)** · Science College (1928) · ★ **Patna Women's College (1940)**, Apostolic Carmel |
+| Technical | 1874–1926 | ★ **Temple Medical School (1874)** → Prince of Wales Medical College (1925).<br>★ Survey school (1886) → **Bihar School of Engineering (1896 ⚠️)** → Bihar College of Engineering (1924) → NIT (2004).<br>Pusa (1905) · ★ **Sabour (1908)** · ISM, Dhanbad (1926) |
+| Language | 1868–1912 | Imdad Ali's Bihar Scientific Society (1868), Hindi in the courts (1881) and Shamsul Huda madrasa (1912). |
+| Press | 1856–1941 | *Akhbar-e-Bihar* (1856, BPSC key: *Patna Harkara*) · ★ ***Bihar Bandhu* (1872)** · *Bihar Times* (1894) · ★ ***Searchlight* (1918)** · *Indian Nation* (1931) · ★ Lytton's **Vernacular Press Act (1878)**, **repealed by Ripon in 1882** |
+| Impact | | The new middle class won the province and led the freedom movement. Education mainly reached urban, upper-caste men. |
 
-**Mnemonics:** "**13-35-54-57**": Charter, Macaulay, Wood, universities. · Patna's three: "**63 college, 17 university, 40 women**". · NIT Patna's ladder, "**Survey, School, College, NIT**": 1886, 1896, 1924, 2004.
+**Mnemonics.** **13-35-54-57** (Charter, Macaulay, Wood, universities). **63 college, 17 university, 40 women** (Patna). **Survey, School, College, NIT** (1886, 1896, 1924, 2004).
 
 **Review:** ☐ next day · ☐ 1 week · ☐ 1 month
 
