@@ -28,13 +28,13 @@
 
 A constitution can forbid the state to do harm, such as arrest without law, and a court can enforce that at once. It can also ask the state to do good: provide work, schooling and a fair share of wealth. In 1947 India was too poor to make those promises enforceable; no court could order jobs for millions. So the framers split the promises. Limits went into Part III as Fundamental Rights, which a citizen can enforce in court. Tasks went into Part IV as the **Directive Principles of State Policy**, modelled on the Irish Constitution of 1937.
 
-**Article 37** states the bargain. The principles "shall not be enforceable by any court", yet they are "fundamental in the governance of the country", and the state must apply them in making laws. On 4 November 1948 Ambedkar called them "merely another name for Instrument of Instructions", enforced by the voter: a government that ignored them would "have to answer for them before the electorate at election time." Textbooks sort them into three families: socialist (welfare, fair shares), Gandhian (village panchayats, cottage industries, prohibition, cattle) and liberal-intellectual (a uniform civil code, a separate judiciary).
+**Article 37** states the bargain. The principles "shall not be enforceable by any court". Yet they are "fundamental in the governance of the country", and the state must apply them in making laws. On 4 November 1948 Ambedkar called them "merely another name for Instrument of Instructions" (Britain's orders to its governors). The voter would enforce them. A government that ignored them would "have to answer for them before the electorate at election time." Textbooks sort them into three families. Socialist ones seek welfare and fair shares. Gandhian ones ask for village panchayats, cottage industries, prohibition and care of cattle. Liberal-intellectual ones ask for a uniform civil code and a separate judiciary.
 
-In 1951, in **Champakam Dorairajan**, the Supreme Court struck down caste quotas in Madras colleges: in a clash, the right wins. Parliament answered with the First Amendment, which added Article 15(4) for backward classes. After land reform raised the same clash, in 1971 the 25th Amendment inserted Article 31C: a law giving effect to Article 39(b) or (c), sharing out material resources and preventing concentration of wealth, could not be struck down for violating Article 14 or 19. In Kesavananda (1973) the court upheld this shield but kept the power to check whether a law truly served those aims. The 42nd Amendment (1976) stretched the shield to every principle. In **Minerva Mills** (1980) the court struck that down: the Constitution rests on a balance between rights and principles, and that balance is part of the basic structure.
+In 1951, in **Champakam Dorairajan**, the Supreme Court struck down caste quotas in Madras colleges. In a clash, it held, the right wins. Parliament answered with the First Amendment, which added Article 15(4) for backward classes. Land reform raised the same clash, so in 1971 the 25th Amendment inserted Article 31C. It shielded laws that carry out Article 39(b) or (c): sharing out material resources and preventing concentration of wealth. Such a law could not be struck down for violating Article 14 or 19. In Kesavananda (1973) the court upheld this shield but kept the power to check whether a law truly served those aims. The 42nd Amendment (1976) stretched the shield to every principle. In **Minerva Mills** (1980) the court struck that down. The Constitution, it held, rests on a balance between rights and principles, and that balance is part of the basic structure.
 
-Many principles became law: panchayats through the 73rd Amendment (1992) for Article 40; free legal aid for Article 39A; the right to education (2002) out of Article 45; a rural job guarantee for Article 41, MGNREGA (2005), replaced from 1 July 2026 by the VB-G RAM G Act. Bihar in 2006 became the first state to reserve **half of all panchayat seats** for women. Article 44's **uniform civil code** exists in Goa, Uttarakhand (2025) and Gujarat (2026), not nationally. Article 47 asks for prohibition of intoxicating drinks; Bihar went fully dry in April 2016.
+Many principles became law. The 73rd Amendment (1992) set up panchayats for Article 40. Free legal aid serves Article 39A, and the right to education (2002) grew out of Article 45. Article 41 led to a rural job guarantee, MGNREGA (2005); the VB-G RAM G Act replaced it from 1 July 2026. Bihar in 2006 became the first state to reserve **half of all panchayat seats** for women. Article 44's **uniform civil code** exists in Goa, Uttarakhand (2025) and Gujarat (2026), not nationally. Article 47 asks for prohibition of intoxicating drinks, and Bihar went fully dry in April 2016.
 
-The Emergency's 42nd Amendment added new principles (39A, 43A, 48A) and, on the advice of the **Swaran Singh Committee**, Part IVA, Article 51A: **ten duties** of every citizen, on the Soviet model. The 86th Amendment (2002) added an eleventh: parents must give children aged 6 to 14 the chance of education. Like the principles, duties cannot be enforced directly; the Verma Committee (1999) found the weakness lay in carrying out laws that already existed.
+The Emergency's 42nd Amendment added new principles (39A, 43A, 48A). On the advice of the **Swaran Singh Committee**, it also added Part IVA, Article 51A: **ten duties** of every citizen, on the Soviet model. The 86th Amendment (2002) added an eleventh: parents must give children aged 6 to 14 the chance of education. Like the principles, duties cannot be enforced directly. The Verma Committee (1999) found that the laws already existed; the weakness lay in carrying them out.
 
 > **Close the page and write five lines:** why split rights from principles, Article 37, the clash from Champakam to Minerva Mills, principles turned into law (Bihar too), the duties.
 
@@ -107,8 +107,9 @@ Rights restrain the state; principles direct it; duties are the citizen's share.
 
 ### 1. What the Directive Principles are · Prelims ×1, Mains ×1
 
-- ★ **Source: Ireland** (Constitution of 1937). ★ **Art 37:** **not enforceable by any court**, yet "**fundamental in the governance** of the country"; the State must apply them in making laws.
-- **Outside Part IV**, similar directions: Art 335 (SC/ST claims in services), 350A (mother tongue in primary school), 351 (spread of Hindi).
+- ★ **Source: Ireland** (its Constitution of 1937).
+- ★ The principles are **not enforceable by any court** (Article 37). Yet they are "**fundamental in the governance** of the country", and the State must apply them in making laws.
+- **Outside Part IV**, three Articles give similar directions: claims of Scheduled Castes and Tribes (SCs, STs) to government jobs (335), primary teaching in the mother tongue (350A), and spread of Hindi (351).
 
 ### 2. Three families, and the principles added later · Prelims ×2
 
@@ -116,19 +117,19 @@ Rights restrain the state; principles direct it; duties are the citizen's share.
 
 | Family | Articles | What they ask |
 |---|---|---|
-| Socialist | 38, 39, 39A, 41, 42, 43, 43A, 47 | 38 just social order · 39 livelihood, (b)–(c) fair shares, no concentration of wealth, (d) equal pay · 39A legal aid · 41 right to work · 42 maternity relief · 43 living wage · 43A workers in management · 47 nutrition, health |
-| ★ Gandhian | **40, 43, 43B, 46, 47, 48** | 40 **village panchayats** · 43 **cottage industries** · 43B cooperatives · 46 SC, ST, weaker sections · 47 **prohibition** of liquor, harmful drugs · 48 protect cattle |
-| Liberal-intellectual | 44, 45, 48, 48A, 49, 50, 51 | 44 **uniform civil code** · 45 childhood care to six · 48 scientific farming · 48A environment · 49 monuments · 50 **judiciary separate from executive** · 51 world peace |
+| Socialist | 38, 39, 39A, 41, 42, 43, 43A, 47 | Fair shares: 38 just social order, 39 livelihood, 39(b)–(c) no concentration of wealth, 39(d) equal pay. Work: 41 right to work, 42 maternity relief, 43 living wage, 43A workers in management. Welfare: 39A legal aid, 47 nutrition and health |
+| ★ Gandhian | **40, 43, 43B, 46, 47, 48** | 40 **village panchayats**, 43 **cottage industries**, 43B cooperatives. 46 SCs, STs and weaker sections. 47 **prohibition** of liquor and harmful drugs; 48 protect cattle |
+| Liberal-intellectual | 44, 45, 48, 48A, 49, 50, 51 | 44 **uniform civil code**, 45 childhood care to age six, 50 **judiciary separate from executive**. 48 scientific farming, 48A environment, 49 monuments. 51 world peace |
 
 </div>
 
-- Textbook grouping (Laxmikanth), not the Constitution's; Arts 43, 47, 48 straddle two families.
+- The grouping comes from textbooks (Laxmikanth), not the Constitution. Articles 43, 47 and 48 fall in two families each.
 
 <div style="break-inside: avoid">
 
 | Amendment | Year | Added |
 |---|---|---|
-| ★ 42nd | 1976 | 39(f) children's healthy growth · **39A** legal aid · **43A** workers in management · **48A** environment |
+| ★ 42nd | 1976 | Four: 39(f) children's healthy growth, **39A** legal aid, **43A** workers in management, and **48A** environment |
 | 44th | 1978 | **38(2)**: minimise inequalities in income, status, facilities, opportunities |
 | 86th | 2002 | **Art 45 rewritten**: early childhood care to six (education for 6–14 became Art 21A) |
 | 97th | 2011 (in force 2012) | **43B**: cooperative societies |
@@ -141,13 +142,13 @@ Rights restrain the state; principles direct it; duties are the citizen's share.
 
 | Case or amendment | Year | What it decided |
 |---|---|---|
-| ★ ***Champakam Dorairajan*** | **1951** | Quotas struck: **rights prevail** → 1st Amendment, Art 15(4) |
-| *Golaknath* | 1967 | Parliament cannot abridge rights, even to carry out principles |
-| ★ 25th Amendment | **1971** | **Art 31C**: laws for **39(b), (c)** immune from challenge under Arts 14, 19 |
-| *Kesavananda Bharati* | 1973 | 31C upheld, but its bar on court review struck |
-| 42nd Amendment | 1976 | 31C extended to **all** principles |
-| ★ ***Minerva Mills*** | **1980** | Extension struck: **harmony and balance** of the two is **basic structure** |
-| *Property Owners Assn* | 2024 | 9 judges: original 31C survives; not all private property is a community "material resource" (8:1) |
+| ★ ***Champakam Dorairajan*** | **1951** | Struck down caste quotas in colleges: **rights prevail**. Parliament replied with the 1st Amendment (Art 15(4)) |
+| *Golaknath* | 1967 | Parliament cannot cut down rights, even to carry out principles |
+| ★ 25th Amendment | **1971** | Laws carrying out **39(b), (c)** cannot be challenged under Art 14 or 19 (new **Art 31C**) |
+| *Kesavananda Bharati* | 1973 | Upheld 31C, but struck its clause that barred courts from checking a law's aim |
+| 42nd Amendment | 1976 | Extended 31C to **all** principles |
+| ★ ***Minerva Mills*** | **1980** | Struck the extension: **harmony and balance** of rights and principles is **basic structure** |
+| *Property Owners Association* | 2024 | Nine judges: the original 31C still stands. Not all private property is a community "material resource" (8:1) |
 
 </div>
 
@@ -157,15 +158,16 @@ Rights restrain the state; principles direct it; duties are the citizen's share.
 
 | Principle | Carried out through |
 |---|---|
-| 39(b)–(c) · 39A | Zamindari abolition, land ceilings · Legal Services Authorities Act 1987 |
+| 39(b)–(c) | Zamindari abolition (end of big landlord estates), land ceilings |
+| 39A | Legal Services Authorities Act 1987 |
 | 40 | 73rd Amendment 1992: panchayats in Part IX |
-| 41 | MGNREGA 2005 → **VB-G RAM G Act 2025**, in force **1 July 2026**: 125 days of work |
-| 45 → 21A | Right to education (86th, 2002); RTE Act 2009 |
-| ★ 44 | **Uniform civil code**: **Goa** (1867 Portuguese code), **Uttarakhand** (Jan 2025), **Gujarat** (passed 24 Mar 2026); no national code |
+| 41 | MGNREGA 2005, replaced by the **VB-G RAM G Act 2025** (in force **1 July 2026**): 125 days of work |
+| 45 and 21A | Education made a right (86th Amendment, 2002); Right to Education Act 2009 |
+| ★ 44 | **Uniform civil code**: **Goa** (1867 Portuguese code), **Uttarakhand** (Jan 2025), **Gujarat** (passed 24 Mar 2026). No national code |
 
 </div>
 
-- **UCC debate:** women's equality versus Art 25 and tribal custom (both codes exclude STs). Law Commission, 2018: "neither necessary nor desirable".
+- **Uniform civil code (UCC) debate:** women's equality against religious freedom (Article 25) and tribal custom. Both state codes leave out STs. The Law Commission (2018) called it "neither necessary nor desirable".
 
 ### 5. Bihar: the principles at work ◆
 
@@ -173,10 +175,10 @@ Rights restrain the state; principles direct it; duties are the citizen's share.
 
 | Principle | ◆ Bihar |
 |---|---|
-| ★ Art 47 | **Prohibition**: total from 5 Apr 2016; the **Bihar Prohibition and Excise Act 2016** took effect on 2 Oct, after the Patna High Court quashed the April notice. Eased 2022 (fine for drinkers). In force Nov 2026; review demands rejected |
+| ★ Art 47 | Total **prohibition** from 5 Apr 2016. The Patna High Court quashed the April notice, so the **Bihar Prohibition and Excise Act 2016** took effect on 2 Oct. Eased in 2022 with a fine for drinkers. Still in force (Nov 2026); demands for review rejected |
 | ★ Art 40 | **Bihar Panchayat Raj Act 2006**: first state with **50% of panchayat seats for women** |
-| Arts 43, 46 | **JEEViKA** (2006): about 13 lakh women's SHGs ⚠️; **Satat Jeevikoparjan Yojana** (2018) re-employs families that lived by liquor and toddy |
-| Art 39(b)–(c) | **Bihar Land Reforms Act 1950** (1st Amendment; Ninth Schedule entry 1) · ceiling law 1961 · Bandyopadhyay report (2008) shelved |
+| Arts 43, 46 | **JEEViKA** (2006), Bihar's rural livelihoods mission: about 13 lakh women's self-help groups ⚠️. **Satat Jeevikoparjan Yojana** (2018) gives new work to families who lived by liquor and toddy |
+| Art 39(b)–(c) | **Bihar Land Reforms Act 1950**, entry 1 of the Ninth Schedule (laws shielded from court challenge) by the 1st Amendment. Ceiling law 1961. Bandyopadhyay report on land reform (2008) shelved |
 
 </div>
 
@@ -187,24 +189,35 @@ Rights restrain the state; principles direct it; duties are the citizen's share.
 | Point | Fact |
 |---|---|
 | ★ Origin | **Swaran Singh Committee** (1976) suggested eight; the **42nd** added **ten** as Part IVA, **Art 51A** |
-| ★ 11th duty | **86th (2002)**: 51A(k), parents or guardians give children aged **6–14** the chance of education |
-| Source | **USSR** constitution · binds **citizens only** |
-| Enforceable? | Not directly. **Verma Committee (1999)**: laws exist (e.g. Prevention of Insults to National Honour Act 1971), implementation is weak. Swaran Singh's penalties and tax duty were dropped |
+| ★ 11th duty | **86th (2002)**, 51A(k): parents or guardians give children of **6–14** a chance of education |
+| Source | **USSR** (Soviet) constitution. Binds **citizens only** |
+| Enforceable? | Not directly. **Verma Committee (1999)**: laws exist but are poorly carried out (e.g. Prevention of Insults to National Honour Act 1971). Swaran Singh's penalties and tax duty were dropped |
 
 </div>
 
-<div style="columns: 2; column-gap: 22pt; font-size: 9.5pt">
+<div style="columns: 3; column-gap: 18pt; font-size: 9.5pt">
 
-**The eleven (51A):** (a) respect the Constitution, Flag, Anthem · (b) freedom struggle's ideals · (c) sovereignty, unity, integrity · (d) defend the country · (e) harmony; women's dignity · (f) composite culture · (g) environment · (h) scientific temper · (i) public property; no violence · (j) excellence · (k) educate children 6–14.
+**The eleven (51A):** (a) respect the Constitution, Flag, Anthem\
+(b) ideals of the freedom struggle\
+(c) sovereignty, unity, integrity\
+(d) defend the country\
+(e) harmony; women's dignity\
+(f) composite culture\
+(g) environment\
+(h) scientific temper\
+(i) public property; no violence\
+(j) excellence\
+(k) educate children aged 6–14
 
 </div>
 
 ## Traps and don't-confuse
 
 - **Sources:** principles from **Ireland**, duties from the **USSR**, rights from the **USA**.
-- The 42nd added **39A, 43A, 48A** (and 39(f)); **Art 47 is original**.
-- **Not Gandhian:** right to work (41) and uniform civil code (44).
-- Duties: **ten in 1976, eleven since 2002**; voting and taxes are **not** duties. Art 45 = care **to age six**; **6–14** is Art 21A (right) and 51A(k) (duty).
+- The 42nd added **39A, 43A, 48A** and 39(f). **Article 47 is original** (1950).
+- The right to work (41) and the uniform civil code (44) are **not Gandhian**.
+- Duties: **ten in 1976, eleven since 2002**. Voting and paying taxes are **not** duties.
+- Article 45 is care **to age six**. Ages **6–14**: a right in 21A, a duty in 51A(k).
 
 ## Exam corner
 
@@ -290,10 +303,10 @@ Prelims (68th–71st) asked only three: the source, non-Gandhian principles, the
 |---|---|
 | Nature | Part IV, Arts 36–51 · ★ **Ireland** · ★ **Art 37**: not enforceable, "fundamental in the governance" |
 | Families | Socialist 38, 39, 39A, 41, 42, 43, 43A, 47 · ★ **Gandhian 40, 43, 43B, 46, 47, 48** · Liberal 44, 45, 48, 48A, 49, 50, 51 |
-| Added later | ★ **42nd 1976**: 39(f), 39A, 43A, 48A · 44th 1978: 38(2) · 86th 2002: 45 rewritten · 97th 2011: 43B |
+| Added later | ★ **42nd 1976**: 39(f), 39A, 43A, 48A · 44th 1978: 38(2)<br>86th 2002: 45 rewritten · 97th 2011: 43B |
 | Rights vs principles | ★ **Champakam 1951** → Golaknath 1967 → ★ **25th 1971 (31C)** → Kesavananda 1973 → 42nd 1976 → ★ **Minerva Mills 1980** (balance = basic) → Property Owners 2024 |
-| In practice | 73rd (Art 40) · legal aid (39A) · RTE (45, 21A) · MGNREGA → VB-G RAM G, 1 Jul 2026 (41) · ★ **UCC (44)**: Goa, Uttarakhand 2025, Gujarat 2026 |
-| ◆ Bihar | ★ **Prohibition 2016 (Art 47)** · ★ **50% women in panchayats, 2006 (Art 40)** · JEEViKA (43, 46) · Land Reforms Act 1950 (39(b)–(c)) |
+| In practice | 73rd (Art 40) · legal aid (39A) · Right to Education (45, 21A)<br>MGNREGA → VB-G RAM G, 1 Jul 2026 (41) · ★ **uniform civil code (44)**: Goa, Uttarakhand 2025, Gujarat 2026 |
+| ◆ Bihar | ★ **Prohibition 2016 (Art 47)** · ★ **50% women in panchayats, 2006 (Art 40)**<br>JEEViKA (43, 46) · Land Reforms Act 1950 (39(b)–(c)) |
 | Duties | ★ **Swaran Singh** (8 suggested) → **42nd: ten**, Part IVA, Art 51A, USSR model → **86th: eleventh**, 51A(k) · Verma Committee 1999 |
 
 **Mnemonics:** Gandhian = "**P**lease **C**ome, **C**o-operate **W**ith **W**ise **C**ows": Panchayats 40, Cottage 43, Co-ops 43B, Weaker sections 46, Wine banned 47, Cows 48. · The 42nd's gifts = "**Aid, a seat, and Air**": 39A legal aid, 43A workers' seat in management, 48A environment.
