@@ -18,13 +18,23 @@
 
 BPSC tests arithmetic in two places, and they pay very differently.
 
-In Prelims it is small. The five sittings from the 68th to the 71st set only **7 arithmetic questions**: five in the 68th (a block at Q142–148, with two reasoning items in between), one each in the 69th and 71st, none in either 70th sitting. Three reasoning questions hide more: a sequence term and two sign-swap sums. The level is Class 8–10, one formula per question; the difficulty sits in the options. In the 68th, "None of the above" (option E) was right twice in five.
+In Prelims it is small. The five sittings from the 68th to the 71st set only **7 arithmetic questions**. Five came in the 68th, as a block at Q142–148 with two reasoning items in between. The 69th and 71st set one each, and neither 70th sitting set any. Three reasoning questions also hide arithmetic: one sequence term and two sums solved by swapping signs. The level is Class 8–10, with one formula per question. The difficulty sits in the options: in the 68th, "None of the above" (option E) was right twice in five.
 
-In Mains it is large. GS Paper 1 ends with Q7 and Q8, data interpretation. Each offers two data sets worth 36 marks and you answer one, so **72 of the paper's 300 marks** run on percentages, ratios and averages read off a table or a pie chart.
+In Mains it is large. GS Paper 1 ends with Q7 and Q8, both data interpretation (DI): answers read off tables and charts. Each offers two data sets worth 36 marks, and you answer one. So **72 of the paper's 300 marks** run on percentages, ratios and averages.
 
-Five ideas cover all of it. *Multipliers:* every percentage is a factor, so +20% is ×1.2 and −10% is ×0.9. A chain of changes is one multiplication (a% then b% nets a + b + ab/100), and going back to the start is a division, never a percentage of the new figure. Profit sits on the cost price; a discount comes off the marked price. *Parts:* call one part x, and for averages remember that **the sum is the average times the count**. *Rates:* work and speed add as rates, never as times, and a trip at two speeds over equal distances averages 2xy/(x + y). *Counting:* n different things line up in n! ways; divide by the repeats. *Shapes:* a dozen formulas, the rule that a rectangle's sides add to half the perimeter and multiply to the area, and one family tree in which a square is a special rectangle and a special rhombus.
+Five ideas cover all of it.
 
-Two more facts finish the kit: a sequence with a fixed step has its nth term at a + (n − 1)d, and in a pie chart each per cent is 3.6°, because 100% fills 360°.
+*Multipliers.* Every percentage is a factor: +20% is ×1.2 and −10% is ×0.9. A chain of changes is therefore one multiplication, and a% then b% nets a + b + ab/100. Going back to the start is a division, because the percentage was taken of the old figure, not the new one. Profit is a percentage of the cost price; a discount is a percentage of the marked price.
+
+*Parts.* Call one part x. For averages, remember that **the sum is the average times the count**.
+
+*Rates.* For work done at the same time, add the rates (jobs per day), never the times. For successive legs of a journey, add the times and divide total distance by total time. Over two equal distances at speeds x and y, that gives 2xy/(x + y).
+
+*Counting.* n different things line up in n! ways. Divide by the repeats, because swapping two identical letters makes no new arrangement.
+
+*Shapes.* A dozen formulas cover it, plus two rules. A rectangle's sides add to half the perimeter and multiply to the area. And in one family tree, a square is a special rectangle and also a special rhombus.
+
+Two more facts finish the kit. A sequence with a fixed step d has its nth term at a + (n − 1)d. In a pie chart each per cent is 3.6°, because 100% fills 360°.
 
 The attack never changes. Name the idea, write its one line, solve, and only then look at the options. If the setup is unclear after 20 seconds, plug the options in. If a question stalls you at a minute, mark it and move on.
 
@@ -66,14 +76,14 @@ Answers to every *your turn* are on the last page.
 
 - ★ **One change: +r% is ×(1 + r/100); −r% is ×(1 − r/100).** Multiply along a chain.
 - ★ **Two changes a% and b% net a + b + ab/100** (a fall is negative); order doesn't matter. Up and down by the same x% ends lower, by x²/100 %.
-- ★ **Going back, divide by the multiplier.** If A is r% more than B, B is r/(100 + r) × 100 % less than A: 25 ↔ 20, 50 ↔ 33.3, 100 ↔ 50.
-- ★ **Profit % sits on the cost price (CP); a discount comes off the marked price (MP).** Selling price SP = CP × (1 + p) = MP × (1 − d).
+- ★ **Going back, divide by the multiplier.** If A is r% more than B, B is r/(100 + r) × 100 % less than A. Pairs to know: 25% more and 20% less, 50 and 33.3, 100 and 50.
+- ★ **Profit % sits on the cost price (CP); a discount comes off the marked price (MP).** Selling price SP = CP × (1 + p) = MP × (1 − d), with p and d as decimals.
 
 <div style="break-inside: avoid">
 
 | Worked example | Working | Answer |
 |---|---|---|
-| A TV marked ₹20,000 gets 15% off, then 18% GST on the discounted price. Final price? | 20,000 × 0.85 = 17,000; × 1.18. As one change: −15 + 18 − 2.7 = +0.3% | **₹20,060** |
+| A TV marked ₹20,000 gets 15% off, then 18% GST (goods and services tax) on the discounted price. Final price? | 20,000 × 0.85 = 17,000; × 1.18. As one change: −15 + 18 − 2.7 = +0.3% | **₹20,060** |
 | After a 25% rise a bus fare is ₹50. The old fare? | 50 ÷ 1.25, not 50 minus 25% of 50 | **₹40** |
 | Two phones each sell for ₹990, one at 10% profit, one at 10% loss. Overall? | CPs 990 ÷ 1.1 = 900 and 990 ÷ 0.9 = 1,100; cost 2,000, sold 1,980 | **Loss of 1%** (= x²/100) |
 
@@ -89,7 +99,7 @@ Answers to every *your turn* are on the last page.
 
 ### 2. Ratio, fractions, averages and ages · Prelims ×2 · Mains DI ratio and average parts
 
-For fractions, **work with what is left**. For ratios, one part = total ÷ sum of the parts, and two ratios join through the common term. ★ **Sum = average × count** solves most averages; for groups of different sizes, divide total by total.
+For fractions, **work with what is left** when the next fraction is of the remainder ("¼ of the rest"). For ratios, one part = total ÷ sum of the parts. Two ratios join through their common term. ★ **Sum = average × count** solves most averages. For groups of different sizes, divide the total sum by the total count.
 
 <div style="break-inside: avoid">
 
@@ -112,10 +122,11 @@ For fractions, **work with what is left**. For ratios, one part = total ÷ sum o
 
 ### 3. Interest, work and speed · not yet asked in Prelims; standard aptitude
 
-- **SI = P × R × T / 100** (doubles in 100/R years). **CI: A = P(1 + R/100)ⁿ**; over two years CI − SI = P(R/100)². Growth and depreciation are CI in disguise.
-- ★ **Add rates, never times.** Make the whole job the LCM of the days; a leak is a negative rate.
-- ★ **Equal distances at x and y: average speed = 2xy/(x + y)**, not (x + y)/2.
-- km/h → m/s: × 5/18. A train passes a pole in its own length, a platform in both lengths. Opposite directions add speeds.
+- **Simple interest SI = P × R × T / 100**; money doubles in 100/R years.
+- **Compound interest: amount A = P(1 + R/100)ⁿ**, principal included. The interest itself is CI = A − P. With yearly compounding, CI − SI over two years = P(R/100)². Growth and depreciation are CI in disguise.
+- ★ **Working together: add rates, never times.** Make the whole job the LCM (lowest common multiple) of the days. A leak is a negative rate.
+- ★ **Equal distances at x and y: average speed = 2xy/(x + y)**, not (x + y)/2. This is total distance ÷ total time.
+- km/h to m/s: × 5/18. To pass a pole, a train covers its own length; to pass a platform, both lengths. In opposite directions, speeds add.
 
 <div style="break-inside: avoid">
 
@@ -139,17 +150,19 @@ For fractions, **work with what is left**. For ratios, one part = total ÷ sum o
 ### 4. Mensuration and geometry · Prelims ×2
 
 - ★ **Rectangle: length + width = perimeter ÷ 2, and length × width = area.** When every option meets one condition, check the other.
-- ★ **The family tree: square → rectangle and rhombus → parallelogram → quadrilateral.** Going down the tree ("every square is a rhombus") is true; going up ("every rhombus is a square") is false.
+- ★ **The family tree: a square is a special rectangle and a special rhombus; both are special parallelograms, and every parallelogram is a quadrilateral.** Going down the tree ("every square is a rhombus") is true. Going up ("every rhombus is a square") is false.
 
-- **Areas:** rectangle lw · square a² (diagonal a√2) · triangle ½ × base × height · circle πr², circumference 2πr (π ≈ 22/7).
-- **Volumes:** cuboid lwh · cube a³ · cylinder πr²h · cone ⅓πr²h · sphere (4/3)πr³, surface 4πr².
-- **Scaling:** multiply every length by k and area grows k², volume k³.
+- **Areas** (l length, w width, h height): rectangle lw · square a², diagonal a√2 · triangle ½ × base × height.
+- **Circle:** area πr², circumference 2πr (π ≈ 22/7).
+- **Volumes:** cuboid lwh · cube a³ · cylinder πr²h.
+- **Round solids:** cone ⅓πr²h · sphere (4/3)πr³, surface area 4πr².
+- **Scaling:** multiply every length by k, and area grows k² times, volume k³ times.
 
 <div style="break-inside: avoid">
 
 | Worked example | Working | Answer |
 |---|---|---|
-| A rectangle has area 24 and perimeter 20. Sides? Options: 3, 8 · 2, 12 · 6, 4 | Sum 10, product 24. All three options have area 24; perimeters are 22, 28 and 20 | **6, 4** |
+| A rectangle has area 24 and perimeter 20. Sides? Options: 3 and 8; 2 and 12; 6 and 4 | Sum 10, product 24. All three options have area 24; perimeters are 22, 28 and 20 | **6, 4** |
 | Which is false: "every rectangle is a parallelogram" or "every rhombus is a square"? | The first goes down the tree; the second goes up | **The second** |
 | A cube's side doubles. Its volume? | 2³ | **× 8** |
 
@@ -166,8 +179,8 @@ For fractions, **work with what is left**. For ratios, one part = total ÷ sum o
 ### 5. Counting and sequences · Prelims ×2
 
 - ★ **n different things line up in n! ways; divide by p! for each letter repeated p times.** 1! to 6!: 1, 2, 6, 24, 120, 720.
-- Choosing r from n, order not mattering: ⁿCᵣ = n! ÷ (r!(n − r)!).
-- ★ **A sequence with a fixed step d: nth term = a + (n − 1)d**; sum of n terms = n/2 × (first + last).
+- Choosing r things from n when order doesn't matter: ⁿCᵣ = n! ÷ (r!(n − r)!).
+- ★ **A sequence with first term a and fixed step d: nth term = a + (n − 1)d.** The sum of n terms = n/2 × (first + last).
 
 <div style="break-inside: avoid">
 
@@ -192,7 +205,7 @@ For fractions, **work with what is left**. For ratios, one part = total ÷ sum o
 
 Of the 82 data-interpretation parts in the 68th–71st Mains, about 60 ask outright for a percentage, a ratio or an average. Most of the rest are totals and differences read off the data; a few are pie angles or a profit worked backwards.
 
-★ **Pie chart: angle = % × 3.6°; amount = % × total.** Percentage change = (new − old) ÷ old × 100. A rate moving from 10% to 12% has risen by 2 percentage points, which is a 20% rise.
+★ **Pie chart: angle = % × 3.6°; amount = % × total.** Percentage change = (new − old) ÷ old × 100. A rate moving from 10% to 12% has risen by 2 percentage points, which is a 20% rise (2 ÷ 10 × 100).
 
 <div style="break-inside: avoid">
 
@@ -202,10 +215,11 @@ Of the 82 data-interpretation parts in the 68th–71st Mains, about 60 ask outri
 
 </div>
 
-- **x% of y = y% of x:** 16% of 25 = 25% of 16 = 4. **Squares ending in 5:** n × (n + 1), then write 25: 35² → 3 × 4 → 1,225.
-- **Digit-sum check:** reduce each number to one digit; the results must match. 47 × 23 = 1,081: 2 × 5 = 10 → 1, and 1 + 0 + 8 + 1 = 10 → 1 ✓.
+- **x% of y = y% of x:** 16% of 25 = 25% of 16 = 4.
+- **Squares ending in 5:** call the digits before the 5 n. Work out n × (n + 1), then write 25 after it: 35² gives 3 × 4 = 12, so 1,225.
+- **Digit-sum check:** add a number's digits until one digit is left. The product of the factors' digits must reduce to the answer's digit. 47 × 23 = 1,081: 2 × 5 = 10 → 1, and 1 + 0 + 8 + 1 = 10 → 1 ✓.
 
-*Worked example (a DI-style set).* A family spends ₹60,000 a month: food 30%, rent 25%, the rest on other items. Food = 0.3 × 60,000 = **₹18,000**, and its slice is 30 × 3.6 = **108°**. If food costs rise 20% and rent 10%, the total rises by the weighted sum 30% × 0.2 + 25% × 0.1 = 6% + 2.5% = **8.5%**. In Mains, write formula → numbers → answer with units, in three or four lines.
+*Worked example (a DI-style set).* A family spends ₹60,000 a month: food 30%, rent 25%, the rest on other items. Food = 0.3 × 60,000 = **₹18,000**, and its slice is 30 × 3.6 = **108°**. If food costs rise 20% and rent 10%, total spending rises by the weighted sum (each share × its rise) 30% × 0.2 + 25% × 0.1 = 6% + 2.5% = **8.5%**. In Mains, write formula → numbers → answer with units, in three or four lines.
 
 <div style="break-inside: avoid">
 
@@ -220,18 +234,20 @@ Of the 82 data-interpretation parts in the 68th–71st Mains, about 60 ask outri
 ## Traps and don't-confuse
 
 - **A discount and a tax of the same % don't cancel:** the tax goes on the discounted price.
-- **Going back from a new figure, divide;** never subtract a percentage of the new figure.
-- **The average of two averages** is right only for equal groups; average speed over equal distances is 2xy/(x + y).
+- **Going back from a new figure, divide by the multiplier.** Never subtract the same (forward) percentage from the new figure; to go back, use r/(100 + r).
+- **The average of two averages** is safe only for equal groups. In general use (n₁m₁ + n₂m₂)/(n₁ + n₂), where n is a group's size and m its average.
+- **Average speed over equal distances** is 2xy/(x + y), not the plain average of the two speeds.
 - **When every option meets one condition, check the other** (area and perimeter, for example).
-- **"None of the above" is a real answer:** solve first, then look. **Arrangement** (n!) is not **selection** (ⁿCᵣ).
+- **"None of the above" is a real answer:** solve first, then look at the options.
+- **Arrangement** (order matters, n!) is not **selection** (order doesn't matter, ⁿCᵣ).
 
 ---
 
 ## Exam corner
 
 ### Why this matters
-Prelims: seven arithmetic questions in five sittings, five of them in the 68th's block, which can return; each is a one-minute mark.
-Mains: GS Paper 1's Q7 and Q8 are data interpretation, 72 of 300 marks, built from the same percentages, ratios and averages.
+Prelims: seven arithmetic questions in five sittings, five of them in one 68th block. That block can return, and each question is a one-minute mark.
+Mains: GS Paper 1's Q7 and Q8 are data interpretation, worth 72 of 300 marks. They run on the same percentages, ratios and averages.
 
 ### PYQs as real MCQs
 Answers on the last page. Time yourself: 8 minutes for the eight Prelims questions.
@@ -285,24 +301,24 @@ Answers on the last page. Time yourself: 8 minutes for the eight Prelims questio
 |---|---|
 | Multipliers | +r% → ×(1 + r/100) · −r% → ×(1 − r/100) · **going back: divide** |
 | Two changes | **a + b + ab/100** · +x then −x = **−x²/100 %** · order doesn't matter |
-| Reverse % | r% more → r/(100 + r) less · 25 ↔ 20 · 50 ↔ 33.3 · 20 ↔ 16.7 |
-| Profit, discount | Profit on **CP** · discount on **MP** · SP = CP(1 + p) = MP(1 − d) · tax on the discounted price |
-| Ratio, fractions | 1 part = total ÷ sum of parts · join ratios through the common term · work with what is left |
+| Reverse % | r% more → **r/(100 + r) × 100 % less** (e.g. 25/125 × 100 = 20%) |
+| Profit, discount | Profit on cost price (**CP**), discount on marked price (**MP**) · selling price SP = CP(1 + p) = MP(1 − d) · tax on the discounted price |
+| Ratio, fractions | 1 part = total ÷ sum of parts · join ratios via the common term · fraction of the rest: use what is left |
 | Averages, ages | **Sum = average × count** · unequal groups: total ÷ total · ages: test the options |
-| Interest | SI = PRT/100, doubles in 100/R years · CI = P(1 + R/100)ⁿ · 2-year CI − SI = P(R/100)² |
-| Work | LCM units · **add rates, never times** · a leak is a negative rate |
-| Speed | × 5/18 · equal distances **2xy/(x + y)** · trains add lengths · relative speed |
-| Shapes | Rectangle l + w = P/2, lw = A: **check both** · circle πr², 2πr · cylinder πr²h · cone ⅓πr²h · sphere (4/3)πr³ · scale k → area k², volume k³ |
+| Interest | Simple SI = PRT/100, doubles in 100/R years · amount A = P(1 + R/100)ⁿ; compound CI = A − P · CI − SI (2 years, yearly) = P(R/100)² |
+| Work | Job = LCM of the days · together: **add rates, never times** · a leak is a negative rate |
+| Speed | km/h × 5/18 = m/s · equal distances: **2xy/(x + y)** · trains add lengths |
+| Shapes | Rectangle l + w = P/2, lw = A: **check both** · scale k → area k², volume k³ · formulas: circle πr², 2πr; cylinder πr²h; cone ⅓πr²h; sphere (4/3)πr³ |
 | Quadrilaterals | Square → rectangle, rhombus → parallelogram · **down the tree is true** |
-| Counting | Different: **n!** · repeats: ÷ p! · choose: ⁿCᵣ |
+| Counting | Different: **n!** · repeats: ÷ p! · choose (order doesn't matter): ⁿCᵣ |
 | Sequences | nth term a + (n − 1)d · sum n/2 × (first + last) |
-| Data interpretation | % change = (new − old)/old · **pie angle = % × 3.6°** · points ≠ per cent · formula → numbers → units |
+| Data interpretation | % change = (new − old)/old × 100 · **pie angle = % × 3.6°** · points ≠ per cent · formula → numbers → units |
 | Exam tactic | Under a minute each · plug in the options · solve first: **E** ("none") can be right |
 
 **Mnemonics**
-- **"a + b + ab/100"**: one formula for discount and tax, mark-up and discount, two years of growth.
+- **"a + b + ab/100"**: covers discount + tax, mark-up + discount, two years' growth.
 - **"Profit sits on cost."**
-- **"Add rates, not times."**
+- **"Working together: add rates, not times."**
 
 **Review:** ☐ next day · ☐ 1 week · ☐ 1 month
 
