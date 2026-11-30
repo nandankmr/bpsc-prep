@@ -14,17 +14,17 @@
 
 ## The story
 
-General Studies Paper 1 of BPSC Mains is 300 marks in 3 hours. In its Section III, Q7 and Q8 each print two data sets joined by "OR", and you answer one set from each: **144 marks of data are printed but only 72 count**. Each set is 36 marks in five or six parts. All four papers from the 68th to the 71st followed this exactly.
+General Studies (GS) Paper 1 of BPSC Mains is 300 marks in 3 hours. In its Section III, Q7 and Q8 each print two data sets joined by "OR". You answer one set from each, so **144 marks of data are printed but only 72 count**. Each set is 36 marks in five or six parts. All four papers from the 68th to the 71st followed this exactly.
 
-The 16 sets were 6 pie-chart sets, 4 tables, 4 bar graphs and 2 line graphs; Q7's first set was a table every time. Tables and labelled bars print every number, while a line graph makes you read values off a grid: **the riskiest choice**.
+The 16 sets were 6 pie-chart sets, 4 tables, 4 bar graphs and 2 line graphs. Q7's first set was a table every time. Tables and labelled bars print every number. A line graph makes you read values off a grid, so it is **the riskiest choice**.
 
-The 82 parts use five moves: a share or a value from a share (31), a two-step "what-if" (19), a ratio (15), a percentage change (11) and an average (6). The danger in each is the base. "A as a percentage of B" divides by B; a change divides by the old value, so **a rise from 40 to 50 is 25%, but the fall back is 20%**. Two-step parts use the formulas twice: ₹186 after a 24% mark-up was 186 ÷ 1.24 = ₹150, and a 20% rise then a 20% cut leaves you 4% down.
+The 82 parts use five moves: a share or a value from a share (31), a two-step "what-if" (19), a ratio (15), a percentage change (11) and an average (6). The danger in each is the base. "A as a percentage of B" divides by B. A change divides by the old value, so **a rise from 40 to 50 is 25%, but the fall back is 20%**. Two-step parts use the formulas twice. A price of ₹186 after a 24% mark-up means a cost of 186 ÷ 1.24 = ₹150. A 20% rise followed by a 20% cut leaves you 4% down.
 
-Pies hide two traps. Degrees become percentages when divided by 3.6, and **two pies with different totals cannot be compared by their percentages**: 21% of 24,700 and 14% of 27,300 are not in the ratio 3 : 2. A combined average is total marks over total students, so the bigger group weighs more. And a share moving from 40% to 44% has risen 4 percentage points, a 10% rise.
+Pies hide two traps. Degrees become percentages when divided by 3.6. And **two pies with different totals cannot be compared by their percentages**: 21% of 24,700 and 14% of 27,300 are not in the ratio 3 : 2. A combined average is total marks over total students, so the bigger group weighs more. And a share moving from 40% to 44% has risen 4 percentage points, which is a 10% rise.
 
-The syllabus also asks you to spot "deficiencies, limitations or inconsistencies"; the 71st paper's NEET pie added up to 101%, so **check that the parts make the whole**. BPSC publishes no Mains answers and the examiner marks only your sheet, so use six steps: read the frame, find the base, formula, working, answer with unit, sanity-check. A set is worth 22 minutes; aim for 18.
+The syllabus also asks you to spot "deficiencies, limitations or inconsistencies". The 71st paper's NEET pie added up to 101%, so **check that the parts make the whole**. BPSC publishes no Mains answers, and the examiner sees only your sheet. So show six steps: read the frame (title, units, totals), find the base, formula, working, answer with unit, sanity-check. A set is worth 22 minutes; aim for 18.
 
-Close the page and write five lines: how DI marks count, the five moves, the six steps.
+Close the page and write five lines: how the data-interpretation marks count, the five moves, the six steps.
 
 ---
 
@@ -72,7 +72,7 @@ Close the page and write five lines: how DI marks count, the five moves, the six
 
 ### 1. Percentage change and differences · Mains ×11
 
-★ **% change = (new − old) ÷ old × 100.** The base is the earlier value, or what follows "compared to", "over" or "than". "A exceeds B by what %" is (A − B) ÷ B × 100.
+★ **% change = (new − old) ÷ old × 100.** The base is the earlier value, or what follows "compared to", "over" or "than". "A exceeds B by what %" is (A − B) ÷ B × 100. In "A as a % of B", the word "of" points to the base B: the number you take the percentage of.
 
 ★ **A difference of two percentages is in percentage points:** 40% → 44% is 4 points, a 10% rise.
 
@@ -100,7 +100,7 @@ Close the page and write five lines: how DI marks count, the five moves, the six
 
 ### 2. Shares, pies and value from a share · Mains ×31
 
-★ **Share = part ÷ whole × 100, and value = share × total.**
+★ **Share = part ÷ whole × 100.** Going back, **value = (share ÷ 100) × total** when the share is a percentage.
 
 ★ **Pie in degrees: % = angle ÷ 3.6, and value = angle ÷ 360 × total.**
 
@@ -158,7 +158,7 @@ Close the page and write five lines: how DI marks count, the five moves, the six
 
 ### 4. Averages: simple and weighted · Mains ×6
 
-★ **Total = average × count; a combined average = combined total ÷ combined count**, never the average of the averages.
+★ **Total = average × count.** The **combined (pooled) average = Σ(count × mean) ÷ Σ(count)**, where Σ means "add over all groups": the combined total over the combined count. The simple average of the averages is safe only when the groups are equal in size.
 
 <div style="break-inside: avoid">
 
@@ -183,15 +183,25 @@ Close the page and write five lines: how DI marks count, the five moves, the six
 
 ### 5. Two-step questions: what-if, required change, reverse % · Mains ×19
 
-★ **Successive changes of a% and b%: net = a + b + ab ÷ 100.** +20% then −20% is −4%.
+A two-step part changes the data first, then asks about the changed data. Three kinds turn up: a **what-if** (apply the change, then recompute), a **required change** (find the % that hits a target) and a **reverse percentage** (work back from a final value to the original).
 
-★ **Reverse percentage: original = new ÷ (1 + r).** With a 24% mark-up, cost = marked price ÷ 1.24.
+★ **Successive changes:** a% followed by b% gives a net change of **a + b + ab ÷ 100** percent; a fall is negative. So +20% then −20% gives 20 − 20 − 400 ÷ 100 = −4%.
 
-A what-if: write the new values first. Profit % on expenditure (68th): income = expenditure × (1 + p ÷ 100).
+★ **Reverse percentage: original = new ÷ (1 + r)**, with r as a decimal (24% = 0.24). So with a 24% mark-up, cost = marked price ÷ 1.24.
 
-*Worked example (70th, Q8 (c), 8 marks; the families above): food spending rises 20% and house rent 30%. Find the % rise in the two families' combined total.* Food 29,000 × 20% = 5,800. House rent 6,000 + 9,000 = 15,000, × 30% = 4,500. Rise 10,300 on 75,000 = **13.73%**.
+**What-if routine:** write the new values first, then recompute, then divide by the base the question names. For profit % on expenditure (68th), income = expenditure × (1 + p ÷ 100), where p is the profit %.
 
-*Worked example (69th, Q7 OR (c), 8 marks).* A pie splits a calculator's cost: hardware 25.5%, machinery 22.5%, R & D 22%, miscellaneous 17.5%, software 12.5%. Marked price ₹186 is 24% above cost; find R & D. Cost = 186 ÷ 1.24 = ₹150; R & D = 22% of 150 = **₹33**.
+*Worked example (70th, Q8 (c), 8 marks; families A and B above): food spending rises 20% and house rent 30%. Find the % rise in the two families' combined total.*
+
+- Food: the combined ₹29,000 from section 2, × 20% = 5,800.
+- House rent: A 6,000 + B 9,000 = 15,000, × 30% = 4,500.
+- Total rise 10,300. The base is the old combined total, 30,000 + 45,000 = 75,000.
+- 10,300 ÷ 75,000 × 100 = **13.73%**.
+
+*Worked example (69th, Q7 OR (c), 8 marks).* A pie splits a calculator's cost: hardware 25.5%, machinery 22.5%, research and development (R & D) 22%, miscellaneous 17.5%, software 12.5%. The marked price, ₹186, is 24% above cost. Find the R & D cost.
+
+- Reverse %: cost = 186 ÷ 1.24 = ₹150.
+- Share of the cost: R & D = 22% of 150 = **₹33**.
 
 <div style="break-inside: avoid">
 
@@ -219,17 +229,17 @@ A what-if: write the new values first. Profit % on expenditure (68th): income = 
 
 ## Traps and don't-confuse
 
-- **Steepest rise** = largest absolute increase (70th), not the **highest % increase**.
+- **Steepest rise** (70th) means the largest increase in absolute numbers, not the **highest % increase**.
 - **"More than one-fourth" excludes exactly one-fourth**; "at least" includes it.
-- **Ratio of shares** (21% : 14%) ≠ **ratio of numbers** when the pies' totals differ.
-- **Average of averages** ≠ **combined average**, unless the groups are equal in size.
+- When two pies have different totals, the **ratio of shares** (21% : 14%) is not the **ratio of numbers**.
+- The **average of averages** is not the **combined average**. Pool them: Σ(count × mean) ÷ Σ(count). The simple average is safe only when the groups are equal in size.
 
 ---
 
 ## Exam corner
 
 ### Why this matters
-- 72 of 300 GS 1 marks in every paper: the one part of Mains where full marks are realistic.
+- 72 of the 300 marks of GS Paper 1 in every paper: the one part of Mains where full marks are realistic.
 - It needs no reading list: five moves, six steps and timed practice.
 
 ### PYQs as BPSC set them
@@ -320,7 +330,7 @@ Answers on the last page. Time yourself: 18 minutes for Set A, 12 for Set B.
 
 - **0–2 min, choose:** prefer the table or labelled chart; avoid a line graph if the other set prints its numbers.
 - **2–4 min, opening line:** "Totals: female 148, male 152, all 300."
-- **4–16 min, the parts:** 2½ minutes each: label → demand → formula → working → answer. Stuck at 3 minutes? Leave space; return at the end.
+- **4–16 min, the parts:** about 2 minutes a part for six parts (12 minutes); with five parts, about 2½. For each: label → demand → formula → working → answer. Stuck at 3 minutes? Leave space and return at the end.
 - **16–18 min, closing line:** "Check: 70 + 80 + 35 + 51 + 64 = 300 ✓".
 
 ### Self-test
@@ -337,24 +347,24 @@ Answers on the last page. Time yourself: 18 minutes for Set A, 12 for Set B.
 
 | Item | Remember |
 |---|---|
-| **Weight** | GS 1, Section III: Q7 and Q8, each two data sets joined by OR; answer one per question. **72 of 300 marks count** (144 printed) |
-| **Shapes (16 sets)** | Pies 6 · tables 4 (Q7's first set every year) · bars 4 · lines 2 (read off a grid: riskiest) |
-| **Moves (82 parts)** | Share or value from share 31 · two-step 19 · ratio 15 · % change 11 · average 6 |
+| **Weight** | General Studies Paper 1, Section III: Q7 and Q8, each two data sets joined by OR; answer one per question. **72 of 300 marks count** (144 printed) |
+| **Shapes (16 sets)** | 6 pies, 4 tables (Q7's first set every year), 4 bars, 2 line graphs (read off a grid: riskiest) |
+| **Moves (82 parts)** | Share or value from a share 31, two-step 19, ratio 15, % change 11, average 6 |
 | **Six steps** | Read the frame → find the base → formula → working → **answer with unit** → sanity-check |
-| **Time** | 22 min a set at 36 s a mark; **aim for 18**: 2 choose, 2 read, 12 parts, 2 check |
-| **% change** | (new − old) ÷ **old** × 100 · "exceeds by" = (A − B) ÷ B × 100 |
+| **Time** | 22 min a set (36 seconds a mark); **aim for 18**: 2 choose, 2 read, 12 parts, 2 check |
+| **% change** | (new − old) ÷ **old** × 100. "A exceeds B by" = (A − B) ÷ B × 100 |
 | **Points vs percent** | 40% → 44% = 4 **points** = a 10% rise |
-| **Share, value** | part ÷ whole × 100 · value = share × total |
-| **Pie in degrees** | % = angle ÷ 3.6 · value = angle ÷ 360 × total |
-| **Ratio** | Asked order · cancel · **two pies → numbers first** |
-| **Average** | total = average × count · combined = combined total ÷ combined count |
-| **Two-step** | Successive: a + b + ab ÷ 100 · reverse: new ÷ (1 + r) · profit on cost: income = exp. × (1 + p ÷ 100) |
+| **Share, value** | Share = part ÷ whole × 100. Value = (share ÷ 100) × total |
+| **Pie in degrees** | % = angle ÷ 3.6. Value = angle ÷ 360 × total |
+| **Ratio** | Keep the asked order, cancel. **Two pies → numbers first** |
+| **Average** | Total = average × count. Combined = Σ(count × mean) ÷ Σ(count) |
+| **Two-step** | Successive: a + b + ab ÷ 100. Reverse: new ÷ (1 + r), r as a decimal. Profit on spending: income = expenditure × (1 + p ÷ 100) |
 | **Flaws** | Parts add to 100? Base stated? Read off a grid? Two readings? Note it in one line |
-| **Fractions** | 1/6 = 16.67% · 1/7 = 14.29% · 1/8 = 12.5% · 1/9 = 11.11% · 1/12 = 8.33% |
+| **Fractions** | 1/6 = 16.67%, 1/7 = 14.29%, 1/8 = 12.5%, 1/9 = 11.11%, 1/12 = 8.33% |
 
 **Mnemonics**
 - **"Read, restate, formula, work, answer, check"**: the six steps, one line each on the sheet.
-- **"Of = over"**: the word after "of", "over" or "compared to" goes underneath.
+- **"Of = over"**: "of" points to the base (the number you take the % of), which goes underneath; so does the word after "over" or "compared to".
 - **"Two pies, two totals"**: convert to numbers before comparing across pies.
 
 **Review:** ☐ next day · ☐ 1 week · ☐ 1 month
@@ -374,7 +384,7 @@ BPSC 68th–71st Mains, General Studies Paper 1 question papers (bpsc.bihar.gov.
 |---|---|---|---|
 | Y1 | **2015-16 to 2016-17** (29.06%); the other falls were 44.23% and 61.87% | Y10 | **2,750 marks**: 50 × 55 |
 | Y2 | **25% rise, 20% fall**: 20 ÷ 80, then 20 ÷ 100 | Y11 | **64**: (1,800 + 1,400) ÷ 50 |
-| Y3 | **5 percentage points, a 25% rise**: 5 ÷ 20 | Y12 | **57 marks**: (55 + 50 + 65 + 55 + 60) ÷ 5; no student counts are given, so take the simple average and say so in one line |
+| Y3 | **5 percentage points, a 25% rise**: 5 ÷ 20 | Y12 | **57 marks**: 285 ÷ 5, assuming equal student numbers in each subject (the usual exam assumption when counts are missing); say so. With unequal unknown counts, the pooled average can't be found |
 | Y4 | **₹8,000 less**: II 8% of 5 L = 40,000; I 12% of 4 L = 48,000 | Y13 | **Increase by 4.72%**: half of 266 = 133; (133 − 127) ÷ 127 |
 | Y5 | **68.4°**: 19 × 3.6 | Y14 | **A 16.67%, B 15%**: A +750 on misc 4,500; B +1,200 on misc 8,000 |
 | Y6 | **₹2,84,000**: 1,24,000 + 1,60,000 | Y15 | **₹28**: cost = 192 ÷ 1.2 = 160; 17.5% of 160 |
