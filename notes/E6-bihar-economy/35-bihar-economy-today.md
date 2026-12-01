@@ -15,7 +15,8 @@ h3 { margin-top: 10pt; }
 .past-questions p { break-inside: avoid; margin: 0 0 10pt; }
 .self-test ol { columns: 2; column-gap: 18pt; max-width: none; }
 .self-test li { break-inside: avoid; }
-.sources { font-size: 8.5pt; line-height: 1.35; }
+.sources { font-size: 9pt; line-height: 1.35; }
+h2#sources ~ p { font-size: 9pt; }
 </style>
 
 > **How to read this.** First learn what each number measures. Then connect one policy to one household or business decision.
@@ -34,15 +35,15 @@ Recall the year of zamindari abolition legislation, the purpose of a land ceilin
 
 ## The story
 
-Imagine a family that grows makhana in a pond, sells it to a trader and buys the finished snack in town. The sale of the raw seed adds to primary-sector output. A local unit that grades, pops and packs it adds value in manufacturing. Transporters and shops add value in services. If the family can find a dependable local buyer, it can spend less time finding a market. If processing takes place nearby, more of the work and earnings can stay in the district. That is one reason Bihar’s Fourth Agriculture Roadmap looks at markets and allied activities alongside crop production. The **National Makhana Board**, constituted in Bihar in September 2025, supports work from production to marketing and export.
+Imagine a family that grows makhana in a pond, sells it to a trader and buys the finished snack in town. Growing the raw seed adds to primary-sector output. A local unit that grades, pops and packs it adds value in manufacturing. Transporters and shops add value in services. If the family can find a dependable local buyer, it can spend less time finding a market. If processing takes place nearby, more of the work and earnings can stay in the district. That is one reason Bihar’s Fourth Agriculture Roadmap looks at markets and allied activities alongside crop production. The Union government set up the **National Makhana Board** in Bihar in September 2025 to support work from production to marketing and export.
 
 **Gross State Domestic Product (GSDP)** measures production within Bihar. The 2025–26 Economic Survey put 2024–25 GSDP at about ₹9.92 lakh crore at current prices. It grew 13.1% in money terms. Valuing output at constant prices gives real growth of 8.6%. Average output per person depends on how many people share that output. A fast-growing economy can still have low output per person if it starts from a low base. At constant prices, services were the largest sector, at 54.8% of gross state value added. The primary and secondary sectors contributed 18.3% and 26.8%. These figures describe production. To learn how people earn a living, check a labour survey.
 
 <div class="new-page"></div>
 
-The state budget is a plan for raising and spending public money. Bihar’s **2026–27 budget** put total expenditure at ₹3.48 lakh crore, including repayment of old debt. Routine receipts were expected to cover routine spending, leaving a small revenue surplus. The government still projected a **fiscal deficit of 2.99% of GSDP**, because the wider calculation counts spending such as building roads and excludes borrowing from receipts. Central tax shares and grants together provided close to three-quarters of estimated revenue receipts. That makes these flows important when the state plans its own programmes.
+The state budget is a plan for raising and spending public money. Bihar’s **2026–27 budget** put total expenditure at ₹3.48 lakh crore, including repayment of old debt. Routine receipts were expected to cover routine spending, leaving a small revenue surplus. The projected **fiscal deficit was 2.99% of GSDP**. That calculation includes spending such as building roads. It excludes repayment of debt principal from expenditure and new borrowing from receipts. Central tax shares and grants together accounted for close to three-quarters of estimated revenue receipts, so they matter when Bihar plans its programmes.
 
-Electricity links public spending to the family’s business. A connection makes power available. A reliable supply lets a processor schedule work, run a sealer and meet orders. The state’s **125-unit monthly household subsidy** is about affordability for domestic consumers. A floating solar project, such as the one at Kadirabad in Darbhanga, adds generating capacity. The state needs to track affordability, reliability and the sources of its electricity separately.
+Electricity links public spending to the family’s business. A connection makes power available. A reliable supply lets a processor schedule work, run a sealer and meet orders. For domestic consumers, the state subsidises up to **125 units a month in full**. A floating solar project, such as the one at Kadirabad in Darbhanga, adds generating capacity. The state needs to track affordability, reliability and the sources of its electricity separately.
 
 Borrowing is another practical constraint. **JEEViKA** brings women into groups that save together and connect to banks. Bihar’s **Mukhyamantri Mahila Rojgar Yojana** offers initial assistance for an eligible woman to start a livelihood activity. Under the Union’s food-processing scheme, known as **PMFME**, eligible small units could get a bank-linked capital subsidy to buy or upgrade equipment. Money helps a business start. Consistent quality, electricity and repeat buyers help it keep earning. Those outcomes are a better test of a programme’s effect than the number of applications alone.
 
@@ -83,7 +84,7 @@ At market prices, **GSDP = GSVA + taxes on products − subsidies on products**.
 |---|---|
 | ★ ◆ Total expenditure | **₹3,47,589.76 crore**, including ₹22,664.83 crore to repay old public debt. Excluding that repayment gives ₹3,24,924.93 crore. |
 | ◆ Revenue surplus | **₹1,143.19 crore**. Revenue receipts exceed revenue expenditure. |
-| ★ ◆ Fiscal deficit | **₹39,111.80 crore**, or **2.99%** of projected GSDP of ₹13,09,155 crore. It measures the budget’s overall borrowing requirement. |
+| ★ ◆ Fiscal deficit | **₹39,111.80 crore**, or **2.99%** of projected GSDP of ₹13,09,155 crore. Expenditure excluding debt repayment, minus receipts excluding new borrowing. |
 | ◆ Revenue sources | Central taxes and grants together account for about **74%** of budgeted revenue receipts. Bihar’s own taxes and non-tax income provide the rest. |
 
 **Green Budget.** Bihar prepared its first one for **2020–21**. It identifies spending linked to environmental goals across departments. Actual expenditure is measured later.
@@ -98,7 +99,7 @@ The **Fourth Agriculture Roadmap (2023–28)** was launched in Patna on 18 Octob
 
 | ◆ Bihar example | Economic link |
 |---|---|
-| ★ National Makhana Board | Constituted on **14 September 2025**, then launched on 15 September. The board supports production, processing, marketing and exports. |
+| ★ National Makhana Board | Announced in the Union Budget 2025–26. Constituted in Bihar on **14 September 2025** and launched on 15 September. It supports production, processing, marketing and exports. |
 | Litchi around Muzaffarpur | Fruit spoils quickly. Grading, cold storage and faster transport widen the market. Treat old production shares as tied to their year and source. |
 | Farmer producer organisations | Farmers can market together. A group can combine small lots to meet the volume and quality a buyer needs. |
 
@@ -112,8 +113,8 @@ The **Fourth Agriculture Roadmap (2023–28)** was launched in Patna on 18 Octob
 
 | Question | Bihar example |
 |---|---|
-| Can households afford it? | ★ ◆ The **Mukhyamantri Vidyut Upbhokta Sahayata Yojana** covers up to **125 units per month** for domestic consumers, from bills issued in August 2025 for July consumption. |
-| Where can the state add solar capacity? | ★ ◆ **Kadirabad, Darbhanga**, is the first floating solar site in the BPSC key. A Bihar Green Budget records the Darbhanga project at **2 MW**. |
+| Can households afford it? | ★ ◆ The **Mukhyamantri Vidyut Upbhokta Sahayata Yojana** provides domestic consumers with free electricity up to **125 units a month**, starting with July 2025 consumption billed in August. |
+| Where can the state add solar capacity? | ★ ◆ BPSC keyed **Kadirabad, Darbhanga**, as the site of Bihar’s first floating solar plant. The Bihar Green Budget 2022–23 records the Darbhanga project at **2 MW**. |
 | How can households generate power? | ◆ The Union’s **PM Surya Ghar** programme supports rooftop solar. Bihar began installation work for a group of Kutir Jyoti consumers in June 2026. |
 | How do you judge service? | Track interruption hours and voltage quality alongside connections. Track power generated in units of energy alongside plant capacity in megawatts. |
 
@@ -131,14 +132,16 @@ The **Fourth Agriculture Roadmap (2023–28)** was launched in Patna on 18 Octob
 |---|---|
 | ★ ◆ JEEViKA | The Bihar Rural Livelihoods Promotion Society helps women form self-help groups, save together and obtain bank credit. Groups also provide a way to organise training and market access. |
 | ◆ Mukhyamantri Mahila Rojgar Yojana | Bihar’s assistance to one eligible woman per family for self-employment. The initial transfer is **₹10,000**. Additional support may reach ₹2 lakh after assessment. |
-| ★ PMFME | The Union’s **Pradhan Mantri Formalisation of Micro Food Processing Enterprises** scheme offered a credit-linked capital subsidy of **35% of eligible cost**, capped at **₹10 lakh per unit**. It also supported training, common facilities and marketing. |
-| ◆ Bihar Start-up Policy 2022 | **YUVA** ties together encouragement and mentoring, regulatory support, entrepreneurship in education, and access to finance and incubation. |
+| ★ PMFME | The Union’s **Pradhan Mantri Formalisation of Micro Food Processing Enterprises** scheme provides training and marketing support. The published credit-linked subsidy for eligible units is **35% of eligible cost**, up to **₹10 lakh per unit**. A separate component for common facilities caps the 35% subsidy at **₹3 crore**. |
+| ◆ Bihar Start-up Policy 2022 | **YUVA** stands for Yes to Start-ups, Unleash Regulatory Enablers, Vibrancy in Education, and Access to Financing and Incubation. |
 
 </div>
 
-**Worked example.** An eligible equipment project costs ₹20 lakh. At 35%, the subsidy calculation gives ₹7 lakh. A ₹40 lakh eligible project gives ₹14 lakh before the cap. The capped subsidy is ₹10 lakh. The Union’s May 2026 announcement recorded an extension through September 2026.
+**Worked example.** At the published unit rate, a ₹20 lakh eligible project gives a ₹7 lakh subsidy. A ₹40 lakh project gives ₹14 lakh before the cap, so eligible assistance is capped at ₹10 lakh.
 
-**◆ Bihar MSME Policy 2026.** The state notified its policy for micro, small and medium enterprises on 29 October 2026. It sets a formalisation target of one crore enterprises over five years. Formalisation can connect firms to finance, market and digital services. The target measures intent. Check registrations and active firms to assess progress.
+**Scheme status, 1 December 2026.** The interim extension runs to **31 March 2027** or earlier approval for the 16th Finance Commission period. On 25 November Bihar approved spending for the extension.
+
+**◆ Bihar MSME Policy 2026.** Part VI of the 29 October Bihar Gazette sets a five-year target to formalise one crore micro, small and medium enterprises by assigning a Bihar Enterprise Identification Number. Check registrations and active firms to assess progress.
 
 **How to evaluate a scheme.** Count how many units receive assistance. Then check how many are still operating, whether workers are paid regularly, and whether businesses can sell without relying on a single buyer. Rural work might involve collection, drying and grading. City jobs might involve packaging, compliance testing and distribution.
 
@@ -150,13 +153,11 @@ The **Fourth Agriculture Roadmap (2023–28)** was launched in Patna on 18 Octob
 - **Sector share** and **employment share** have different denominators. In a Mains answer, name each denominator.
 - **Household electricity subsidy** is a bill benefit. **Rooftop solar** adds generating capacity at the premises.
 
-**Mains practice bridge.** Take one policy from each of agriculture, power and enterprise. For each, name the barrier it addresses and one result you could verify after a year.
-
 <div class="new-page"></div>
 
 ## Exam corner
 
-**Why this matters.** Prelims asks for the year, edition and identity of a scheme. Mains asks how the policy affects output, jobs and inclusion.
+**Why this matters.** Prelims asks for the year, edition and identity of a scheme. Mains asks how policies affect output, jobs and inclusion. Answers here follow the booklet versions quoted.
 
 ### Prelims past questions
 
@@ -196,14 +197,14 @@ Bihar has expanded solar power through installations on water and on roofs. The 
 
 <div class="new-page"></div>
 
-### Mains answer outline · 38 marks, 450 words
+### Mains answer outline · 38 marks · practice target of 450 words
 
 *BPSC 71st Mains GS1, Q6(b), asked candidates to analyse PMFME’s potential for urban and rural development in Bihar.*
 
 - **Introduction · 50 words.** Small processors can turn local crops into products that keep longer and reach larger markets. PMFME supported formalisation by pairing bank-linked capital assistance with training and common services. Bihar’s gains depend on whether new capacity creates lasting demand for farmers and paid work in processing and trade.
 - **Rural impact · 100 words.** Use makhana as an example. Show how collection, sorting and village-level processing could create paid work close to farms. Explain how groups can combine produce and bargain for better terms.
 - **Urban impact · 100 words.** Follow the product into testing, branded packaging, logistics and retail. Discuss specialised work and repeat orders from larger markets.
-- **Constraints and response · 150 words.** Cover credit, power reliability, hygiene, packaging and market access. Suggest shared testing or storage, bank support and training. Measure firm survival, regular earnings and reliable purchase from farmers.
+- **Constraints and response · 150 words.** Cover credit, power reliability, hygiene, packaging and market access. Suggest shared testing or storage, bank support and training. Use data on firm survival, earnings and purchases before claiming results.
 - **Conclusion · 50 words.** A sound programme links farm supply to buyers through viable local firms. Bihar can test that link by following enterprise survival, net farmer receipts and paid jobs after assistance ends.
 
 ### Self-test
@@ -216,7 +217,7 @@ Bihar has expanded solar power through installations on water and on roofs. The 
 4. Can Bihar budget for a revenue surplus and a fiscal deficit together? Explain.
 5. Order the first Bihar Green Budget, the Fourth Agriculture Roadmap launch and the constitution of the National Makhana Board.
 6. Match Kadirabad, JEEViKA and PMFME with floating solar, women’s savings groups and bank-linked processing assistance.
-7. Calculate the PMFME subsidy for ₹30 lakh of eligible cost.
+7. Apply PMFME’s published per-unit terms to ₹30 lakh of eligible cost.
 8. Name one outcome to track a year after a village processing unit opens.
 
 </div>
@@ -230,11 +231,13 @@ Bihar has expanded solar power through installations on water and on roofs. The 
 | ◆ Bihar Budget 2026–27 | **₹3.48 lakh crore** total spending estimate including debt repayments. Revenue surplus **₹1,143 crore**. Fiscal deficit **₹39,112 crore** or **2.99%** of projected GSDP. |
 | ◆ Green Budget | Bihar’s first was for **2020–21**. It identifies environmentally relevant expenditure across departments. |
 | ◆ Agriculture | **Fourth Roadmap, 2023–28**. National Makhana Board constituted **14 September 2025**. Follow the product from farmer to processor to buyer. |
-| ◆ Power | **125 units a month** under the Bihar domestic subsidy. **Kadirabad, Darbhanga** for the first floating solar plant in the BPSC key. |
+| ◆ Power | Domestic electricity free up to **125 units a month**. **Kadirabad, Darbhanga** is BPSC’s answer for the first floating solar plant. |
 | ◆ Women’s livelihoods | **JEEViKA** groups link savings, bank credit and training. **Mahila Rojgar Yojana** starts with an eligible **₹10,000** transfer. |
-| Small food processors | **PMFME**: eligible cost × **35%**, up to **₹10 lakh** per unit. |
+| Small food processors | **PMFME** published unit terms are **35%** of eligible cost, up to **₹10 lakh** per unit. Interim extension up to **31 March 2027**. |
 
 **Recall cues.** **8.6 real, 13.1 nominal**. **Pond, pack, shop** gives you the three sectors.
+
+**Mains practice bridge.** Take one policy from each of agriculture, power and enterprise. For each, name the barrier it addresses and one result you could verify after a year.
 
 **Review strip.** ☐ next day · ☐ 1 week · ☐ 1 month
 
@@ -246,9 +249,9 @@ Bihar has expanded solar power through installations on water and on roofs. The 
 
 - Government of Bihar, Bihar Foundation, [Economy of Bihar](https://biharfoundation.bihar.gov.in/know-your-bihar/profile-history/economy), 2025–26 Economic Survey summary. Bihar Finance Department, [sector shares at constant prices, Table A-III](https://betastate.bihar.gov.in/file_2/FileUpload/2026/Feb/26-Feb-2026/5/DyPage/FRBM%20Rules%20and%20Book%202026-27%20%281%29.pdf#page=16) and [survey archive](https://betastate.bihar.gov.in/finance/DyPageView?PageTitleID=1754).
 - Bihar Finance Department, [Budget Highlights 2026–27](https://state.bihar.gov.in/cache/12/Budget/Budget/Budget%20Highlights%202026-27%20Book%20FInal.pdf#page=10), Annexure I, and [Green Budget 2024–25](https://state.bihar.gov.in/cache/12/Budget/Budget/Green%20Budget%20Final%202024-25%20English%2022.02.pdf#page=4). Bihar Legislative Assembly, [2024–25 budget debate](https://vidhansabha.bihar.gov.in/pdf/proceeding/17th_11th/19-02-2024.pdf#page=85).
-- Bihar Agriculture Department, [Fourth Agriculture Roadmap](https://onlinedbtagriservice.bihar.gov.in/RoadMap/krishirodamapmis/about.html). PIB, [launch of the Fourth Roadmap](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1968711&lang=2&reg=48) and [National Makhana Board](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2298037&lang=2&reg=48). APEDA, [litchi production](https://apeda.gov.in/sites/default/files/files_universal_page/2024-07/eAPEX_April_June2023.pdf#page=17).
+- Bihar Agriculture Department, [Fourth Agriculture Roadmap](https://onlinedbtagriservice.bihar.gov.in/RoadMap/krishirodamapmis/about.html). PIB, [Roadmap launch](https://www.pib.gov.in/Pressreleaseshare.aspx?PRID=1968711&lang=2&reg=48). Union Finance Ministry, [National Makhana Board, budget implementation report](https://www.indiabudget.gov.in/doc/impbud2025-26.pdf#page=16). APEDA, [litchi production](https://apeda.gov.in/sites/default/files/files_universal_page/2024-07/eAPEX_April_June2023.pdf#page=17).
 - Bihar Finance Department, [Green Budget 2022–23, solar projects](https://state.bihar.gov.in/cache/12/Budget/Budget/Green%20Budget%20Final%202022-23%20English%2006.12.pdf#page=46). Bihar Energy Department, [domestic subsidy orders](https://betastate.bihar.gov.in/energy/dypageview?pagetitleid=1793). Bihar Chief Minister’s Secretariat, [Kutir Jyoti rooftop project](https://cm.bihar.gov.in/users/viewnews.aspx?id=4220).
-- Bihar Government, [JEEViKA](https://betastate.bihar.gov.in/jeewika) and [Start-up Policy 2022, §8](https://handloomandsericulture.bihar.gov.in/wp-content/uploads/2022/08/StartUp-Policy-English-2022.pdf#page=12). PIB, [Mahila Rojgar Yojana](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2171342&lang=2&reg=3) and [PMFME terms and extension](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2264199&lang=1&noshow=1&reg=3).
+- Bihar Government, [JEEViKA](https://betastate.bihar.gov.in/jeewika), [Start-up Policy 2022, §8](https://handloomandsericulture.bihar.gov.in/wp-content/uploads/2022/08/StartUp-Policy-English-2022.pdf#page=12) and [Cabinet decisions, 25 November 2026, item 2](https://betastate.bihar.gov.in/file_2/FileUpload/2026/Nov/26-Nov-2026/7/DyPage/c52a53a0-da3f-4bdc-863a-cf800c07d22b.pdf#page=1). PIB, [Mahila Rojgar Yojana](https://www.pib.gov.in/PressReleasePage.aspx?PRID=2171342&lang=2&reg=3). Food Processing Ministry, [PMFME terms](https://sansad.in/getFile/loksabhaquestions/annex/187/AU4472_gU8PC3.pdf?source=pqals#page=4) and [extension order, 30 September 2026](https://www.pmfmeap.org/sites/default/files/2026-10/PMFME%20Extension_upto%2031st%20March%202027_0.pdf).
 - Bihar Gazette, [Bihar MSME Policy 2026](https://egazette.bihar.gov.in/GazettePrinting/GazettePublished/1321_2_2026.pdf#page=4), Part VI.
 - BPSC 68th, 70th, 70th re-exam and 71st Prelims papers and final keys. BPSC 68th and 71st Mains GS1 papers.
 
