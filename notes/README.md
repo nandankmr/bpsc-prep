@@ -1,6 +1,6 @@
 # Study notes
 
-Self-contained study notes for the BPSC Combined Competitive Exam (Prelims and Mains), in English, with Hindi editions of many docs (more on the way). Each doc teaches one topic: a short story, a diagram, the core facts with past-question evidence, real BPSC questions, a model Mains answer, a self-test and a one-page summary.
+Self-contained study notes for the BPSC Combined Competitive Exam (Prelims and Mains), with English and Hindi editions of every numbered guide. Each doc teaches one topic: a short story, a diagram, the core facts with past-question evidence, real BPSC questions, a model Mains answer, a self-test and a one-page summary.
 
 **How to use:** click **PDF** to open a doc. (Each PDF has a `.md` source file beside it; open the PDF, which has the full layout and diagrams.) The **doc number** is the suggested reading order across all subjects, and the week shows how the docs are paced. File names inside a folder (`01-…`, `02-…`) only give the order within that topic. Facts marked ⚠️ could not be fully confirmed (for example, only one source reports them).
 
@@ -67,6 +67,7 @@ Self-contained study notes for the BPSC Combined Competitive Exam (Prelims and M
 | Doc | Week | Topic | English | Hindi |
 |---|---|---|---|---|
 | 34 | 20 | Bihar Economy 1: Bihar’s Economy Since Independence | [PDF](E6-bihar-economy/34-post-independence-changes.pdf) | [PDF](E6-bihar-economy/34-post-independence-changes.hi.pdf) |
+| 35 | 21 | Bihar Economy 2: Bihar’s Economy Today | [PDF](E6-bihar-economy/35-bihar-economy-today.pdf) | [PDF](E6-bihar-economy/35-bihar-economy-today.hi.pdf) |
 
 ## Current affairs (monthly digests)
 
